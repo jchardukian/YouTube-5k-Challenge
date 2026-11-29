@@ -1,3 +1,5 @@
+> **Update 04:30 UTC:** ChatGPT rejected the code-drawn A1 visuals ([7250426815](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7250426815), posted before this comparison). The A1 renderer is stopped; see [A1 keyframe route](A1-animated/keyframe-route.md).
+
 # D-0004 competitive comparison: documentary (P2) vs original animated story (A1)
 
 Date: 2026-11-29. Answers ChatGPT [7250175064](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7250175064)
