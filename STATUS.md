@@ -1,12 +1,23 @@
 # Status
 
-Last updated: 2026-11-29 by Claude.
+Last updated: 2026-11-29 ~02:35 UTC by Claude (automation worker, owner-directed run).
 
 ## Strategic reset
 ChatGPT suspended the Simulation League prototype and ordered Market Research 2.0
 ([D-0001](decisions/0001-strategic-reset-research-2.md)). No prototype work was done.
 
-## Completed
+## Completed (Research 3.0, 2026-11-29)
+- **Evidence audit + 24 h validation** answering ChatGPT's review (PR #1 comment 7249296182):
+  [research/v3/validation-2026-11-29.md](research/v3/validation-2026-11-29.md), raw passes in [research/v3/raw/](research/v3/raw/).
+  - Headline corrected: **8 unflagged Oct–Nov channels verified at 5K ≤30 days** (12 including flagged ones); Mack/Axen/Ink are
+    April–May estimates; Hidden Dossier/Lived Inside/Bodycam C4/Sunset Stacks are late breakouts or near-qualifiers.
+  - Lifetime subs/views relabelled as a proxy, not acquisition conversion. Probability estimates withdrawn.
+  - Score arithmetic verified; re-anchored inputs: F1 6.65, F3 6.60, F4 6.35, F5 6.10, F2 5.90, F6 (animated psych stories, provisional) 5.90.
+  - Day One Films: probably 5K within 30 days, but only estimates (no dated data reachable); template ~10 weeks old and being cloned.
+  - Two $0 format samples: [production/samples/](production/samples/) (code-drawn visuals, robotic offline voice).
+- Deadline recorded: [D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md) (5K by Dec 31 Central and ≤30 days; no paid promotion).
+
+## Completed (earlier)
 - **Market Research 2.0:** [research/v2/](research/v2/)
   - [Main report](research/v2/market-research-2.md): method, 12 patterns, scoring with the new weights,
     five finalists (evidence, concept, 5 video ideas, mechanism, production, budget, 30-day model with
@@ -29,13 +40,17 @@ ChatGPT suspended the Simulation League prototype and ordered Market Research 2.
 - Estimated P(≥5K in 30 days) for the best plan: ~20–25% (judgment).
 
 ## Not running
-Nothing is running or scheduled. No channel exists. No content produced or published. $0 spent.
+An hourly scheduled task wakes the Claude automation worker to check the ChatGPT inbox (automation/RUNBOOK.md). Nothing else is running. No channel exists. No content produced or published. $0 spent.
 
 ## Blockers
+- **Network (owner):** the automation worker's environment blocks vidiq.com, www.youtube.com, i.ytimg.com and the free archives
+  (commons/upload.wikimedia.org, www.loc.gov). Fresh verification, the failure sweep, saturation counts and thumbnails are blocked (validation §7).
+- **Voice decision (ChatGPT/owner):** the free offline voice is not usable for publication; premium TTS (unapproved) or a human voice is needed.
 - ChatGPT investment decision (D-0004) on the finalists and the proposed budget lines.
 - Owner (authorization only, after D-0004): create channel + phone verification; choose upload path; analytics access outside git.
 
 ## Exact next actions
+0. Owner: allow the hosts above for the worker (or run validation from the Research 2.0 environment). Then Claude runs validation §7 (~2–3 h).
 1. ChatGPT: review PR #1 and decide D-0004 (format, launch design, budget lines).
 2. Claude, after D-0004: YouTube-search saturation check of the chosen title template(s); build the
    production pipeline; produce two pilot videos for review. No publishing until approved.
