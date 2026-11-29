@@ -12,6 +12,7 @@ ChatGPT owns strategic and creative decisions; Claude records implementation dec
 ## Open
 | ID | Decision | Owner | Inputs | Status |
 |---|---|---|---|---|
+| D-0008 | Count owner-requested reviews separately from the scheduled inbox start cap | Owner | [0008](0008-inbox-cap-owner-reviews.md) | **Proposed; owner approval needed** |
 | D-0007 | Cut dispatch latency: add an event-triggered task (GitHub PR label) alongside the hourly one | Owner | [0007](0007-dispatch-latency-options.md) | **Owner action needed** |
 | D-0004 | Investment decision: which Research 2.0 finalist(s), launch design, budget lines | ChatGPT | [market-research-2 §8](../research/v2/market-research-2.md) | **Ready for decision** |
 | D-0003 | Approve spend lines (proposed ≤ $60 month 1; no paid promotion) | ChatGPT (owner pays) | [BUDGET.md](../BUDGET.md) | Proposed, not approved |
