@@ -1,177 +1,151 @@
 # E2 short film: "The First Thing You Touch Every Morning"
 
-Status: **draft v2, 2026-11-29.** Text only: nothing recorded, generated or rendered. Packaging: [packaging.md](packaging.md). Shots: [shotlist.csv](shotlist.csv) (generated from the same table as this script, so they cannot drift).
-Length: **485 words (54 spoken in dialogue), about 3.5 min of speech at ~140 wpm; shotlist timing 3:53 over 37 shots** including holds.
+Status: **v3, 2026-11-29: the launch cut.** Rendered as `production/renders/s2-episode-v2.mp4` (2:38). 301 spoken words over 31 shots.
+This version fixes the independent review ([qa-v1-review.md](qa-v1-review.md)) and follows [BRAND.md](../../../BRAND.md). [shotlist.csv](shotlist.csv) is the source of truth (its `fn` column names the renderer function).
 
-## Changes from v1
-- Rebuilt as a standalone short film per the ChatGPT brand decision (story first; the gap between who we are and who we want to become). Removed the "three habits" list, the `PROMISES KEPT` / `PICKUPS` HUDs and the channel-promise tag.
-- Added real stakes: a promise to his sister to help clear their late father's house (Saturday 8 a.m.), plus a written warning at work. Something is actually lost: Mari packs Dad's room alone.
-- Reversal is triggered by another person (Mari and their father's wind-up clock), not by a screen-time statistic. One woven takeaway only: charge the phone outside the bedroom (shown, then said once at the end).
-- New environments: open-plan office, night bus in rain, the father's emptied terraced house, a pre-dawn street and an airport curb. The bedroom is kept only for the 20-second hook.
-- Third-person narration plus 5 on-screen spoken lines (marked; mouths move only on those) and one voicemail from Mari (V.O., no lip-sync).
+## Changes from v2
+- **Hook:**
+  - It opens on a side close-up of Jonah asleep on the pillow, his face lit by the phone.
+  - The cord insert is down to 2.6 s, with a tick.
+  - Mari's message lands large and readable at about 0:08.
+- **Deadline planted:** her voicemail now says "I fly out next Friday. I can't do it after that."
+  The "call back in a minute" line is cut.
+- **Low point:**
+  - A close-up of Jonah's reaction to "It's fine, Jonah", with 1.6 s of silence.
+  - A second shame close-up, and the pillarboxed silhouette is cut.
+  - Mari hesitates over the clock before she gives it to him.
+- **Payoff without a car:**
+  - 4:45 a.m. Friday at her door. He is early and carries her bags to a taxi.
+  - A mid-shot hug, his hands on her back, no phone.
+  - The PROMISES KEPT counter appears and ticks from 0 to 1.
+- **Brand:**
+  - The final line is "One promise small enough to keep."
+  - The 6 s end card is lit and shows "Starting Monday Films".
+- **Picture:**
+  - Push-ins on the office, bus, street, doorway and over-the-shoulder shots.
+  - Exposure is lifted (only the bus stays dark).
+  - The moon-like wall clock is removed, and expressions are pushed.
+- **Sound:**
+  - Music is about 18 dB under the voice and fuller in the silent beats.
+  - Loudness is two-pass normalised to −15 LUFS (true peak about −1.2 dBTP).
 
-## Story spine
-- **Protagonist:** Jonah (recurring; [character.md](../S1-selfimprovement/character.md)). Watching E1 is not required.
-- **Want:** to be the brother who shows up: Saturday, 8 a.m., at their late father's house, so Mari doesn't have to pack Dad's room alone.
-- **Obstacle (his own habit):** the phone is the first thing he touches; mornings disappear into it.
-- **Escalation:** (1) office, late for the third time, written-warning threat; (2) night bus, declines Mari's call, misses his stop, hears her voicemail; (3) father's house, arrives after the movers have gone; Mari has done it alone.
-- **Low point:** "It's fine, Jonah." She looks at the phone, not at him.
-- **Reversal:** Mari hands him Dad's wind-up clock: "the first minute was the only one nobody could take." Clock (heavy, warm) vs phone (light, cold) in one frame.
-- **Payoff (action):** phone charges in the kitchen; the clock wakes him; on time at work; at 4:45 a.m. he is outside Mari's flat to drive her to her 7 a.m. flight. Both hands free to hug her.
-- **One takeaway:** put the phone somewhere it can't get to you first.
+## Script
 
-**Recurring visual metaphor: THE CORD.** A thin self-lit blue cord from Jonah's wrist to the phone ratchets a notch shorter with every pickup (03, 07, 10, 15), shortest at the low point (22), stretches thin when he carries the phone to the kitchen (28) and is a slack hair-thin line at the airport hug (35). Rig: one bezier stroke, width and length keyed per shot. Counter-image: the warm brass clock (24–30).
 
-**Secondary characters (simple 2D rigs):**
-- **Mari Reyes, 31:** Jonah's older sister. Same warm brown skin, dark hair in a low bun, olive-green cardigan over a cream T-shirt. Distinguishing feature: a pencil stuck through the bun. Speaks 3 lines on screen plus the voicemail.
-- **Ruth, 50s:** his manager. Silver bob, reading glasses on a beaded chain, slate-grey blazer. Speaks 1 line.
-- Props: brass wind-up alarm clock (new hero prop); moving truck; Jonah's small grey hatchback. All on-screen words hand-lettered in the edit.
+## HOOK
 
-**Beat map:** hook 0:00 (question in first 3 s, cord by 0:13, stakes by 0:21) · office 0:34 · night bus 1:01 · father's house 1:32 · low point 1:57 (~51%) · reversal 2:21 · payoff 2:49 · final line 3:36.
+**[01]** *CU side, on the pillow: Jonah asleep on his side, eyes shut, face lit blue by the phone; only his thumb scrolls.*
+> What's the first thing you touched this morning? For Jonah, it's always the phone.
 
-## HOOK (0:00)
+**[02]** *insert along the forearm: the blue cord from wrist to phone ratchets one notch shorter on a flick (tick).*
+> Every pickup, the cord gets shorter.
 
-**[01]** *ECU insert: a hand slides out from under the duvet in the dark and closes on the phone on the nightstand; screen lights.*
-> What's the first thing you touched this morning?
+**[03]** *ECU phone, push-in: Mari's message lands big and readable; the thumb stops. Overlay: MARI: Sat 8am. Dad's house. I can't do his room alone..*
+> Then his sister Mari needs one thing. Saturday, eight a.m., at their late father's house.
 
-**[02]** *high angle top-down: Jonah on his back, eyes still shut; only his thumb moves, flicking upward; rest of body still (resting pose: arm across chest).*
-> For Jonah, it's always the same. His eyes aren't open yet. His thumb already is.
-
-**[03]** *insert, slow push-in along forearm: camera tracks wrist to phone; a thin self-lit blue cord joins them; on a scroll flick the cord ratchets one notch shorter.*
-> Look closer. A thin blue cord runs from his wrist to the phone. Every time he picks it up, it gets a little shorter.
-
-**[04]** *ECU insert (phone screen, text added in edit): a message bubble arrives; thumb stops scrolling for the first time.*
-> This week, his sister Mari needs one thing from him. Saturday, eight a.m., at their late father's house, before the movers come.
-
-**[05]** *CU: Jonah, now awake, types two words with one thumb and presses send; then rests the phone on his chest (resting pose).*
+**[04]** *CU in bed: he types two words, sends, rests the phone on his chest. Overlay: I'll be there..*
 > He promises. And he means it.
 
 
-## SCENE 1 office (0:34)
+## OFFICE
 
-**[06]** *ECU insert: phone clock 7:02 with one notification dot; thumb taps it.*
-> Monday. Seven-oh-two. One notification.
+**[05]** *MCU locked off: same pose, the light jumps from grey to hard sun; bedside clock 7:02 to 7:51. Overlay: 7:51.*
+> Monday. Seven fifty-one.
 
-**[07]** *MCU, locked off: match-cut: same pose, same scroll; only the light changes from grey to full sun; clock jumps.*
-> Seven fifty-one.
-
-**[08]** *WS: open-plan office help desk; Jonah hurries in with jacket half on; RUTH stands at his empty desk, arms folded (her resting pose).*
-> He reaches the help desk at nine-twenty. Ruth, his manager, is waiting at his chair.
-
-**[09]** *MS two-shot: RUTH taps her watch once on 'third time', then refolds arms; Jonah stands still, bag strap gripped (resting pose).*
+**[06]** *MS two-shot, push-in: Ruth at his chair taps her watch; Jonah out of breath, eyes down. Overlay: MON 9:20.*
 > **RUTH:** Third time this month. Next time, it goes in writing.
 
-**[10]** *CU, then tilt down to desk: Jonah nods once and sits; camera tilts down: under the desk, his thumb is already unlocking the phone.*
-> He nods. He's sorry. Under the desk, his thumb is already unlocking the phone.
+**[07]** *CU then tilt down: he nods and sits; under the desk his thumb unlocks the phone.*
+> He nods. Under the desk, his thumb is already unlocking the phone.
 
 
-## SCENE 2 night bus (1:01)
+## BUS
 
-**[11]** *WS, interior, static: near-empty top deck of a night bus; Jonah slumped by a rain-streaked window; resting pose: head against glass, phone in both hands.*
+**[08]** *MS night bus, push-in: slumped against the rain-streaked glass, phone in both hands. Overlay: WED 23:40.*
 > Wednesday. The last bus home.
 
-**[12]** *ECU insert (phone): an incoming call card MARI pulses over a video; his thumb swipes it away.*
-> Mari calls. He thumbs it away to finish a video. He'll call back in a minute.
+**[09]** *ECU phone: MARI calling; his thumb swipes it away. Overlay: MARI calling... declined.*
+> Mari calls. He thumbs it away to finish a video.
 
-**[13]** *WS through window, from outside: the bus passes his stop; the lit stop sign slides by; Jonah's silhouette in the window doesn't look up.*
-> He misses the call. Then he misses his stop.
-
-**[14]** *ECU insert (voicemail waveform), then CU Jonah listening: voicemail plays; Jonah holds phone to ear, otherwise still (resting pose).*
-> **MARI (V.O., voicemail; no lip-sync):** Hey. I found Dad's old clock in a box. Saturday, okay? Eight. Please.
-
-**[15]** *WS tracking: Jonah walks back two stops in the rain, hood up, hand in pocket around the phone; the cord glows out of the pocket, tight and short.*
-> He walks back in the rain. The cord is so short now his hand never leaves his pocket.
+**[10]** *voicemail insert, then CU: voicemail plays; Jonah listens, eyes closing.*
+> **MARI (V.O., voicemail; no lip-sync):** Hey. I found Dad's old clock. Saturday, okay? Eight. I fly out next Friday. I can't do it after that.
 
 
-## SCENE 3 father's house (1:32)
+## HOUSE
 
-**[16]** *ECU insert: Saturday: phone clock 7:10; thumb opens weather app.*
-> Saturday. Seven-ten. He just checks the weather.
+**[11]** *ECU phone: 8:52; the thumb freezes mid-flick. Overlay: 8:52.*
+> Saturday. Eight fifty-two.
 
-**[17]** *ECU insert: the clock reads 8:52; his thumb freezes mid-flick.*
-> Eight fifty-two.
+**[12]** *WS street pushing to MS: he runs in; the moving truck pulls away. Overlay: SAT 10:24.*
+> By the time he reaches their father's house, the movers are pulling away.
 
-**[18]** *WS, suburban street: Jonah runs into frame; at the end of the street a moving truck pulls away from a small terraced house; he slows to a stop.*
-> When he reaches their father's house, the moving truck is already pulling away.
+**[13]** *doorway POV, push-in: Dad's room packed; Mari on the floor taping the last box.*
+> Mari has packed Dad's room. Alone.
 
-**[19]** *WS, interior, doorway POV: bare house, pale squares on the walls where photos hung; Mari sits on the floor of Dad's room among taped boxes, tape gun in lap (resting pose).*
-> Mari has packed their father's room. Alone.
 
-**[20]** *MCU Mari: Mari speaks without looking up; she presses a last strip of tape flat with her palm on 'fine'.*
+## LOW POINT
+
+**[14]** *MCU Mari: presses the last strip of tape flat.*
 > **MARI:** It's fine, Jonah.
 
+**[15]** *CU Jonah, slow push: the words land; his face falls; 1.6 s of silence before the narrator.*
+> It isn't.
 
-## LOW POINT (1:57)
+**[16]** *over Mari's shoulder, push-in: her eyes drop to the phone in his hand; he sees it.*
+> She doesn't look at him. She looks at the phone in his hand.
 
-**[21]** *over-shoulder (Mari's POV toward Jonah): Mari's eyes travel down to the phone still in Jonah's hand; Jonah follows her gaze and sees it, as if for the first time.*
-> It isn't. She doesn't look at him. She looks at the phone in his hand.
+**[17]** *ECU wrist: the cord at its shortest, a tight glowing coil.*
+> He never chose the phone over his sister.
 
-**[22]** *ECU on wrist: the cord is a tight coil a hand's width long; wrist and phone almost touching.*
-> He never chose the phone over his sister. He never chose anything. He just reached, a few seconds at a time, until the morning was gone.
-
-**[23]** *silhouette WS: Jonah stands in the doorway, black shape against a bright empty room; Mari small on the floor; neither moves (resting poses held).*
-> There's the brother who promised. And the one who woke up this morning. The second one got here first.
-
-
-## TURN (2:21)
-
-**[24]** *MS: Mari reaches into the last open box and lifts out an old brass wind-up alarm clock; she winds it, three slow turns.*
-> Then Mari pulls something out of the last box. Dad's old wind-up clock.
-
-**[25]** *MCU Mari: Mari speaks looking at the clock, not at him; thumb on the winding key.*
-> **MARI:** He wound this every morning before he touched anything else. Said the first minute was the only one nobody could take.
-
-**[26]** *ECU insert, two hands: Mari places the clock in Jonah's left hand; his right still holds the phone; both hands side by side; the clock weighs his hand down.*
-> The clock is heavy. The phone is light. For the first time, he feels the difference.
-
-**[27]** *CU Jonah: Jonah looks from the clock to the phone; he locks the phone and puts it face down on a box (first deliberate gesture of the film).*
-> The problem was never the phone. It was where he kept it. Close enough to get there before he did.
+**[18]** *CU Jonah, eyes down: shame; head drops; slow push.*
+> He just reached, a few seconds at a time, until the morning was gone.
 
 
-## PAYOFF (2:49)
+## TURN
 
-**[28]** *tracking MS, Jonah's flat at night: Jonah carries the phone down his hallway to the kitchen; halfway his arm jerks back as the cord pulls taut; he leans into it and keeps walking.*
-> That night, he carries the phone to the kitchen. The cord pulls. Hard. He plugs it in and walks away anyway.
+**[19]** *MS Mari: she lifts Dad's wind-up clock from the last box and holds it, hesitating, looking at it.*
+> Then Mari finds one last thing in the box. Dad's wind-up clock.
 
-**[29]** *insert: the brass clock set on the bare nightstand; he winds it once; then hand withdraws (resting).*
-> On the nightstand, there's only the clock.
+**[20]** *MCU Mari: thumb on the key; she looks up at him.*
+> **MARI:** Dad always said the first minute was the only one nobody could take.
 
-**[30]** *CU: 6:30: his hand gropes the nightstand in the dark, finds the clock instead, stops; then winds it, slowly.*
-> Monday, his hand reaches out in the dark, and finds the clock. He winds it. One minute that's his.
+**[21]** *ECU two hands: she places the clock in his palm; the phone in his other hand.*
+> The clock is heavy. The phone is light.
 
-**[31]** *WS office: 8:21: Jonah already seated at the help desk; Ruth walks past with coffee, glances at him, gives one small nod, keeps walking.*
+**[22]** *CU Jonah: clock to phone; he locks it and lays it face down on a box.*
+> The problem was never the phone. It was where he kept it.
+
+
+## PAYOFF
+
+**[23]** *tracking MS, his flat at night: the phone to the kitchen; the cord pulls; he walks away anyway.*
+> That night, the phone goes to the kitchen. The cord pulls. He walks away anyway.
+
+**[24]** *CU nightstand: 6:30: his hand finds the clock and winds it. Overlay: MON 6:30.*
+> Monday, his hand reaches out in the dark, and finds the clock. One minute that's his.
+
+**[25]** *MS two-shot office: at his desk first; Ruth stops, a small surprised nod. Overlay: MON 8:21.*
 > He's at his desk before Ruth is.
 
-**[32]** *WS, exterior, dark street: 4:45 a.m., following Sunday: Jonah's small car idles outside Mari's flat, headlights on; Mari comes out with a suitcase and stops on the step.*
-> The next Sunday, Mari flies out at seven. At four forty-five, Jonah is already outside.
+**[26]** *MS her front door, porch light: Mari opens the door with her suitcase; Jonah is already on the step; PROMISES KEPT 0 appears. Overlay: FRI 4:45 / PROMISES KEPT 0.*
+> Friday. Four forty-five a.m. Her flight is at seven. Jonah is already at her door.
 
-**[33]** *MCU Mari: Mari speaks, suitcase handle still in hand.*
+**[27]** *MCU Mari: half-laugh, eyes wet.*
 > **MARI:** You're early.
 
-**[34]** *MCU Jonah (leaning out of the car window): Jonah speaks; small shrug on 'loud'.*
+**[28]** *MCU Jonah on her step: a shrug, a small smile.*
 > **JONAH:** Dad's clock. It's very loud.
 
-**[35]** *WS airport curb at dawn, then ECU on wrist: Mari hugs him at the curb; both his hands are around her back; cut to his wrist: the cord is a hair-thin slack line lying loose.*
-> At the curb, she hugs him. Both his hands are free to hug her back. The cord is still there. It just isn't holding him anymore.
+**[29]** *MS at the taxi, dawn: her bags in the boot; a real hug, his hands on her back, no phone; PROMISES KEPT ticks to 1. Overlay: PROMISES KEPT 1.*
+> He carries her bags to the taxi. And both his hands are free to hug her back.
 
 
-## FINAL LINE (3:36)
+## FINAL LINE
 
-**[36]** *CU Jonah (eyes to lens): Jonah looks into camera; still (resting pose: hands in hoodie pocket).*
-> Whoever you want to give your mornings to, put the phone somewhere it can't get there first.
+**[30]** *CU eyes to lens, warm dawn: still; slow push. Overlay: PROMISES KEPT 1.*
+> Put the phone somewhere it can't get to you first. One promise small enough to keep.
 
 
-## END CARD (3:44)
+## END CARD
 
-**[37]** *WS end card: kitchen at night: phone charging on the counter, the brass clock visible through the bedroom door; space for end-screen elements.*
-> Short films about the gap between who we are and who we want to become. Who would you give your mornings back to?
-
----
-
-### Claims and sources
-1. No research claims in v2. "Habits run on cues" and "friction" lines were cut with the tips list.
-2. **Phone outside the bedroom** (27, 36): practical advice, not a health claim. Do not claim sleep, dopamine or brain effects in description or comments.
-3. All times on screen are fiction.
-
-**Narration notes:** calm, close-mic, unhurried. Hook sound: duvet rustle and a screen-unlock tick, no music for 1.5 s. Half-second pause after "It's fine, Jonah." before "It isn't." The clock gets its own sound motif (a slow winding ratchet) that replaces the cord tick in the payoff. Jonah's one line is the only laugh; keep it dry.
-**Retention levers (HYPOTHESIS):** the stake (Saturday 8 a.m.) is on screen by 0:21 and timestamps count toward it; the cord is a visible progress bar; the clock is set up at 1:15 (voicemail) and paid off at 2:21.
+**[31]** *end card, lit: the clock on the nightstand at dawn; channel name; space for end-screen elements. Overlay: Starting Monday Films.*
