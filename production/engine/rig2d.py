@@ -72,7 +72,8 @@ BASE_POSE = dict(x=960, y=900, s=1.0, lean=0.0, head_tilt=0.0, head_turn=0.0,
                  l_hip=4, l_kn=-4, r_hip=-4, r_kn=4,
                  sit=0.0,                                       # 0 standing, 1 seated (hips bent 90)
                  brow=0.0, brow_y=0.0, eye_open=1.0, lid=0.0, look_x=0.0, look_y=0.0, mouth=0.0, mouth_open=0.0, slump=0.0,
-                 breathe=0.0, facing=1.0, idle=1.0, shoulder_drop=0.0)
+                 breathe=0.0, facing=1.0, idle=1.0, shoulder_drop=0.0,
+                 tear=0.0, swallow=0.0, crumple=0.0, worry=0.0, clench=0.0)  # expression library (0..1, keyframable)
 
 
 # --------------------------------------------------------------------------- idle life (v3, review round 2)
@@ -438,6 +439,125 @@ def _head(ctx, p, pal, t, hair_style="curly"):
         ctx.move_to(mx - 16, my - c * 0.3)
         ctx.curve_to(mx - 6, my + c, mx + 6, my + c, mx + 16, my - c * 0.3)
         ctx.stroke()
+    _expressions(ctx, p, pal, fx, cy, hw, hh, blink)
+
+
+def _drop(ctx, x, y, r, rgba):
+    ctx.set_source_rgba(*rgba)
+    ctx.move_to(x, y - r * 1.8)
+    ctx.curve_to(x + r * 1.1, y - r * 0.2, x + r, y + r, x, y + r)
+    ctx.curve_to(x - r, y + r, x - r * 1.1, y - r * 0.2, x, y - r * 1.8)
+    ctx.fill()
+
+
+def _expressions(ctx, p, pal, fx, cy, hw, hh, blink):
+    """Expression library, drawn in head space after the base features. All params 0..1 and keyframable:
+    tear (welling: wet eye line, glossy highlight, then a tear down the cheek), swallow (throat bump + chin press),
+    crumple (cheeks push the lower lids up: crying-smile / overwhelmed), worry (furrow lines + sweat drops),
+    clench (jaw set: flat mouth with teeth, jaw muscle line)."""
+    sil = pal.get("eye") == "#05090D"
+    if sil:
+        return
+    tear, sw, cr, wo, cl = (max(0.0, min(1.0, p.get(k, 0.0))) for k in ("tear", "swallow", "crumple", "worry", "clench"))
+    for side in (-1, 1):
+        ex, ey = fx + side * 30, cy - 4
+        h_ = max(1.5, 13 * blink)
+        if tear > 0.02 and blink > 0.25:
+            ctx.set_source_rgba(0.80, 0.93, 1.0, 0.85 * tear)  # water line along the lower lid
+            ctx.set_line_width(3.2)
+            ctx.arc(ex, ey - 2, 15, math.radians(20), math.radians(160))
+            ctx.stroke()
+            ctx.set_source_rgba(1, 1, 1, 0.9 * tear)  # extra glossy highlight
+            ctx.arc(ex + p["look_x"] * 6 - 4, ey + p["look_y"] * 5 + 3, 2.2 + 2.2 * tear, 0, 2 * math.pi)
+            ctx.fill()
+        if tear > 0.55 and side == (1 if p.get("tear_side", 1) > 0 else -1):  # one tear runs down the cheek
+            u = min(1.0, (tear - 0.55) / 0.45)
+            ctx.set_source_rgba(0.80, 0.93, 1.0, 0.75)
+            ctx.set_line_width(4.0)
+            ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.move_to(ex + 8 * side, ey + 12)
+            ctx.curve_to(ex + 10 * side, ey + 12 + 25 * u, ex + 6 * side, ey + 12 + 45 * u, ex + 9 * side, ey + 14 + 58 * u)
+            ctx.stroke()
+            _drop(ctx, ex + 9 * side, ey + 20 + 58 * u, 4.5, (0.82, 0.94, 1.0, 0.95))
+        if cr > 0.02 and blink > 0.25:  # cheeks push the lower lids up (overwhelmed / crying smile)
+            ctx.set_source_rgba(*hexc(pal["skin"]))
+            ctx.save()
+            ctx.translate(ex, ey + 15 - 9 * cr)
+            ctx.scale(19, 9 + 3 * cr)
+            ctx.arc(0, 0, 1, math.pi, 2 * math.pi)
+            ctx.restore()
+            ctx.fill()
+            ctx.set_source_rgba(*hexc(pal.get("lid", pal["skin_shade"]), 0.8 * cr))
+            ctx.set_line_width(3)
+            ctx.arc(ex, ey + 15 - 9 * cr, 17, math.radians(200), math.radians(340))
+            ctx.stroke()
+            ctx.set_source_rgba(0.85, 0.35, 0.35, 0.18 * cr)  # flush
+            ctx.arc(ex + side * 18, ey + 32, 17, 0, 2 * math.pi)
+            ctx.fill()
+    if wo > 0.02:  # furrow lines between the brows + sweat
+        ctx.set_source_rgba(*hexc(pal.get("lid", pal["skin_shade"]), 0.9 * wo))
+        ctx.set_line_width(3.5)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        for dx in (-5, 5):
+            ctx.move_to(fx + dx, cy - 40)
+            ctx.line_to(fx + dx * 1.4, cy - 24)
+        ctx.stroke()
+        for i, (dx, dy, r) in enumerate(((-hw * 0.82, -hh * 0.42, 6.5), (hw * 0.86, -hh * 0.2, 5.5))):
+            k = min(1.0, max(0.0, wo * 1.6 - i * 0.5))
+            if k > 0:
+                _drop(ctx, fx * 0.5 + dx, cy + dy + 6 * k, r, (0.82, 0.94, 1.0, 0.9 * k))
+    mx, my = fx, cy + 48
+    if cl > 0.02:  # jaw set: teeth strip + jaw muscle
+        ctx.set_source_rgba(*hexc(pal["mouth"]))
+        ctx.rectangle(mx - 20, my - 6 * cl, 40, 12 * cl)
+        ctx.fill()
+        ctx.set_source_rgba(0.95, 0.93, 0.88, 1.0)
+        ctx.rectangle(mx - 17, my - 4 * cl, 34, 8 * cl)
+        ctx.fill()
+        ctx.set_source_rgba(*hexc(pal["mouth"], 0.8))
+        ctx.set_line_width(1.6)
+        for dx in (-8, 0, 8):
+            ctx.move_to(mx + dx, my - 4 * cl)
+            ctx.line_to(mx + dx, my + 4 * cl)
+        ctx.stroke()
+        ctx.set_source_rgba(*hexc(pal.get("lid", pal["skin_shade"]), 0.7 * cl))
+        ctx.set_line_width(3)
+        for side in (-1, 1):
+            ctx.move_to(fx + side * hw * 0.72, cy + 30)
+            ctx.line_to(fx + side * hw * 0.62, cy + 52)
+        ctx.stroke()
+    if sw > 0.02:  # swallow: chin presses up (crease), throat bump travels
+        ctx.set_source_rgba(*hexc(pal.get("lid", pal["skin_shade"]), 0.8 * sw))
+        ctx.set_line_width(3)
+        ctx.arc(mx, my + 30 - 4 * sw, 12, math.radians(200), math.radians(340))
+        ctx.stroke()
+        ctx.set_source_rgba(*hexc(pal["skin_shade"], 0.9))
+        ctx.save()
+        ctx.translate(fx * 0.4, cy + hh + 30 - 16 * sw)
+        ctx.scale(9, 6)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.fill()
+
+
+EXPRESSIONS = {
+    "hurt": dict(brow=1.0, lid=0.35, mouth=-0.85, tear=0.45, look_y=0.6),
+    "welling": dict(brow=0.95, lid=0.3, mouth=-0.7, tear=0.9, look_y=0.4),
+    "ashamed": dict(brow=0.85, lid=0.55, mouth=-0.75, look_y=1.0, tear=0.35),
+    "worried": dict(brow=0.9, lid=0.1, mouth=-0.45, worry=1.0, look_y=0.3),
+    "set": dict(brow=-0.6, lid=0.25, mouth=0.0, clench=1.0),
+    "overwhelmed_smile": dict(brow=0.8, lid=0.1, mouth=0.85, crumple=1.0, tear=0.7),
+    "warm": dict(brow=0.25, lid=0.15, mouth=0.75, crumple=0.45),
+}
+
+
+def expr(pose, name, amount=1.0, base=None):
+    """blend a named expression into pose by amount (0..1); numeric params lerp from base/pose."""
+    out = dict(pose)
+    for k, v in EXPRESSIONS[name].items():
+        a0 = out.get(k, (base or BASE_POSE).get(k, 0.0))
+        out[k] = a0 + (v - a0) * max(0.0, min(1.0, amount))
+    return out
 
 
 # --------------------------------------------------------------------------- props / light
