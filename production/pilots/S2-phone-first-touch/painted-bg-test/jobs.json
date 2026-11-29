@@ -1,0 +1,6 @@
+{"ref": null, "width": 1344, "height": 768, "jobs": [
+ {"name": "dad_room", "prompt": "flat 2D vector animation background, empty bedroom with stacked cardboard moving boxes, warm afternoon sunlight through a window, wooden floor, simple shapes, clean cartoon illustration, no people", "seed": 11, "use_ref": false},
+ {"name": "dad_room_b", "prompt": "2D cartoon background painting, empty old bedroom, cardboard boxes, sunbeam from window, soft warm light, flat colors, animated short film style, no people, no text", "seed": 12, "use_ref": false},
+ {"name": "front_door", "prompt": "flat 2D vector animation background, brick terraced house front door open with warm hall light, porch lamp, blue hour before dawn, pavement, simple shapes, clean cartoon illustration, no people", "seed": 21, "use_ref": false},
+ {"name": "front_door_b", "prompt": "2D cartoon background painting, red brick house front door at dawn, warm light from doorway, porch lamp, deep blue sky, flat colors, animated short film style, no people, no text", "seed": 22, "use_ref": false}
+]}
