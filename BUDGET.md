@@ -19,8 +19,8 @@ budget. No spending before a documented strategy and budget allocation.
 ## Conditional allocations (not purchased)
 | Date | Line | Cap | Condition | Status |
 |---|---|---|---|---|
-| 2026-11-29 | Day One Films creator course, 1 month | ≤ $29 | Owner conditionally approved (via ChatGPT [7257698624](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7257698624)), subject to Claude's pre-purchase assessment | Assessment in progress; **$0 spent** |
-| 2026-11-29 | A1 motion test (fal.ai image-to-video) | ≤ $10 | Awaiting owner approval ([7258205477](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7258205477)) | Not approved; $0 spent |
+| 2026-11-29 | Day One Films creator course, 1 month | ≤ $29 | Owner conditionally approved (via ChatGPT [7257698624](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7257698624)), subject to Claude's pre-purchase assessment | **Cancelled (D-0009)**; $0 spent |
+| 2026-11-29 | A1 motion test (fal.ai image-to-video) | ≤ $10 | Awaiting owner approval ([7258205477](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7258205477)) | **Cancelled (D-0009)**; $0 spent |
 
 ## Proposed (not approved, nothing purchased)
 From [Market Research 2.0 §8](research/v2/market-research-2.md). Prices are unverified estimates, to be
