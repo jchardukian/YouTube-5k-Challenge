@@ -993,8 +993,10 @@ def s09(ctx, t, d, T):  # MS two-shot: Ruth taps her watch once, refolds; Jonah 
     hands = ruth(ctx, pose, T, key=(0.4, -1), shade=0.5, rim=0.55)
     lx, ly = hands["L"]
     k = hands["k"]
+    device(ctx)
     circle(ctx, lx - 6 * k, ly - 20 * k, 13 * k, "#C9A55A")
     circle(ctx, lx - 6 * k, ly - 20 * k, 8 * k, "#F3E9D8")
+    ctx.restore()
     jp = dict(x=1380, y=1310, s=1.45, facing=-1, brow=1.0, lid=0.35, look_y=0.9 - 0.6 * win(t, 0.2, 0.7) + 0.6 * win(t, 1.6, 2.2),
               look_x=0.3 - 0.9 * win(t, 0.2, 0.7) * (1 - win(t, 1.6, 2.2)), mouth=-0.7, mouth_open=0.12, head_tilt=4,
               slump=0.15 * win(t, 1.6, 2.4), r_sh=-25, r_el=-110)
@@ -1078,7 +1080,7 @@ def bus_seat(ctx, x, y, w=380, h=380, c="#1C3A40"):
 
 def s11(ctx, t, d, T):  # MS night bus top deck: slumped against the glass, phone in both hands
     ctx.save()
-    cam(ctx, push(t, d, 1.55, 1.7), 840, 700)
+    cam(ctx, push(t, d, 1.45, 1.6), 830, 600)
     bus_inside(ctx, T)
     bus_seat(ctx, 820, 880, 420, 470)
     bus_seat(ctx, 1500, 880, 420, 470, c="#17313A")
@@ -1087,8 +1089,10 @@ def s11(ctx, t, d, T):  # MS night bus top deck: slumped against the glass, phon
     hands = jonah(ctx, p, T, key=(0.0, 1.0), key_color="#7FB2E5", shade=0.65, rim=0.5, floor_shadow=False)
     (lx, ly), (rx, ry), k = hands["L"], hands["R"], hands["k"]
     px, py = (lx + rx) / 2, (ly + ry) / 2 - 30 * k
+    device(ctx)
     phone(ctx, px, py, 70 * k, 120 * k, back=True)
     r.radial_light(ctx, px, py - 150 * k, 380, "#7FB2E5", 0.3)
+    ctx.restore()
     cord(ctx, (rx + 10 * k, ry + 10 * k), (px + 20 * k, py + 60 * k), sag=30 * k, width=3 * k)
     rect(ctx, 520, 900, 700, 200, "#14282E")  # seat back in front
     rect(ctx, 1200, 900, 700, 200, "#11232A")
@@ -1348,7 +1352,7 @@ def s19(ctx, t, d, T):  # doorway POV, push-in: Dad's room, packed; Mari on the 
     box(ctx, 1460, 700, 200, 140)
     box(ctx, 1210, 500, 200, 140, label="DAD")
     box(ctx, 360, 690, 220, 150)
-    pat, hands = grouped(ctx, lambda: mari(ctx, dict(x=840, y=880, s=0.72, sit=1, slump=0.4, head_tilt=-4, look_y=0.9,
+    pat, hands = grouped(ctx, lambda: mari(ctx, dict(x=840, y=930, s=0.72, sit=1, slump=0.4, head_tilt=-4, look_y=0.9,
                                                        lid=0.5, brow=0.4, mouth=-0.2, l_sh=26, l_el=72, r_sh=-26, r_el=-72),
                                            T, key=(1, -0.4), key_color=SUN, shade=0.55, rim=0.7, floor_shadow=False))
     ctx.set_source(pat)
@@ -1356,8 +1360,10 @@ def s19(ctx, t, d, T):  # doorway POV, push-in: Dad's room, packed; Mari on the 
     box(ctx, 700, 830, 330, 120, tape=True)
     (lx, ly), (rx, ry), k = hands["L"], hands["R"], hands["k"]
     tg = ((lx + rx) / 2, (ly + ry) / 2 - 10 * k)
+    device(ctx)
     rect(ctx, tg[0] - 40 * k, tg[1] - 30 * k, 80 * k, 40 * k, "#C0392B")
     circle(ctx, tg[0] - 46 * k, tg[1] - 10 * k, 22 * k, "#D9C9A0")
+    ctx.restore()
     repaint_around(ctx, pat, [hands["L"], hands["R"]], 28 * k)
     ctx.restore()
     door_frame(ctx, left=120, right=120, top=50)
@@ -1392,7 +1398,9 @@ def s21(ctx, t, d, T):  # over Mari's shoulder, push-in: her eyes drop to the ph
     hands = jonah(ctx, p, T, key=(-1, -0.4), key_color=SUN, shade=0.55, rim=0.6)
     hx, hy = hands["R"]
     k = hands["k"]
+    device(ctx)
     phone(ctx, hx, hy - 18 * k, 50 * k, 90 * k, rot=0.2, screen=scr_feed(T * 40), glow=0.6)
+    ctx.restore()
     cord(ctx, (hx + 12 * k, hy + 6 * k), (hx + 8 * k, hy + 26 * k), sag=26 * k, width=3 * k)
     back_of_head(ctx, 420, 760, s=1.5, tilt=-6 * win(t, 0.5, 1.6))
     ctx.restore()
@@ -1617,7 +1625,7 @@ def s30(ctx, t, d, T):  # CU 6:30: the hand gropes the nightstand, finds the clo
 
 def s31(ctx, t, d, T):  # MS two-shot office 8:21: at his desk first; Ruth stops, a small surprised nod
     ctx.save()
-    cam(ctx, push(t, d, 1.6, 1.7), 1250, 700)
+    cam(ctx, push(t, d, 1.35, 1.45), 1250, 640)
     office(ctx, T, dead=False)
     inn = win(t, 0.0, 1.2)
     out = win(t, d - 1.3, d)
@@ -1627,7 +1635,7 @@ def s31(ctx, t, d, T):  # MS two-shot office 8:21: at his desk first; Ruth stops
     glance = win(t, 1.1, 1.5) * (1 - win(t, d - 1.5, d - 1.1))
     nod = win(t, 1.9, 2.2) - win(t, 2.2, 2.6)
     rp = dict(x=rx, y=1000 - 3 * abs(st), s=0.95, head_turn=0.6 * glance, look_x=0.9 * glance, look_y=0.25 * glance,
-              slump=0.2 * nod, brow=-0.3 * glance + 0.4 * win(t, 1.1, 1.4) * (1 - win(t, 1.6, 2.0)), mouth=0.45 * glance,
+              slump=0.2 * nod, brow=0.1 * glance, brow_y=0.6 * win(t, 1.1, 1.4) * (1 - win(t, 1.8, 2.2)), mouth=0.45 * glance,
               r_sh=-25, r_el=-118, l_sh=14 + 5 * st, l_el=-6)
     rp.update(wk)
     hands = ruth(ctx, rp, T, key=(0.3, -1), key_color="#DFF5EC", shade=0.45, rim=0.4)
@@ -1636,7 +1644,7 @@ def s31(ctx, t, d, T):  # MS two-shot office 8:21: at his desk first; Ruth stops
     device(ctx)
     rect(ctx, hx - 16 * k, hy - 60 * k, 32 * k, 44 * k, "#F3E9D8")
     ctx.restore()
-    p = dict(x=1500, y=1150, s=1.0, sit=1, brow=-0.2, lid=0.0, mouth=0.35 + 0.2 * glance, look_x=-0.7 * glance, look_y=0.1,
+    p = dict(x=1500, y=1150, s=1.0, sit=1, brow=0.0, lid=0.0, mouth=0.35 + 0.2 * glance, look_x=-0.7 * glance, look_y=0.1,
              l_sh=24, l_el=80, r_sh=-24, r_el=-80)
     jonah(ctx, p, T, key=(0.3, -1), key_color="#DFF5EC", shade=0.45, rim=0.4, floor_shadow=False)
     help_desk(ctx, 1500, 960, chair=False)
@@ -1843,12 +1851,12 @@ def hook_pillow(ctx, t, d, T):  # CU side, on the pillow: eyes shut, face lit by
     ctx.fill()
     rect(ctx, -200, 760, W + 400, 600, "#2F4A66")  # mattress / sheet
     ctx.save()
-    ctx.translate(2600, 600)
+    ctx.translate(2650, 640)
     ctx.rotate(-math.pi / 2)
     pose = dict(x=0, y=0, s=2.9, eye_open=0.04, lid=0.0, brow=0.15, mouth=-0.05, head_tilt=-4,
                 r_sh=-34, r_el=-118, l_sh=20, l_el=40)
-    hands = jonah(ctx, pose, T, key=(1.0, -0.2), key_color="#8CC8FF", key_strength=0.7, floor_shadow=False,
-                  shade=0.55, rim=0.6)
+    hands = jonah(ctx, pose, T, key=(1.0, -0.2), key_color="#8CC8FF", key_strength=0.45, floor_shadow=False,
+                  shade=0.45, rim=0.6)
     ctx.restore()
     ctx.set_source_rgba(*hexc("#3E5F80"))  # duvet over the shoulder and body
     ctx.move_to(1380, -100)
@@ -1866,7 +1874,7 @@ def hook_pillow(ctx, t, d, T):  # CU side, on the pillow: eyes shut, face lit by
     hx, hy = hands["R"]
     k = hands["k"]
     px, py = hx + 30 * k, hy - 10 * k
-    r.radial_light(ctx, px - 120 * k, py, 900, "#7FB8FF", 0.45)  # the phone lights his face
+    r.radial_light(ctx, px - 120 * k, py, 700, "#7FB8FF", 0.3)  # the phone lights his face
     phone(ctx, px, py, 70 * k, 125 * k, rot=-math.pi / 2 + 0.25, back=True)
     flick = (T * 0.9) % 1.0
     th = ease(min(1, flick / 0.3))
@@ -1954,18 +1962,20 @@ def door_445(ctx, t, d, T):  # MS her front door: she opens it with her suitcase
     out = win(t, 1.2, 2.4)
     sup = win(t, 2.4, 3.0)
     p = dict(x=lerp(820, 860, out), y=915, s=0.92, head_turn=0.5 * sup, look_x=0.9 * sup,
-             brow=lerp(0.0, -0.5, sup), lid=0.0, mouth=lerp(0.0, 0.2, sup), mouth_open=0.25 * sup * (1 - win(t, 3.6, 4.4)),
+             brow=0.25 * sup, brow_y=0.7 * sup, lid=0.0, mouth=lerp(0.0, 0.25, sup), mouth_open=0.25 * sup * (1 - win(t, 3.6, 4.4)),
              r_sh=24, r_el=0, l_sh=14, l_el=-6)
     hands = mari(ctx, p, T, key=(-1, -0.4), key_color="#FFE2A8", shade=0.45, rim=0.6, floor_shadow=False)
     hx, hy = hands["R"]
     k = hands["k"]
+    device(ctx)
     rect(ctx, hx + 6 * k, hy + 120 * k, 150 * k, 200 * k, "#6A2A2A")  # suitcase
     ctx.set_source_rgba(*hexc("#20242A"))
     ctx.set_line_width(8 * k)
     ctx.move_to(hx, hy)
     ctx.line_to(hx + 60 * k, hy + 120 * k)
     ctx.stroke()
-    jp = dict(x=1340, y=1010, s=1.02, facing=-1, head_turn=-0.4, look_x=-0.8, brow=-0.2, lid=0.0, mouth=0.4,
+    ctx.restore()
+    jp = dict(x=1340, y=1010, s=1.02, facing=-1, head_turn=-0.4, look_x=-0.8, brow=0.1, lid=0.0, mouth=0.4,
               l_sh=14, l_el=-6, r_sh=-14, r_el=6)
     jonah(ctx, jp, T, key=(-1, -0.4), key_color="#FFD08A", shade=0.5, rim=0.6)
     ctx.restore()
@@ -1980,7 +1990,7 @@ def s33(ctx, t, d, T):  # MCU Mari: "You're early." half-laugh, eyes wet
     door_front(ctx, T)
     ctx.restore()
     rect(ctx, 0, 0, W, H, "#000000", 0.1)
-    p = dict(x=900, y=1700, s=2.0, brow=-0.4, brow_y=0.3, lid=0.15, mouth=0.6, look_x=0.4, head_turn=0.2, head_tilt=4,
+    p = dict(x=900, y=1700, s=2.0, brow=0.45, brow_y=0.35, lid=0.2, mouth=0.6, look_x=0.4, head_turn=0.2, head_tilt=4,
              r_sh=22, r_el=0, mouth_open=talk(33, t))
     mari(ctx, p, T, key=(-1, -0.3), key_color="#FFE2A8", shade=0.5, rim=0.8, floor_shadow=False)
     r.vignette(ctx, 0.55)
@@ -2024,7 +2034,7 @@ def taxi_hug(ctx, t, d, T):  # MS at the taxi, dawn: a real hug, his hands on he
     ctx.restore()
     rect(ctx, 1830, 760, 150, 200, "#6A2A2A")  # her suitcase by the boot
     # Jonah faces camera, Mari's back to camera
-    jp = dict(x=1000, y=1820, s=1.85, eye_open=lerp(1.0, 0.05, win(t, 0.8, 1.6)), lid=0.0, brow=-0.3, mouth=0.55,
+    jp = dict(x=1000, y=1820, s=1.85, eye_open=lerp(1.0, 0.05, win(t, 0.8, 1.6)), lid=0.0, brow=0.2, mouth=0.55,
               head_tilt=lerp(0, 8, win(t, 0.6, 1.6)), l_sh=14, l_el=-6, r_sh=-14, r_el=6)
     jonah(ctx, jp, T, key=(1, -0.4), key_color="#FFD58A", floor_shadow=False, shade=0.45, rim=0.8)
     back_of_head(ctx, 880, 820, s=1.05, tilt=-12, light="#FFD58A")
@@ -2057,15 +2067,15 @@ def end_card(ctx, t, d, T):  # end card, lit: the clock on the nightstand at daw
     brass_clock(ctx, 470, 600, 1.0, 6, 30, key=0.3 * win(t, 0.5, 2.5), glow=0.4)
     ctx.select_font_face("Inter", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
     a = win(t, 0.2, 0.9)
-    ctx.set_font_size(92)
+    ctx.set_font_size(130)
     ctx.set_source_rgba(*hexc("#2A1A10", a))
-    ctx.move_to(130, 210)
+    ctx.move_to(120, 250)
     ctx.show_text("STARTING MONDAY")
-    ctx.set_font_size(60)
+    ctx.set_font_size(84)
     ctx.set_source_rgba(*hexc("#6A3A1A", a))
-    ctx.move_to(134, 290)
+    ctx.move_to(126, 360)
     ctx.show_text("FILMS")
-    rect(ctx, 134, 312, 300, 14, NOTE, a)
+    rect(ctx, 126, 390, 420, 18, NOTE, a)
     counter(ctx, 1, a=a)
     fade = win(t, d - 0.8, d)
     rect(ctx, 0, 0, W, H, "#000000", fade)
@@ -2082,7 +2092,7 @@ CHARACTER_SHOTS = [sid for sid, fn in FN.items() if fn not in ("s03", "s04", "s1
 SFX = {"s03": [("notch", "tick")], "s10": [(5.4, "tick")], "s24": [("wind", "ratchet")],
        "s30": [(3.4, "ratchet"), (4.9, "ratchet")], "taxi_hug": [(2.9, "chime")]}
 # exposure lift per shot (gamma < 1 lifts the mids/shadows). Darkness is kept only for the night bus.
-GAMMA = {"hook_pillow": 0.8, "s03": 0.8, "s04": 0.85, "s05": 0.75, "s07": 0.8, "s09": 0.8, "s10": 0.75, "s12": 0.9,
+GAMMA = {"s03": 0.8, "s04": 0.85, "s05": 0.75, "s07": 0.8, "s09": 0.8, "s10": 0.75, "s12": 0.9,
          "s14": 0.9, "s19": 0.9, "s20": 0.9, "react_hurt": 0.85, "s21": 0.9, "s22": 0.85, "react_shame": 0.85,
          "s24": 0.9, "s25": 0.9, "s26": 0.75, "s27": 0.85, "s28": 0.7, "s30": 0.7, "s31": 0.85, "door_445": 0.85,
          "s33": 0.85, "jonah_door": 0.85}
@@ -2173,6 +2183,14 @@ def sfx_track(kind, sr=24000):
             st = int(i * 0.08 * sr)
             out[st:st + len(click)] += click.astype(np.float32)
         return out
+    if kind == "chime":  # the PROMISES KEPT tick: a soft two-note bell
+        tt = np.arange(int(1.2 * sr)) / sr
+        out = np.zeros_like(tt)
+        for f0, st, amp in ((1175, 0.0, 0.16), (1568, 0.09, 0.13)):
+            m = tt >= st
+            u = tt[m] - st
+            out[m] += amp * np.exp(-u * 4.5) * (np.sin(2 * np.pi * f0 * u) + 0.3 * np.sin(2 * np.pi * 2 * f0 * u))
+        return out.astype(np.float32)
     return np.zeros(10, np.float32)
 
 
@@ -2231,28 +2249,32 @@ def main():
     SR = 24000
     lead = 0.4
     audio, plan, tcur, sfx_at = [np.zeros(int(SR * lead), np.float32)], [], lead, []
-    mouth = {}
+    mouth, speech = {}, []
     for row in rows():
         sid = int(row["shot"])
+        fn = row["fn"]
         if only and sid not in only:
             continue
-        voice, lang, lips, vm = voice_for(row["speaker"])
+        pre, post = float(row["pre_s"] or 0), float(row["post_s"] or 0)
         line = row["line"].replace("'", "").strip()
-        s, sr = k.create(line, voice=voice, speed=0.95 if voice == "am_michael" else 1.0, lang=lang)
-        s = s.astype(np.float32)
-        if vm:
-            s = phone_band(s, sr)
+        if line:
+            voice, lang, lips, vm = voice_for(row["speaker"])
+            s_, sr = k.create(line, voice=voice, speed=1.0 if voice == "am_michael" else 1.02, lang=lang)
+            s_ = s_.astype(np.float32)
+            if vm:
+                s_ = phone_band(s_, sr)
+        else:
+            s_, sr, lips = np.zeros(0, np.float32), SR, False
+        s_ = np.concatenate([np.zeros(int(SR * pre), np.float32), s_])
         if lips:
-            mouth[sid] = envelope(s, sr) if plan else np.concatenate([np.zeros(int(lead * FPS)), envelope(s, sr)])
-        pause = 0.5 if sid == 20 else 0.0
-        dur = max(len(s) / sr + 0.6 + pause, float(row["dur_s"]))  # never shorter than the shotlist's hold
-        if sid == 24:
-            dur = max(dur, 6.0)
-        if sid == 28:
-            dur = max(dur, 7.5)
+            env = envelope(s_, sr)
+            mouth[sid] = env if plan else np.concatenate([np.zeros(int(lead * FPS)), env])
+        dur = max(len(s_) / SR + 0.35 + post, float(row["dur_s"]))
         st = tcur - (lead if not plan else 0)
         plan.append((sid, st, dur + (lead if not plan else 0)))
-        for (when, kind) in SFX.get(sid, []):
+        if line:
+            speech.append((tcur + pre, tcur + len(s_) / SR))
+        for (when, kind) in SFX.get(fn, []):
             if when == "notch":
                 sfx_at.append((tcur + dur * 0.62, kind))
             elif when == "wind":
@@ -2260,17 +2282,17 @@ def main():
                     sfx_at.append((tcur + 3.8 + q * (dur - 4.1) / 3, kind))
             else:
                 sfx_at.append((tcur + when, kind))
-        audio += [s, np.zeros(int(sr * (dur - len(s) / sr)), np.float32)]
+        audio += [s_, np.zeros(int(SR * (dur - len(s_) / SR)), np.float32)]
         tcur += dur
-    audio.append(np.zeros(int(SR * 1.5), np.float32))
+    audio.append(np.zeros(int(SR * 0.3), np.float32))
     voice = np.concatenate(audio)
     for when, kind in sfx_at:
         fx = sfx_track(kind)
         i0 = int(when * SR)
         voice[i0:i0 + len(fx)] += fx[:max(0, len(voice) - i0)]
-    b0 = next(p[1] for p in plan if p[0] == 11) if any(p[0] == 11 for p in plan) else None
-    if b0 is not None:  # rain bed under the night-bus scene
-        b1 = next(p[1] + p[2] for p in plan if p[0] == 15)
+    bus = [p_ for p_ in plan if FN[p_[0]] in ("s11", "s12", "s14")]
+    if bus:  # rain bed under the night-bus scene
+        b0, b1 = bus[0][1], bus[-1][1] + bus[-1][2]
         n0, n1 = int(b0 * SR), int(b1 * SR)
         rn = np.random.default_rng(1).normal(0, 1, n1 - n0).astype(np.float32)
         rn = np.convolve(rn, np.ones(12) / 12, mode="same") * 0.035
@@ -2286,16 +2308,37 @@ def main():
     score = os.path.join(work, "score.wav")
     subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "score.py"), score, f"{total:.2f}", "--seed", "21"],
                    check=True, stdout=subprocess.DEVNULL)
+    # music: -15 dB or more under speech (gain automation from the speech map), fuller in the silent beats
+    import soundfile as sf2
+    m, msr = sf2.read(score, dtype="float32")
+    if m.ndim > 1:
+        m = m.mean(axis=1)
+    gain = np.full(len(m), 0.55, np.float32)
+    for a0, a1 in speech:
+        gain[int(max(0, a0 - 0.25) * msr):int((a1 + 0.35) * msr)] = 0.16
+    ker = np.ones(int(0.3 * msr), np.float32) / int(0.3 * msr)
+    gain = np.convolve(gain, ker, mode="same")
+    sf2.write(os.path.join(work, "music.wav"), m * gain, msr)
+    mix = os.path.join(work, "mix.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(work, "voice.wav"), "-i", os.path.join(work, "music.wav"),
+                    "-filter_complex", "[0:a]aresample=48000[v];[1:a]aresample=48000[m];"
+                    f"[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total - 1.0:.2f}:d=1.0[a]",
+                    "-map", "[a]", "-ac", "2", mix], check=True)
+    # two-pass loudness normalisation: -15 LUFS integrated, -1 dBTP
+    import json
+    res = subprocess.run(["ffmpeg", "-hide_banner", "-i", mix, "-af", "loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json",
+                          "-f", "null", "-"], capture_output=True, text=True).stderr
+    js = json.loads(res[res.rindex("{"):res.rindex("}") + 1])
+    ln = (f"loudnorm=I=-15:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:"
+          f"measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
+          "alimiter=limit=0.89:level=false")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(work, "f%05d.png"),
-                    "-i", os.path.join(work, "voice.wav"), "-i", score,
-                    "-filter_complex", "[1:a]aresample=48000,apad,asplit=2[v][sc];[2:a]aresample=48000,volume=0.5[m];"
-                    "[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=600[md];"
-                    f"[v][md]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total - 1.5:.2f}:d=1.5[a]",
-                    "-map", "0:v", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "slow", "-crf", "21",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", a.out], check=True)
+                    "-i", mix, "-af", ln, "-ar", "48000",
+                    "-map", "0:v", "-map", "1:a", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "slow", "-crf", "20",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", a.out], check=True)
     with open(a.out + ".plan.txt", "w") as f:
         for sid, st, dur in plan:
-            f.write(f"{sid:02d} {st:7.2f} {dur:5.2f}\n")
+            f.write(f"{sid:02d} {FN[sid]:12s} {st:7.2f} {dur:5.2f}\n")
     subprocess.run(["rm", "-rf", work])
     print(a.out, f"{total:.1f}s")
 
