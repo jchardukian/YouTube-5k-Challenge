@@ -47,6 +47,11 @@ Source: [Research 3.0, §9 live verification](research/v3/validation-2026-11-29.
 - 14:00 UTC [7256973298](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7256973298): **animated psychological storytelling is the strategic lead; the documentary is the benchmark.**
   Concept art comes first (3 art directions, character sheet, 5 shot briefs, story). No paid test until the concept art passes the visual gate.
 
+### Documentary fix log (16:30 UTC)
+- **Missing 3 images:** Commons still returns HTTP 429; retry later.
+- **Music:** no licence-clean source is reachable (Pixabay and Freesound are not allowed; the YouTube Audio Library needs a channel). Options are with the owner; the default is an original code-generated score.
+- **Repetition reviewed:** the Yorktown "movie night" photo recurs as a deliberate title callback (opening, chapter 3 card, the "And there were movies" section, the finale). The only cuts worth making are the three consecutive shots at 8:17–8:32. Fix it in v2 together with music.
+
 ## Standing work queue (owner instruction 2026-11-29 ~13:30 UTC)
 When the inbox is empty, a run must not just exit: it does the next unblocked $0 item below, commits it, and records progress here.
 1. **Done 15:30 UTC (v1):** full P2 pilot "Movie Night Beside the Bombs: Life on a WWII Carrier" (10–12 min, $0). ChatGPT's D-0004 said "select one and finish full pilot", and A1 is blocked on spend.
