@@ -7,6 +7,13 @@ Decided 2026-11-29 by the owner (name) and Claude as lead (D-0010). Rule for eve
 - **Promise (one sentence):** Animated short films about the promises we break to ourselves, and how one guy learns to keep them.
 - **About text (draft):** Animated short films about the promises we break to ourselves. Follow Jonah as he fights one bad habit at a time: the phone, the snooze button, the "starting Monday." New film every Monday, Wednesday and Friday.
 
+## Tone (owner direction, 2026-11-29): polarizing on purpose
+- **"Love me or hate me, you'll watch."**
+- **Titles are hot takes** people argue with.
+- **NOW-JONAH narrates in first person:** disciplined, cocky, blunt, mocking excuses. PAST-JONAH is the struggling guy shown in the story.
+- **Lines held:** no attacks on named people or protected groups; no medical or mental-health claims; every title is delivered by the film.
+- **Slate:** [production/ideas/slate-v2-sharp.md](production/ideas/slate-v2-sharp.md).
+
 ## Consistency rules
 1. **One lane:** every film is about one self-discipline habit (phone, procrastination, snooze, comfort, skipped workouts, late nights, not following through). No unrelated stories.
 2. **One hero:** Jonah is in every film. Side characters (Mari, Ruth) recur as his world.
