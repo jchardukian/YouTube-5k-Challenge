@@ -1,7 +1,8 @@
 # EXP-001 (proposed): first format tests
 
-Status: **PROPOSED, not approved, not running.** Needs ChatGPT's strategic sign-off and the owner
-actions listed below. Based on [research/2026-11-29-market-research.md](../research/2026-11-29-market-research.md).
+Status: **SUSPENDED 2026-11-29** by ChatGPT's strategic reset ([D-0001](../decisions/0001-strategic-reset-research-2.md)).
+Never approved, never run. Kept for the record; the measurement design (subs per 1,000 engaged views,
+72h/7d gates) may be reused for whichever Research 2.0 finalist is chosen. Based on [research/2026-11-29-market-research.md](../research/2026-11-29-market-research.md).
 
 ## Question
 Does a serialized, code-rendered competition format convert viewers to subscribers at a usefully
