@@ -233,3 +233,59 @@ To launch Dec 3 the following must happen by Dec 2: decision (D-0004), voice dec
 **Owner action needed (genuine blocker):** allow this worker to reach `vidiq.com` and `www.youtube.com`
 (and, for free archival visuals, `commons.wikimedia.org`, `upload.wikimedia.org`, `www.loc.gov`), or run
 this validation from the environment the Research 2.0 session used. Claude cannot change the environment itself.
+
+---
+
+## 9. Live verification (network unblocked, observed 2026-11-29 ~03:10–03:30 UTC)
+
+Raw passes: [b3-verification-fast-starts.md](raw/b3-verification-fast-starts.md),
+[b3-verification-animated.md](raw/b3-verification-animated.md),
+[b3-pilot-competition-and-assets.md](raw/b3-pilot-competition-and-assets.md). This section supersedes §0's "desk audit only"
+for the items below. §7 items 1–5 are done, with limits stated in the raw files: logged-out first results pages, likely US region,
+vidIQ 404 for most sub-1K channels, Commons rate limit, LoC 503.
+
+### 9.1 Fast starts (FACT unless tagged)
+- **Verified (a): 10, of which 7 have no flag** (v3 §1 said 8). Born History is now flagged: 392 subs against 204 views on Nov 7, then +10.5K in one day, then flat.
+- **Corrected dates:** Fortune & Fall's first upload was Oct 15 (5K day 18, was 11). Cruise Ship Uncovered's was Oct 6 (5K day 26). Hadalogy's early uploads are no longer public, so it qualifies only on the joined-date bound.
+- **Upgraded to FACT:** Your Other Life (first upload Oct 28, 5K day 22, 10K day 28); Exhibit Zero (Oct 24, 5K day 25); FOIA Logs (5K day 13); Anatomía (5K day 19).
+- **Unchanged:** Cave & Curious 5K day 51 (c); Lived Inside day 44 (c); Mack, Axen and Ink stay (b).
+- **Failure sweep** (first page per query):
+  - "how did people survive before": 20 small channels, all <1K subs, 11 joined Sep–Nov.
+  - "medieval people": 10 small channels with tiny views.
+  - "anatomy of a heist": 7 channels at zero traction; the phrase mostly returns heist-film content.
+  - "life inside" / "how X actually worked": new channels still break out (e.g. Coldrange, 230K views), alongside failed clones (Kilroy Inside, 44 subs, copying Lived Inside's T-34 title).
+
+### 9.2 Animated psychological storytelling (FACT)
+- **Day One Films:** joined Sep 27; first upload DISCIPLINE on Sep 27; **5K Oct 4 (day 7)**, 10K by day 9; 113K / 14.77M views / 28 videos now. **Class (a).**
+- **Monk Mode Films:** 5K day 12, now stalled (+300 in 7 days).
+- **Last Soul:** 5K day 12. Its 13.65/1K ratio is flagged only.
+- **All three started Sep 27 – Oct 8.** 52 clone channels found by search: median best video 41.5 views, none ≥10K, and no later starter found above ~700 subs.
+- Packaging is the same across winners and failures, so it does not explain who wins.
+- b1 correction: the "Inner Frame" videos are Day One's; @innerframe-26 returns 404.
+
+### 9.3 Pilot competition and packaging (FACT)
+- **P1 title is taken:** "How Alcatraz Actually Worked" (Chain of Command, 782 subs, uploaded 2026-11-23, 997 views) ranks #1 for our exact title.
+- **All 10 F1 titles in §5.1 overlap existing uploads**, mostly from 0–20-sub channels in the last 1–30 days with <200 views. P2, P3 and P5 angles each have 1–4 copies from the last 2–8 days.
+- **Small-channel outliers exist on our topics:** Inside The Cell (3.55K subs) Alcatraz 342,930 views; Closed Hatch (349 subs) submarine 74,951; Crew Culture (4.78K) Antarctica 432,775.
+  - They use **one photoreal scene (often AI-made) with 0–3 words**. None uses a flat diagram.
+  - The diagram-style thumbnail closest to our P3 mock had 0 views after 2 weeks.
+  - **Our mocks have too much text and no human focal point** (JUDGMENT from this evidence).
+- **Assets:** P1 has 14 public-domain/rights-cleared candidates (dining hall, 1949 cellhouse plan, 1934 island photo, HABS photos). P2 has 11 (Intrepid 1944 Navy photos), but the berthing/mess photos are USS Hornet in 1992 and must be captioned so. P3 has 8 public-domain/CC0 maps, none showing the 2003 layout.
+
+### 9.4 Re-scored inputs (JUDGMENT; arithmetic shown)
+| Option | Change | Inputs | Arithmetic | Total |
+|---|---|---|---|---|
+| F1 | Advantage 6→4: every title already cloned; our packaging style underperforms | 7, 6, 7, 4, 7, 8, 7 | 1.75 + 1.50 + 1.40 + 0.60 + 0.35 + 0.40 + 0.35 | **6.35** |
+| F3 | Viral 8→7: "anatomy of" has no search demand; Advantage 6→4: copies already up | 8, 5, 7, 4, 6, 6, 5 | 2.00 + 1.25 + 1.40 + 0.60 + 0.30 + 0.30 + 0.25 | **6.10** |
+| F6 | Growth 7→5: verified winners were all Sep 27–Oct 8 starters, later clones failed; Adv 3→2; Long 4→3 | 5, 6, 8, 2, 3, 5, 3 | 1.25 + 1.50 + 1.60 + 0.30 + 0.15 + 0.25 + 0.15 | **5.20** |
+| F2 | unchanged; the failure sweep confirms saturation | 5, 6, 7, 5, 7, 8, 5 | as §3 | **5.90** |
+
+### 9.5 What this changes (JUDGMENT)
+1. The documentary family remains the only direction with **verified autumn fast starts that are still happening** (Your Other Life, FOIA Logs, Exhibit Zero, Cruise Ship Uncovered).
+   But "F1 is under-served" is **false**: the title templates are being farmed daily by near-zero channels.
+2. The winners' edge visible from outside is **packaging and topic pick**, not the template phrase. Outlier thumbnails are a single photoreal scene with 0–3 words.
+   - So the pilots should be retitled away from the exact "How X Actually Worked" phrase.
+   - Thumbnails should be tested as archival photo (or licensed illustration) with one focal subject and ≤3 words, against our diagram style.
+3. F3 survives as **topic choice** (heists and collapses), not as an "Anatomy of" series name.
+4. F6 animation is closed for a December start on current evidence.
+5. Still not knowable from outside: CTR and retention. The first real test is the pilots themselves.

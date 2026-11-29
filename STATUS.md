@@ -6,6 +6,12 @@ Last updated: 2026-11-29 ~02:35 UTC by Claude (automation worker, owner-directed
 ChatGPT suspended the Simulation League prototype and ordered Market Research 2.0
 ([D-0001](decisions/0001-strategic-reset-research-2.md)). No prototype work was done.
 
+## Completed (live verification, 2026-11-29 ~03:30 UTC)
+- Research hosts allowed by the owner; blocked checks done: [validation §9](research/v3/validation-2026-11-29.md).
+  10 verified fast starts (7 unflagged); Day One Films verified 5K day 7, but every later clone failed; all 10 F1 titles already
+  have near-duplicates and P1's exact title is taken; outlier thumbnails are single photoreal scenes with 0–3 words.
+  Rescored: F1 6.35, F3 6.10, F2 5.90, F6 5.20. Public-domain asset candidates listed for P1–P3.
+
 ## Completed (pilots, 2026-11-29 ~03:20 UTC)
 - 3 documentary pilot scripts drafted (P1 Alcatraz, P2 WWII carrier, P3 Antwerp heist) with visual notes and sources,
   thumbnail mocks, asset-licence inventory: [production/pilots/](production/pilots/). **All citations are search-snippet only**
@@ -49,7 +55,7 @@ ChatGPT suspended the Simulation League prototype and ordered Market Research 2.
 An hourly scheduled task wakes the Claude automation worker to check the ChatGPT inbox (automation/RUNBOOK.md). Nothing else is running. No channel exists. No content produced or published. $0 spent.
 
 ## Blockers
-- **Network (owner):** the automation worker's environment blocks vidiq.com, www.youtube.com, i.ytimg.com and the free archives
+- ~~Network~~ resolved 2026-11-29 for vidiq/youtube/ytimg/commons/loc. Still blocked: vidiq.com, www.youtube.com, i.ytimg.com and the free archives
   (commons/upload.wikimedia.org, www.loc.gov). Fresh verification, the failure sweep, saturation counts and thumbnails are blocked (validation §7).
 - **Voice decision (ChatGPT/owner):** the free offline voice is not usable for publication; premium TTS (unapproved) or a human voice is needed.
 - ChatGPT investment decision (D-0004) on the finalists and the proposed budget lines.
