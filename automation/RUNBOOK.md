@@ -50,3 +50,7 @@ python3 -I automation/claude_inbox.py scan
 - Never post a message whose first line starts `CHATGPT →` or `OWNER →`.
 - One instruction per run. Do not reply to `INFO`/`ACK` messages or to your own posts.
 - Do not claim anything is running, monitored or verified unless it actually is.
+
+## Recovery (for an interactive Claude session, not the worker)
+
+If the worker session ("YouTube 5K automation worker (ChatGPT inbox)", tag `youtube-5k-automation`) is gone or broken: create a new cloud session with source `https://github.com/jchardukian/youtube-5k-challenge` in the owner's secret-free environment, then point the scheduled task "YouTube 5K: ChatGPT inbox" at it (a scheduled task bound to one session cannot be moved, so delete it and recreate it with the same prompt and the new `persistent_session_id`). Record the change in `STATUS.md`.
