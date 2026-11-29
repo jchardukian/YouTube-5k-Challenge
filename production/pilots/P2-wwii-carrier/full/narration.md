@@ -191,7 +191,12 @@ Narration often says what a photo shows ("Here, ...", "In this photo, ..."); the
 - Several candidates (e.g. NARA 535789 pilots' briefing, 80-G-K-15559 LSO) returned "missing" from the API and were skipped.
 
 ## Gaps and next actions
+- **3 images NOT yet downloaded** (upload.wikimedia.org returned HTTP 429 on every attempt for these small originals): `assets/30_franklin_church_service_hangar_apr1945.jpg`, `assets/42_essex_hellcat_maintenance_jul1944.jpg`, `assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg`. Their `original_url` is in `assets.csv`; fetch with `curl -sL -A "Mozilla/5.0 (research)" -o assets/NAME.jpg ORIGINAL_URL` before rendering. If they cannot be fetched, cut narration rows that cite them (Essex maintenance, Mark 13 torpedo, Franklin church service; about 95 words) and their shots.
 - Verify each NAID/80-G caption at catalog.archives.gov or NHHC before publication.
 - Find a captioned 1943–45 mess/galley and mail photo if a food chapter is wanted (NHHC/NARA direct access needed).
 - Re-render: the opening is now timed at 140 wpm (about 93 s with pauses) instead of 150 wpm; the opening's `hold` move became `zoom_out` because the full shot list allows only the four moves.
 
+
+## Cut at render time (2026-11-29 ~14:45 UTC)
+Three images could not be downloaded (Wikimedia rate limit, HTTP 429). Their narration lines were removed rather than shown over other photos:
+Essex Hellcat maintenance (Jul 1944), Lexington torpedo loading (Sep 1943), Franklin church service (Apr 1945). They can be restored in v2.

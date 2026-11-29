@@ -69,11 +69,6 @@ shot,start_s,dur_s,image_file,move,focus_x,focus_y,caption_text
 68,309.0,4.4,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_out,0.5,0.4,PART 3 · BELOW THE DECK
 69,313.4,4.4,assets/53_monterey_hellcat_on_elevator_jun1944.jpg,zoom_in,0.5,0.5,USS Monterey (CVL-26) · Jun 1944
 70,317.8,4.4,assets/53_monterey_hellcat_on_elevator_jun1944.jpg,pan_right,0.5,0.45,
-71,322.2,5.8,assets/42_essex_hellcat_maintenance_jul1944.jpg,zoom_in,0.5,0.5,USS Essex (CV-9) · 30 Jul 1944
-72,328.0,5.8,assets/42_essex_hellcat_maintenance_jul1944.jpg,pan_left,0.5,0.5,
-73,333.8,4.6,assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg,zoom_in,0.5,0.6,Mark 13 torpedo · 12 Sep 1943
-74,338.4,4.6,assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg,pan_right,0.5,0.4,
-75,343.0,4.6,assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg,zoom_out,0.5,0.4,
 76,347.6,3.8,assets/62_lexington_ready_room_nov1943.jpg,zoom_in,0.5,0.5,Ready room · USS Lexington
 77,351.4,6.4,assets/59_lexington_pilot_briefing_kwajalein_dec1943.jpg,pan_left,0.5,0.5,Briefing before Kwajalein · Dec 1943
 78,357.8,3.8,assets/58_yorktown_pilot_tells_wake_raid_oct1943.jpg,zoom_in,0.5,0.4,USS Yorktown · Oct 1943
@@ -132,8 +127,6 @@ shot,start_s,dur_s,image_file,move,focus_x,focus_y,caption_text
 131,614.4,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,zoom_in,0.55,0.4,
 132,619.6,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,pan_right,0.55,0.4,
 133,624.8,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,zoom_out,0.55,0.4,
-134,630.0,5.1,assets/30_franklin_church_service_hangar_apr1945.jpg,zoom_in,0.5,0.5,Church service · ca. 28 Apr 1945
-135,635.1,5.1,assets/30_franklin_church_service_hangar_apr1945.jpg,pan_right,0.5,0.5,
 136,640.2,5.5,assets/11_intrepid_kamikaze_hit_25nov1944.jpg,zoom_out,0.5,0.4,USS Intrepid (CV-11) · 25 Nov 1944
 137,645.7,4.7,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_in,0.5,0.35,
 138,650.4,4.7,assets/13_intrepid_hangar_firefighters_25nov1944.jpg,zoom_in,0.38,0.55,
