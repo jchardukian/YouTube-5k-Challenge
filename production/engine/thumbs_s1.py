@@ -24,6 +24,15 @@ def headline(img, words, x, y, size=150, color=(255, 255, 255), bar=(245, 208, 7
     """Our type system: heavy grotesk caps, slight tilt, a yellow underline bar (not brush lettering)."""
     d = ImageDraw.Draw(img)
     f = ImageFont.truetype(FONT, size)
+    margin = 40  # keep every word fully inside the frame (shrink, then shift left)
+    widest = max(d.textlength(w, font=f) for w in words)
+    while x + widest > img.width - margin and size > 60:
+        if img.width - margin - widest >= margin:
+            x = img.width - margin - widest
+            break
+        size -= 6
+        f = ImageFont.truetype(FONT, size)
+        widest = max(d.textlength(w, font=f) for w in words)
     yy = y
     for i, w in enumerate(words):
         d.text((x + 6, yy + 8), w, font=f, fill=(0, 0, 0))
