@@ -22,11 +22,20 @@ def ease(p):
     return p * p * (3 - 2 * p)
 
 
+def ease_back(p, k=1.4):
+    """overshoot-and-settle (cartoon follow-through)."""
+    p = min(max(p, 0.0), 1.0) - 1
+    return p * p * ((k + 1) * p + k) + 1
+
+
 def lerp(a, b, p):
     return a + (b - a) * p
 
 
 # --------------------------------------------------------------------------- keyframes
+BACK_EASE = {"l_sh", "r_sh", "head_tilt", "lean", "head_turn"}
+
+
 class Track:
     """keys: list of (time, {param: value}). Each param interpolates between the keys that define it."""
 
@@ -48,21 +57,21 @@ class Track:
                 continue
             for (t0, v0), (t1, v1) in zip(ks, ks[1:]):
                 if t0 <= t <= t1:
-                    out[p] = lerp(v0, v1, ease((t - t0) / max(t1 - t0, 1e-6))) if isinstance(v0, (int, float)) else (v0 if (t - t0) < (t1 - t0) / 2 else v1)
+                    out[p] = lerp(v0, v1, (ease_back if p in BACK_EASE else ease)((t - t0) / max(t1 - t0, 1e-6))) if isinstance(v0, (int, float)) else (v0 if (t - t0) < (t1 - t0) / 2 else v1)
                     break
         return out
 
 
 # --------------------------------------------------------------------------- character
-JONAH = dict(skin="#8B5A3C", skin_shade="#6E4430", hair="#17110E", hoodie="#E8772E", hoodie_shade="#B95A1F",
-             string="#F3E9D8", pants="#25313A", shoe="#F3E9D8", eye="#F7F1E6", pupil="#17110E", brow="#17110E",
-             mouth="#3A1F16")
+JONAH = dict(skin="#7A4E36", skin_shade="#5E3A28", hair="#120D0B", hoodie="#C9612C", hoodie_shade="#9A4720",
+             string="#E9DCC6", pants="#1E2830", shoe="#D9CCB6", eye="#E9DFCF", pupil="#120D0B", brow="#120D0B",
+             mouth="#2E1810", lid="#5E3A28")
 
 BASE_POSE = dict(x=960, y=900, s=1.0, lean=0.0, head_tilt=0.0, head_turn=0.0,
                  l_sh=14, l_el=-6, r_sh=-14, r_el=6,       # shoulder angle from straight down (deg, +ccw), elbow relative
                  l_hip=4, l_kn=-4, r_hip=-4, r_kn=4,
                  sit=0.0,                                       # 0 standing, 1 seated (hips bent 90)
-                 brow=0.0, brow_y=0.0, eye_open=1.0, look_x=0.0, look_y=0.0, mouth=0.0, mouth_open=0.0,
+                 brow=0.0, brow_y=0.0, eye_open=1.0, lid=0.0, look_x=0.0, look_y=0.0, mouth=0.0, mouth_open=0.0, slump=0.0,
                  breathe=0.0, facing=1.0)
 
 
@@ -80,9 +89,23 @@ def _limb(ctx, x, y, a1, a2, l1, l2, width, color, end_r=None, end_color=None):
     ctx.line_to(hx, hy)
     ctx.stroke()
     if end_r:
+        ctx.save()
+        ctx.translate(hx, hy)
+        ctx.rotate(-math.radians(a1 + a2))
         ctx.set_source_rgba(*hexc(end_color or color))
-        ctx.arc(hx, hy, end_r, 0, 2 * math.pi)
+        ctx.save()
+        ctx.scale(end_r * 0.95, end_r * 1.35)
+        ctx.arc(0, 0.35, 1, 0, 2 * math.pi)
+        ctx.restore()
         ctx.fill()
+        ctx.save()  # thumb
+        ctx.translate(end_r * 0.75, -end_r * 0.1)
+        ctx.rotate(0.5)
+        ctx.scale(end_r * 0.38, end_r * 0.7)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.fill()
+        ctx.restore()
     return hx, hy
 
 
@@ -112,7 +135,7 @@ def draw_character(ctx, pose, pal=JONAH, t=0.0):
     # torso (hoodie), leaning around hips
     ctx.save()
     ctx.translate(0, hip_y)
-    ctx.rotate(math.radians(-p["lean"]))
+    ctx.rotate(math.radians(-p["lean"] - 6 * p["slump"]))
     ctx.translate(0, br * 0.3)
     top = -265
     ctx.set_source_rgba(*hexc(pal["hoodie"]))
@@ -138,8 +161,8 @@ def draw_character(ctx, pose, pal=JONAH, t=0.0):
         hx, hy = _limb(ctx, side * 70, sh_y, sh, el, 118, 112, 40, pal["hoodie"], 22, pal["skin"])
         hands[name] = (hx, hy)
     # neck + head
-    ctx.translate(0, top - 6 + br * 0.4)
-    ctx.rotate(math.radians(-p["head_tilt"]))
+    ctx.translate(0, top - 6 + br * 0.4 + 26 * p["slump"])
+    ctx.rotate(math.radians(-p["head_tilt"] - 10 * p["slump"]))
     ctx.set_source_rgba(*hexc(pal["skin_shade"]))
     ctx.rectangle(-18, -22, 36, 30)
     ctx.fill()
@@ -180,29 +203,47 @@ def _head(ctx, p, pal, t):
     if (t % 4.3) < 0.12:  # periodic blink
         blink = min(blink, 0.08)
     for side in (-1, 1):
-        ex, ey = fx + side * 32, cy - 6
-        ctx.set_source_rgba(*hexc(pal["eye"]))
+        ex, ey = fx + side * 30, cy - 4
+        w_, h_ = 15, max(1.5, 13 * blink)
         ctx.save()
         ctx.translate(ex, ey)
-        ctx.scale(17, max(1.5, 21 * blink))
+        ctx.save()
+        ctx.scale(w_, h_)
         ctx.arc(0, 0, 1, 0, 2 * math.pi)
         ctx.restore()
+        ctx.clip_preserve()
+        ctx.set_source_rgba(*hexc(pal["eye"]))
         ctx.fill()
         if blink > 0.25:
             ctx.set_source_rgba(*hexc(pal["pupil"]))
-            ctx.arc(ex + p["look_x"] * 7 + turn * 4, ey + p["look_y"] * 7, 8.5, 0, 2 * math.pi)
+            ctx.arc(p["look_x"] * 6 + turn * 4, p["look_y"] * 5, 9.5, 0, 2 * math.pi)
             ctx.fill()
-        # brows: brow>0 = worried (inner up), brow<0 = angry (inner down)
-        ang = side * p["brow"] * 18
-        by = ey - 34 - p["brow_y"] * 10
+            ctx.set_source_rgba(1, 1, 1, 0.0 if pal.get("eye") == "#05090D" else 0.8)  # catch-light
+            ctx.arc(p["look_x"] * 6 + turn * 4 + 3, p["look_y"] * 5 - 3, 2.4, 0, 2 * math.pi)
+            ctx.fill()
+        # upper lid: lid 0 open .. 1 heavy; tilts with brow for worry/anger
+        lid = min(1.0, max(0.0, p["lid"]))
+        if lid > 0.01:
+            ctx.set_source_rgba(*hexc(pal.get("lid", pal["skin_shade"])))
+            tilt = side * p["brow"] * 0.35
+            ctx.move_to(-w_ - 2, -h_ - 2)
+            ctx.line_to(w_ + 2, -h_ - 2)
+            ctx.line_to(w_ + 2, -h_ + 2 * h_ * lid + tilt * h_ * 2)
+            ctx.line_to(-w_ - 2, -h_ + 2 * h_ * lid - tilt * h_ * 2)
+            ctx.close_path()
+            ctx.fill()
+        ctx.restore()
+        # brows: brow>0 = worried (inner up), brow<0 = angry (inner down); stronger range
+        ang = side * p["brow"] * 26
+        by = ey - 30 - p["brow_y"] * 12 - (6 * p["brow"] if p["brow"] > 0 else 0)
         ctx.save()
         ctx.translate(ex, by)
         ctx.rotate(math.radians(ang))
         ctx.set_source_rgba(*hexc(pal["brow"]))
-        ctx.set_line_width(10)
+        ctx.set_line_width(11)
         ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-        ctx.move_to(-17, 0)
-        ctx.line_to(17, 0)
+        ctx.move_to(-19, 0)
+        ctx.curve_to(-6, -4, 6, -4, 19, 0)
         ctx.stroke()
         ctx.restore()
     # mouth: mouth>0 smile, <0 frown; mouth_open opens it
@@ -217,10 +258,10 @@ def _head(ctx, p, pal, t):
         ctx.fill()
     else:
         c = p["mouth"] * 14
-        ctx.set_line_width(7)
+        ctx.set_line_width(6)
         ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-        ctx.move_to(mx - 20, my - c * 0.3)
-        ctx.curve_to(mx - 8, my + c, mx + 8, my + c, mx + 20, my - c * 0.3)
+        ctx.move_to(mx - 16, my - c * 0.3)
+        ctx.curve_to(mx - 6, my + c, mx + 6, my + c, mx + 16, my - c * 0.3)
         ctx.stroke()
 
 
@@ -300,3 +341,68 @@ def caption_word(ctx, text, x, y, size=84, color="#E5484D", alpha=1.0, rot=-4):
     ctx.move_to(0, 0)
     ctx.show_text(text)
     ctx.restore()
+
+
+# --------------------------------------------------------------------------- cinematic lighting
+SILHOUETTE = {k: "#05090D" for k in JONAH}
+
+
+def draw_lit(ctx, pose, t=0.0, pal=JONAH, key=(-1.0, -0.4), key_color="#F2B35E", key_strength=0.55,
+             shade_color="#0A1420", shade=0.55, rim=0.6, floor_shadow=True, wall_shadow=None, silhouette=False):
+    """Draw the character with a key light: shadow side darkened, rim light on the lit edge, cast shadows.
+    key = light direction (x, y) pointing FROM the character TOWARD the light."""
+    p = dict(BASE_POSE)
+    p.update(pose)
+    if wall_shadow:  # (dx, dy, sx, skew, alpha) long shadow thrown on the wall
+        dx, dy, sx, skew, a = wall_shadow
+        ctx.save()
+        ctx.translate(dx, dy)
+        m = cairo.Matrix(sx, 0, skew, 1.0, 0, 0)
+        ctx.transform(m)
+        ctx.push_group()
+        draw_character(ctx, pose, SILHOUETTE, t)
+        ctx.pop_group_to_source()
+        ctx.paint_with_alpha(a)
+        ctx.restore()
+    if floor_shadow:
+        ctx.save()
+        ctx.translate(p["x"] - key[0] * 60 * p["s"], p["y"] + 6)
+        ctx.scale(150 * p["s"], 22 * p["s"])
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.set_source_rgba(0, 0, 0, 0.45)
+        ctx.fill()
+    if silhouette:
+        draw_character(ctx, pose, SILHOUETTE, t)
+        return
+    ctx.push_group()
+    draw_character(ctx, pose, pal, t)
+    # shadow side: gradient from transparent (lit side) to shade_color (far side), painted ATOP the figure only
+    cx, cy = p["x"], p["y"] - 330 * p["s"]
+    L = 260 * p["s"]
+    g = cairo.LinearGradient(cx + key[0] * L, cy + key[1] * L, cx - key[0] * L, cy - key[1] * L)
+    sc = hexc(shade_color)
+    g.add_color_stop_rgba(0.0, 0, 0, 0, 0)
+    g.add_color_stop_rgba(0.45, sc[0], sc[1], sc[2], shade * 0.35)
+    g.add_color_stop_rgba(1.0, sc[0], sc[1], sc[2], shade)
+    ctx.set_operator(cairo.OPERATOR_ATOP)
+    ctx.set_source(g)
+    ctx.paint()
+    # warm key wash on the lit side
+    kc = hexc(key_color)
+    g2 = cairo.LinearGradient(cx + key[0] * L, cy + key[1] * L, cx, cy)
+    g2.add_color_stop_rgba(0, kc[0], kc[1], kc[2], 0.35 * key_strength)
+    g2.add_color_stop_rgba(1, kc[0], kc[1], kc[2], 0)
+    ctx.set_source(g2)
+    ctx.paint()
+    ctx.set_operator(cairo.OPERATOR_OVER)
+    fig = ctx.pop_group()
+    # rim light: the silhouette offset toward the light, in the key colour, under the figure
+    if rim > 0:
+        ctx.save()
+        ctx.translate(key[0] * 5 * p["s"], key[1] * 5 * p["s"])
+        ctx.set_source_rgba(kc[0], kc[1], kc[2], rim)
+        ctx.mask(fig)
+        ctx.restore()
+    ctx.set_source(fig)
+    ctx.paint()

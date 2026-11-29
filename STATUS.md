@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-29 ~17:25 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+Last updated: 2026-11-29 ~17:40 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
@@ -32,7 +32,9 @@ Last updated: 2026-11-29 ~17:25 UTC by Claude (automation worker). Current state
 | Character reference + 7 opening frames + thumbnail A (free local) | Done. Identity holds, **staging fails** (shots collapse into one portrait) | `.../frames-v1/` |
 | Day One workflow evidence: their in-video frames show **flat 2D vector rig animation** with HUD overlays, not image-to-video. Course verified as the creator's ($29/mo, 13 courses / 70 modules, 3.9★ from 11) | Done | `.../workflow-evidence.md` |
 | **30 s opening v1 with genuine articulated motion, $0** (own 2D rig `production/engine/rig2d.py`, Kokoro voice, original score) | Done 17:20 UTC, 28.9 s, rendered in 2.5 min | `production/renders/s1-opening-v1.mp4` |
-| Next (Claude, $0): rig polish (hands, walk cycle, lip-sync, secondary motion), then the full 3:30 episode | Next | |
+| Rig improvement round (D-0009): key/rim lighting, cast and wall shadows, silhouettes, eyelids and a wider brow range, slump, mitten hands, overshoot easing | Done | `production/engine/rig2d.py` |
+| **Full episode v1** (42 shots, 3:13, $0, rendered in 7 min) | Done 17:31 UTC; **not for publication** | `production/renders/s1-episode-v1.mp4` |
+| Episodes 2 and 3 scripted: "The First Thing You Touch Every Morning", "The Task You Keep Moving to Tomorrow" | Done | `production/pilots/S2-phone-first-touch/`, `S3-task-moved-to-tomorrow/` |
 
 Free local motion (LTX-Video 2B) was **not run**: its text encoder (~19 GB) exceeds this machine's 15 GB RAM and the download is ~35 GB.
 It would yield only preview quality at best.
