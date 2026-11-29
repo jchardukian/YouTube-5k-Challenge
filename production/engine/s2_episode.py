@@ -2253,6 +2253,82 @@ def taxi_hug(ctx, t, d, T):  # v3: a real animated hug. A: the approach (both fa
     counter(ctx, 1 if t > 3.7 else 0, pop=tick if 0 < tick < 1 else 0.0)
 
 
+# ---------------------------------------------------------------- v4: painted master plates (local SDXL, one per set)
+PLATE_DIR = os.path.join(PILOT, "plates")
+PLATE_CFG = {}   # name -> dict(file, flip, scale, dx, dy, bright, tint, tint_a); filled from plates/plates.json
+_PLATE_CACHE = {}
+
+
+def _load_plate_cfg():
+    import json
+    f = os.path.join(PLATE_DIR, "plates.json")
+    if os.path.exists(f):
+        PLATE_CFG.update(json.load(open(f)))
+
+
+_load_plate_cfg()
+
+
+def _plate_surface(name, blur=0):
+    key = (name, blur)
+    if key in _PLATE_CACHE:
+        return _PLATE_CACHE[key]
+    from PIL import Image, ImageFilter, ImageEnhance
+    cfg = PLATE_CFG[name]
+    im = Image.open(os.path.join(PLATE_DIR, cfg["file"])).convert("RGB")
+    if cfg.get("flip"):
+        im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    ow, oh = int(W * 1.12), int(H * 1.12)
+    im = im.resize((ow, oh), Image.LANCZOS)
+    if cfg.get("bright", 1.0) != 1.0:
+        im = ImageEnhance.Brightness(im).enhance(cfg["bright"])
+    if cfg.get("sat", 1.0) != 1.0:
+        im = ImageEnhance.Color(im).enhance(cfg["sat"])
+    if cfg.get("tint"):
+        tint = Image.new("RGB", im.size, cfg["tint"])
+        im = Image.blend(im, tint, cfg.get("tint_a", 0.15))
+    if blur:
+        im = im.filter(ImageFilter.GaussianBlur(blur))
+    a = np.asarray(im, np.uint8)
+    bgra = np.zeros((oh, ow, 4), np.uint8)
+    bgra[..., 0], bgra[..., 1], bgra[..., 2], bgra[..., 3] = a[..., 2], a[..., 1], a[..., 0], 255
+    surf = cairo.ImageSurface.create_for_data(bytearray(bgra.tobytes()), cairo.FORMAT_ARGB32, ow, oh, ow * 4)
+    _PLATE_CACHE[key] = surf
+    return surf
+
+
+def plate(ctx, name, blur=0, dim=0.0, z=1.0, fx=960, fy=540):
+    """paint a painted master plate filling the frame (12% overscan for pushes), in the current camera space.
+    z/fx/fy: extra zoom about a focus point (a crop into the same plate for closer shots)."""
+    cfg = PLATE_CFG[name]
+    surf = _plate_surface(name, blur)
+    ctx.save()
+    ctx.translate(fx, fy)
+    ctx.scale(z * cfg.get("scale", 1.0), z * cfg.get("scale", 1.0))
+    ctx.translate(-fx, -fy)
+    ctx.translate(-W * 0.06 + cfg.get("dx", 0), -H * 0.06 + cfg.get("dy", 0))
+    ctx.set_source_surface(surf, 0, 0)
+    ctx.get_source().set_filter(cairo.FILTER_GOOD)
+    ctx.paint()
+    ctx.restore()
+    if dim:
+        rect(ctx, -400, -400, W + 800, H + 800, "#000000", dim)
+
+
+def contact(ctx, x, y, w, a=0.4):
+    """soft contact shadow under feet / objects on a painted floor."""
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(w, w * 0.14)
+    g = cairo.RadialGradient(0, 0, 0, 0, 0, 1)
+    g.add_color_stop_rgba(0, 0, 0, 0, a)
+    g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    ctx.set_source(g)
+    ctx.arc(0, 0, 1, 0, 2 * math.pi)
+    ctx.fill()
+    ctx.restore()
+
+
 def rows():
     return list(csv.DictReader(open(os.path.join(PILOT, "shotlist.csv"))))
 
