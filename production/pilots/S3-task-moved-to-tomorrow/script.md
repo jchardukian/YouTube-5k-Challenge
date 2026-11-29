@@ -1,168 +1,172 @@
-# S1 E3 script: "The Task You Keep Moving to Tomorrow"
+# E3 short film: "The Box You Keep Moving to Tomorrow"
 
-Status: draft v1, 2026-11-29. Text only: nothing recorded, generated or rendered. Third-person narration around **Jonah** ([../S1-selfimprovement/character.md](../S1-selfimprovement/character.md)); no lip-sync needed.
-Length: **539 words, about 3:50 at ~140 wpm** (shotlist timing 3:57 including pauses). Every narration line maps 1:1 to a shot in [shotlist.csv](shotlist.csv) (shot numbers in brackets). Generated from one table so script and shotlist cannot drift.
-Packaging and duplicate check: [packaging.md](packaging.md).
+Status: **draft v2, 2026-11-29.** Text only: nothing recorded, generated or rendered. Folder name kept for link stability. Packaging: [packaging.md](packaging.md). Shots: [shotlist.csv](shotlist.csv) (generated from the same table as this script).
+Length: **463 words (42 spoken in dialogue), about 3.3 min of speech at ~140 wpm; shotlist timing 3:43 over 35 shots** including holds.
 
-**Central visual metaphor — THE BOX:** the avoided task (a job application, deadline Friday) is a closed cardboard box. Every time Jonah moves it to tomorrow, it **grows**: shoebox (02) → suitcase (09) → takes his chair (10) → wardrobe in the doorway (13–14) → fills the room and blocks the front door (16). At the turn he lifts the lid: it is hollow except for one sheet with the first step (20–21), and its walls fold down (22). While he works it **shrinks** (26, 30) until it fits in his palm and sits on the shelf (33). Rig note: one flat-shaded box prop scaled per shot; the set and Jonah stay the same size.
+## Changes from v1
+- Rebuilt as a standalone short film with a **new protagonist, Danny** (not Jonah), so the series proves it is not one character's vlog. Removed the three-habits list, HUDs and channel-promise tag.
+- Stakes raised from "a job application" to a relationship with a deadline: his estranged father's heart surgery on Friday at 7 a.m. The avoided task is literal (an unopened parcel) and metaphorical (the box that grows).
+- Reversal is triggered by another person: his regular last passenger, Mrs. Adeyemi, who visits her husband every night. One woven takeaway: you don't have to finish it, just open it and give it ten minutes (her line, then his action, then said once at the end).
+- New environments: stairwell and small kitchen at dawn, bus-depot locker room, a night bus in rain, an end-of-line terminus, a hospital corridor and room.
+- Third-person narration plus 5 on-screen spoken lines (marked; mouths move only on those) and one phone line from Lena (V.O., no lip-sync).
 
-**Series continuity:** HUD `PROMISES KEPT` fades in at **2** (shot 02) and ticks to **3** at the channel promise (36). Secondary HUD this episode: `DEADLINE: FRI` plus small weekday tags (MON/TUE/WED/THU), which turn yellow when he sends (31). These are deliberately not "DAY N" counters. Recurring props: yellow sticky note on the keyboard (27, 35), amber desk lamp. Red handwritten words = the trap; yellow handwritten words = the fix.
+## Story spine
+- **Protagonist:** **Danny Kovač, 44**, night-bus driver (route N42). **Rig notes:** tall, narrow silhouette with a slight forward stoop; olive skin, short dark beard greying at the chin; navy driver's jacket `#1F2A44` with a mustard collar stripe, grey trousers `#4A4F57`. **Distinguishing feature:** a mustard knit beanie `#D9A441` he never takes off on shift (off only in the hospital room). Line and fill per the Lamplight Gouache direction: flat cel plus one shadow tone.
+- **Want:** to see his father before the surgery, without having to say six years of things.
+- **Obstacle (his own fear and habit):** he moves every hard thing to "tomorrow, when I know what to say".
+- **Escalation:** (1) Monday kitchen, parcel hidden under the table, it grows; (2) Tuesday depot, Lena names the deadline, he lies "I'll do it tonight", the box jams his locker; (3) Wednesday night bus, it takes seats, then the aisle; he turns Lena's call face down.
+- **Low point:** Thursday night, surgery in seven hours, the box fills the bus; he sits in the rain at the terminus.
+- **Reversal:** Mrs. Adeyemi: "My husband can't talk anymore. I still go. Ten minutes." He opens the tape: a toy driver's cap from when he was six and "No speech. Just come."
+- **Payoff (action):** 6:40 a.m., hospital corridor, still in uniform; "Hi, Dad." He sits; ten minutes becomes forty; he walks beside the bed to the theatre doors. Outcome of surgery left open.
+- **One takeaway:** don't finish it tonight; open it and give it ten minutes.
 
-**Beat map:** hook 0:00–0:38 (question in the first 3 s, box grows by 0:15) · three escalating scenes 0:38–1:36 (Mon busywork → Tue avoidance → Wed the lie and the oven) · low point 1:36 (the box blocks the door, ~40%) · turn 1:58 (lift the lid) · three habits 2:22–3:02 · payoff (Fri 9:14 send) · end line + channel promise.
+**Recurring visual metaphor: THE BOX.** The unopened parcel grows each time he defers it: shoebox (01) → suitcase under the table (05) → fills his locker (10) → takes two bus seats (11) → blocks the aisle (14) → fills the bus and presses on the windscreen (16). The real parcel stays shoebox-sized on his knees (17); when he lifts the lid the giant box folds flat (25) and ends open and ordinary on a windowsill (33). Rig: one flat-shaded box prop scaled per shot; sets and characters stay the same size.
+
+**Secondary characters (simple 2D rigs):**
+- **Mrs. Adeyemi, 70s:** small and round, plum raincoat, clear bubble umbrella, grey knitted gloves. Distinguishing feature: the clear umbrella. Speaks 2 lines.
+- **Pavel Kovač, 72:** Danny's father, thin, white stubble, the same narrow face, hospital gown. Speaks 1 line.
+- **Lena:** voice only. A nurse and porter appear without lines.
+- Props: brown-paper parcel with string; toy bus-driver cap with mustard band (ties to Danny's beanie). Handwriting on parcel and card is added in the edit.
+
+**Beat map:** hook 0:00 (question in first 3 s, the father reveal by 0:12) · Monday kitchen 0:17 · Tuesday depot 0:36 · Wednesday bus 0:57 · low point 1:32 (~41%) · reversal 1:54 · payoff 2:39 · final line 3:26.
 
 ## HOOK (0:00)
 
-**[01]** *ECU insert: a red pen draws an arrow from a crossed-out item on a to-do list to the word tomorrow.*
-> There's one thing on your list that's been there for weeks. You know which one.
+**[01]** *ECU insert: a brown-paper parcel on a doormat at dawn; string tied in a shaky bow; nothing moves but a curl of tape lifting in the draught.*
+> There's one thing you keep moving to tomorrow. You know exactly what it is.
 
-**[02]** *MS: Jonah at his desk, laptop open on a job listing; he glances at a small cardboard box at the desk's corner.*
-> For Jonah, it's a job application. A better role. The deadline is Friday.
+**[02]** *MS: Danny, in his bus-driver jacket after a night shift, picks up the parcel, turns it over and freezes (held still 2 s).*
+> For Danny, it's a parcel. From his father. They haven't spoken in six years.
 
-**[03]** *insert: the closed box on the desk corner, tape across the lid.*
-> Today, it's a small box on the corner of his desk. Just one more thing to do.
-
-**[04]** *low angle WS: time cut: lamp off, then on; the box is now twice the size, Jonah's shadow smaller beside it.*
-> He moves it to tomorrow. And overnight... the box grows.
-
-**[05]** *CU: Jonah looks from the box to camera.*
-> Here's what nobody tells you: you're not avoiding the task. You're avoiding how it makes you feel.
-
-**[06]** *insert, slow push-in: a strip of tape on the box lid lifts at one corner by itself.*
-> By the end, you'll know how to open the box. In ten minutes.
+**[03]** *ECU insert: his thumb moves across the handwritten return address; stops on the name.*
+> He knows the handwriting before he reads the name.
 
 
-## SCENE 1 Monday (0:38)
+## SCENE 1 kitchen (0:17)
 
-**[07]** *MS: Jonah sits, cracks his knuckles, then starts wiping the desk instead.*
-> Monday. He sits down to start. First, he'll just clean the desk.
+**[04]** *WS, small kitchen: Danny slides the parcel under the kitchen table with his foot, unopened, and turns away (resting pose after: hands in jacket pockets).*
+> Monday. He doesn't open it. Tomorrow, he tells himself. After a sleep. After a shift.
 
-**[08]** *high angle top-down: montage on the desk: emails typed, folders dragged, sticky notes rearranged; the box stays in the corner.*
-> Then answer some emails. Then reorganise the folder he'll put it in.
+**[05]** *low angle WS, time cut: lights off, then on: under the table the box is now twice the size, nudging a chair leg.*
+> And overnight, the box grows.
 
-**[09]** *WS: evening; Jonah stretches; behind him the box is the size of a suitcase.*
-> By six, he's been busy all day. The box hasn't moved. It's bigger.
-
-
-## SCENE 2 Tuesday (0:54)
-
-**[10]** *MS: the box sits on his desk chair; he lifts a leg over its corner to squeeze into the seat.*
-> Tuesday. The box is on the chair now. He has to step around it to sit down.
-
-**[11]** *ECU: his eyes reading the screen; reflection of the words in his pupils; he snaps the laptop shut.*
-> He opens the job page, reads "five years' experience", and closes the laptop.
-
-**[12]** *low angle MS: Jonah leans back with hands behind head; the box looms behind him, edge of frame.*
-> He tells himself he works better under pressure. The box doesn't argue. It just grows.
+**[06]** *CU: Danny stares down at it; no gesture (resting: arms folded).*
+> It isn't the box he's afraid of. It's what might be inside. Six years of things he should have said.
 
 
-## SCENE 3 Wednesday (1:14)
+## SCENE 2 depot (0:36)
 
-**[13]** *MCU: phone call on speaker; Jonah nods, thumbs-up to nobody.*
-> Wednesday, a friend asks if he applied yet. "Doing it tonight," he says.
+**[07]** *WS: bus depot locker room before shift: green tiled walls, benches; Danny pulls on his mustard beanie; phone rings.*
+> Tuesday, at the depot, his sister Lena calls.
 
-**[14]** *WS: Jonah on his knees scrubbing the inside of the oven, rubber gloves on; the box fills the doorway behind him.*
-> That night he cleans the whole kitchen. The oven, even. Anything but the box.
+**[08]** *MCU Danny, phone to ear: Danny listens, still; only his eyes move to the floor.*
+> **LENA (V.O., phone; no lip-sync):** Dad's heart surgery is Friday morning. Seven. He asked if you'd opened it.
 
-**[15]** *insert: his gloved hand stops mid-scrub; drips.*
-> Researchers who study procrastination describe it this way: it's often a way to escape a bad feeling, right now, at the cost of later.
+**[09]** *MCU Danny: Danny answers; rubs the back of his neck on 'tonight' (lie tell).*
+> **DANNY:** I'll do it tonight.
 
-
-## LOW POINT (1:36)
-
-**[16]** *high angle WS: Thursday night: the box fills the whole room floor to ceiling, pressing against the front door.*
-> Thursday night. The box fills the room. It blocks the door.
-
-**[17]** *silhouette MS: Jonah sits on the floor, back against the box, knees up, forehead on knees.*
-> He sits on the floor in its shadow. Too big to start now. Too late to do it properly.
-
-**[18]** *top-down insert: diagram: an arrow loops from WAIT to BIGGER and back, drawn on the box lid.*
-> And that's the trap. The longer he waits, the bigger it looks. And the bigger it looks, the longer he waits.
+**[10]** *MS: he opens his locker: the box is jammed inside; he pushes the door, it bounces back open.*
+> He opens his locker. The box is in there too. The door won't close.
 
 
-## TURN (1:58)
+## SCENE 3 night bus (0:57)
 
-**[19]** *CU: Jonah lifts his head off his knees and looks up at the box.*
-> Then Jonah does the one thing he hasn't tried. He doesn't try to finish it.
+**[11]** *WS, bus interior from rear: night bus on route N42; the box occupies two front seats; Danny at the wheel in the cab (resting pose: both hands on wheel).*
+> Wednesday night, on the N42, it rides with him. It takes two seats.
 
-**[20]** *low angle MS: he stands, reaches up, peels the tape, and lifts the giant lid.*
-> He just lifts the lid.
+**[12]** *MCU, rear-view mirror: Danny's eyes in the mirror flick to the box at each stop, then back to the road.*
+> Every stop, he tells himself the same thing. Too late tonight. Tomorrow, when I know what to say.
 
-**[21]** *overhead insert (inside the box): the vast box is empty except one sheet of paper on the floor with a single line.*
-> Inside, there's no mountain. Just a first step. Open the file. Change the date at the top.
+**[13]** *ECU insert: his phone in the cradle lights up LENA; his hand turns it face down and returns to the wheel.*
+> Lena calls again. He turns the phone face down.
 
-**[22]** *WS: the walls of the box fold down like a flat-packed carton; the room returns to normal size.*
-> The box was never the size of the task. It was the size of the dread.
+**[14]** *WS, aisle: the box now fills the aisle; two passengers turn sideways to squeeze past it; one glances back at Danny.*
+> By the last stop, passengers are squeezing past it.
 
-
-## HABIT 1 (2:22)
-
-**[23]** *ECU insert: his fingers type J-O-N-A-H at the top of a blank document.*
-> One: make the next step physical. Not "do the application." Open the document. Type your name.
-
-**[24]** *MS: Jonah pulls the paper from the box and grips one corner of it.*
-> A vague task feels endless. A specific one has an edge you can grab.
+**[15]** *ECU insert: Danny's knuckles whiten on the wheel; wipers sweep.*
+> Putting off something hard isn't usually laziness. It's a way to feel better right now, and pay for it later.
 
 
-## HABIT 2 (2:35)
+## LOW POINT (1:32)
 
-**[25]** *insert: he twists a white kitchen timer to 10 and sets it by the laptop.*
-> Two: set a timer for ten minutes, and give yourself permission to stop when it rings.
+**[16]** *WS, cab POV: Thursday night: the box fills the whole bus floor to ceiling and presses against the windscreen; Danny squeezed against the driver's door.*
+> Thursday night. Surgery in seven hours. The box fills the bus. He can barely see the road.
 
-**[26]** *MCU: as he types, the box at his elbow shrinks a size; he doesn't notice.*
-> Most of the dread lives before the start. Once you're in it, it usually shrinks.
+**[17]** *WS, end-of-line terminus in rain: Danny sits on the bus step under the open door, the real shoebox-sized parcel on his knees (resting pose: forearms on the parcel).*
+> At the end of the line, he sits on the step in the rain, with the parcel on his knees.
 
-
-## HABIT 3 (2:49)
-
-**[27]** *insert: he writes on a yellow sticky note and presses it onto the keyboard.*
-> Three: write tomorrow's first step tonight, on one note, and put it on the keyboard.
-
-**[28]** *MS: morning: Jonah sits, peels the note off the keys, reads it, starts typing in one motion.*
-> Morning Jonah doesn't have to decide anything. He just reads the note and begins.
+**[18]** *silhouette MS: no movement but rain; head bowed over the parcel.*
+> Too late to call. Too much to say. So he says nothing. Again.
 
 
-## PAYOFF (3:02)
+## TURN (1:54)
 
-**[29]** *CU: the timer rings; he glances at it, switches it off, keeps typing.*
-> The timer rings. He keeps going. Not because he's motivated. Because it's smaller than he thought.
+**[19]** *WS: his last passenger, MRS. ADEYEMI, small, in a plum raincoat with a clear umbrella, steps down at the HOSPITAL stop and pauses beside him.*
+> His last passenger gets off at the hospital, like she does every night. Tonight, she stops.
 
-**[30]** *insert sequence: the box beside him shrinks: shoebox at 11:00, then fits in his palm at midnight; he turns it over.*
-> By eleven, the box is the size of a shoebox. By midnight, it fits in his hand.
+**[20]** *MCU Mrs. Adeyemi: she speaks, tipping her umbrella to cover the parcel on 'I still go'.*
+> **MRS. ADEYEMI:** My husband can't talk anymore. I still go. Ten minutes.
 
-**[31]** *ECU insert: his finger presses a trackpad; on screen a send button depresses.*
-> Friday, 9:14 a.m. He presses send.
+**[21]** *MCU Mrs. Adeyemi: she taps the parcel lid once with a gloved finger on 'open', then walks away (exit).*
+> **MRS. ADEYEMI:** You don't need the right words. Just open the door.
 
-**[32]** *MS: Jonah sits back, breathes out, looks out of the window.*
-> He doesn't know if he'll get the job. That's not the point.
+**[22]** *CU Danny: he looks down at the parcel; his thumb finds the end of the tape.*
+> Danny looks at the parcel. Not all of it. Just the tape.
 
-**[33]** *high angle WS: the room is open and bright; on the shelf, the palm-sized box sits next to the lamp like a keepsake.*
-> The point is, he didn't leave his future in a box on the floor.
+**[23]** *MS: he peels the tape and lifts the lid.*
+> He lifts the lid.
 
+**[24]** *overhead insert, inside the box: inside: a child's toy bus-driver cap with a mustard band, and a card with four handwritten words.*
+> Inside, there's no list of everything he did wrong. Just the toy driver's cap he wore when he was six, and four words.
 
-## FINAL LINE (3:31)
-
-**[34]** *CU: Jonah looks straight into camera.*
-> The thing you're avoiding isn't as big as it looks. It's just been closed for too long.
-
-**[35]** *insert: a fresh yellow note on the keyboard: the first step for tomorrow.*
-> Tonight, write the first step. Tomorrow, give it ten minutes.
+**[25]** *WS, rain: behind him the giant box's walls fold flat, panel by panel; the bus interior is open and lit again.*
+> The box was never the size of the conversation. It was the size of the fear.
 
 
-## CHANNEL PROMISE (3:43)
+## PAYOFF (2:39)
 
-**[36]** *WS end card: Jonah at his desk, lamp on, small open box on the shelf, space for end-screen elements.*
-> One story every week, and one promise small enough to keep. Promises kept: three.
+**[26]** *tracking MS, hospital corridor: 6:40 a.m.: Danny walks a long corridor, still in uniform, beanie in one hand, toy cap in the other.*
+> At six-forty, he walks down a hospital corridor, still in uniform.
 
-**[37]** *WS end card hold: same frame; Jonah taps the tiny box closed and switches off the lamp.*
-> Tell us in the comments what's in your box. Then come back and tell us if you opened it.
+**[27]** *MS: he stops outside Room 14; hand lifts toward the door and hangs there (held 2 s).*
+> Outside the door, the dread comes back. He gives himself ten minutes. That's all.
+
+**[28]** *MS, over Danny's shoulder: he pushes the door; PAVEL, thin, white stubble, in a hospital gown, looks up from the bed and sees the toy cap.*
+> **PAVEL:** You opened it.
+
+**[29]** *CU Danny: Danny speaks; no gesture.*
+> **DANNY:** Hi, Dad.
+
+**[30]** *WS, bedside: Danny sits; places the toy cap on the blanket; Pavel's hand rests on it; long still hold.*
+> They don't say much. Danny doesn't have the right words. It turns out he didn't need them.
+
+**[31]** *MS: a nurse arrives with a porter; Danny stands and walks beside the bed as it rolls out, one hand on the rail.*
+> Ten minutes becomes forty. When they wheel his father to surgery, Danny walks beside the bed as far as they let him.
+
+**[32]** *WS, corridor: double doors swing shut; Danny stands alone, then sits on a bench (resting pose: elbows on knees).*
+> He doesn't know how the surgery will go. But he's here. That part, he got to decide.
+
+**[33]** *insert: on the waiting-room windowsill, the parcel sits open and flattened, the toy cap on top.*
+> On the windowsill, the box sits open. It's just a box again.
+
+
+## FINAL LINE (3:26)
+
+**[34]** *CU Danny, looking out of the window: Danny turns his head to camera; still (resting pose).*
+> Whatever you keep moving to tomorrow, you don't have to finish it tonight. Just open it. Give it ten minutes.
+
+
+## END CARD (3:34)
+
+**[35]** *WS end card: the N42 parked at the depot at sunrise, cab empty, space for end-screen elements.*
+> Short films about the gap between who we are and who we want to become. What's in your box?
 
 ---
 
-### Claims and sources (keep all claims general and non-clinical)
-1. **"Procrastination is often a way to escape a bad feeling, right now, at the cost of later" (05, 15):** Sirois & Pychyl (2013), "Procrastination and the priority of short-term mood regulation", *Social and Personality Psychology Compass* 7(2). The script says "often", not "always", and quotes no numbers. Description citation: "Sirois & Pychyl, 2013".
-2. **"A vague task feels endless; a specific one has an edge you can grab" (24):** practical advice (next physical action, popularised by David Allen, *Getting Things Done*). Presented as advice, not research.
-3. **"Most of the dread lives before the start. Once you're in it, it usually shrinks" (26):** framed as a reflection and common experience. Do not attach a study or a statistic to it.
-4. **Ten-minute timer with permission to stop (25):** practical advice. No productivity numbers.
+### Claims and sources
+1. **"Putting off something hard isn't usually laziness. It's a way to feel better right now, and pay for it later" (15):** Sirois & Pychyl (2013), "Procrastination and the priority of short-term mood regulation", *Social and Personality Psychology Compass* 7(2). The script says "isn't usually", not "never", and quotes no numbers. Description citation: "Sirois & Pychyl, 2013".
+2. **Ten minutes** (20, 27, 34): practical advice from a character, not a research claim.
+3. **Medical content:** heart surgery is backdrop only; no outcome, procedure details or health claims. Keep the description free of medical framing.
 
-**Narration notes:** calm, close-mic. No music under shot 01 for 1.5 s; the hook sound is the red pen scratch (series sound signature, matching E1's marker scratch). Half-second pause before "He just lifts the lid." and after "It was the size of the dread." The oven-cleaning beat (14) is the one comic moment; keep the read dry.
-**Retention levers (HYPOTHESIS):** the open loop at ~0:34 ("how to open the box. In ten minutes") is paid off at shots 20–25. The deadline HUD gives a ticking clock from the first 10 seconds. The growing box is a visible stake every scene.
+**Narration notes:** calm, close-mic. Hook sound: tape curl in a draught and the letterbox flap, no music for 1.5 s. Half-second pauses before "He lifts the lid." and after "It was the size of the fear." Mrs. Adeyemi's lines are plain and unsentimental; no swelling music until "Hi, Dad."
+**Retention levers (HYPOTHESIS):** a dated deadline (Friday 7 a.m.) from 0:44; the box is a visible stake that grows every scene; the open question "what's inside?" is held until 2:13.

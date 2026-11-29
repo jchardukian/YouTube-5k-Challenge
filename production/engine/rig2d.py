@@ -33,7 +33,7 @@ def lerp(a, b, p):
 
 
 # --------------------------------------------------------------------------- keyframes
-BACK_EASE = {"l_sh", "r_sh", "head_tilt", "lean", "head_turn"}
+BACK_EASE = {"head_tilt", "head_turn"}  # arms/lean never overshoot (owner QA: arm flailing)
 
 
 class Track:
@@ -112,6 +112,15 @@ def _limb(ctx, x, y, a1, a2, l1, l2, width, color, end_r=None, end_color=None):
 def draw_character(ctx, pose, pal=JONAH, t=0.0):
     p = dict(BASE_POSE)
     p.update(pose)
+    # joint limits (owner QA): no impossible or whipping arm angles
+    for k in ("l_sh", "r_sh"):
+        p[k] = max(-170.0, min(170.0, p[k]))
+    for k in ("l_el", "r_el"):
+        p[k] = max(-140.0, min(140.0, p[k]))
+    for k in ("l_hip", "r_hip"):
+        p[k] = max(-45.0, min(45.0, p[k]))
+    for k in ("l_kn", "r_kn"):
+        p[k] = max(-10.0, min(60.0, p[k]))
     s = p["s"]
     ctx.save()
     ctx.translate(p["x"], p["y"])

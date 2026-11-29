@@ -385,16 +385,29 @@ def s08(ctx, t, d, T):
 
 
 def s09(ctx, t, d, T):
-    ring = 1.0 if t < 1.6 else 0.0
-    room(ctx, warm=None, cold=0.35)
-    bed(ctx, 980, 760)
-    clock(ctx, 360, 640, 6, 0, s=0.8, ring=ring, T=T)
-    p = Track([(0, dict(x=760, y=1010, s=1.0, sit=0, lean=-82, brow=0.4, lid=0.7, eye_open=0.5, l_sh=60, r_sh=-60)),
-               (0.8, dict(r_sh=110, r_el=10, lean=-78)), (1.5, dict(r_sh=80, r_el=-20)),
-               (2.4, dict(r_sh=-150, r_el=-40, lid=0.9, eye_open=0.3, lean=-84))]).at(t)
-    jonah(ctx, p, T, key=(-1, -0.2), key_color=RED if ring else COLD_KEY, floor_shadow=False)
-    duvet = ease(min(1, max(0, (t - 2.0) / 0.8)))
-    rect(ctx, 600 - 200 * duvet, 700, 820 + 200 * duvet, 140, "#2E4A5E")
+    ring = 1.0 if t < 1.4 else 0.0
+    rect(ctx, 0, 0, r.W, r.H, "#0C1620")
+    r.radial_light(ctx, 300, 700, 900, RED if ring else COLD_KEY, 0.28)
+    rect(ctx, 0, 760, r.W, 320, "#1F2E3A")                         # mattress edge
+    rect(ctx, 520, 470, 900, 300, "#E9DCC6", 0.18)                 # pillow
+    clock(ctx, 260, 700, 6, 0, s=0.9, ring=ring, T=T)
+    lift = ease(min(1, max(0, (t - 0.6) / 0.35))) - ease(min(1, max(0, (t - 1.1) / 0.3)))
+    p = dict(x=980, y=1950, s=2.4, head_tilt=78, brow=0.4, lid=0.75, eye_open=0.45, look_x=-0.8,
+             r_sh=-14, l_sh=14)
+    if t > 1.4:
+        p.update(lid=0.95, eye_open=0.25, brow=0.2)
+    jonah(ctx, p, T, key=(-1, 0), key_color=RED if ring else COLD_KEY, floor_shadow=False, shade=0.6)
+    # the arm: one reach and slap onto the clock, then rest
+    ax, ay = 620 - 260 * lift, 760 - 60 * lift
+    ctx.set_source_rgba(*hexc(r.JONAH["hoodie"]))
+    ctx.set_line_width(70)
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.move_to(820, 820)
+    ctx.line_to(ax, ay)
+    ctx.stroke()
+    circle(ctx, ax - 20, ay - 10, 42, r.JONAH["skin"])
+    duvet = ease(min(1, max(0, (t - 2.0) / 0.9)))
+    rect(ctx, 0, 820 - 300 * duvet, r.W, 600, "#2E4A5E")          # duvet rises over him
     if t > d * 0.45:
         r.caption_word(ctx, "just today.", 1250, 330, size=84, color=RED, alpha=min(1, (t - d * 0.45) / 0.4))
     r.vignette(ctx, 0.7)
@@ -412,7 +425,7 @@ def s10(ctx, t, d, T):
 def s11(ctx, t, d, T):
     room(ctx, warm=None)
     p = Track([(0, dict(sit=1, l_sh=40, l_el=70, r_sh=-40, r_el=-70, brow=-0.3, lid=0.1)),
-               (1.0, dict(l_sh=70, l_el=40, r_sh=-70, r_el=-40, lean=-4)), (1.6, dict(l_sh=40, l_el=70, r_sh=-40, r_el=-70, lean=4)),
+               (1.2, dict(lean=-4, slump=0.0)), (2.0, dict(lean=2)),
                (2.4, dict(head_tilt=-6, look_y=0.6))]).at(t)
     p.update(x=960)
     jonah(ctx, p, T, key=(0.2, -1), key_color="#9EC6E8")
@@ -535,9 +548,8 @@ def s22(ctx, t, d, T):
     room(ctx, warm=(0.8, 0.3, 0.3))
     n_left = int(40 * (1 - ease(min(1, t / (d * 0.9)))))
     mirror(ctx, 300, 120, 640, 720, notes=n_left, seed=11, fade=0.5)
-    p = Track([(0, dict(x=1200, facing=-1, brow=-0.5, lid=0.1)), (0.6, dict(r_sh=-100, r_el=-10, lean=6)),
-               (1.0, dict(r_sh=-60, r_el=-40)), (1.4, dict(r_sh=-100, r_el=-10)), (1.8, dict(r_sh=-60, r_el=-40)),
-               (2.2, dict(r_sh=-100, r_el=-10)), (2.6, dict(r_sh=-60, r_el=-40))]).at(t)
+    p = Track([(0, dict(x=1200, facing=-1, brow=-0.5, lid=0.1)), (0.8, dict(r_sh=-98, r_el=-10, lean=6)),
+               (2.4, dict(r_sh=-92, r_el=-18)), (3.4, dict(r_sh=-60, r_el=-50, lean=2)), (d, dict(r_sh=-60, r_el=-50))]).at(t)
     jonah(ctx, p, T, key=(1, -0.4))
     r.vignette(ctx)
 
@@ -617,7 +629,7 @@ def s27(ctx, t, d, T):
     p = Track([(0, dict(x=500, l_hip=-20, r_hip=20, l_kn=20, r_kn=-10, l_sh=-20, r_sh=20)),
                (d, dict(x=1100, l_hip=20, r_hip=-20, l_kn=-10, r_kn=20, l_sh=20, r_sh=-20))]).at(t)
     step = math.sin(T * 6)
-    p.update(l_hip=22 * step, r_hip=-22 * step, l_kn=12 + 10 * step, r_kn=12 - 10 * step, l_sh=-25 * step, r_sh=25 * step,
+    p.update(l_hip=22 * step, r_hip=-22 * step, l_kn=12 + 10 * step, r_kn=12 - 10 * step, l_sh=-12 * step, r_sh=12 * step, l_el=-12, r_el=12,
              y=860 - 6 * abs(step), s=0.7, head_turn=0.4, mouth=0.2, brow=-0.1)
     jonah(ctx, p, T, key=(1, -0.4), key_color="#F2B38A")
     r.vignette(ctx, 0.5)
@@ -698,7 +710,7 @@ def s33(ctx, t, d, T):
     street(ctx, dawn=0.8)
     step = math.sin(T * 9)
     p = dict(x=960, y=860 - 10 * abs(step), s=0.75, l_hip=30 * step, r_hip=-30 * step, l_kn=25 + 20 * step, r_kn=25 - 20 * step,
-             l_sh=-50 * step, l_el=-60, r_sh=50 * step, r_el=60, lean=10, mouth_open=0.3, brow=0.5, lid=0.3)
+             l_sh=-28 * step, l_el=-70, r_sh=28 * step, r_el=70, lean=10, mouth_open=0.3, brow=0.5, lid=0.3)
     jonah(ctx, p, T, key=(1, -0.4), key_color="#F2B38A")
     text(ctx, "WEEK 1", 120, 1000, 64, CREAM, 0.6, font="JetBrains Mono")
     hud(ctx, "6")
@@ -714,7 +726,7 @@ def s34(ctx, t, d, T):
     text(ctx, "TURN BACK", 1420, 680, 34, CREAM, 0.6, font="JetBrains Mono")
     step = math.sin(T * 9)
     p = dict(x=400 + 1200 * ease(t / d), y=860 - 10 * abs(step), s=0.7, l_hip=30 * step, r_hip=-30 * step, l_kn=25 + 20 * step,
-             r_kn=25 - 20 * step, l_sh=-50 * step, l_el=-60, r_sh=50 * step, r_el=60, lean=8, brow=-0.2, mouth=0.3)
+             r_kn=25 - 20 * step, l_sh=-28 * step, l_el=-70, r_sh=28 * step, r_el=70, lean=8, brow=-0.2, mouth=0.3)
     jonah(ctx, p, T, key=(1, -0.4), key_color="#F2B38A")
     text(ctx, "WEEK 3", 120, 1000, 64, CREAM, 0.6, font="JetBrains Mono")
     hud(ctx, "19")
