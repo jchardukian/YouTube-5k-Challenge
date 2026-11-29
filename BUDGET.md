@@ -38,3 +38,15 @@ checked at the time of purchase.
   LLM API). Whether their usage is billed against this challenge is **unknown**. Claude has not used
   them for this work and will not use them for production until a budget line is approved here.
 - The proposed initial tests (EXP-001) need $0.
+
+## Proposed 2026-11-29: AI video test, $10 (awaiting owner approval; nothing spent)
+- **Why:** after four rounds, the free code-drawn pipeline scores 6–7/10, and the owner judges it far below the benchmark. The owner has offered to pay about $10 for a quality video generator.
+- **Allocation:**
+  - $10 prepaid on fal.ai.
+  - About $1 for consistent character keyframes with an image model that takes reference images.
+  - About $9 for image-to-video clips. Kling 2.6 Pro without audio is listed at about $0.07 per second on fal, which buys roughly 120 s including retakes.
+  - Voice, music and edit stay free and local.
+- **Test:** the 25 s slice of episode 2 (opening, low point, hug). Its independent review is set against the v3 code-drawn scores.
+- **Stop rule:** if the test slice doesn't beat 8/10 on picture, no further spend.
+- **Full episode estimate if adopted:** about $12–15 per 2.5 min film. Within the unlocked $100, that is about 5–6 films before the next $20 unlock.
+- Exact prices are checked on fal's own model pages before the first call.
