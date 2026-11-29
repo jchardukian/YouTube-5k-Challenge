@@ -62,7 +62,7 @@ def carrier():
             hi = deck == 1 and 5 <= k <= 9
             d.rectangle([x, y + 18, x + 40, y + 30], fill=ORANGE if hi else (150, 156, 162))
             d.rectangle([x, y + 38, x + 40, y + 50], fill=ORANGE if hi else (150, 156, 162))
-    label(d, (60, 40), "5,000 SAILORS.", 88)
+    label(d, (60, 40), "3,000 SAILORS.", 88)
     label(d, (60, 140), "ONE SHIP.", 72, fill=ORANGE)
     label(d, (840, 620), "HOW DID THEY LIVE?", 36, fill=NAVY, bg=PAPER)
     return im

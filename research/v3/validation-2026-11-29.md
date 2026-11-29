@@ -141,7 +141,7 @@ Titles are drafts (JUDGMENT). None has been search-checked for saturation (block
 | # | Title | Thumbnail concept |
 |---|---|---|
 | 1 | How Alcatraz Actually Worked, Day to Day | Cutaway of one cell block at night, single lit cell, "1934–1963" stamp |
-| 2 | How 5,000 Sailors Actually Lived Inside a WWII Aircraft Carrier | Side cutaway of the carrier, bunk deck highlighted orange, tiny figures |
+| 2 | How 3,000 Sailors Actually Lived Inside a WWII Aircraft Carrier (corrected from 5,000) | Side cutaway of the carrier, bunk deck highlighted orange, tiny figures |
 | 3 | How the Titanic's Kitchens Fed 2,200 People a Day | Top-down galley plan with a giant number "6,000 meals" (number to be sourced) |
 | 4 | How a Medieval Castle Survived a Six-Month Siege | Castle cross-section, granary nearly empty, calendar "Day 180" |
 | 5 | How Antarctic Stations Survive Six Months of Darkness | Lit station dot in black landscape, thermometer "−60°C" (sourced) |
