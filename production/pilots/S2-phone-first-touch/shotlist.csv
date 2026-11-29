@@ -1,32 +1,33 @@
 shot,section,fn,dur_s,framing,action,overlay_text,line,speaker,pre_s,post_s
-01,HOOK,hook_pillow,4.5,"CU side, on the pillow","Jonah asleep on his side, eyes shut, face lit blue by the phone; only his thumb scrolls",,"What's the first thing you touched this morning? For Jonah, it's always the phone.",NARRATOR,0,0
-02,HOOK,s03,2.6,insert along the forearm,the blue cord from wrist to phone ratchets one notch shorter on a flick (tick),,"Every pickup, the cord gets shorter.",NARRATOR,0,0
-03,HOOK,s04,5.0,"ECU phone, push-in",Mari's message lands big and readable; the thumb stops,MARI: Sat 8am. Dad's house. I can't do his room alone.,"Then his sister Mari needs one thing. Saturday, eight a.m., at their late father's house.",NARRATOR,0,0
-04,HOOK,s05,5.6,CU in bed,"he types two words, sends, rests the phone on his chest",I'll be there.,He promises. And he means it.,NARRATOR,0,0
-05,OFFICE,s07,3.0,MCU locked off,"same pose, the light jumps from grey to hard sun; bedside clock 7:02 to 7:51",7:51,Monday. Seven fifty-one.,NARRATOR,0,0
-06,OFFICE,s09,5.1,"MS two-shot, push-in","Ruth at his chair taps her watch; Jonah out of breath, eyes down",MON 9:20,"Third time this month. Next time, it goes in writing.",RUTH,0,0
-07,OFFICE,s10,6.0,CU then tilt down,he nods and sits; under the desk his thumb unlocks the phone,,"He nods. Under the desk, his thumb is already unlocking the phone.",NARRATOR,0,0
-08,BUS,s11,3.0,"MS night bus, push-in","slumped against the rain-streaked glass, phone in both hands",WED 23:40,Wednesday. The last bus home.,NARRATOR,0,0
-09,BUS,s12,4.0,ECU phone,MARI calling; his thumb swipes it away,MARI calling... declined,Mari calls. He thumbs it away to finish a video.,NARRATOR,0,0
-10,BUS,s14,8.0,"voicemail insert, then CU","voicemail plays; Jonah listens, eyes closing",,"Hey. I found Dad's old clock. Saturday, okay? Eight. I fly out next Friday. I can't do it after that.","MARI (V.O., voicemail; no lip-sync)",0,0
-11,HOUSE,s17,3.0,ECU phone,8:52; the thumb freezes mid-flick,8:52,Saturday. Eight fifty-two.,NARRATOR,0,0
-12,HOUSE,s18,4.5,WS street pushing to MS,he runs in; the moving truck pulls away,SAT 10:24,"By the time he reaches their father's house, the movers are pulling away.",NARRATOR,0,0
-13,HOUSE,s19,4.8,"doorway POV, push-in",Dad's room packed; Mari on the floor taping the last box,,Mari has packed Dad's room. Alone.,NARRATOR,0,0
-14,LOW POINT,s20,2.5,MCU Mari,presses the last strip of tape flat,,"It's fine, Jonah.",MARI,0,0
-15,LOW POINT,react_hurt,4.0,"CU Jonah, slow push",the words land; his face falls; 1.6 s of silence before the narrator,,It isn't.,NARRATOR,1.6,0.3
-16,LOW POINT,s21,4.5,"over Mari's shoulder, push-in",her eyes drop to the phone in his hand; he sees it,,She doesn't look at him. She looks at the phone in his hand.,NARRATOR,0,0
-17,LOW POINT,s22,3.5,ECU wrist,"the cord at its shortest, a tight glowing coil",,He never chose the phone over his sister.,NARRATOR,0,0
-18,LOW POINT,react_shame,5.0,"CU Jonah, eyes down",shame; head drops; slow push,,"He just reached, a few seconds at a time, until the morning was gone.",NARRATOR,0,0.8
-19,TURN,s24,6.5,MS Mari,"she lifts Dad's wind-up clock from the last box and holds it, hesitating, looking at it",,Then Mari finds one last thing in the box. Dad's wind-up clock.,NARRATOR,0,2.0
-20,TURN,s25,5.0,MCU Mari,thumb on the key; she looks up at him,,Dad always said the first minute was the only one nobody could take.,MARI,0,0.8
-21,TURN,s26,4.8,ECU two hands,she places the clock in his palm; the phone in his other hand,,The clock is heavy. The phone is light.,NARRATOR,0,0
-22,TURN,s27,7.0,CU Jonah,clock to phone; he locks it and lays it face down on a box,,The problem was never the phone. It was where he kept it.,NARRATOR,0,0
-23,PAYOFF,s28,8.0,"tracking MS, his flat at night",the phone to the kitchen; the cord pulls; he walks away anyway,,"That night, the phone goes to the kitchen. The cord pulls. He walks away anyway.",NARRATOR,0,0
-24,PAYOFF,s30,6.6,CU nightstand,6:30: his hand finds the clock and winds it,MON 6:30,"Monday, his hand reaches out in the dark, and finds the clock. One minute that's his.",NARRATOR,0,0
-25,PAYOFF,s31,4.6,MS two-shot office,"at his desk first; Ruth stops, a small surprised nod",MON 8:21,He's at his desk before Ruth is.,NARRATOR,0,0
-26,PAYOFF,door_445,5.5,"MS her front door, porch light",Mari opens the door with her suitcase; Jonah is already on the step; PROMISES KEPT 0 appears,FRI 4:45 / PROMISES KEPT 0,Friday. Four forty-five a.m. Her flight is at seven. Jonah is already at her door.,NARRATOR,0,0.4
-27,PAYOFF,s33,2.8,MCU Mari,"half-laugh, eyes wet",,You're early.,MARI,0,0
-28,PAYOFF,jonah_door,3.5,MCU Jonah on her step,"a shrug, a small smile",,Dad's clock. It's very loud.,JONAH,0,0
-29,PAYOFF,taxi_hug,7.2,"MS at the taxi, dawn","her bags in the boot; a real hug, his hands on her back, no phone; PROMISES KEPT ticks to 1",PROMISES KEPT 1,He carries her bags to the taxi. And both his hands are free to hug her back.,NARRATOR,0,0.8
-30,FINAL LINE,s36,6.6,"CU eyes to lens, warm dawn",still; slow push,PROMISES KEPT 1,Put the phone somewhere it can't get to you first. One promise small enough to keep.,NARRATOR,0,0.6
-31,END CARD,end_card,6.0,"end card, lit",the clock on the nightstand at dawn; channel name; space for end-screen elements,Starting Monday Films,,,0,0
+01,HOOK,hook_snap,2.7,"ECU insert, hard cut",the blue cord snaps a notch tight around his wrist (tick + flash),,What's the first thing you touched this morning?,NARRATOR,0,0
+02,HOOK,hook_face,1.4,"CU side, on the pillow","eyes open, face lit blue by the phone, thumb scrolling",,,,0,0
+03,HOOK,s04,2.9,"ECU phone, push-in",Mari's message lands big and readable; the thumb stops,MARI: Sat 8am. Dad's house. I can't do his room alone.,His sister Mari needs one thing.,NARRATOR,0,0
+04,HOOK,dad_insert,3.2,"WS, slow push","Dad's room: taped boxes (DAD, BOOKS), sunbeam, dust in the light",,"Saturday, eight a.m. Their late father's house.",NARRATOR,0,0
+05,HOOK,s05,3.6,CU in bed,"he types two words, sends, rests the phone on his chest",I'll be there.,He promises. And he means it.,NARRATOR,0,0
+06,OFFICE,s07,2.8,MCU locked off,same pose; light jumps grey to hard sun; 7:02 to 7:51,7:51,Monday. Seven fifty-one.,NARRATOR,0,0
+07,OFFICE,s09,4.6,"MS two-shot, push-in","Ruth taps her watch; Jonah out of breath, eyes down",MON 9:20,"Third time this month. Next time, it goes in writing.",RUTH,0,0
+08,OFFICE,s10,4.6,CU then tilt down,he nods and sits; under the desk his thumb unlocks the phone,,"Under the desk, his thumb is already unlocking the phone.",NARRATOR,0,0
+09,BUS,s11,2.3,"MS night bus, push-in","slumped against the rain-streaked glass, phone in both hands",WED 23:40,Wednesday. The last bus home.,NARRATOR,0,0
+10,BUS,s12,2.8,ECU phone,MARI calling; his thumb swipes it away,MARI calling... declined,Mari calls. He swipes her away.,NARRATOR,0,0
+11,BUS,s14,6.0,"voicemail insert, then CU","voicemail plays; Jonah listens, eyes closing",,"Hey. I found Dad's old clock. Saturday, eight. I fly out Friday. I can't do it after that.","MARI (V.O., voicemail; no lip-sync)",0,0
+12,HOUSE,s17,2.6,ECU phone,8:52; the thumb freezes mid-flick,8:52,Saturday. Eight fifty-two.,NARRATOR,0,0
+13,HOUSE,s18,3.6,WS street pushing to MS,he runs in; the moving truck pulls away,SAT 10:24,The movers are already pulling away.,NARRATOR,0,0
+14,HOUSE,s19,4.0,"doorway POV, push-in",Dad's room packed; Mari on the floor taping the last box,,Mari packed Dad's room. Alone.,NARRATOR,0,0
+15,LOW POINT,s20,2.5,MCU Mari,presses the last strip of tape flat,,"It's fine, Jonah.",MARI,0,0
+16,LOW POINT,react_hurt,3.4,"CU Jonah, slow push","the words land: head drops, shoulders sag (silence)",,,,0,0
+17,LOW POINT,s21,4.2,"over Mari's shoulder, push-in",her eyes drop to the phone in his hand; he sees it,,You're still holding it.,MARI,0,0
+18,LOW POINT,s22,2.3,ECU wrist,"the cord at its shortest, a tight glowing coil (silence)",,,,0,0
+19,LOW POINT,react_shame,4.4,"CU Jonah, eyes down",shame; head drops; slow push,,A few seconds at a time. Until the morning was gone.,NARRATOR,0,0.6
+20,TURN,s24,6.0,MS Mari,"she lifts Dad's wind-up clock from the last box and holds it, hesitating",,One last thing in the box. Dad's wind-up clock.,NARRATOR,0,2.0
+21,TURN,s25,5.0,MCU Mari,thumb on the key; she looks up at him,,Dad always said the first minute was the only one nobody could take.,MARI,0,0.8
+22,TURN,s26,4.4,ECU two hands,she places the clock in his palm; the phone in his other hand,,The clock is heavy. The phone is light.,NARRATOR,0,0
+23,TURN,s27,5.0,CU Jonah,clock to phone; he locks it and lays it face down on a box (silence),,,,0,0
+24,PAYOFF,s28,7.0,"tracking MS, his flat at night",the phone to the kitchen; the cord pulls; he walks away anyway,,"That night, the phone sleeps in the kitchen.",NARRATOR,0,0
+25,PAYOFF,s30,5.4,CU nightstand,6:30: his hand finds the clock and winds it,MON 6:30,"Monday. His hand finds the clock. One minute that's his.",NARRATOR,0,0
+26,PAYOFF,s31,4.4,MS two-shot office,"at his desk first; Ruth stops, a small surprised nod",MON 8:21,He's at his desk before Ruth is.,NARRATOR,0,0
+27,PAYOFF,door_445,4.8,"MS her front door, porch light",Mari opens the door with her suitcase; Jonah is already on the step,FRI 4:45 / PROMISES KEPT 0,Friday. Four forty-five a.m. He's already at her door.,NARRATOR,0,0.3
+28,PAYOFF,s33,2.6,MCU Mari,"half-laugh, eyes wet",,You're early.,MARI,0,0
+29,PAYOFF,jonah_door,3.4,MCU Jonah on her step,"a shrug, a small smile",,Dad's clock. It's very loud.,JONAH,0,0
+30,PAYOFF,taxi_hug,6.8,"approach MS, then over her shoulder","he walks in, she turns to him; the arms wrap, squeeze, settle; his eyes close; PROMISES KEPT ticks to 1 (silence, music up)",PROMISES KEPT 1,,,0,0
+31,FINAL LINE,s36,6.2,"CU eyes to lens, warm dawn",still; slow push,PROMISES KEPT 1,Put the phone somewhere it can't get to you first. One promise small enough to keep.,NARRATOR,0,0.6
+32,END CARD,end_card,6.0,"end card, lit",the clock on the nightstand at dawn; channel name,Starting Monday Films,,,0,0

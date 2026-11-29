@@ -106,9 +106,28 @@ def device(ctx):
     ctx.identity_matrix()
 
 
+ARM_KEYS = ("l_sh", "l_el", "r_sh", "r_el")
+
+
+class _Walk(dict):
+    """walk part that never overrides arms a shot has posed (props stay in hands); adds lean and knee lift."""
+
+
 def walk(T, amp=1.0, freq=7.0):
+    part, dy = r.walk_cycle(T, amp, freq)
     st = math.sin(T * freq) * amp
-    return dict(l_hip=18 * st, r_hip=-18 * st, l_kn=10 + 9 * st, r_kn=10 - 9 * st), st
+    return _Walk(part), st
+
+
+def apply_walk(p, wk):
+    for k_, v in wk.items():
+        if k_ in ARM_KEYS and k_ in p:
+            continue
+        if k_ == "lean":
+            p["lean"] = p.get("lean", 0.0) + v
+            continue
+        p[k_] = v
+    return p
 
 
 def rrect(ctx, x, y, w, h, rad):
@@ -956,9 +975,9 @@ def s08(ctx, t, d, T):  # WS office: Jonah hurries in; Ruth waits at his chair, 
     arrive = win(t, 0.0, 2.6)
     wk, st = walk(T, amp=1.0 - win(t, 2.0, 2.6))
     x = lerp(2150, 1330, arrive)
-    p = dict(x=x, y=940 - 4 * abs(st), s=0.85, facing=-1, head_turn=0.3, look_x=0.8, brow=0.5, lid=0.0,
+    p = dict(x=x, y=940 - 8 * abs(st), s=0.85, facing=-1, head_turn=0.3, look_x=0.8, brow=0.5, lid=0.0,
              mouth=-0.2, r_sh=-25, r_el=-110, l_sh=14 + 6 * st * (1 - win(t, 2.0, 2.6)), l_el=-10, lean=6 * (1 - win(t, 2.0, 2.8)))
-    p.update(wk)
+    apply_walk(p, wk)
     hands = jonah(ctx, p, T, key=(0.3, -1), key_color="#BFEFE0", shade=0.5, rim=0.4)
     # bag strap across the body, hand gripping it
     hx, hy = hands["R"]
@@ -1234,9 +1253,9 @@ def s15(ctx, t, d, T):  # WS tracking: walking back in the rain, hand in pocket,
         ctx.fill()
     rect(ctx, 0, 860, W, 220, "#0A1016", 0.85)
     wk, st = walk(T, freq=6.0)
-    p = dict(x=900, y=930 - 4 * abs(st), s=0.95, head_turn=0.25, look_y=0.6, lid=0.4, brow=0.2, mouth=-0.1,
+    p = dict(x=900, y=930 - 8 * abs(st), s=0.95, head_turn=0.25, look_y=0.6, lid=0.4, brow=0.2, mouth=-0.1,
              r_sh=-4, r_el=-28, l_sh=14 + 5 * st, l_el=-8, lean=3)
-    p.update(wk)
+    apply_walk(p, wk)
     hands = jonah(ctx, p, T, key=(-0.6, -1), key_color=SODIUM, shade=0.7, rim=0.5, hair_style="hood")
     hx, hy = hands["R"]
     k = hands["k"]
@@ -1331,7 +1350,7 @@ def s18(ctx, t, d, T):  # WS street pushing to MS: he runs in; the moving truck 
     amp = 1.0 - win(t, 2.2, 3.1)
     st = math.sin(T * 9) * amp
     x = lerp(-150, 760, 1 - (1 - run) ** 2)
-    p = dict(x=x, y=1010 - 8 * abs(st), s=0.95, lean=-10 * amp, l_hip=26 * st, r_hip=-26 * st,
+    p = dict(x=x, y=1010 - 16 * abs(st), s=0.95, lean=-10 * amp, l_hip=26 * st, r_hip=-26 * st,
              l_kn=20 + 18 * st, r_kn=20 - 18 * st,
              l_sh=14 - 14 * st, l_el=-6 - 60 * amp, r_sh=-14 - 14 * st, r_el=6 + 60 * amp,
              head_turn=0.5, look_x=0.9, brow=0.8 * win(t, 2.4, 3.2), lid=0.0, mouth_open=0.28 * win(t, 2.6, 3.2),
@@ -1565,14 +1584,14 @@ def s28(ctx, t, d, T):  # tracking MS, his flat at night: the phone to the kitch
     ctx.save()
     cam(ctx, 1.0, camx, 540)
     wk, st = walk(T, amp=amp)
-    p = dict(x=jx, y=980 - 4 * abs(st), s=1.15, head_turn=0.35 if t < 3.1 else -0.4, look_x=0.6 if t < 3.1 else -0.8,
+    p = dict(x=jx, y=980 - 8 * abs(st), s=1.15, head_turn=0.35 if t < 3.1 else -0.4, look_x=0.6 if t < 3.1 else -0.8,
              brow=lerp(0.0, 0.6, pull), lid=0.1, mouth=-0.3 * pull, lean=10 * pull if t > 3.1 else 0,
              l_sh=14, l_el=-6,
              r_sh=lerp(-20, 60, plug) if t < 3.7 else lerp(-14, 70, pull),
              r_el=lerp(-90, -30, plug) if t < 3.7 else lerp(6, -4, pull))
     if t < 2.3:
         p.update(r_sh=-20, r_el=-90)
-    p.update(wk)
+    apply_walk(p, wk)
     hands = jonah(ctx, p, T, key=(1, -0.3), key_color=LAMP, shade=0.7, rim=0.6)
     phone_pos = ctx.user_to_device(2580, 515)
     ctx.restore()
@@ -1634,10 +1653,10 @@ def s31(ctx, t, d, T):  # MS two-shot office 8:21: at his desk first; Ruth stops
     wk, st = walk(T, freq=6.5, amp=1.0 if moving else 0.0)
     glance = win(t, 1.1, 1.5) * (1 - win(t, d - 1.5, d - 1.1))
     nod = win(t, 1.9, 2.2) - win(t, 2.2, 2.6)
-    rp = dict(x=rx, y=1000 - 3 * abs(st), s=0.95, head_turn=0.6 * glance, look_x=0.9 * glance, look_y=0.25 * glance,
+    rp = dict(x=rx, y=1000 - 6 * abs(st), s=0.95, head_turn=0.6 * glance, look_x=0.9 * glance, look_y=0.25 * glance,
               slump=0.2 * nod, brow=0.1 * glance, brow_y=0.6 * win(t, 1.1, 1.4) * (1 - win(t, 1.8, 2.2)), mouth=0.45 * glance,
               r_sh=-25, r_el=-118, l_sh=14 + 5 * st, l_el=-6)
-    rp.update(wk)
+    apply_walk(rp, wk)
     hands = ruth(ctx, rp, T, key=(0.3, -1), key_color="#DFF5EC", shade=0.45, rim=0.4)
     hx, hy = hands["R"]
     k = hands["k"]
@@ -1675,9 +1694,9 @@ def s32(ctx, t, d, T):  # WS dark street 4:45: the car idles outside; Mari comes
     wk, st = walk(T, amp=1.0 - win(t, 1.9, 2.4))
     sup = win(t, 2.8, 3.6)
     soft = win(t, 5.0, 6.0)
-    p = dict(x=lerp(500, 600, out), y=820 - 3 * abs(st) * (1 - out), s=0.62, head_turn=0.5 * sup, look_x=0.9 * sup,
+    p = dict(x=lerp(500, 600, out), y=820 - 6 * abs(st) * (1 - out), s=0.62, head_turn=0.5 * sup, look_x=0.9 * sup,
              brow=0.5 * sup - 0.1 * soft, lid=0.0, mouth=0.35 * soft, r_sh=24, r_el=0, l_sh=14, l_el=-6)
-    p.update(wk)
+    apply_walk(p, wk)
     hands = mari(ctx, p, T, key=(1, -0.2), key_color="#FFE2A8", shade=0.6, rim=0.6)
     hx, hy = hands["R"]
     k = hands["k"]
@@ -1838,7 +1857,7 @@ def counter(ctx, value, pop=0.0, a=1.0):
     ctx.restore()
 
 
-def hook_pillow(ctx, t, d, T):  # CU side, on the pillow: eyes shut, face lit by the phone, thumb already scrolling
+def hook_pillow(ctx, t, d, T, eyes=0.04):  # CU side, on the pillow: eyes shut, face lit by the phone, thumb already scrolling
     rect(ctx, 0, 0, W, H, "#0E1622")
     r.radial_light(ctx, 300, 120, 1100, "#3A5578", 0.35)  # pre-dawn window spill
     ctx.save()
@@ -1853,7 +1872,8 @@ def hook_pillow(ctx, t, d, T):  # CU side, on the pillow: eyes shut, face lit by
     ctx.save()
     ctx.translate(2650, 640)
     ctx.rotate(-math.pi / 2)
-    pose = dict(x=0, y=0, s=2.9, eye_open=0.04, lid=0.0, brow=0.15, mouth=-0.05, head_tilt=-4,
+    pose = dict(x=0, y=0, s=2.9, eye_open=eyes, lid=0.0 if eyes < 0.5 else 0.15, brow=0.15 if eyes < 0.5 else -0.1,
+                 look_x=0.0 if eyes < 0.5 else 0.9, look_y=0.0 if eyes < 0.5 else 0.5, mouth=-0.05, head_tilt=-4,
                 r_sh=-34, r_el=-118, l_sh=20, l_el=40)
     hands = jonah(ctx, pose, T, key=(1.0, -0.2), key_color="#8CC8FF", key_strength=0.45, floor_shadow=False,
                   shade=0.45, rim=0.6)
@@ -1899,8 +1919,8 @@ def react_hurt(ctx, t, d, T):  # CU Jonah: "It's fine, Jonah." lands; his face f
     fall = win(t, 0.5, 1.4)
     down = win(t, 2.2, 3.0)
     p = dict(x=900, y=2250, s=2.8, head_tilt=lerp(0, -5, fall), brow=lerp(0.2, 1.0, fall), lid=lerp(0.05, 0.35, fall),
-             mouth=lerp(-0.1, -0.85, fall), mouth_open=0.08 * fall, look_x=lerp(0.5, 0.35, fall), look_y=lerp(0.1, 0.75, down),
-             slump=0.12 * down)
+             mouth=lerp(-0.1, -0.85, fall), mouth_open=0.08 * fall, look_x=lerp(0.5, 0.35, fall), look_y=lerp(0.1, 0.75, down))
+    p = r.sag(p, win(t, 0.4, 1.2))
     hands = jonah(ctx, p, T, key=(1, -0.4), key_color=SUN, floor_shadow=False, shade=0.6, rim=0.8)
     hx, hy = hands["R"]
     k = hands["k"]
@@ -1916,7 +1936,8 @@ def react_shame(ctx, t, d, T):  # CU Jonah, eyes down: he just reached, until th
     drop = win(t, 0.4, 2.0)
     close = win(t, d - 1.8, d - 0.9)
     p = dict(x=1060, y=2250, s=2.8, facing=-1, head_tilt=lerp(2, 7, drop), brow=0.85, lid=lerp(0.4, 0.6, drop),
-             eye_open=lerp(1.0, 0.1, close), mouth=-0.75, look_y=lerp(0.6, 1.0, drop), look_x=-0.2, slump=0.25 * drop)
+             eye_open=lerp(1.0, 0.1, close), mouth=-0.75, look_y=lerp(0.6, 1.0, drop), look_x=-0.2)
+    p = r.sag(p, 0.6 + 0.4 * drop)
     jonah(ctx, p, T, key=(-1, -0.4), key_color=SUN, floor_shadow=False, shade=0.65, rim=0.75)
     ctx.restore()
     r.vignette(ctx, 0.6)
@@ -2011,7 +2032,7 @@ def jonah_door(ctx, t, d, T):  # MCU Jonah on her step: "Dad's clock. It's very 
     counter(ctx, 0)
 
 
-def taxi_hug(ctx, t, d, T):  # MS at the taxi, dawn: a real hug, his hands on her back, no phone
+def taxi_hug_v2(ctx, t, d, T):  # MS at the taxi, dawn: a real hug, his hands on her back, no phone
     g = cairo.LinearGradient(0, 0, 0, H)
     g.add_color_stop_rgb(0, 0.45, 0.55, 0.72)
     g.add_color_stop_rgb(0.6, 0.98, 0.76, 0.52)
@@ -2081,6 +2102,157 @@ def end_card(ctx, t, d, T):  # end card, lit: the clock on the nightstand at daw
     rect(ctx, 0, 0, W, H, "#000000", fade)
 
 
+# ---------------------------------------------------------------- v3 shots (review round 2)
+def hook_snap(ctx, t, d, T):  # first image, hard cut: the blue cord snaps a notch tight around his wrist
+    rect(ctx, 0, 0, W, H, "#050A12")
+    snap = 0.55
+    k_ = win(t, snap, snap + 0.12)
+    z = lerp(1.12, 1.3, ease(t / d)) + 0.04 * math.exp(-max(0.0, t - snap) * 9) * (t > snap)
+    shake = 6 * math.exp(-max(0.0, t - snap) * 12) * math.sin(t * 90) * (t > snap)
+    ctx.save()
+    cam(ctx, z, 980 + shake, 600)
+    r.radial_light(ctx, 1150, 560, 1000, "#2F6FC0", 0.45)
+    phone(ctx, 1220, 560, 300, 540, rot=math.radians(-8), screen=scr_feed(30 * t + 200 * win(t, snap - 0.3, snap)), glow=0.9)
+    hand(ctx, 930, 640, math.radians(-14), 210, grip=0.65, light=("#7FB2E5", 0.35))
+    ctx.set_source_rgba(*hexc(SKIN))  # thumb mid-flick
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.set_line_width(46)
+    ctx.move_to(1030, 600)
+    ctx.line_to(1180, 650 - 120 * win(t, snap - 0.3, snap))
+    ctx.stroke()
+    a = ctx.user_to_device(760, 660)   # wrist ring centre
+    b = ctx.user_to_device(1240, 830)  # phone port
+    zz = math.hypot(*ctx.user_to_device_distance(1.0, 0.0))
+    ctx.restore()
+    ring_ry = lerp(128, 98, k_) * zz
+    ring_rx = lerp(44, 34, k_) * zz
+    flash = math.exp(-max(0.0, t - snap) * 6) * (t > snap)
+    for i, (wd, al) in enumerate(((26, 0.18), (14, 0.35), (6, 1.0))):
+        ctx.save()
+        ctx.translate(*a)
+        ctx.scale(ring_rx, ring_ry)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.set_source_rgba(*hexc(CORD_C if i < 2 else CORD_CORE, min(1.0, al * (1 + flash))))
+        ctx.set_line_width((wd + 10 * flash) * zz)
+        ctx.stroke()
+    cord(ctx, (a[0] + ring_rx * 0.6, a[1] + ring_ry * 0.75), b, sag=lerp(220, 120, k_) * zz, width=6 * zz,
+         glow=1.0 + 0.8 * flash)
+    rect(ctx, 0, 0, W, H, "#9FD0FF", 0.18 * flash)
+    r.vignette(ctx, 0.7)
+
+
+def hook_face(ctx, t, d, T):  # CU on the pillow, eyes OPEN, face lit by the phone, thumb scrolling
+    hook_pillow(ctx, t, d, T, eyes=1.0)
+
+
+def dad_insert(ctx, t, d, T):  # the stake, shown: Dad's room, boxes, sun, his clock face-up on the top box
+    ctx.save()
+    cam(ctx, push(t, d, 1.0, 1.08), 960, 560)
+    father_room(ctx, squares=True, window_at=(1240, 140, 420, 520))
+    box(ctx, 260, 700, 420, 260, tape=True, label="DAD")
+    box(ctx, 330, 520, 300, 190, tape=False, flaps=True)
+    box(ctx, 1500, 760, 360, 220, tape=True)
+    box(ctx, 900, 820, 300, 160, tape=True, label="BOOKS")
+    motes(ctx, T, 1100, 200, 1800, 900, n=50)
+    ctx.restore()
+    r.vignette(ctx, 0.45)
+
+
+def _hug_arm(ctx, sh, hand_pt, elbow_bias, w, sleeve=None, skin=SKIN, hand_size=64, ang=None):
+    """two-segment arm overlay: shoulder -> elbow -> hand, hoodie sleeve, mitten hand flat on a back."""
+    sleeve = sleeve or r.JONAH["hoodie"]
+    ex = (sh[0] + hand_pt[0]) / 2 + elbow_bias[0]
+    ey = (sh[1] + hand_pt[1]) / 2 + elbow_bias[1]
+    ctx.set_source_rgba(*hexc(sleeve))
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    ctx.set_line_width(w)
+    ctx.move_to(*sh)
+    ctx.curve_to(ex, ey, ex, ey, hand_pt[0], hand_pt[1])
+    ctx.stroke()
+    a = ang if ang is not None else math.atan2(hand_pt[1] - ey, hand_pt[0] - ex)
+    hand(ctx, hand_pt[0], hand_pt[1], a, hand_size, skin=skin, sleeve=None, grip=0.05, forearm=0.35)
+
+
+def taxi_hug(ctx, t, d, T):  # v3: a real animated hug. A: the approach (both faces); B: the wrap, squeeze, settle
+    CUT = 1.7
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgb(0, 0.45, 0.55, 0.72)
+    g.add_color_stop_rgb(0.6, 0.98, 0.76, 0.52)
+    g.add_color_stop_rgb(1, 0.6, 0.5, 0.45)
+    ctx.set_source(g)
+    ctx.paint()
+    if t < CUT:  # A: medium-wide, profile-ish: he walks in, she turns and steps to him, arms opening
+        ctx.save()
+        cam(ctx, 1.0, 960, 560)
+        for i in range(6):
+            terrace(ctx, -120 + i * 380, 380, 120, 760, ["#2E4A5E", "#7A2E2E", "#3E5E3A"][i % 3], win_c="#FFD8A0")
+        r.radial_light(ctx, 1500, 300, 1100, "#FFD58A", 0.45)
+        rect(ctx, 0, 760, W, 40, "#9C968E")
+        rect(ctx, 0, 800, W, 300, "#6E6A66")
+        car(ctx, 1640, 930, s=1.15, facing=-1, lights=0.6, body="#E8B84A", T=T)
+        rect(ctx, 1880, 760, 150, 200, "#6A2A2A")
+        arrive = win(t, 0.0, 1.2)
+        amp = 1.0 - win(t, 0.8, 1.2)
+        wk, st = walk(T, amp=amp, freq=7.5)
+        openA = win(t, 0.9, CUT)
+        jp = dict(x=lerp(1350, 1060, arrive), y=1010 - 8 * abs(st), s=1.05, facing=-1, head_turn=0.55, look_x=0.9,
+                  brow=0.3, brow_y=0.3, mouth=0.5, l_sh=lerp(14, 70, openA), l_el=lerp(-6, 40, openA),
+                  r_sh=lerp(-14, 30, openA), r_el=lerp(6, 50, openA))
+        apply_walk(jp, wk)
+        jonah(ctx, jp, T, key=(1, -0.4), key_color="#FFD58A", shade=0.45, rim=0.7)
+        step = win(t, 0.6, 1.3)
+        mp = dict(x=lerp(700, 790, step), y=1030 - 6 * math.sin(math.pi * step), s=0.95, head_turn=lerp(0.1, 0.6, step),
+                  look_x=0.9, brow=0.45, brow_y=0.4, lid=0.1, mouth=0.6, eye_open=1.0,
+                  l_sh=lerp(14, 30, openA), l_el=lerp(-6, -50, openA), r_sh=lerp(-14, -70, openA), r_el=lerp(6, -40, openA))
+        mari(ctx, mp, T, key=(1, -0.4), key_color="#FFE2A8", shade=0.5, rim=0.6)
+        ctx.restore()
+        r.vignette(ctx, 0.45)
+        counter(ctx, 0)
+        return
+    u = t - CUT
+    wrap = win(u, 0.0, 0.7)
+    squeeze = win(u, 0.7, 1.05) - 0.6 * win(u, 1.05, 1.6)   # compress, then settle at 40 %
+    sway = math.sin(u * 1.6) * win(u, 1.4, 2.2)
+    ctx.save()
+    cam(ctx, 1.0 + 0.04 * win(u, 0, d - CUT), 960, 560)
+    for i in range(6):
+        terrace(ctx, -400 + i * 500, 500, -60, 900, ["#2E4A5E", "#7A2E2E", "#3E5E3A"][i % 3], win_c="#FFD8A0")
+    r.radial_light(ctx, 1500, 260, 1300, "#FFD58A", 0.5)
+    rect(ctx, 0, 0, W, H, "#F2C890", 0.18)  # soft, out-of-focus dawn behind them
+    ctx.restore()
+    ctx.save()
+    ctx.translate(960, 1080)
+    ctx.rotate(math.radians(0.8 * sway))
+    ctx.scale(1.0 - 0.025 * squeeze, 1.0 + 0.012 * squeeze)
+    ctx.translate(-960, -1080)
+    # Jonah, facing camera, beside her head (never behind it); eyes close as he squeezes
+    close = win(u, 0.5, 1.3)
+    jp = dict(x=1170 - 25 * wrap, y=1500 + 12 * squeeze, s=1.6, head_tilt=lerp(0, 10, wrap) + 3 * squeeze,
+              head_turn=-0.2, eye_open=lerp(1.0, 0.05, close), brow=lerp(0.4, 0.55, close), brow_y=0.3,
+              mouth=lerp(0.3, 0.7, close), lid=0.0, look_x=-0.5,
+              l_sh=lerp(14, -25, wrap), l_el=-10, r_sh=lerp(-14, -40, wrap), r_el=lerp(6, -20, wrap))
+    jonah(ctx, jp, T, key=(1, -0.4), key_color="#FFD58A", floor_shadow=False, shade=0.45, rim=0.85)
+    # Mari, back to camera and closer to it, lower-left; her head leans in toward his shoulder
+    mx, my = 790 + 24 * wrap, 770 + 10 * squeeze
+    back_of_head(ctx, mx, my, s=2.2, tilt=lerp(-2, -12, wrap) - 4 * squeeze, light="#FFD58A")
+    # his forearms come round her back from both sides: hands flat on her back, pressing in on the squeeze
+    l_edge, r_edge = (mx - 360, 1030), (mx + 440, 915)
+    l_open, r_open = (mx - 560, 800), (mx + 560, 760)
+    l_back = (mx - 160 + 22 * squeeze, 990)
+    r_back = (mx + 150 - 22 * squeeze, 955)
+    lh = (lerp(l_open[0], l_back[0], wrap), lerp(l_open[1], l_back[1], wrap))
+    rh = (lerp(r_open[0], r_back[0], wrap), lerp(r_open[1], r_back[1], wrap))
+    _hug_arm(ctx, l_edge, lh, (0, -40 * (1 - wrap)), 62, hand_size=70, ang=lerp(-0.9, 0.05, wrap))
+    _hug_arm(ctx, r_edge, rh, (0, -40 * (1 - wrap)), 62, hand_size=70,
+             ang=lerp(math.pi + 0.9, math.pi - 0.1, wrap))
+    ctx.restore()
+    r.vignette(ctx, 0.45)
+    tick = win(t, 3.0, 3.6)
+    counter(ctx, 1 if t > 3.3 else 0, pop=tick if 0 < tick < 1 else 0.0)
+
+
 def rows():
     return list(csv.DictReader(open(os.path.join(PILOT, "shotlist.csv"))))
 
@@ -2088,11 +2260,11 @@ def rows():
 # v2: the shot table (fn column) decides which function draws each shot
 SHOTS = {int(x["shot"]): globals()[x["fn"]] for x in rows()}
 FN = {int(x["shot"]): x["fn"] for x in rows()}
-CHARACTER_SHOTS = [sid for sid, fn in FN.items() if fn not in ("s03", "s04", "s12", "s17", "s22", "s26", "s30", "end_card")]
-SFX = {"s03": [("notch", "tick")], "s10": [(5.4, "tick")], "s24": [("wind", "ratchet")],
-       "s30": [(3.4, "ratchet"), (4.9, "ratchet")], "taxi_hug": [(2.9, "chime")]}
+CHARACTER_SHOTS = [sid for sid, fn in FN.items() if fn not in ("hook_snap", "dad_insert", "s03", "s04", "s12", "s17", "s22", "s26", "s30", "end_card")]
+SFX = {"hook_snap": [(0.15, "tick")], "s03": [("notch", "tick")], "s10": [(5.4, "tick")], "s24": [("wind", "ratchet")],
+       "s30": [(3.4, "ratchet"), (4.9, "ratchet")], "taxi_hug": [(3.3, "chime")]}
 # exposure lift per shot (gamma < 1 lifts the mids/shadows). Darkness is kept only for the night bus.
-GAMMA = {"s03": 0.8, "s04": 0.85, "s05": 0.75, "s07": 0.8, "s09": 0.8, "s10": 0.75, "s12": 0.9,
+GAMMA = {"hook_snap": 0.9, "hook_face": 0.7, "dad_insert": 0.9, "s11": 0.72, "s14": 0.75, "taxi_hug": 0.95, "s03": 0.8, "s04": 0.85, "s05": 0.75, "s07": 0.8, "s09": 0.8, "s10": 0.75, "s12": 0.9,
          "s14": 0.9, "s19": 0.9, "s20": 0.9, "react_hurt": 0.85, "s21": 0.9, "s22": 0.85, "react_shame": 0.85,
          "s24": 0.9, "s25": 0.9, "s26": 0.75, "s27": 0.85, "s28": 0.7, "s30": 0.7, "s31": 0.85, "door_445": 0.85,
          "s33": 0.85, "jonah_door": 0.85}
@@ -2107,6 +2279,28 @@ def lift(surf, g):
     surf.mark_dirty()
 
 
+_SCURVE = None
+
+
+_RNG = np.random.default_rng(7)
+_DITHER = (_RNG.random((H, W)) * 2.0 - 1.0).astype(np.float32)
+
+
+def grade(surf, contrast=0.22, desat=0.14):
+    """v3 film grade: gentle S-curve contrast and a pulled-back base palette. Saturated blues (the cord, screens) are
+    protected by a smooth weight, so no hard mask edges; dither stops banding in big light gradients."""
+    buf = np.ndarray((H, W, 4), np.uint8, surf.get_data())
+    c = buf[..., :3].astype(np.float32)  # B, G, R
+    y = c[..., 2] * 0.2126 + c[..., 1] * 0.7152 + c[..., 0] * 0.0722
+    blue = np.clip((c[..., 0] - c[..., 2] - 25.0) / 70.0, 0, 1)
+    f = (1 - desat) + desat * blue
+    c = y[..., None] + (c - y[..., None]) * f[..., None]
+    x = np.clip(c / 255.0, 0, 1)
+    x = x + (x * x * (3 - 2 * x) - x) * contrast
+    buf[..., :3] = np.clip(x * 255.0 + _DITHER[..., None], 0, 255).astype(np.uint8)
+    surf.mark_dirty()
+
+
 # ---------------------------------------------------------------- render
 def frame(sid, t, d, T):
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
@@ -2117,6 +2311,7 @@ def frame(sid, t, d, T):
     g = GAMMA.get(FN[sid])
     if g:
         lift(surf, g)
+    grade(surf)
     return surf
 
 
@@ -2132,10 +2327,6 @@ def render_chunk(args):
                 break
         sid, st, dur = cur
         surf = frame(sid, t - st, dur, t)
-        if t < 0.5:
-            ctx = cairo.Context(surf)
-            ctx.set_source_rgba(0, 0, 0, 1 - t / 0.5)
-            ctx.paint()
         surf.write_to_png(os.path.join(work, f"f{n:05d}.png"))
 
 

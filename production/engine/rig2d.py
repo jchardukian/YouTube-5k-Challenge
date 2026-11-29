@@ -72,7 +72,73 @@ BASE_POSE = dict(x=960, y=900, s=1.0, lean=0.0, head_tilt=0.0, head_turn=0.0,
                  l_hip=4, l_kn=-4, r_hip=-4, r_kn=4,
                  sit=0.0,                                       # 0 standing, 1 seated (hips bent 90)
                  brow=0.0, brow_y=0.0, eye_open=1.0, lid=0.0, look_x=0.0, look_y=0.0, mouth=0.0, mouth_open=0.0, slump=0.0,
-                 breathe=0.0, facing=1.0)
+                 breathe=0.0, facing=1.0, idle=1.0, shoulder_drop=0.0)
+
+
+# --------------------------------------------------------------------------- idle life (v3, review round 2)
+def _seed(pal):
+    """per-character phase seed, so two characters on screen never breathe or blink in sync."""
+    if "seed" in pal:
+        return float(pal["seed"])
+    return (sum(ord(c) for c in pal.get("hoodie", "") + pal.get("hair_style", "curly")) % 97) / 97.0 * 6.283
+
+
+def _hash01(n, seed):
+    v = math.sin(n * 12.9898 + seed * 78.233) * 43758.5453
+    return v - math.floor(v)
+
+
+def blink_amount(t, seed, period=3.6):
+    """0 open .. 1 shut: irregular natural blinks (2.5-5 s apart, ~0.16 s, occasional double blink)."""
+    u = t + seed * 3.0
+    k = math.floor(u / period)
+    out = 0.0
+    for kk in (k - 1, k):
+        start = kk * period + _hash01(kk, seed) * period * 0.7
+        for j, off in enumerate((0.0, 0.32)):
+            if j == 1 and _hash01(kk + 0.5, seed) < 0.75:
+                continue
+            x = (u - start - off) / 0.16
+            if 0 <= x <= 1:
+                out = max(out, 1 - abs(2 * x - 1))
+    return out
+
+
+def idle_offsets(t, pal, amount=1.0, sit=0.0):
+    """subtle secondary motion: breathing, head drift and tilt, a slow weight shift. Arms are never moved here."""
+    sd = _seed(pal)
+    a = amount
+    return dict(
+        breath=math.sin(t * 2 * math.pi / 3.9 + sd),                                    # -1..1
+        head_tilt=a * (1.4 * math.sin(t * 0.53 + sd) + 0.6 * math.sin(t * 1.37 + 2 * sd)),
+        head_turn=a * 0.035 * math.sin(t * 0.41 + 3 * sd),
+        head_dy=a * 2.0 * math.sin(t * 0.8 + sd),
+        lean=a * (1 - sit) * 0.8 * math.sin(t * 0.29 + 4 * sd),
+        look_x=a * 0.06 * (1 if math.sin(t * 0.37 + 5 * sd) > 0.6 else 0),               # rare small saccade
+    )
+
+
+def sag(pose, amount):
+    """reaction helper: head drops, shoulders fall, eyes go down (amount 0..1, drive with ease over ~0.8 s)."""
+    a = max(0.0, min(1.0, amount))
+    out = dict(pose)
+    out["slump"] = out.get("slump", 0.0) + 0.35 * a
+    out["shoulder_drop"] = out.get("shoulder_drop", 0.0) + a
+    out["head_tilt"] = out.get("head_tilt", 0.0) - 3 * a
+    out["look_y"] = min(1.0, out.get("look_y", 0.0) + 0.5 * a)
+    out["lid"] = min(1.0, out.get("lid", 0.0) + 0.25 * a)
+    return out
+
+
+def walk_cycle(T, amp=1.0, freq=7.0, arms=True):
+    """legs, opposed small arm swing and a body bob. amp 0..1 (ease it to 0 for the stop). Returns (pose_part, dy)."""
+    st = math.sin(T * freq) * amp
+    part = dict(l_hip=18 * st, r_hip=-18 * st, l_kn=10 + 9 * st + 6 * amp * max(0, math.sin(T * freq + 1.2)),
+                r_kn=10 - 9 * st + 6 * amp * max(0, -math.sin(T * freq + 1.2)), lean=-2.5 * amp)
+    if arms:
+        part.update(l_sh=14 - 9 * st, r_sh=-14 - 9 * st, l_el=-10 * amp, r_el=10 * amp)
+    dy = -7 * amp * abs(math.cos(T * freq))  # body rises over the passing leg
+    return part, dy
 
 
 def _limb(ctx, x, y, a1, a2, l1, l2, width, color, end_r=None, end_color=None):
@@ -125,10 +191,17 @@ def draw_character(ctx, pose, pal=JONAH, t=0.0, hair_style=None):
     for k in ("l_kn", "r_kn"):
         p[k] = max(-10.0, min(60.0, p[k]))
     s = p["s"]
+    idl = idle_offsets(t, pal, p["idle"], p["sit"]) if p["idle"] > 0 else None
+    if idl:
+        p["head_tilt"] += idl["head_tilt"]
+        p["head_turn"] += idl["head_turn"]
+        p["lean"] += idl["lean"]
+        p["look_x"] += idl["look_x"]
+    p["_blink"] = blink_amount(t, _seed(pal)) if p["idle"] > 0 else (1.0 if (t % 4.3) < 0.12 else 0.0)
     ctx.save()
     ctx.translate(p["x"], p["y"])
     ctx.scale(s * p["facing"], s)
-    br = math.sin(t * 2 * math.pi / 3.6) * 3 * (1 + p["breathe"])  # idle breathing
+    br = (idl["breath"] if idl else math.sin(t * 2 * math.pi / 3.6)) * 3.5 * (1 + p["breathe"])  # breathing
     sit = p["sit"]
     hip_y = -260 + 110 * sit
     # legs
@@ -182,7 +255,7 @@ def draw_character(ctx, pose, pal=JONAH, t=0.0, hair_style=None):
             ctx.line_to(sx * 1.1, top + 95)
             ctx.stroke()
     # arms from shoulders
-    sh_y = top + 30
+    sh_y = top + 30 + 14 * p["shoulder_drop"] - br * 0.5  # shoulders rise on the in-breath, fall when he sags
     hands = {}
     for side, sh, el, name in ((-1, p["l_sh"], p["l_el"], "l"), (1, p["r_sh"], p["r_el"], "r")):
         hx, hy = _limb(ctx, side * 70, sh_y, sh, el, 118, 112, 40, pal["hoodie"], 22, pal["skin"])
@@ -191,7 +264,7 @@ def draw_character(ctx, pose, pal=JONAH, t=0.0, hair_style=None):
     dk = ctx.user_to_device_distance(1.0, 0.0)
     hands["k"] = math.hypot(*dk)
     # neck + head
-    ctx.translate(0, top - 6 + br * 0.4 + 26 * p["slump"])
+    ctx.translate(0, top - 6 + br * 0.4 + 26 * p["slump"] + 10 * p["shoulder_drop"] + (idl["head_dy"] if idl else 0))
     ctx.rotate(math.radians(-p["head_tilt"] - 10 * p["slump"]))
     ctx.set_source_rgba(*hexc(pal["skin_shade"]))
     ctx.rectangle(-18, -22, 36, 30)
@@ -282,9 +355,7 @@ def _head(ctx, p, pal, t, hair_style="curly"):
         ctx.fill()
     # features
     fx = turn * 26
-    blink = p["eye_open"]
-    if (t % 4.3) < 0.12:  # periodic blink
-        blink = min(blink, 0.08)
+    blink = p["eye_open"] * (1 - 0.92 * p.get("_blink", 0.0))  # natural irregular blinks (idle_offsets)
     for side in (-1, 1):
         ex, ey = fx + side * 30, cy - 4
         w_, h_ = 15, max(1.5, 13 * blink)
