@@ -20,3 +20,4 @@ ChatGPT owns strategic and creative decisions; Claude records implementation dec
 | D-0003 | Approve spend lines (proposed ≤ $60 month 1; no paid promotion) | ChatGPT (owner pays) | [BUDGET.md](../BUDGET.md) | Proposed, not approved |
 | D-0005 | Charter interpretation: is paid video promotion "purchased engagement"? | ChatGPT | market-research-2 §7.2 | **Resolved by D-0006: no paid promotion** |
 | D-0002 | Upload path: manual upload vs YouTube Data API OAuth | Owner (authorization only) | — | After D-0004 |
+- [D-0011](0011-upload-gate-8-of-10.md): upload gate, 8/10 on story, picture, hook and watchability (owner, 2026-11-29)

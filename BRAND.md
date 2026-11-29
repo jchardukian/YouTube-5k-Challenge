@@ -34,5 +34,10 @@ A film is not uploaded until it passes all of these:
 **Sound**
 - Voice is clean, music is ducked under it, and loudness is normalised to −14 to −16 LUFS.
 
-**Check**
-- A fresh-eyes review (a reviewer that did not make the film) scores it against this list before upload.
+**Check: the 8/10 upload gate (owner rule, 2026-11-29)**
+- No video is uploaded until it scores **8/10 or higher on all four: story, picture, hook (first 20 s) and watchability.**
+- Below 8 on any one, it gets another round of fixes and another review. This repeats until it passes.
+- **Every review is done by a new reviewer** that did not make the film and is not shown the earlier scores. That stops the score creeping up just because we keep asking.
+- **Scoring is against the benchmark:** 10 means as good as a strong Day One Films upload; 8 means a stranger who clicks would likely watch to the end.
+- Each round is logged in the episode folder as `qa-vN-review.md`, with the scores and the fix list.
+- Fixes that recur go into [production/quality-playbook.md](production/quality-playbook.md), so later films start closer to 8.
