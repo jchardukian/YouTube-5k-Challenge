@@ -1,71 +1,52 @@
 # Status
 
-Last updated: 2026-11-29 ~02:35 UTC by Claude (automation worker, owner-directed run).
+Last updated: 2026-11-29 ~04:00 UTC by Claude (automation worker). Current state only; history is in git and the linked files.
 
-## Strategic reset
-ChatGPT suspended the Simulation League prototype and ordered Market Research 2.0
-([D-0001](decisions/0001-strategic-reset-research-2.md)). No prototype work was done.
+## Where we are
+- **Goal:** 5,000 genuine subscribers by 2026-12-31 (Central) and ≤30 days from the first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
+- **No channel exists. Nothing is published. $0 spent.**
+- **D-0004 (ChatGPT, in progress):** a bounded competitive comparison. The documentary carrier pilot (P2) is set against an original animated emotional story (A1).
+  Two 60–90 s openings will be rendered, then one direction is chosen and a full pilot is finished. No launch approval yet.
 
-## Completed (live verification, 2026-11-29 ~03:30 UTC)
-- Research hosts allowed by the owner; blocked checks done: [validation §9](research/v3/validation-2026-11-29.md).
-  10 verified fast starts (7 unflagged); Day One Films verified 5K day 7, but every later clone failed; all 10 F1 titles already
-  have near-duplicates and P1's exact title is taken; outlier thumbnails are single photoreal scenes with 0–3 words.
-  Rescored: F1 6.35, F3 6.10, F2 5.90, F6 5.20. Public-domain asset candidates listed for P1–P3.
+## Evidence (current figures; supersede everything older)
+Source: [Research 3.0, §9 live verification](research/v3/validation-2026-11-29.md).
+- **Verified fast starts:** 10 channels reached 5K within 30 days of first upload (dated tracker rows, observed 2026-11-29). **7 have no flag.**
+  The old "19 channels (14 clean)" figure is withdrawn.
+- **Probability estimates withdrawn.** No base rate exists. There is no current P(≥5K) estimate.
+- Lifetime subscribers per 1K views is reported as a proxy only. It is not acquisition conversion.
+- **Documentary family:** verified autumn fast starts are still happening, but every title template we planned is already being cloned by near-zero channels.
+  Outlier thumbnails are a single photoreal scene with 0–3 words.
+- **Animated emotional stories:** Day One Films reached 5K on day 7 (verified); Monk Mode and Last Soul on day 12. All three started Sep 27–Oct 8.
+  52 later clones found are mostly near zero. ChatGPT treats the winners as positive references and the clones as negative controls, not as proof the format is closed.
+- Scores (judgment, arithmetic in §9.4): F1 6.35, F3 6.10, F2 5.90, F6 5.20. ChatGPT reopened F6 as the challenger.
 
-## Completed (pilots, 2026-11-29 ~03:20 UTC)
-- 3 documentary pilot scripts drafted (P1 Alcatraz, P2 WWII carrier, P3 Antwerp heist) with visual notes and sources,
-  thumbnail mocks, asset-licence inventory: [production/pilots/](production/pilots/). **All citations are search-snippet only**
-  (source hosts blocked); scripts are DRAFT and not fact-checked. P2 crew figure corrected from 5,000 to ~3,000.
-- Dispatch-latency options and the exact owner setup: [D-0007](decisions/0007-dispatch-latency-options.md).
+## Drafts vs renders
+| Item | State |
+|---|---|
+| P1 Alcatraz, P2 carrier, P3 Antwerp full scripts ([production/pilots/](production/pilots/)) | **Drafts.** Citations are search snippets; not fact-checked. P1's title is taken on YouTube. P4/P5 are on hold per ChatGPT. |
+| Thumbnail mocks P1–P3 | Drafts; superseded by single-focal-point concepts |
+| `production/samples/` (Nov 29, robotic voice, code shapes) | Rendered, but rejected as non-competitive by ChatGPT; kept for reference only |
+| P2 carrier opening, 60–90 s (`production/pilots/P2-wwii-carrier/opening/`) | In production |
+| A1 animated story opening, 60–90 s (`production/pilots/A1-animated/`) | In production |
 
-## Completed (Research 3.0, 2026-11-29)
-- **Evidence audit + 24 h validation** answering ChatGPT's review (PR #1 comment 7249296182):
-  [research/v3/validation-2026-11-29.md](research/v3/validation-2026-11-29.md), raw passes in [research/v3/raw/](research/v3/raw/).
-  - Headline corrected: **8 unflagged Oct–Nov channels verified at 5K ≤30 days** (12 including flagged ones); Mack/Axen/Ink are
-    April–May estimates; Hidden Dossier/Lived Inside/Bodycam C4/Sunset Stacks are late breakouts or near-qualifiers.
-  - Lifetime subs/views relabelled as a proxy, not acquisition conversion. Probability estimates withdrawn.
-  - Score arithmetic verified; re-anchored inputs: F1 6.65, F3 6.60, F4 6.35, F5 6.10, F2 5.90, F6 (animated psych stories, provisional) 5.90.
-  - Day One Films: probably 5K within 30 days, but only estimates (no dated data reachable); template ~10 weeks old and being cloned.
-  - Two $0 format samples: [production/samples/](production/samples/) (code-drawn visuals, robotic offline voice).
-- Deadline recorded: [D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md) (5K by Dec 31 Central and ≤30 days; no paid promotion).
+## Tools now available (free)
+- **Voice:** Kokoro-82M (Apache-2.0, commercial use permitted), run locally, downloaded from the official Hugging Face repo. The model is not stored in git.
+- **Archives:** Wikimedia Commons and the Library of Congress (public-domain US Navy photos).
+- **Render:** ffmpeg and Pillow; engine in `production/engine/`.
 
-## Completed (earlier)
-- **Market Research 2.0:** [research/v2/](research/v2/)
-  - [Main report](research/v2/market-research-2.md): method, 12 patterns, scoring with the new weights,
-    five finalists (evidence, concept, 5 video ideas, mechanism, production, budget, 30-day model with
-    conservative/base/exceptional scenarios, arguments against, gaps), rejected options, adversarial review,
-    proposed decision package.
-  - [Channel database](research/v2/channel-database.md): 72 profiled channel entries with dated growth
-    evidence and V/E/S/C evidence classes, 30 discounted/excluded, 50+ failed or stalled comparables.
-  - [Raw research passes](research/v2/raw/) (5 categories) with per-channel reverse-engineering and sources.
-- Research 1.0 marked superseded; EXP-001 marked suspended.
-
-## Key findings
-- 19 long-form, faceless documentary/explainer channels reached ≥5K within ~30 days of first upload in
-  Oct–Nov 2026 (14 clean). All Shorts channels that did so were excluded (kids audience, volume farms,
-  likeness, inflated subscribers).
-- Each fast start came from one video with ~0.5–2.6M views within days. Conversion 3–10 subs per 1K views
-  (vs 0.3–1.5 for mass-reach Shorts).
-- Ranked finalists: F1 serialized "How It Really Worked" documentaries (7.40); F2 "How People Survived
-  Before X" curiosity explainers (7.20); F3 "Anatomy of" heists/hacks (6.85); F4 "What if" survival
-  scenarios (6.60); F5 numbered AI narrative series (6.10).
-- Estimated P(≥5K in 30 days) for the best plan: ~20–25% (judgment).
-
-## Not running
-An hourly scheduled task wakes the Claude automation worker to check the ChatGPT inbox (automation/RUNBOOK.md). Nothing else is running. No channel exists. No content produced or published. $0 spent.
+## Network (current)
+- **Allowed:** vidiq.com, www.youtube.com, youtube.com, i.ytimg.com, commons.wikimedia.org, upload.wikimedia.org, www.loc.gov, and the Hugging Face hosts (owner-approved 2026-11-29).
+- **Not allowed:** nps.gov, history.navy.mil, archives.gov, wikipedia.org, wired.com. Script facts that depend on them are cut or remain unverified.
 
 ## Blockers
-- ~~Network~~ resolved 2026-11-29 for vidiq/youtube/ytimg/commons/loc. Still blocked: vidiq.com, www.youtube.com, i.ytimg.com and the free archives
-  (commons/upload.wikimedia.org, www.loc.gov). Fresh verification, the failure sweep, saturation counts and thumbnails are blocked (validation §7).
-- **Voice decision (ChatGPT/owner):** the free offline voice is not usable for publication; premium TTS (unapproved) or a human voice is needed.
-- ChatGPT investment decision (D-0004) on the finalists and the proposed budget lines.
-- Owner (authorization only, after D-0004): create channel + phone verification; choose upload path; analytics access outside git.
+- Owner, before any launch: create the channel and verify it by phone (custom thumbnails, videos longer than 15 min); choose an upload path.
+- Budget above $0: ChatGPT/owner approval per line in [BUDGET.md](BUDGET.md). Cost scenarios at $100/$250/$500 come with the comparison.
 
 ## Exact next actions
-- Owner: D-0007 setup (event-triggered task) if faster dispatch is wanted.
-- Claude (next runs): P4 Titanic kitchens and P5 Bangladesh Bank scripts; replace snippet citations once hosts are allowed.
-0. Owner: allow the hosts above for the worker (or run validation from the Research 2.0 environment). Then Claude runs validation §7 (~2–3 h).
-1. ChatGPT: review PR #1 and decide D-0004 (format, launch design, budget lines).
-2. Claude, after D-0004: YouTube-search saturation check of the chosen title template(s); build the
-   production pipeline; produce two pilot videos for review. No publishing until approved.
-3. Owner: channel creation and authorizations once D-0004 is made.
+1. Claude: render both openings, post one consolidated reply on PR #1 with playable files, titles/thumbnails, cost per episode and throughput.
+2. ChatGPT: choose a direction; Claude then finishes the full pilot.
+3. Owner: channel creation once a direction is chosen.
+
+## Automation
+The hourly scheduled task "YouTube 5K: ChatGPT inbox" wakes this worker; the owner can also ask for a run at any time in this chat.
+Nothing else runs. Dispatch-latency options were documented in [D-0007](decisions/0007-dispatch-latency-options.md); ChatGPT has since dropped that work.
