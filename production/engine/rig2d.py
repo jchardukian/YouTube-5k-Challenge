@@ -109,7 +109,10 @@ def _limb(ctx, x, y, a1, a2, l1, l2, width, color, end_r=None, end_color=None):
     return hx, hy
 
 
-def draw_character(ctx, pose, pal=JONAH, t=0.0):
+def draw_character(ctx, pose, pal=JONAH, t=0.0, hair_style=None):
+    """hair_style: None -> pal.get('hair_style', 'curly'); also 'bun' (low bun + pencil), 'bob', 'hood'.
+    Returns hand positions: 'l'/'r' in torso-local units, 'L'/'R' in device pixels, 'k' = device px per unit."""
+    hair_style = hair_style or pal.get("hair_style", "curly")
     p = dict(BASE_POSE)
     p.update(pose)
     # joint limits (owner QA): no impossible or whipping arm angles
@@ -154,37 +157,87 @@ def draw_character(ctx, pose, pal=JONAH, t=0.0):
     ctx.curve_to(80, top + 20, 78, -120, 62, 10)
     ctx.close_path()
     ctx.fill()
-    ctx.set_source_rgba(*hexc(pal["hoodie_shade"]))  # pocket
-    ctx.rectangle(-44, -70, 88, 42)
-    ctx.fill()
-    ctx.set_source_rgba(*hexc(pal["string"]))
-    ctx.set_line_width(5)
-    for sx in (-14, 14):
-        ctx.move_to(sx, top + 30)
-        ctx.line_to(sx * 1.1, top + 95)
-        ctx.stroke()
+    if pal.get("inner"):  # open cardigan / blazer over a shirt
+        ctx.set_source_rgba(*hexc(pal["inner"]))
+        ctx.move_to(-30, top)
+        ctx.line_to(30, top)
+        ctx.line_to(20, 8)
+        ctx.line_to(-20, 8)
+        ctx.close_path()
+        ctx.fill()
+        ctx.set_source_rgba(*hexc(pal["hoodie_shade"]))
+        ctx.set_line_width(6)
+        for sx in (-1, 1):
+            ctx.move_to(sx * 30, top + 4)
+            ctx.line_to(sx * 21, 8)
+            ctx.stroke()
+    else:
+        ctx.set_source_rgba(*hexc(pal["hoodie_shade"]))  # pocket
+        ctx.rectangle(-44, -70, 88, 42)
+        ctx.fill()
+        ctx.set_source_rgba(*hexc(pal["string"]))
+        ctx.set_line_width(5)
+        for sx in (-14, 14):
+            ctx.move_to(sx, top + 30)
+            ctx.line_to(sx * 1.1, top + 95)
+            ctx.stroke()
     # arms from shoulders
     sh_y = top + 30
     hands = {}
     for side, sh, el, name in ((-1, p["l_sh"], p["l_el"], "l"), (1, p["r_sh"], p["r_el"], "r")):
         hx, hy = _limb(ctx, side * 70, sh_y, sh, el, 118, 112, 40, pal["hoodie"], 22, pal["skin"])
         hands[name] = (hx, hy)
+        hands[name.upper()] = ctx.user_to_device(hx, hy)
+    dk = ctx.user_to_device_distance(1.0, 0.0)
+    hands["k"] = math.hypot(*dk)
     # neck + head
     ctx.translate(0, top - 6 + br * 0.4 + 26 * p["slump"])
     ctx.rotate(math.radians(-p["head_tilt"] - 10 * p["slump"]))
     ctx.set_source_rgba(*hexc(pal["skin_shade"]))
     ctx.rectangle(-18, -22, 36, 30)
     ctx.fill()
-    _head(ctx, p, pal, t)
+    _head(ctx, p, pal, t, hair_style)
     ctx.restore()
     ctx.restore()
     return hands
 
 
-def _head(ctx, p, pal, t):
+def _head(ctx, p, pal, t, hair_style="curly"):
     turn = p["head_turn"]  # -1..1 shifts features sideways (3/4 view)
     hw, hh = 82, 98
     cy = -hh - 10
+    # hair that sits BEHIND the face
+    if hair_style == "bun":  # low bun peeking out behind the head, pencil through it
+        ctx.set_source_rgba(*hexc(pal.get("pencil", "#E0A93A")))
+        ctx.set_line_width(9)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.move_to(hw * 0.55 - turn * 20, cy - 10)
+        ctx.line_to(hw * 1.75 - turn * 20, cy + 70)
+        ctx.stroke()
+        ctx.set_source_rgba(*hexc(pal["hair"]))
+        ctx.arc(hw * 0.98 - turn * 20, cy + 36, 40, 0, 2 * math.pi)
+        ctx.fill()
+        ctx.set_source_rgba(*hexc(pal.get("pencil", "#E0A93A")))  # pencil end in front of the bun
+        ctx.move_to(hw * 1.2 - turn * 20, cy + 41)
+        ctx.line_to(hw * 1.75 - turn * 20, cy + 70)
+        ctx.stroke()
+        ctx.set_source_rgba(*hexc(pal.get("mouth", "#2B1E1A")))
+        ctx.arc(hw * 1.78 - turn * 20, cy + 72, 4.5, 0, 2 * math.pi)
+        ctx.fill()
+    elif hair_style == "bob":
+        ctx.set_source_rgba(*hexc(pal["hair"]))
+        ctx.move_to(-hw * 1.2, cy + hh * 0.62)
+        ctx.curve_to(-hw * 1.35, cy - hh * 1.3, hw * 1.35, cy - hh * 1.3, hw * 1.2, cy + hh * 0.62)
+        ctx.close_path()
+        ctx.fill()
+    elif hair_style == "hood":
+        ctx.set_source_rgba(*hexc(pal["hoodie_shade"]))
+        ctx.save()
+        ctx.translate(0, cy + 6)
+        ctx.scale(hw * 1.34, hh * 1.28)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.fill()
     # face
     ctx.set_source_rgba(*hexc(pal["skin"]))
     ctx.save()
@@ -196,14 +249,35 @@ def _head(ctx, p, pal, t):
     # ear
     ctx.arc(-hw + 4 + turn * 30, cy + 8, 16, 0, 2 * math.pi)
     ctx.fill()
-    # curly hair cap over the top of the head (drawn after the face)
+    # hair cap over the top of the head (drawn after the face)
     ctx.set_source_rgba(*hexc(pal["hair"]))
-    for i in range(9):
+    if hair_style in ("bun", "bob"):
+        sweep = 1 if hair_style == "bun" else -1
+        ctx.move_to(-hw * 1.04, cy + (hh * 0.35 if hair_style == "bob" else 4))
+        ctx.curve_to(-hw * 1.12, cy - hh * 1.22, hw * 1.12, cy - hh * 1.22, hw * 1.04, cy + (hh * 0.35 if hair_style == "bob" else 4))
+        ctx.curve_to(hw * 0.92, cy - hh * 0.3, hw * 0.5, cy - hh * 0.62, sweep * hw * 0.12 - turn * 10, cy - hh * 0.66)
+        ctx.curve_to(-hw * 0.5, cy - hh * 0.58, -hw * 0.9, cy - hh * 0.3, -hw * 1.04, cy + (hh * 0.35 if hair_style == "bob" else 4))
+        ctx.close_path()
+        ctx.fill()
+    elif hair_style == "hood":
+        ctx.set_source_rgba(*hexc(pal["hoodie"]))
+        ctx.move_to(-hw * 1.3, cy + hh * 0.9)
+        ctx.curve_to(-hw * 1.45, cy - hh * 1.5, hw * 1.45, cy - hh * 1.5, hw * 1.3, cy + hh * 0.9)
+        ctx.line_to(hw * 1.0, cy + hh * 0.75)
+        ctx.curve_to(hw * 1.05, cy - hh * 0.3, hw * 0.6, cy - hh * 0.92, 0, cy - hh * 0.92)
+        ctx.curve_to(-hw * 0.6, cy - hh * 0.92, -hw * 1.05, cy - hh * 0.3, -hw * 1.0, cy + hh * 0.75)
+        ctx.close_path()
+        ctx.fill()
+        ctx.set_source_rgba(*hexc(pal["hair"]))
+        for dx in (-30, 0, 30):
+            ctx.arc(dx - turn * 8, cy - hh * 0.8, 18, 0, 2 * math.pi)
+            ctx.fill()
+    for i in range(9 if hair_style == "curly" else 0):
         a = math.radians(212 + i * 14.5)
         rx, ry = math.cos(a) * hw * 0.95 - turn * 8, cy + math.sin(a) * hh * 0.95 - 14
         ctx.arc(rx, ry, 27 + (i % 3) * 4, 0, 2 * math.pi)
         ctx.fill()
-    for dx, dy, rr in ((-30, -hh - 14, 30), (8, -hh - 22, 32), (44, -hh - 8, 28), (-58, -hh + 6, 24), (64, -hh + 10, 22)):
+    for dx, dy, rr in ((-30, -hh - 14, 30), (8, -hh - 22, 32), (44, -hh - 8, 28), (-58, -hh + 6, 24), (64, -hh + 10, 22)) if hair_style == "curly" else ():
         ctx.arc(dx - turn * 8, cy + dy + 22, rr, 0, 2 * math.pi)
         ctx.fill()
     # features
@@ -255,6 +329,27 @@ def _head(ctx, p, pal, t):
         ctx.curve_to(-6, -4, 6, -4, 19, 0)
         ctx.stroke()
         ctx.restore()
+    if pal.get("glasses"):  # reading glasses on a beaded chain
+        ctx.set_source_rgba(*hexc(pal["glasses"]))
+        ctx.set_line_width(4)
+        for side in (-1, 1):
+            ctx.rectangle(fx + side * 30 - 22, cy - 18, 44, 30)
+            ctx.stroke()
+        ctx.move_to(fx - 8, cy - 6)
+        ctx.line_to(fx + 8, cy - 6)
+        ctx.stroke()
+        ctx.set_source_rgba(1, 1, 1, 0.0 if pal.get("eye") == "#05090D" else 0.55)  # strip of light across the lenses
+        ctx.set_line_width(5)
+        for side in (-1, 1):
+            ctx.move_to(fx + side * 30 - 16, cy + 6)
+            ctx.line_to(fx + side * 30 + 4, cy - 14)
+            ctx.stroke()
+        ctx.set_source_rgba(*hexc(pal.get("beads", "#C9B48A")))
+        for side in (-1, 1):
+            for i in range(9):
+                u = i / 8
+                ctx.arc(fx + side * (52 + 22 * u) , cy - 6 + u * 150 + 18 * math.sin(u * math.pi), 2.6, 0, 2 * math.pi)
+                ctx.fill()
     # mouth: mouth>0 smile, <0 frown; mouth_open opens it
     mx, my = fx, cy + 48
     ctx.set_source_rgba(*hexc(pal["mouth"]))
@@ -357,11 +452,12 @@ SILHOUETTE = {k: "#05090D" for k in JONAH}
 
 
 def draw_lit(ctx, pose, t=0.0, pal=JONAH, key=(-1.0, -0.4), key_color="#F2B35E", key_strength=0.55,
-             shade_color="#0A1420", shade=0.55, rim=0.6, floor_shadow=True, wall_shadow=None, silhouette=False):
+             shade_color="#0A1420", shade=0.55, rim=0.6, floor_shadow=True, wall_shadow=None, silhouette=False, hair_style=None):
     """Draw the character with a key light: shadow side darkened, rim light on the lit edge, cast shadows.
     key = light direction (x, y) pointing FROM the character TOWARD the light."""
     p = dict(BASE_POSE)
     p.update(pose)
+    sil = {k: ("#05090D" if isinstance(v, str) and v.startswith("#") else v) for k, v in pal.items()}
     if wall_shadow:  # (dx, dy, sx, skew, alpha) long shadow thrown on the wall
         dx, dy, sx, skew, a = wall_shadow
         ctx.save()
@@ -369,7 +465,7 @@ def draw_lit(ctx, pose, t=0.0, pal=JONAH, key=(-1.0, -0.4), key_color="#F2B35E",
         m = cairo.Matrix(sx, 0, skew, 1.0, 0, 0)
         ctx.transform(m)
         ctx.push_group()
-        draw_character(ctx, pose, SILHOUETTE, t)
+        draw_character(ctx, pose, sil, t, hair_style)
         ctx.pop_group_to_source()
         ctx.paint_with_alpha(a)
         ctx.restore()
@@ -382,10 +478,9 @@ def draw_lit(ctx, pose, t=0.0, pal=JONAH, key=(-1.0, -0.4), key_color="#F2B35E",
         ctx.set_source_rgba(0, 0, 0, 0.45)
         ctx.fill()
     if silhouette:
-        draw_character(ctx, pose, SILHOUETTE, t)
-        return
+        return draw_character(ctx, pose, sil, t, hair_style)
     ctx.push_group()
-    draw_character(ctx, pose, pal, t)
+    hands = draw_character(ctx, pose, pal, t, hair_style)
     # shadow side: gradient from transparent (lit side) to shade_color (far side), painted ATOP the figure only
     cx, cy = p["x"], p["y"] - 330 * p["s"]
     L = 260 * p["s"]
@@ -415,3 +510,4 @@ def draw_lit(ctx, pose, t=0.0, pal=JONAH, key=(-1.0, -0.4), key_color="#F2B35E",
         ctx.restore()
     ctx.set_source(fig)
     ctx.paint()
+    return hands
