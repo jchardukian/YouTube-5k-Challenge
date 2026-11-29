@@ -2176,7 +2176,7 @@ def _hug_arm(ctx, sh, hand_pt, elbow_bias, w, sleeve=None, skin=SKIN, hand_size=
 
 
 def taxi_hug(ctx, t, d, T):  # v3: a real animated hug. A: the approach (both faces); B: the wrap, squeeze, settle
-    CUT = 1.7
+    CUT = 2.0
     g = cairo.LinearGradient(0, 0, 0, H)
     g.add_color_stop_rgb(0, 0.45, 0.55, 0.72)
     g.add_color_stop_rgb(0.6, 0.98, 0.76, 0.52)
@@ -2193,16 +2193,16 @@ def taxi_hug(ctx, t, d, T):  # v3: a real animated hug. A: the approach (both fa
         rect(ctx, 0, 800, W, 300, "#6E6A66")
         car(ctx, 1640, 930, s=1.15, facing=-1, lights=0.6, body="#E8B84A", T=T)
         rect(ctx, 1880, 760, 150, 200, "#6A2A2A")
-        arrive = win(t, 0.0, 1.2)
-        amp = 1.0 - win(t, 0.8, 1.2)
+        arrive = win(t, 0.0, 1.5)
+        amp = 1.0 - win(t, 1.0, 1.5)
         wk, st = walk(T, amp=amp, freq=7.5)
-        openA = win(t, 0.9, CUT)
+        openA = win(t, 1.1, CUT)
         jp = dict(x=lerp(1350, 1060, arrive), y=1010 - 8 * abs(st), s=1.05, facing=-1, head_turn=0.55, look_x=0.9,
                   brow=0.3, brow_y=0.3, mouth=0.5, l_sh=lerp(14, 70, openA), l_el=lerp(-6, 40, openA),
                   r_sh=lerp(-14, 30, openA), r_el=lerp(6, 50, openA))
         apply_walk(jp, wk)
         jonah(ctx, jp, T, key=(1, -0.4), key_color="#FFD58A", shade=0.45, rim=0.7)
-        step = win(t, 0.6, 1.3)
+        step = win(t, 0.8, 1.6)
         mp = dict(x=lerp(700, 790, step), y=1030 - 6 * math.sin(math.pi * step), s=0.95, head_turn=lerp(0.1, 0.6, step),
                   look_x=0.9, brow=0.45, brow_y=0.4, lid=0.1, mouth=0.6, eye_open=1.0,
                   l_sh=lerp(14, 30, openA), l_el=lerp(-6, -50, openA), r_sh=lerp(-14, -70, openA), r_el=lerp(6, -40, openA))
@@ -2249,8 +2249,8 @@ def taxi_hug(ctx, t, d, T):  # v3: a real animated hug. A: the approach (both fa
              ang=lerp(math.pi + 0.9, math.pi - 0.1, wrap))
     ctx.restore()
     r.vignette(ctx, 0.45)
-    tick = win(t, 3.0, 3.6)
-    counter(ctx, 1 if t > 3.3 else 0, pop=tick if 0 < tick < 1 else 0.0)
+    tick = win(t, 3.4, 4.0)
+    counter(ctx, 1 if t > 3.7 else 0, pop=tick if 0 < tick < 1 else 0.0)
 
 
 def rows():
@@ -2262,7 +2262,7 @@ SHOTS = {int(x["shot"]): globals()[x["fn"]] for x in rows()}
 FN = {int(x["shot"]): x["fn"] for x in rows()}
 CHARACTER_SHOTS = [sid for sid, fn in FN.items() if fn not in ("hook_snap", "dad_insert", "s03", "s04", "s12", "s17", "s22", "s26", "s30", "end_card")]
 SFX = {"hook_snap": [(0.15, "tick")], "s03": [("notch", "tick")], "s10": [(5.4, "tick")], "s24": [("wind", "ratchet")],
-       "s30": [(3.4, "ratchet"), (4.9, "ratchet")], "taxi_hug": [(3.3, "chime")]}
+       "s30": [(3.4, "ratchet"), (4.9, "ratchet")], "taxi_hug": [(3.7, "chime")]}
 # exposure lift per shot (gamma < 1 lifts the mids/shadows). Darkness is kept only for the night bus.
 GAMMA = {"hook_snap": 0.9, "hook_face": 0.7, "dad_insert": 0.9, "s11": 0.72, "s14": 0.75, "taxi_hug": 0.95, "s03": 0.8, "s04": 0.85, "s05": 0.75, "s07": 0.8, "s09": 0.8, "s10": 0.75, "s12": 0.9,
          "s14": 0.9, "s19": 0.9, "s20": 0.9, "react_hurt": 0.85, "s21": 0.9, "s22": 0.85, "react_shame": 0.85,
