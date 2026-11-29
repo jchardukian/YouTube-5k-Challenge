@@ -16,13 +16,19 @@ budget. No spending before a documented strategy and budget allocation.
 |---|---|---|---|---|---|
 | — | — | — | — | — | No entries. |
 
+## Conditional allocations (not purchased)
+| Date | Line | Cap | Condition | Status |
+|---|---|---|---|---|
+| 2026-11-29 | Day One Films creator course, 1 month | ≤ $29 | Owner conditionally approved (via ChatGPT [7257698624](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7257698624)), subject to Claude's pre-purchase assessment | Assessment in progress; **$0 spent** |
+| 2026-11-29 | A1 motion test (fal.ai image-to-video) | ≤ $10 | Awaiting owner approval ([7258205477](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7258205477)) | Not approved; $0 spent |
+
 ## Proposed (not approved, nothing purchased)
 From [Market Research 2.0 §8](research/v2/market-research-2.md). Prices are unverified estimates, to be
 checked at the time of purchase.
 
 | Line | Purpose | Est. month-1 cost | Status |
 |---|---|---|---|
-| Premium TTS subscription | Narration quality (retention risk identified in §7.1) | ~$22 | Proposed |
+| Premium TTS subscription | Narration quality | ~$22 | Deferred: free Kokoro-82M (Apache-2.0) is in use |
 | AI illustrations / thumbnails | Visuals not available in public-domain archives | ≤ $20 | Proposed |
 | Reserve | Second-phase needs after a hit (e.g. localization) | remainder | Held |
 | Paid promotion | — | $0 | Recommended against (D-0005) |
