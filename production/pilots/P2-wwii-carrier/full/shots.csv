@@ -1,0 +1,147 @@
+shot,start_s,dur_s,image_file,move,focus_x,focus_y,caption_text
+1,0.0,6.0,assets/01_yorktown_calisthenics_1943.jpg,zoom_in,0.5,0.35,USS Yorktown (CV-10) · ca. Oct 1943
+2,6.0,5.1,assets/01_yorktown_calisthenics_1943.jpg,pan_right,0.55,0.7,
+3,11.1,4.3,assets/02_yorktown_flightdeck_warmup_1943.jpg,zoom_out,0.5,0.4,42 aircraft · late 1943
+4,15.4,3.4,assets/03_yorktown_respot_hellcats_1943.jpg,pan_right,0.45,0.55,
+5,18.8,3.0,assets/06_yorktown_pilots_ready_room_1943.jpg,zoom_in,0.4,0.5,
+6,21.8,3.8,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_in,0.5,0.3,"Hangar deck · bombs, and a movie"
+7,25.6,3.8,assets/04_yorktown_hangar_bombs_movie_1943.jpg,pan_right,0.5,0.3,
+8,29.4,3.4,assets/05_yorktown_read_relax_1943.jpg,zoom_in,0.37,0.78,
+9,32.8,5.1,assets/07_yorktown_general_quarters_1943.jpg,zoom_out,0.5,0.5,General quarters
+10,37.9,3.8,assets/08_intrepid_midnight_mass_1943.jpg,zoom_in,0.5,0.65,USS Intrepid (CV-11) · 25 Dec 1943
+11,41.7,3.8,assets/08_intrepid_midnight_mass_1943.jpg,pan_right,0.5,0.65,
+12,45.5,3.0,assets/09_intrepid_philippine_sea_nov1944.jpg,pan_left,0.5,0.5,Philippine Sea · Nov 1944
+13,48.5,3.0,assets/10_intrepid_island_late1944.jpg,zoom_in,0.5,0.3,
+14,51.5,4.1,assets/11_intrepid_kamikaze_hit_25nov1944.jpg,zoom_in,0.45,0.35,25 November 1944
+15,55.6,4.1,assets/11_intrepid_kamikaze_hit_25nov1944.jpg,pan_right,0.45,0.35,
+16,59.7,6.0,assets/12_intrepid_burning_from_newjersey_25nov1944.jpg,zoom_in,0.45,0.25,Seen from USS New Jersey
+17,65.7,4.5,assets/13_intrepid_hangar_firefighters_25nov1944.jpg,zoom_in,0.35,0.45,
+18,70.2,4.5,assets/13_intrepid_hangar_firefighters_25nov1944.jpg,pan_right,0.35,0.45,
+19,74.7,3.0,assets/14_intrepid_hangar_wreckage_25nov1944.jpg,pan_left,0.6,0.55,
+20,77.7,4.7,assets/15_intrepid_burial_at_sea_26nov1944.jpg,zoom_out,0.5,0.4,Burial at sea · 26 Nov 1944
+21,82.4,4.3,assets/05_yorktown_read_relax_1943.jpg,zoom_in,0.37,0.75,
+22,86.7,4.3,assets/05_yorktown_read_relax_1943.jpg,pan_right,0.37,0.75,
+23,91.0,3.0,assets/09_intrepid_philippine_sea_nov1944.jpg,zoom_out,0.5,0.5,
+24,94.0,4.7,assets/64_lexington_sailors_sleep_flight_deck_nov1943.jpg,zoom_in,0.5,0.55,PART 1 · WHERE THEY SLEPT
+25,98.7,4.7,assets/64_lexington_sailors_sleep_flight_deck_nov1943.jpg,pan_right,0.5,0.6,USS Lexington (CV-16) · Nov 1943
+26,103.4,5.1,assets/67_lexington_deck_crewman_napping_nov1943.jpg,zoom_in,0.5,0.45,
+27,108.5,5.1,assets/67_lexington_deck_crewman_napping_nov1943.jpg,pan_left,0.45,0.5,
+28,113.6,5.1,assets/67_lexington_deck_crewman_napping_nov1943.jpg,zoom_in,0.45,0.5,
+29,118.7,6.4,assets/34_lexington_exhausted_sleep_after_gq_dec1943.jpg,zoom_in,0.5,0.5,After 24+ hours at general quarters · Dec 1943
+30,125.1,6.4,assets/34_lexington_exhausted_sleep_after_gq_dec1943.jpg,pan_right,0.5,0.6,
+31,131.5,5.0,assets/05_yorktown_read_relax_1943.jpg,pan_left,0.4,0.6,
+32,136.5,5.0,assets/16_ticonderoga_bunkroom_letter_nov1944.jpg,zoom_in,0.5,0.45,USS Ticonderoga (CV-14) · 4 Nov 1944
+33,141.5,5.0,assets/16_ticonderoga_bunkroom_letter_nov1944.jpg,zoom_in,0.45,0.35,
+34,146.5,5.0,assets/16_ticonderoga_bunkroom_letter_nov1944.jpg,pan_right,0.55,0.5,
+35,151.5,4.1,assets/50_lexington_jorgensen_quarters_1943.jpg,zoom_in,0.5,0.5,Lt. Victor Jorgensen · USS Lexington
+36,155.6,4.1,assets/50_lexington_jorgensen_quarters_1943.jpg,pan_left,0.45,0.5,
+37,159.7,3.4,assets/51_lexington_making_ready_flight_deck_nov1943.jpg,zoom_out,0.5,0.5,PART 2 · THE FLIGHT DECK
+38,163.1,3.4,assets/51_lexington_making_ready_flight_deck_nov1943.jpg,pan_left,0.5,0.5,
+39,166.5,4.3,assets/19_lexington_deck_tractor_nov1943.jpg,zoom_in,0.5,0.4,Flight deck tractor · Nov 1943
+40,170.8,4.3,assets/19_lexington_deck_tractor_nov1943.jpg,pan_left,0.5,0.6,
+41,175.1,4.7,assets/63_yorktown_crews_spot_sbds_20nov1943.jpg,pan_right,0.5,0.5,USS Yorktown · 20 Nov 1943
+42,179.8,4.7,assets/63_yorktown_crews_spot_sbds_20nov1943.jpg,zoom_in,0.55,0.45,
+43,184.5,4.7,assets/63_yorktown_crews_spot_sbds_20nov1943.jpg,pan_right,0.55,0.45,
+44,189.2,3.8,assets/18_yorktown_hellcat_condensation_rings_nov1943.jpg,zoom_in,0.5,0.45,
+45,193.0,3.8,assets/18_yorktown_hellcat_condensation_rings_nov1943.jpg,pan_right,0.5,0.45,
+46,196.8,4.1,assets/57_lexington_pilot_awaits_takeoff_dec1943.jpg,zoom_in,0.5,0.4,
+47,200.9,4.1,assets/39_lexington_hellcat_takeoff_run_nov1943.jpg,zoom_out,0.5,0.5,
+48,205.0,6.2,assets/48_lexington_lso_launches_plane_dec1943.jpg,zoom_in,0.5,0.4,Lt. John W. Clark · USS Lexington · Dec 1943
+49,211.2,6.2,assets/48_lexington_lso_launches_plane_dec1943.jpg,pan_right,0.55,0.45,
+50,217.4,6.0,assets/46_lexington_lso_brings_in_plane_nov1943.jpg,zoom_in,0.45,0.5,Landing signal officer · ca. Nov 1943
+51,223.4,6.0,assets/46_lexington_lso_brings_in_plane_nov1943.jpg,pan_left,0.5,0.5,
+52,229.4,5.5,assets/47_lexington_lso_lift_one_wing_1943.jpg,zoom_in,0.5,0.45,
+53,234.9,3.4,assets/41_lexington_hellcat_taxies_after_landing_nov1943.jpg,pan_right,0.5,0.5,
+54,238.3,5.3,assets/26_lexington_drag_flat_tire_plane_nov1943.jpg,zoom_in,0.5,0.5,
+55,243.6,5.3,assets/26_lexington_drag_flat_tire_plane_nov1943.jpg,pan_left,0.5,0.55,
+56,248.9,4.7,assets/38_lexington_prather_directs_crew_dec1943.jpg,zoom_in,0.45,0.4,Ens. V. A. Prather · ca. Dec 1943
+57,253.6,4.7,assets/38_lexington_prather_directs_crew_dec1943.jpg,pan_right,0.5,0.5,
+58,258.3,6.0,assets/61_saratoga_plane_parker_signals_nov1943.jpg,zoom_in,0.5,0.45,USS Saratoga (CV-3) · Nov 1943
+59,264.3,3.6,assets/43_yorktown_deck_crews_spot_sbds_oct1943.jpg,pan_left,0.5,0.5,USS Yorktown · Oct 1943
+60,267.9,3.6,assets/43_yorktown_deck_crews_spot_sbds_oct1943.jpg,zoom_in,0.5,0.5,
+61,271.5,6.1,assets/24_enterprise_crash_fire_crews_10nov1943.jpg,zoom_in,0.5,0.45,USS Enterprise (CV-6) · 10 Nov 1943
+62,277.6,6.1,assets/24_enterprise_crash_fire_crews_10nov1943.jpg,pan_right,0.5,0.5,
+63,283.7,6.1,assets/24_enterprise_crash_fire_crews_10nov1943.jpg,zoom_out,0.5,0.5,
+64,289.8,3.6,assets/24_enterprise_crash_fire_crews_10nov1943.jpg,zoom_out,0.5,0.5,
+65,293.4,3.6,assets/24_enterprise_crash_fire_crews_10nov1943.jpg,pan_left,0.5,0.5,
+66,297.0,6.0,assets/25_intrepid_helldiver_in_radio_mast_30oct1944.jpg,zoom_in,0.5,0.4,USS Intrepid · 30 Oct 1944
+67,303.0,6.0,assets/25_intrepid_helldiver_in_radio_mast_30oct1944.jpg,pan_left,0.5,0.45,
+68,309.0,4.4,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_out,0.5,0.4,PART 3 · BELOW THE DECK
+69,313.4,4.4,assets/53_monterey_hellcat_on_elevator_jun1944.jpg,zoom_in,0.5,0.5,USS Monterey (CVL-26) · Jun 1944
+70,317.8,4.4,assets/53_monterey_hellcat_on_elevator_jun1944.jpg,pan_right,0.5,0.45,
+71,322.2,5.8,assets/42_essex_hellcat_maintenance_jul1944.jpg,zoom_in,0.5,0.5,USS Essex (CV-9) · 30 Jul 1944
+72,328.0,5.8,assets/42_essex_hellcat_maintenance_jul1944.jpg,pan_left,0.5,0.5,
+73,333.8,4.6,assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg,zoom_in,0.5,0.6,Mark 13 torpedo · 12 Sep 1943
+74,338.4,4.6,assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg,pan_right,0.5,0.4,
+75,343.0,4.6,assets/52_lexington_torpedo_loaded_tbf_sep1943.jpg,zoom_out,0.5,0.4,
+76,347.6,3.8,assets/62_lexington_ready_room_nov1943.jpg,zoom_in,0.5,0.5,Ready room · USS Lexington
+77,351.4,6.4,assets/59_lexington_pilot_briefing_kwajalein_dec1943.jpg,pan_left,0.5,0.5,Briefing before Kwajalein · Dec 1943
+78,357.8,3.8,assets/58_yorktown_pilot_tells_wake_raid_oct1943.jpg,zoom_in,0.5,0.4,USS Yorktown · Oct 1943
+79,361.6,3.8,assets/58_yorktown_pilot_tells_wake_raid_oct1943.jpg,pan_right,0.5,0.4,
+80,365.4,4.9,assets/49_lexington_fighter_director_plot_room_nov1943.jpg,zoom_in,0.5,0.5,Plot room · USS Lexington · Nov 1943
+81,370.3,4.9,assets/49_lexington_fighter_director_plot_room_nov1943.jpg,pan_right,0.5,0.5,
+82,375.2,6.4,assets/37_saratoga_pilots_walk_to_planes_rabaul_nov1943.jpg,zoom_in,0.5,0.5,USS Saratoga · ca. 5 Nov 1943
+83,381.6,6.4,assets/37_saratoga_pilots_walk_to_planes_rabaul_nov1943.jpg,pan_left,0.5,0.5,
+84,388.0,4.9,assets/40_hornet_pilots_rush_to_planes_feb1945.jpg,zoom_in,0.5,0.5,USS Hornet (CV-12) · Feb 1945
+85,392.9,4.9,assets/40_hornet_pilots_rush_to_planes_feb1945.jpg,pan_right,0.5,0.5,
+86,397.8,6.0,assets/55_saratoga_dawn_before_rabaul_nov1943.jpg,zoom_out,0.5,0.4,USS Saratoga · Nov 1943
+87,403.8,3.2,assets/32_lexington_reading_on_elevator_nov1943.jpg,zoom_in,0.5,0.5,"PART 4 · WAITING, LAUGHING, PRAYING"
+88,407.0,3.2,assets/32_lexington_reading_on_elevator_nov1943.jpg,pan_right,0.5,0.55,
+89,410.2,3.0,assets/33_lexington_relaxing_flight_deck_nov1943.jpg,pan_left,0.5,0.5,
+90,413.2,3.0,assets/35_lexington_swapping_wisecracks_nov1943.jpg,zoom_in,0.5,0.45,
+91,416.2,5.1,assets/36_lexington_exercise_flight_deck_nov1943.jpg,zoom_out,0.5,0.5,
+92,421.3,4.9,assets/56_lexington_mcdaniel_peach_jumper_nov1943.jpg,zoom_in,0.5,0.45,"Pfc. Elmer McDaniel, USMC · USS Lexington"
+93,426.2,4.9,assets/56_lexington_mcdaniel_peach_jumper_nov1943.jpg,pan_right,0.5,0.45,
+94,431.1,5.1,assets/31_lexington_crew_listen_loudspeaker_dec1943.jpg,zoom_in,0.5,0.5,
+95,436.2,5.1,assets/31_lexington_crew_listen_loudspeaker_dec1943.jpg,pan_right,0.5,0.5,
+96,441.3,6.4,assets/27_lexington_crew_laughing_bullhorn_nov1943.jpg,zoom_in,0.5,0.45,
+97,447.7,3.0,assets/29_lexington_crew_watch_plane_return_nov1943.jpg,zoom_in,0.5,0.4,
+98,450.7,3.0,assets/29_lexington_crew_watch_plane_return_nov1943.jpg,pan_left,0.5,0.5,
+99,453.7,4.7,assets/60_lexington_pilots_17_of_20_nov1943.jpg,zoom_in,0.5,0.45,USS Lexington · Nov 1943
+100,458.4,4.7,assets/60_lexington_pilots_17_of_20_nov1943.jpg,pan_right,0.5,0.45,
+101,463.1,4.7,assets/60_lexington_pilots_17_of_20_nov1943.jpg,zoom_out,0.5,0.45,
+102,467.8,4.1,assets/45_saratoga_clifton_cigars_nov1943.jpg,zoom_in,0.5,0.45,Cdr. Joseph C. Clifton · 5 Nov 1943
+103,471.9,4.1,assets/45_saratoga_clifton_cigars_nov1943.jpg,pan_right,0.5,0.45,
+104,476.0,4.7,assets/65_saratoga_neptune_party_haircuts_feb1944.jpg,zoom_in,0.5,0.45,Neptune party · USS Saratoga · Feb 1944
+105,480.7,4.7,assets/65_saratoga_neptune_party_haircuts_feb1944.jpg,pan_left,0.5,0.5,
+106,485.4,5.8,assets/20_saratoga_mountbatten_addresses_crew_apr1944.jpg,zoom_out,0.5,0.5,"Trincomalee, Ceylon · Apr 1944"
+107,491.2,5.8,assets/20_saratoga_mountbatten_addresses_crew_apr1944.jpg,zoom_in,0.5,0.4,
+108,497.0,5.0,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_in,0.5,0.25,USS Yorktown · hangar deck · late 1943
+109,502.0,5.0,assets/04_yorktown_hangar_bombs_movie_1943.jpg,pan_left,0.5,0.6,
+110,507.0,5.0,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_in,0.5,0.6,
+111,512.0,4.3,assets/08_intrepid_midnight_mass_1943.jpg,pan_right,0.5,0.6,
+112,516.3,4.3,assets/08_intrepid_midnight_mass_1943.jpg,zoom_out,0.5,0.6,
+113,520.6,4.4,assets/07_yorktown_general_quarters_1943.jpg,zoom_in,0.5,0.5,PART 5 · GENERAL QUARTERS
+114,525.0,4.4,assets/17_hornet_20mm_crews_tokyo_feb1945.jpg,zoom_in,0.5,0.45,USS Hornet · Feb 1945
+115,529.4,4.4,assets/17_hornet_20mm_crews_tokyo_feb1945.jpg,pan_left,0.5,0.5,
+116,533.8,4.9,assets/54_lexington_marine_gun_captain_kwajalein.jpg,zoom_in,0.5,0.4,USS Lexington · off Kwajalein
+117,538.7,4.9,assets/54_lexington_marine_gun_captain_kwajalein.jpg,pan_right,0.5,0.45,
+118,543.6,6.0,assets/44_carrier_5in_hit_torpedo_bomber_dec1943.jpg,zoom_in,0.5,0.4,Off Kwajalein · Dec 1943
+119,549.6,6.0,assets/44_carrier_5in_hit_torpedo_bomber_dec1943.jpg,pan_right,0.5,0.4,
+120,555.6,5.6,assets/28_saratoga_bratton_lifted_from_turret_nov1943.jpg,zoom_in,0.5,0.4,USS Saratoga · ca. 5 Nov 1943
+121,561.2,5.6,assets/28_saratoga_bratton_lifted_from_turret_nov1943.jpg,pan_left,0.5,0.45,
+122,566.8,4.7,assets/21_saratoga_wounded_aircrewman_parker_nov1943.jpg,zoom_in,0.5,0.5,
+123,571.5,4.7,assets/21_saratoga_wounded_aircrewman_parker_nov1943.jpg,pan_right,0.5,0.5,
+124,576.2,4.3,assets/22_lexington_burial_rites_two_crewmen_nov1943.jpg,zoom_out,0.5,0.45,USS Lexington · Nov 1943
+125,580.5,4.3,assets/22_lexington_burial_rites_two_crewmen_nov1943.jpg,zoom_in,0.5,0.5,
+126,584.8,6.4,assets/66_hancock_burning_kamikaze_25nov1944.jpg,zoom_in,0.5,0.45,USS Hancock (CV-19) · 25 Nov 1944
+127,591.2,6.4,assets/66_hancock_burning_kamikaze_25nov1944.jpg,pan_right,0.5,0.45,
+128,597.6,6.4,assets/66_hancock_burning_kamikaze_25nov1944.jpg,zoom_out,0.5,0.5,
+129,604.0,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,zoom_in,0.5,0.45,USS Franklin (CV-13) · 19 Mar 1945
+130,609.2,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,pan_left,0.5,0.45,
+131,614.4,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,zoom_in,0.55,0.4,
+132,619.6,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,pan_right,0.55,0.4,
+133,624.8,5.2,assets/23_franklin_attacked_crew_on_deck_19mar1945.jpg,zoom_out,0.55,0.4,
+134,630.0,5.1,assets/30_franklin_church_service_hangar_apr1945.jpg,zoom_in,0.5,0.5,Church service · ca. 28 Apr 1945
+135,635.1,5.1,assets/30_franklin_church_service_hangar_apr1945.jpg,pan_right,0.5,0.5,
+136,640.2,5.5,assets/11_intrepid_kamikaze_hit_25nov1944.jpg,zoom_out,0.5,0.4,USS Intrepid (CV-11) · 25 Nov 1944
+137,645.7,4.7,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_in,0.5,0.35,
+138,650.4,4.7,assets/13_intrepid_hangar_firefighters_25nov1944.jpg,zoom_in,0.38,0.55,
+139,655.1,4.7,assets/13_intrepid_hangar_firefighters_25nov1944.jpg,pan_right,0.38,0.55,
+140,659.8,3.2,assets/14_intrepid_hangar_wreckage_25nov1944.jpg,zoom_in,0.5,0.5,
+141,663.0,3.2,assets/15_intrepid_burial_at_sea_26nov1944.jpg,zoom_in,0.5,0.45,
+142,666.2,4.0,assets/64_lexington_sailors_sleep_flight_deck_nov1943.jpg,zoom_out,0.5,0.5,
+143,670.2,4.0,assets/31_lexington_crew_listen_loudspeaker_dec1943.jpg,zoom_out,0.5,0.5,
+144,674.2,4.0,assets/09_intrepid_philippine_sea_nov1944.jpg,zoom_out,0.5,0.5,
+145,678.2,3.8,assets/10_intrepid_island_late1944.jpg,zoom_in,0.5,0.3,Real life inside history's machines
+146,682.0,3.8,assets/10_intrepid_island_late1944.jpg,pan_right,0.5,0.3,
