@@ -16,6 +16,7 @@ import os
 import random
 import subprocess
 import sys
+from multiprocessing import Pool
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
@@ -97,9 +98,9 @@ def frame_at(src, t, dur, move, fx, fy):
     return src.resize((W, H), Image.BICUBIC, box=box)
 
 
-def finish(fr, vig, caption, cap_alpha, rng):
+def finish(fr, vig, caption, cap_alpha, grain):
     a = np.asarray(fr, dtype=np.float32) * vig
-    a += rng.normal(0, 7, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1)  # grain
+    a += grain  # film grain (6 cycled patterns: compresses far better than fresh noise)
     a = np.clip(a, 0, 255).astype(np.uint8)
     im = Image.fromarray(a)
     d = ImageDraw.Draw(im, "RGBA")
@@ -111,6 +112,39 @@ def finish(fr, vig, caption, cap_alpha, rng):
         d.text((120, H - bar - 110), caption.upper(), font=f, fill=(236, 226, 206, int(255 * cap_alpha)),
                stroke_width=2, stroke_fill=(0, 0, 0, int(200 * cap_alpha)))
     return im
+
+
+GRAIN = None
+
+
+def render_shot(job):
+    global GRAIN
+    d, shots, durs, i, off, n, work = job
+    if GRAIN is None:
+        rng = np.random.default_rng(7)
+        GRAIN = [rng.normal(0, 6, (H // 2, W // 2, 1)).repeat(2, 0).repeat(2, 1) for _ in range(6)]
+    vig = vignette()
+    s, dur = shots[i], durs[i]
+    src = prep(img_path(d, s["image_file"]))
+    nxt = None
+    for k in range(n):
+        t = k / FPS
+        fr = frame_at(src, t + XFADE, dur + 2 * XFADE, s.get("move", "zoom_in"),
+                      float(s.get("focus_x") or 0.5), float(s.get("focus_y") or 0.5))
+        if i + 1 < len(shots) and t > dur - XFADE:
+            if nxt is None:
+                nxt = prep(img_path(d, shots[i + 1]["image_file"]))
+            s2 = shots[i + 1]
+            fr2 = frame_at(nxt, t - (dur - XFADE), durs[i + 1] + 2 * XFADE, s2.get("move", "zoom_in"),
+                           float(s2.get("focus_x") or 0.5), float(s2.get("focus_y") or 0.5))
+            fr = Image.blend(fr, fr2, (t - (dur - XFADE)) / XFADE)
+        cap = (s.get("caption_text") or "").strip()
+        ca = min(1.0, t / 0.5, max(0.0, (dur - XFADE - t) / 0.5)) if cap else 0
+        if i == 0:
+            fr = Image.blend(Image.new("RGB", (W, H)), fr, min(1.0, t / 1.2))
+        if i == len(shots) - 1:
+            fr = Image.blend(fr, Image.new("RGB", (W, H)), max(0.0, (t - (dur - 1.0)) / 1.0))
+        finish(fr, vig, cap, ca, GRAIN[(off + k) % 6]).save(os.path.join(work, f"f{off + k:05d}.jpg"), quality=92)
 
 
 def main():
@@ -127,36 +161,13 @@ def main():
     shots = list(csv.DictReader(open(os.path.join(a.dir, "shots.csv"))))
     planned = sum(float(s["dur_s"]) for s in shots)
     scale = total / planned
-    rng = np.random.default_rng(7)
-    vig = vignette()
-    frame_no, srcs = 0, {}
-    for i, s in enumerate(shots):
-        dur = float(s["dur_s"]) * scale
-        path = img_path(a.dir, s["image_file"])
-        srcs[i] = prep(path)
-        n = int(round(dur * FPS))
-        nxt = None
-        for k in range(n):
-            t = k / FPS
-            fr = frame_at(srcs[i], t + XFADE, dur + 2 * XFADE, s.get("move", "zoom_in"),
-                          float(s.get("focus_x") or 0.5), float(s.get("focus_y") or 0.5))
-            # crossfade into next shot during the last XFADE seconds
-            if i + 1 < len(shots) and t > dur - XFADE:
-                if nxt is None:
-                    nxt = prep(img_path(a.dir, shots[i + 1]["image_file"]))
-                s2 = shots[i + 1]
-                fr2 = frame_at(nxt, t - (dur - XFADE), float(s2["dur_s"]) * scale + 2 * XFADE, s2.get("move", "zoom_in"),
-                               float(s2.get("focus_x") or 0.5), float(s2.get("focus_y") or 0.5))
-                fr = Image.blend(fr, fr2, (t - (dur - XFADE)) / XFADE)
-            cap = (s.get("caption_text") or "").strip()
-            ca = min(1.0, t / 0.5, max(0.0, (dur - XFADE - t) / 0.5)) if cap else 0
-            if i == 0:  # fade in from black
-                fr = Image.blend(Image.new("RGB", (W, H)), fr, min(1.0, t / 1.2))
-            if i == len(shots) - 1:
-                fr = Image.blend(fr, Image.new("RGB", (W, H)), max(0.0, (t - (dur - 1.0)) / 1.0))
-            finish(fr, vig, cap, ca, rng).save(os.path.join(work, f"f{frame_no:05d}.jpg"), quality=92)
-            frame_no += 1
-        srcs.pop(i, None)
+    durs = [float(x["dur_s"]) * scale for x in shots]
+    counts = [int(round(d * FPS)) for d in durs]
+    offsets = [sum(counts[:i]) for i in range(len(counts))]
+    jobs = [(a.dir, shots, durs, i, offsets[i], counts[i], work) for i in range(len(shots))]
+    with Pool(max(1, os.cpu_count() or 2)) as p:
+        p.map(render_shot, jobs)
+    frame_no = sum(counts)
     vid = frame_no / FPS
     # quiet generated drone bed + voice
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(work, "f%05d.jpg"),
@@ -165,7 +176,7 @@ def main():
                     "-f", "lavfi", "-t", f"{vid:.2f}", "-i", "sine=frequency=55:sample_rate=48000,volume=0.025",
                     "-filter_complex", "[1:a]aresample=48000,apad[v];[2:a]aresample=48000[n];[3:a]tremolo=f=0.15:d=0.6[s];"
                     f"[v][n][s]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={vid - 1.2:.2f}:d=1.2[a]",
-                    "-map", "0:v", "-map", "[a]", "-t", f"{vid:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                    "-map", "0:v", "-map", "[a]", "-t", f"{vid:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", a.out], check=True)
     subprocess.run(["rm", "-rf", work])
     print(a.out, f"{vid:.1f}s")
