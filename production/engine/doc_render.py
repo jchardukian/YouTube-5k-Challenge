@@ -47,6 +47,10 @@ def narrate(text, out_wav, voice, speed):
     return len(audio) / sr
 
 
+def img_path(d, f):
+    return os.path.join(d, f) if f.startswith("assets/") else os.path.join(d, "assets", f)
+
+
 def grade(img):
     g = ImageOps.grayscale(img)
     g = ImageOps.autocontrast(g, cutoff=1)
@@ -128,7 +132,7 @@ def main():
     frame_no, srcs = 0, {}
     for i, s in enumerate(shots):
         dur = float(s["dur_s"]) * scale
-        path = os.path.join(a.dir, "assets", s["image_file"])
+        path = img_path(a.dir, s["image_file"])
         srcs[i] = prep(path)
         n = int(round(dur * FPS))
         nxt = None
@@ -139,7 +143,7 @@ def main():
             # crossfade into next shot during the last XFADE seconds
             if i + 1 < len(shots) and t > dur - XFADE:
                 if nxt is None:
-                    nxt = prep(os.path.join(a.dir, "assets", shots[i + 1]["image_file"]))
+                    nxt = prep(img_path(a.dir, shots[i + 1]["image_file"]))
                 s2 = shots[i + 1]
                 fr2 = frame_at(nxt, t - (dur - XFADE), float(s2["dur_s"]) * scale + 2 * XFADE, s2.get("move", "zoom_in"),
                                float(s2.get("focus_x") or 0.5), float(s2.get("focus_y") or 0.5))

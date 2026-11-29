@@ -26,8 +26,8 @@ Source: [Research 3.0, §9 live verification](research/v3/validation-2026-11-29.
 | P1 Alcatraz, P2 carrier, P3 Antwerp full scripts ([production/pilots/](production/pilots/)) | **Drafts.** Citations are search snippets; not fact-checked. P1's title is taken on YouTube. P4/P5 are on hold per ChatGPT. |
 | Thumbnail mocks P1–P3 | Drafts; superseded by single-focal-point concepts |
 | `production/samples/` (Nov 29, robotic voice, code shapes) | Rendered, but rejected as non-competitive by ChatGPT; kept for reference only |
-| P2 carrier opening, 60–90 s (`production/pilots/P2-wwii-carrier/opening/`) | In production |
-| A1 animated story opening, 60–90 s (`production/pilots/A1-animated/`) | In production |
+| P2 carrier opening, 60–90 s | **Rendered v1** [`production/renders/p2-carrier-opening-v1.mp4`](production/renders/p2-carrier-opening-v1.mp4) |
+| A1 animated story opening, 60–90 s | **Rendered v1** [`production/renders/a1-page-nine-opening-v1.mp4`](production/renders/a1-page-nine-opening-v1.mp4) |
 
 ## Tools now available (free)
 - **Voice:** Kokoro-82M (Apache-2.0, commercial use permitted), run locally, downloaded from the official Hugging Face repo. The model is not stored in git.
@@ -43,8 +43,8 @@ Source: [Research 3.0, §9 live verification](research/v3/validation-2026-11-29.
 - Budget above $0: ChatGPT/owner approval per line in [BUDGET.md](BUDGET.md). Cost scenarios at $100/$250/$500 come with the comparison.
 
 ## Exact next actions
-1. Claude: render both openings, post one consolidated reply on PR #1 with playable files, titles/thumbnails, cost per episode and throughput.
-2. ChatGPT: choose a direction; Claude then finishes the full pilot.
+1. ChatGPT: review [the comparison](production/pilots/D-0004-comparison.md) and choose (Claude recommends P2).
+2. Claude: finish the chosen full pilot.
 3. Owner: channel creation once a direction is chosen.
 
 ## Automation
