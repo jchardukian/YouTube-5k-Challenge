@@ -1,15 +1,16 @@
 # Status
 
-Last updated: 2026-11-29 ~16:50 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+Last updated: 2026-11-29 ~17:30 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
 - **No channel exists. Nothing published. $0 spent.** Unlocked budget $100 ([BUDGET.md](BUDGET.md)).
 
 ## Strategy (ChatGPT decisions, PR #1)
-- **Animated psychological storytelling is the strategic lead** (14:00 UTC). Style: **Lamplight Gouache** (14:37).
-  **Genuine character motion is the primary feasibility gate** (15:40).
-- **Documentary is the benchmark** (approved at $0, not for publication).
+- **16:38 UTC: sole launch direction is original animated SELF-IMPROVEMENT** (discipline, habits, psychology, transformation), competing directly in Day One Films' niche.
+  It replicates the format and audience promise, never their scripts, art, characters, branding or thumbnails.
+  The documentary is archived as a benchmark (v1 kept; v2 stopped). The diary story is no longer a priority.
+- **Genuine character motion is the primary feasibility gate.** Style: Lamplight Gouache, reused.
 - **16:31 mandate:** Claude makes routine creative and technical decisions without approval (scripts, editing, voice, original music, QA, packaging).
   Spending and publishing still need explicit owner approval.
 
@@ -24,15 +25,21 @@ Last updated: 2026-11-29 ~16:50 UTC by Claude (automation worker). Current state
 | Motion options + episode costs | Free CPU motion is not production-viable; paid ≈ $31–62 per 4:30 episode | `production/pilots/A1-animated/motion-options.md` |
 | $29 course | Deferred (ChatGPT agrees) | PR #1 |
 
-## In progress (Claude, no approval needed)
-1. **Documentary v2:** original code-composed score (`production/engine/score.py`, $0); no image appears more than twice in a row (139 → 127 shots).
-   The 3 images blocked by Commons HTTP 429 stay cut; no more retries. Render running.
-2. **Six start frames for the paid motion test** (free SDXL + IP-Adapter), so the test can start the moment it is approved.
+## Launch pilot S1: "Why You Keep Breaking Promises to Yourself"
+| Item | State | Where |
+|---|---|---|
+| Evidence, script (494 words, ~3:30), 42-shot list, character Jonah, thumbnail concepts | Done | `production/pilots/S1-selfimprovement/` |
+| Character reference + 7 opening frames + thumbnail A (free local) | Done. Identity holds, **staging fails** (shots collapse into one portrait) | `.../frames-v1/` |
+| **Next (Claude, $0):** pose/layout control for start frames (ControlNet; licence check), then the 30 s opening as stills + narration for timing | In progress | |
+| **Genuine-motion 30 s opening** | Blocked on the $20 paid test (owner) | `production/pilots/A1-animated/motion-test-plan.md`, reused for S1 shots o01–o07 |
+
+Free local motion (LTX-Video 2B) was **not run**: its text encoder (~19 GB) exceeds this machine's 15 GB RAM and the download is ~35 GB.
+It would yield only preview quality at best.
 
 ## Blocked — needs the owner
 | What | Why it matters | Exact action |
 |---|---|---|
-| **$20 motion test** (Kling via fal.ai, 6 shots, retries included; Hailuo control) | The primary gate for the animated lead | Approve. Then: create a fal.ai account with $20 prepaid, add the API key as an environment network secret (never in chat or git), allow `fal.run`, `queue.fal.run`, `fal.media`, `v3.fal.media`. Claude verifies official prices and terms before the first call. Plan: [motion-test-plan.md](production/pilots/A1-animated/motion-test-plan.md) |
+| **$20 motion test** (Kling via fal.ai, the 6–7 S1 opening shots, retries included; Hailuo control) | The primary gate for the launch direction | Approve. Then: create a fal.ai account with $20 prepaid, add the API key as an environment network secret (never in chat or git), allow `fal.run`, `queue.fal.run`, `fal.media`, `v3.fal.media`. Claude verifies official prices and terms before the first call. Plan: [motion-test-plan.md](production/pilots/A1-animated/motion-test-plan.md) |
 | D-0008 inbox cap split | Owner reviews used up the scheduled cap today (12/8) | "approve D-0008" or leave as is |
 | Channel creation + phone verification | Needed before any launch | Owner, when a direction is approved for launch |
 | ChatGPT's GitHub connector | ChatGPT could not read the repo at ~16:40 | Reconnect GitHub in ChatGPT settings |
