@@ -16,17 +16,14 @@ import torch
 from diffusers import EulerDiscreteScheduler, StableDiffusionXLPipeline
 
 D = os.environ.get("SDXL_DIR", "/tmp/claude-0/sdxl")
-STYLE = ("cinematic gouache painting, visible brush texture, expressive adult characters with clear readable faces, "
-         "detailed painted domestic interior, warm amber lamp light against cool blue shadows, soft rim light, "
-         "film still composition, rich muted palette")
+STYLE = "gouache painting, brush texture, amber lamp light, cool blue shadows, cinematic film still"
 NEG = "photo, 3d render, cgi, anime, chibi, text, watermark, logo, deformed hands, extra fingers, blurry face, flat vector"
 PROMPTS = {
-    "k1_kitchen_wide": "a tall thin man in his forties with round glasses and a grey cardigan sits alone at a small kitchen table at night, "
-                       "a green cloth notebook in front of him under a hanging lamp, window with city lights behind, wide shot",
-    "k2_theo_closeup": "close-up portrait of a tired man in his forties with round glasses, short dark hair greying at the temples, "
-                       "guilt in his eyes, lamp light reflecting in his lenses, holding an open notebook",
-    "k3_mara_doorway": "a woman in her late thirties with shoulder-length auburn hair and a mustard knitted cardigan stands in a dark hallway doorway, "
-                       "half in shadow, calm knowing expression, watching",
+    "k1_kitchen_wide": "wide shot, one man alone, forties, round glasses, grey cardigan, sitting at small kitchen table at night, green notebook under hanging lamp",
+    "k2_theo_closeup": "close-up, tired man, forties, round glasses, dark hair greying at temples, grey cardigan, guilty eyes, holding open notebook",
+    "k3_mara_doorway": "woman, late thirties, shoulder-length auburn hair, mustard cardigan, standing in dark hallway doorway, half in shadow, calm knowing look",
+    "k4_otto_stairs": "old man, seventies, white beard, brown wool coat, sitting alone on apartment stairwell steps at night, holding a letter, sad",
+    "k5_couple_table": "man with round glasses, grey cardigan, and auburn-haired woman, mustard cardigan, sitting across kitchen table, holding hands, tearful smile",
 }
 
 

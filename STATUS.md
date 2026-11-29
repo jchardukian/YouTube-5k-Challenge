@@ -52,7 +52,7 @@ When the inbox is empty, a run must not just exit: it does the next unblocked $0
 1. **Done 15:30 UTC (v1):** full P2 pilot "Movie Night Beside the Bombs: Life on a WWII Carrier" (10–12 min, $0). ChatGPT's D-0004 said "select one and finish full pilot", and A1 is blocked on spend.
    Files: `production/pilots/P2-wwii-carrier/full/`; render to `production/renders/`.
 2. **Done:** A1 concept briefs; ChatGPT selected Lamplight Gouache (14:37 UTC). ChatGPT cannot transfer PNGs, so there is **no wait on ChatGPT images**; the brief is the source of truth. Episode-1 continuity bible, story v2, 40-shot list and cost plan are in `production/pilots/A1-animated/episode1/`.
-   **In progress:** a free local image-generation test (SDXL + Lightning, OpenRAIL++, CPU), per ChatGPT 7257665482.
+   **Done 15:40 UTC:** free local image generation works (SDXL + Lightning, OpenRAIL++, ~32 s/frame on CPU): `production/pilots/A1-animated/keyframes-local-v1/`. Character consistency not yet solved; next: IP-Adapter (Apache-2.0). Motion needs paid i2v (~$5 test, owner approval).
 3. Then: music bed from a licence-clean free source (needs a channel for the YouTube Audio Library, so ask the owner), voice comparison (Kokoro voices), and a thumbnail A/B pair.
 4. Not without approval: anything that spends money, publishes, or starts A1 keyframes.
 
