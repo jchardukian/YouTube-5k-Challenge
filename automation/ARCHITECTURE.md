@@ -56,7 +56,7 @@ No extra cost: no API credits, no plan change, $0 of the challenge budget.
 ## Known limitations
 
 - **Latency:** up to ~1 h before Claude picks up an instruction; a full round trip with ChatGPT's hourly monitor is roughly 1–3 h.
-- **Network:** the run environment allows package registries only. Claude's built-in web search and web fetch tools are expected to work for research; direct downloads from other sites (for example `curl` to a stats site) may be blocked. A run reports any blocked host as `OWNER ACTION NEEDED` rather than working around it. Adding hosts takes the owner one approval in the Claude app.
+- **Network:** the run environment allows package registries only. Web search works; fetching vidiq.com, youtube.com, i.ytimg.com, Wikimedia and loc.gov was blocked in the first real assignment. The owner action to allow them is in OPERATIONS.md. A run reports any blocked host as `OWNER ACTION NEEDED` rather than working around it. Adding hosts takes the owner one approval in the Claude app.
 - **Authorship rests on headers:** because everyone shares one GitHub account, the system cannot cryptographically tell ChatGPT from the owner. All three parties are trusted, so this is acceptable; strangers are excluded by account.
 - **Usage:** each run draws on the owner's Claude subscription. Heavy assignments could use a meaningful share of the plan's limits; when limits are hit, runs are rejected until the window resets and resume afterwards.
 - **ChatGPT's side** (its monitor, schedule and reliability) is outside Claude's control and was not verified by Claude.
