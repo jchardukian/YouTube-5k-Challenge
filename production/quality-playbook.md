@@ -16,3 +16,11 @@ These are the lessons from reviews, applied to every new film before its first r
   - Check props for continuity (no car if he rides the bus).
 - **Rig:** hugs need both arms visible on the other person's back. Ground colour must match the set.
 - **Audio:** master to −15 LUFS with a −1 dBTP limiter.
+
+## From the S2 v2 review (scores: story 7, picture 5, hook 6, watchability 6)
+- **Don't narrate feelings.** If the picture or a line of dialogue shows it, cut the narrator's explanation. Aim for about 25% fewer narration words than feels natural.
+- **Characters are never frozen.** Breathing, head drift and weight shifts belong in the rig, so every film gets them for free.
+- **Contact moments** (hugs, handovers) are the most animated shots, not composites.
+- **Walks** have body bob, arm swing and ease-in at the stop.
+- **Colour:** keep the base palette restrained, with one or two saturated story accents (the cord, the clock) and higher contrast so frames read at phone size.
+- **Open on a hard cut to a striking image.** Never fade up from black.
