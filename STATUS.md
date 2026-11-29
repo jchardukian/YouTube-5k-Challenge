@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-29 ~17:30 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+Last updated: 2026-11-29 ~17:25 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
@@ -30,8 +30,9 @@ Last updated: 2026-11-29 ~17:30 UTC by Claude (automation worker). Current state
 |---|---|---|
 | Evidence, script (494 words, ~3:30), 42-shot list, character Jonah, thumbnail concepts | Done | `production/pilots/S1-selfimprovement/` |
 | Character reference + 7 opening frames + thumbnail A (free local) | Done. Identity holds, **staging fails** (shots collapse into one portrait) | `.../frames-v1/` |
-| **Next (Claude, $0):** pose/layout control for start frames (ControlNet; licence check), then the 30 s opening as stills + narration for timing | In progress | |
-| **Genuine-motion 30 s opening** | Blocked on the $20 paid test (owner) | `production/pilots/A1-animated/motion-test-plan.md`, reused for S1 shots o01–o07 |
+| Day One workflow evidence: their in-video frames show **flat 2D vector rig animation** with HUD overlays, not image-to-video. Course verified as the creator's ($29/mo, 13 courses / 70 modules, 3.9★ from 11) | Done | `.../workflow-evidence.md` |
+| **30 s opening v1 with genuine articulated motion, $0** (own 2D rig `production/engine/rig2d.py`, Kokoro voice, original score) | Done 17:20 UTC, 28.9 s, rendered in 2.5 min | `production/renders/s1-opening-v1.mp4` |
+| Next (Claude, $0): rig polish (hands, walk cycle, lip-sync, secondary motion), then the full 3:30 episode | Next | |
 
 Free local motion (LTX-Video 2B) was **not run**: its text encoder (~19 GB) exceeds this machine's 15 GB RAM and the download is ~35 GB.
 It would yield only preview quality at best.
@@ -39,7 +40,7 @@ It would yield only preview quality at best.
 ## Blocked — needs the owner
 | What | Why it matters | Exact action |
 |---|---|---|
-| **$20 motion test** (Kling via fal.ai, the 6–7 S1 opening shots, retries included; Hailuo control) | The primary gate for the launch direction | Approve. Then: create a fal.ai account with $20 prepaid, add the API key as an environment network secret (never in chat or git), allow `fal.run`, `queue.fal.run`, `fal.media`, `v3.fal.media`. Claude verifies official prices and terms before the first call. Plan: [motion-test-plan.md](production/pilots/A1-animated/motion-test-plan.md) |
+| $20 motion test (Kling via fal.ai) | **Deprioritised:** the owner wants the course verified first, and the 2D-rig route now gives genuine motion at $0 | Approve. Then: create a fal.ai account with $20 prepaid, add the API key as an environment network secret (never in chat or git), allow `fal.run`, `queue.fal.run`, `fal.media`, `v3.fal.media`. Claude verifies official prices and terms before the first call. Plan: [motion-test-plan.md](production/pilots/A1-animated/motion-test-plan.md) |
 | D-0008 inbox cap split | Owner reviews used up the scheduled cap today (12/8) | "approve D-0008" or leave as is |
 | Channel creation + phone verification | Needed before any launch | Owner, when a direction is approved for launch |
 | ChatGPT's GitHub connector | ChatGPT could not read the repo at ~16:40 | Reconnect GitHub in ChatGPT settings |
