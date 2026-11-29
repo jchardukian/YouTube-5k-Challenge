@@ -169,13 +169,15 @@ def main():
         p.map(render_shot, jobs)
     frame_no = sum(counts)
     vid = frame_no / FPS
-    # quiet generated drone bed + voice
+    # original code-composed score (production/engine/score.py) ducked under the voice
+    score = os.path.join(work, "score.wav")
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "score.py"), score, f"{vid:.2f}"],
+                   check=True, stdout=subprocess.DEVNULL)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(work, "f%05d.jpg"),
-                    "-i", os.path.join(work, "voice.wav"),
-                    "-f", "lavfi", "-t", f"{vid:.2f}", "-i", "anoisesrc=color=brown:amplitude=0.02,lowpass=f=180,volume=0.5",
-                    "-f", "lavfi", "-t", f"{vid:.2f}", "-i", "sine=frequency=55:sample_rate=48000,volume=0.025",
-                    "-filter_complex", "[1:a]aresample=48000,apad[v];[2:a]aresample=48000[n];[3:a]tremolo=f=0.15:d=0.6[s];"
-                    f"[v][n][s]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={vid - 1.2:.2f}:d=1.2[a]",
+                    "-i", os.path.join(work, "voice.wav"), "-i", score,
+                    "-filter_complex", "[1:a]aresample=48000,apad,asplit=2[v][sc];[2:a]aresample=48000,volume=0.55[m];"
+                    "[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=600[md];"
+                    f"[v][md]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={vid - 1.5:.2f}:d=1.5[a]",
                     "-map", "0:v", "-map", "[a]", "-t", f"{vid:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", a.out], check=True)
     subprocess.run(["rm", "-rf", work])
