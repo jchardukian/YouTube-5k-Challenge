@@ -1,0 +1,10 @@
+{
+ "bedroom": {"file": "bedroom.png", "bright": 0.8, "tint": "#1A2A48", "tint_a": 0.25},
+ "bus": {"file": "bus.png", "bright": 0.85},
+ "dad_room": {"file": "dad_room.png", "bright": 1.0},
+ "dawn_room": {"file": "dawn_room.png"},
+ "flat": {"file": "flat.png", "bright": 0.75, "tint": "#1A2238", "tint_a": 0.2},
+ "front_door": {"file": "front_door.png", "bright": 0.8, "tint": "#2A3A60", "tint_a": 0.2},
+ "office": {"file": "office.png"},
+ "street": {"file": "street.png"}
+}

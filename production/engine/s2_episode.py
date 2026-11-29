@@ -2186,11 +2186,9 @@ def taxi_hug(ctx, t, d, T):  # v3: a real animated hug. A: the approach (both fa
     if t < CUT:  # A: medium-wide, profile-ish: he walks in, she turns and steps to him, arms opening
         ctx.save()
         cam(ctx, 1.0, 960, 560)
-        for i in range(6):
-            terrace(ctx, -120 + i * 380, 380, 120, 760, ["#2E4A5E", "#7A2E2E", "#3E5E3A"][i % 3], win_c="#FFD8A0")
+        plate(ctx, "street", blur=2)
+        rect(ctx, 0, 0, W, H, "#F2C890", 0.15)
         r.radial_light(ctx, 1500, 300, 1100, "#FFD58A", 0.45)
-        rect(ctx, 0, 760, W, 40, "#9C968E")
-        rect(ctx, 0, 800, W, 300, "#6E6A66")
         car(ctx, 1640, 930, s=1.15, facing=-1, lights=0.6, body="#E8B84A", T=T)
         rect(ctx, 1880, 760, 150, 200, "#6A2A2A")
         arrive = win(t, 0.0, 1.5)
@@ -2334,7 +2332,7 @@ def rows():
 
 
 # v2: the shot table (fn column) decides which function draws each shot
-SHOTS = {int(x["shot"]): globals()[x["fn"]] for x in rows()}
+SHOTS = {int(x["shot"]): globals().get(x["fn"]) for x in rows()}  # rebuilt at the end of the module (v4 overrides)
 FN = {int(x["shot"]): x["fn"] for x in rows()}
 CHARACTER_SHOTS = [sid for sid, fn in FN.items() if fn not in ("hook_snap", "dad_insert", "s03", "s04", "s12", "s17", "s22", "s26", "s30", "end_card")]
 SFX = {"hook_snap": [(0.15, "tick")], "s03": [("notch", "tick")], "s10": [(5.4, "tick")], "s24": [("wind", "ratchet")],
@@ -2608,6 +2606,223 @@ def main():
             f.write(f"{sid:02d} {FN[sid]:12s} {st:7.2f} {dur:5.2f}\n")
     subprocess.run(["rm", "-rf", work])
     print(a.out, f"{total:.1f}s")
+
+
+
+# ---------------------------------------------------------------- v4: painted master plates replace the code-drawn sets
+# One plate per location (production/pilots/S2-phone-first-touch/plates/, our own local SDXL output), reused by every
+# shot in that location; shots keep their code-drawn props and characters on top. Late binding: shots call these names.
+def father_room(ctx, sun=1.0, squares=True, window_at=None, floor_y=820):
+    plate(ctx, "dad_room", z=1.0 + 0.0 * sun)
+
+
+def office(ctx, T, dead=True):
+    plate(ctx, "office")
+    if dead:
+        rect(ctx, 0, 0, W, H, "#0A1414", 0.12)
+
+
+def bus_inside(ctx, T, cam_x=0):
+    plate(ctx, "bus", fx=960 + cam_x)
+
+
+def bedroom_dark(ctx, blue=0.25, dawn=0.0):
+    plate(ctx, "bedroom")
+    if dawn:
+        rect(ctx, 0, 0, W, H, "#F2B35E", 0.12 * dawn)
+
+
+
+# ---------------------------------------------------------------- v4 acting pass (review round 3): faces sell the peaks
+def react_hurt(ctx, t, d, T):  # CU Jonah: "It's fine, Jonah." lands; eyes well, he swallows, can't hold her look
+    ctx.save()
+    cam(ctx, push(t, d, 1.0, 1.08), 960, 520)
+    plate(ctx, "dad_room", blur=4)
+    fall = win(t, 0.3, 1.2)
+    sw = win(t, 1.6, 2.0) - win(t, 2.2, 2.7)
+    down = win(t, 2.8, 3.6)
+    p = dict(x=900, y=2250, s=2.8, head_tilt=lerp(0, -5, fall), look_x=lerp(0.5, 0.35, fall), look_y=lerp(0.1, 0.8, down),
+             slump=0.12 * down, swallow=max(0.0, sw), tear_side=1)
+    p = r.expr(p, "welling", fall)
+    p["tear"] = 0.45 * fall + 0.5 * win(t, 2.4, 3.8)
+    jonah(ctx, p, T, key=(1, -0.4), key_color=SUN, floor_shadow=False, shade=0.55, rim=0.85)
+    ctx.restore()
+    r.vignette(ctx, 0.5)
+
+
+def react_shame(ctx, t, d, T):  # CU Jonah, eyes down; the tear goes; he wipes nothing, just looks at the phone
+    ctx.save()
+    cam(ctx, push(t, d, 1.04, 1.14), 1000, 500)
+    plate(ctx, "dad_room", blur=4)
+    rect(ctx, 0, 0, W, H, "#1A1208", 0.08)
+    drop = win(t, 0.4, 2.0)
+    close = win(t, d - 1.6, d - 0.8)
+    p = dict(x=1060, y=2250, s=2.8, facing=-1, head_tilt=lerp(2, 7, drop), eye_open=lerp(1.0, 0.15, close), look_x=-0.2,
+             slump=0.25 * drop, tear_side=-1)
+    p = r.expr(p, "ashamed", 1.0)
+    p["tear"] = 0.6 + 0.4 * drop
+    jonah(ctx, p, T, key=(-1, -0.4), key_color=SUN, floor_shadow=False, shade=0.6, rim=0.8)
+    ctx.restore()
+    r.vignette(ctx, 0.55)
+
+
+def mari_holding(ctx, t, d, T):  # CU Mari: her eyes drop from his face to the phone in his hand. "You're still holding it."
+    ctx.save()
+    cam(ctx, push(t, d, 1.0, 1.07), 900, 480)
+    plate(ctx, "dad_room", blur=5)
+    see = win(t, 0.5, 1.3)
+    hurt = win(t, 1.2, 2.2)
+    p = dict(x=820, y=2200, s=2.7, head_tilt=lerp(0, -4, hurt), look_x=lerp(0.55, 0.75, see), look_y=lerp(0.0, 0.95, see),
+             mouth_open=talk(CUR[0], t), tear_side=1)
+    p = r.expr(p, "hurt", hurt)
+    p["tear"] = 0.5 * hurt
+    p["mouth"] = lerp(0.0, -0.55, hurt)
+    mari(ctx, p, T, key=(1, -0.4), key_color=SUN, floor_shadow=False, shade=0.5, rim=0.85)
+    ctx.restore()
+    # his hand and the lit phone, soft in the foreground, lower right: the thing she is looking at
+    r.radial_light(ctx, 1520, 820, 640, CORD_C, 0.32)
+    phone(ctx, 1540, 800, 260, 460, rot=math.radians(-12), screen=scr_feed(T * 20, dim=0.8), glow=0.8)
+    hand(ctx, 1760, 1000, math.radians(-160), 340, grip=0.7, flip=True)
+    cord(ctx, (1820, 1070), (1640, 1060), sag=40, width=9)
+    r.vignette(ctx, 0.5)
+
+
+def s20(ctx, t, d, T):  # MCU Mari: "It's fine, Jonah." Presses the tape flat, then looks up at him, eyes wet
+    ctx.save()
+    cam(ctx, push(t, d, 1.0, 1.06), 900, 520)
+    plate(ctx, "dad_room", blur=3)
+    ctx.restore()
+    press = win(t, 0.2, 0.8)
+    up = win(t, 1.0, 1.8)
+    p = dict(x=900, y=1480, s=2.0, sit=1, head_tilt=-3, look_y=lerp(0.95, -0.1, up), look_x=lerp(-0.2, 0.4, up),
+             l_sh=24, l_el=82, r_sh=lerp(-24, -12, press), r_el=lerp(-82, -66, press), mouth_open=talk(20, t), tear_side=-1)
+    p = r.expr(p, "hurt", 0.4 + 0.5 * up)
+    p["mouth"] = lerp(-0.1, 0.25, up) - 0.4 * win(t, 2.2, 3.0)  # a small brave smile that doesn't hold
+    pat, hands = grouped(ctx, lambda: mari(ctx, p, T, key=(0.8, -0.6), key_color=SUN, shade=0.55, rim=0.9,
+                                           floor_shadow=False))
+    ctx.set_source(pat)
+    ctx.paint()
+    box(ctx, 380, 1010, 1120, 300, tape=False, label="DAD")
+    rect(ctx, 600, 968, 600, 28, "#D9C9A0", 0.9)
+    repaint_around(ctx, pat, [hands["L"], hands["R"]], 34 * hands["k"])
+    r.vignette(ctx, 0.55)
+
+
+_taxi_hug_v3 = taxi_hug
+
+
+def taxi_hug(ctx, t, d, T):  # v4: A as v3 on the painted street; B: Mari faces us, crumpling into a smile, his back to camera
+    CUT = 2.0
+    if t < CUT:
+        return _taxi_hug_v3(ctx, t, d, T)
+    u = t - CUT
+    wrap = win(u, 0.0, 0.8)
+    squeeze = win(u, 0.8, 1.15) - 0.6 * win(u, 1.15, 1.8)
+    sway = math.sin(u * 1.5) * win(u, 1.6, 2.6)
+    ctx.save()
+    cam(ctx, 1.0 + 0.05 * win(u, 0, d - CUT), 960, 520)
+    plate(ctx, "street", blur=7)
+    rect(ctx, 0, 0, W, H, "#F2C890", 0.22)
+    r.radial_light(ctx, 1450, 260, 1300, "#FFD58A", 0.5)
+    ctx.restore()
+    ctx.save()
+    ctx.translate(960, 1080)
+    ctx.rotate(math.radians(0.8 * sway))
+    ctx.scale(1.0 - 0.02 * squeeze, 1.0 + 0.01 * squeeze)
+    ctx.translate(-960, -1080)
+    # Mari faces camera over his shoulder: surprise -> crumple into a crying smile, eyes close on the squeeze
+    feel = win(u, 0.3, 1.4)
+    close = win(u, 1.0, 1.6) * (1 - win(u, 2.8, 3.3))
+    mp = dict(x=1060 - 40 * wrap, y=1850 + 10 * squeeze, s=2.15, head_tilt=lerp(0, -12, wrap) - 3 * squeeze,
+              eye_open=lerp(1.0, 0.12, close), look_x=-0.1, tear_side=1)
+    mp = r.expr(mp, "overwhelmed_smile", feel)
+    pat, hands = grouped(ctx, lambda: mari(ctx, mp, T, key=(1, -0.4), key_color="#FFD58A", floor_shadow=False, shade=0.4,
+                                           rim=0.85))
+    ctx.set_source(pat)
+    ctx.paint()
+    # Jonah from behind, nearer camera, lower left: curly head, orange hoodie shoulders
+    jx, jy = 660 - 30 * wrap, 760 + 10 * squeeze
+    ctx.save()
+    ctx.translate(jx, jy)
+    ctx.rotate(math.radians(lerp(0, 7, wrap) + 2 * squeeze))
+    ctx.set_source_rgba(*hexc(r.JONAH["hoodie_shade"]))
+    ctx.move_to(-430, 420)
+    ctx.curve_to(-420, 120, -300, 40, -110, 20)
+    ctx.line_to(110, 20)
+    ctx.curve_to(300, 40, 420, 120, 430, 420)
+    ctx.close_path()
+    ctx.fill()
+    ctx.set_source_rgba(*hexc(r.JONAH["hoodie"]))
+    ctx.move_to(-330, 420)
+    ctx.curve_to(-320, 160, -240, 70, -100, 50)
+    ctx.line_to(100, 50)
+    ctx.curve_to(240, 70, 320, 160, 330, 420)
+    ctx.close_path()
+    ctx.fill()
+    ctx.set_source_rgba(*hexc(r.JONAH["skin_shade"]))
+    ctx.rectangle(-55, -40, 110, 90)
+    ctx.fill()
+    ctx.set_source_rgba(*hexc(r.JONAH["hair"]))
+    ctx.save()
+    ctx.scale(1.0, 1.08)
+    ctx.arc(0, -150, 165, 0, 2 * math.pi)
+    ctx.restore()
+    ctx.fill()
+    for dx, dy, rr in ((-120, -250, 70), (-20, -300, 80), (100, -260, 72), (150, -150, 60), (-160, -140, 58)):
+        ctx.arc(dx, dy, rr, 0, 2 * math.pi)
+        ctx.fill()
+    for side in (-1, 1):  # ears catch the dawn light
+        ctx.set_source_rgba(*hexc(r.JONAH["skin"]))
+        ctx.save()
+        ctx.translate(side * 160, -110)
+        ctx.scale(30, 44)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.fill()
+    ctx.set_source_rgba(1.0, 0.85, 0.55, 0.35)  # rim on the hair
+    ctx.set_line_width(10)
+    ctx.arc(0, -165, 170, math.radians(-80), math.radians(10))
+    ctx.stroke()
+    ctx.restore()
+    # her arms come round him: near forearm across his back, far hand on his shoulder; both press on the squeeze
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    sx0, sy0 = jx + 420, jy + 170            # her elbow, beside his body
+    ex1 = lerp(jx + 330, jx - 40 + 14 * squeeze, wrap)
+    ey1 = lerp(jy + 300, jy + 190, wrap)
+    ctx.set_source_rgba(*hexc(MARI["hoodie_shade"]))
+    ctx.set_line_width(96)
+    ctx.move_to(sx0, sy0)
+    ctx.line_to(ex1, ey1)
+    ctx.stroke()
+    ctx.set_source_rgba(*hexc(MARI["hoodie"]))
+    ctx.set_line_width(80)
+    ctx.move_to(sx0, sy0 - 6)
+    ctx.line_to(ex1, ey1 - 6)
+    ctx.stroke()
+    for (hx, hy, rot) in ((ex1 - 50, ey1 - 4, 0.2),):
+        ctx.save()
+        ctx.translate(hx, hy)
+        ctx.rotate(rot)
+        ctx.set_source_rgba(*hexc(MARI["skin_shade"]))
+        ctx.save()
+        ctx.scale(66, 50)
+        ctx.arc(0, 0, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.fill()
+        ctx.set_source_rgba(*hexc(MARI["skin"]))
+        ctx.save()
+        ctx.scale(60, 44)
+        ctx.arc(0, -3, 1, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.fill()
+        ctx.restore()
+    ctx.restore()
+    r.vignette(ctx, 0.4)
+    tick = win(t, 3.4, 4.0)
+    counter(ctx, 1 if t > 3.7 else 0, pop=tick if 0 < tick < 1 else 0.0)
+
+
+SHOTS = {int(x["shot"]): globals()[x["fn"]] for x in rows()}  # v4: bind the final (overridden) shot functions
 
 
 if __name__ == "__main__":

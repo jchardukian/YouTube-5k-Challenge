@@ -15,7 +15,7 @@ shot,section,fn,dur_s,framing,action,overlay_text,line,speaker,pre_s,post_s
 14,HOUSE,s19,4.75,"doorway POV, push-in",Dad's room packed; Mari on the floor taping the last box,,Mari packed Dad's room. Alone.,NARRATOR,0,0.75
 15,LOW POINT,s20,3.25,MCU Mari,presses the last strip of tape flat,,"It's fine, Jonah.",MARI,0,0.75
 16,LOW POINT,react_hurt,4.6,"CU Jonah, slow push","the words land: head drops, shoulders sag (silence)",,,,0,0.75
-17,LOW POINT,s21,4.95,"over Mari's shoulder, push-in",her eyes drop to the phone in his hand; he sees it,,You're still holding it.,MARI,0,0.75
+17,LOW POINT,mari_holding,4.95,"CU Mari, push-in",her eyes drop to the phone in his hand; he sees it,,You're still holding it.,MARI,0,0.75
 18,LOW POINT,s22,3.05,ECU wrist,"the cord at its shortest, a tight glowing coil (silence)",,,,0,0.75
 19,LOW POINT,react_shame,5.15,"CU Jonah, eyes down",shame; head drops; slow push,,A few seconds at a time. Until the morning was gone.,NARRATOR,0,1.35
 20,TURN,s24,6.75,MS Mari,"she lifts Dad's wind-up clock from the last box and holds it, hesitating",,One last thing in the box. Dad's wind-up clock.,NARRATOR,0,2.75
