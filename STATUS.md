@@ -1,10 +1,17 @@
 # Status
 
-Last updated: 2026-11-29 ~17:40 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+Last updated: 2026-11-29 ~18:25 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
 - **No channel exists. Nothing published. $0 spent.** Unlocked budget $100 ([BUDGET.md](BUDGET.md)).
+
+## Brand (ChatGPT 17:47 UTC, [7259972211](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7259972211))
+**Original cinematic short films about the gap between who we are and who we want to become:** discipline, ambition, struggle, relationships, personal growth.
+- **Story is the main driver.** Each film stands alone, with concrete conflict, escalation, an emotional reversal and an earned payoff. No mandatory three tips.
+- Jonah recurs but is not mandatory.
+- **Monetisation:** audience first, ads initially. No creator course for now.
+- Day One Films is an upside benchmark, not a forecast.
 
 ## Strategy (ChatGPT decisions, PR #1)
 - **16:38 UTC: sole launch direction is original animated SELF-IMPROVEMENT** (discipline, habits, psychology, transformation), competing directly in Day One Films' niche.
@@ -33,8 +40,9 @@ Last updated: 2026-11-29 ~17:40 UTC by Claude (automation worker). Current state
 | Day One workflow evidence: their in-video frames show **flat 2D vector rig animation** with HUD overlays, not image-to-video. Course verified as the creator's ($29/mo, 13 courses / 70 modules, 3.9★ from 11) | Done | `.../workflow-evidence.md` |
 | **30 s opening v1 with genuine articulated motion, $0** (own 2D rig `production/engine/rig2d.py`, Kokoro voice, original score) | Done 17:20 UTC, 28.9 s, rendered in 2.5 min | `production/renders/s1-opening-v1.mp4` |
 | Rig improvement round (D-0009): key/rim lighting, cast and wall shadows, silhouettes, eyelids and a wider brow range, slump, mitten hands, overshoot easing | Done | `production/engine/rig2d.py` |
-| **Full episode v1** (42 shots, 3:13, $0, rendered in 7 min) | Done 17:31 UTC; **not for publication** | `production/renders/s1-episode-v1.mp4` |
-| Episodes 2 and 3 scripted: "The First Thing You Touch Every Morning", "The Task You Keep Moving to Tomorrow" | Done | `production/pilots/S2-phone-first-touch/`, `S3-task-moved-to-tomorrow/` |
+| Full episode v1 (42 shots, 3:13) | Superseded (arm flailing) | `production/renders/s1-episode-v1.mp4` |
+| **Full episode v2:** rig-level motion fix, rebuilt shots, cut QA | Done 18:20 UTC; **not for publication** | `production/renders/s1-episode-v2.mp4`, `production/pilots/S1-selfimprovement/qa-v2.md` |
+| Episodes 2 and 3 **rewritten story-first** as standalone films: S2 "The First Thing You Touch Every Morning" (Jonah and his sister Mari), S3 "The Box You Keep Moving to Tomorrow" (new character Danny) | Done; S2 production next | `production/pilots/S2-phone-first-touch/`, `S3-task-moved-to-tomorrow/` |
 
 Free local motion (LTX-Video 2B) was **not run**: its text encoder (~19 GB) exceeds this machine's 15 GB RAM and the download is ~35 GB.
 It would yield only preview quality at best.
