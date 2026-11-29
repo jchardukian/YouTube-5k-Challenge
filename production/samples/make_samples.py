@@ -155,7 +155,7 @@ def a_escapes(d, t, dur):
 def a_next(d, t, dur):
     d.rectangle([0, 0, W, H], fill=(10, 14, 22))
     d.text((80, 230), "NEXT IN THE SERIES", font=font(30), fill=ACCENT)
-    d.text((80, 290), "How 5,000 Sailors Actually Lived", font=font(56), fill=PAPER)
+    d.text((80, 290), "How 3,000 Sailors Actually Lived", font=font(56), fill=PAPER)
     d.text((80, 360), "Inside a WWII Aircraft Carrier", font=font(56), fill=PAPER)
 
 
@@ -164,7 +164,7 @@ SAMPLE_A = [
     ("It ran for twenty nine years, until nineteen sixty three.", a_timeline),
     ("The island had no fresh water of its own. Every drop arrived by boat.", a_water),
     ("In those years, thirty six men tried to escape, in fourteen separate attempts.", a_escapes),
-    ("Next in the series: how five thousand sailors actually lived inside a World War Two aircraft carrier.", a_next),
+    ("Next in the series: how three thousand sailors actually lived inside a World War Two aircraft carrier.", a_next),
 ]
 
 # ---------------------------------------------------------------- Sample B

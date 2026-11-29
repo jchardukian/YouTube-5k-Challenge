@@ -7,9 +7,9 @@ D-0004 (format decision) is still open. These pilots are its test material, not 
 
 | # | Pilot | Template | Script | Thumbnail mock | Status |
 |---|---|---|---|---|---|
-| P1 | How Alcatraz Actually Worked, Day to Day | F1 | [script](P1-alcatraz/script.md) | [png](P1-alcatraz/thumbnail-mock.png) | draft script; needs fact-check |
-| P2 | How 3,000 Sailors Actually Lived Inside a WWII Aircraft Carrier (was "5,000": sources give ~2,600–3,448 for USS Intrepid) | F1 | [script](P2-wwii-carrier/script.md) | [png](P2-wwii-carrier/thumbnail-mock.png) | draft script; needs fact-check |
-| P3 | Anatomy of the Antwerp Diamond Heist | F3 | [script](P3-antwerp-heist/script.md) | [png](P3-antwerp-heist/thumbnail-mock.png) | draft script; needs fact-check + legal read |
+| P1 | How Alcatraz Actually Worked, Day to Day | F1 | [script](P1-alcatraz/script.md) | [png](P1-alcatraz/thumbnail-mock.png) | draft (~1,530–1,640 words); all citations snippet-only; needs fact-check |
+| P2 | How 3,000 Sailors Actually Lived Inside a WWII Aircraft Carrier (was "5,000": sources give ~2,600–3,448 for USS Intrepid) | F1 | [script](P2-wwii-carrier/script.md) | [png](P2-wwii-carrier/thumbnail-mock.png) | draft (~1,530–1,640 words); all citations snippet-only; needs fact-check |
+| P3 | Anatomy of the Antwerp Diamond Heist | F3 | [script](P3-antwerp-heist/script.md) | [png](P3-antwerp-heist/thumbnail-mock.png) | draft (~1,536 words, 6 [UNVERIFIED]); snippet-only; needs fact-check + legal read |
 | P4 | How the Titanic's Kitchens Fed 2,200 People | F1 | not started | — | next run |
 | P5 | Anatomy of the Bangladesh Bank Heist | F3 | not started | — | next run |
 
