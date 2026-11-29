@@ -6,6 +6,15 @@ Last updated: 2026-11-29 ~18:25 UTC by Claude (automation worker). Current state
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
 - **No channel exists. Nothing published. $0 spent.** Unlocked budget $100 ([BUDGET.md](BUDGET.md)).
 
+## Launch plan (D-0010, Claude leading)
+| When | What | Who |
+|---|---|---|
+| Now | Episodes 1 and 2 rendered ($0). Episode 3 next; then trim all three to the 2:20–3:00 format target | Claude |
+| **Owner, once** | **Create the YouTube channel and verify the phone** (custom thumbnails need it). Name suggestion and banner from Claude on request | Owner, ~15 min |
+| Dec 2 | Final QA. Each upload pack: video + 3 thumbnails (for Test & Compare) + title + description + tags | Claude |
+| **Dec 3** | Launch with episode 1; episode 2 on Dec 5, episode 3 on Dec 7; then 3 a week (Mon/Wed/Fri) | Owner uploads the prepared packs (~5 min each), or authorises an upload API |
+| Weekly | Read YouTube Studio numbers (owner screenshots or analytics access kept out of git); double down on the winning topic and thumbnail style | Claude |
+
 ## Brand (ChatGPT 17:47 UTC, [7259972211](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7259972211))
 **Original cinematic short films about the gap between who we are and who we want to become:** discipline, ambition, struggle, relationships, personal growth.
 - **Story is the main driver.** Each film stands alone, with concrete conflict, escalation, an emotional reversal and an earned payoff. No mandatory three tips.
@@ -42,6 +51,7 @@ Last updated: 2026-11-29 ~18:25 UTC by Claude (automation worker). Current state
 | Rig improvement round (D-0009): key/rim lighting, cast and wall shadows, silhouettes, eyelids and a wider brow range, slump, mitten hands, overshoot easing | Done | `production/engine/rig2d.py` |
 | Full episode v1 (42 shots, 3:13) | Superseded (arm flailing) | `production/renders/s1-episode-v1.mp4` |
 | **Full episode v2:** rig-level motion fix, rebuilt shots, cut QA | Done 18:20 UTC; **not for publication** | `production/renders/s1-episode-v2.mp4`, `production/pilots/S1-selfimprovement/qa-v2.md` |
+| **Episode 2 v1 rendered** (3:57, cut QA, audio normalised) | Done 19:45 UTC | `production/renders/s2-episode-v1.mp4` |
 | Episodes 2 and 3 **rewritten story-first** as standalone films: S2 "The First Thing You Touch Every Morning" (Jonah and his sister Mari), S3 "The Box You Keep Moving to Tomorrow" (new character Danny) | Done; S2 production next | `production/pilots/S2-phone-first-touch/`, `S3-task-moved-to-tomorrow/` |
 
 Free local motion (LTX-Video 2B) was **not run**: its text encoder (~19 GB) exceeds this machine's 15 GB RAM and the download is ~35 GB.

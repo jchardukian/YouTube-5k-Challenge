@@ -12,6 +12,7 @@ ChatGPT owns strategic and creative decisions; Claude records implementation dec
 ## Open
 | ID | Decision | Owner | Inputs | Status |
 |---|---|---|---|---|
+| D-0010 | Claude leads production; match the reference format (length, structure, packaging, cadence), never its identity | Owner | [0010](0010-claude-leads-format-match.md) | Decided |
 | D-0009 | Articulated 2D rig pipeline approved; no course; no paid video; one improvement round then the full episode; script eps 2–3 | Owner + ChatGPT | [0009](0009-2d-rig-pipeline-approved.md) | Decided |
 | D-0008 | Count owner-requested reviews separately from the scheduled inbox start cap | Owner | [0008](0008-inbox-cap-owner-reviews.md) | **Proposed; owner approval needed** |
 | D-0007 | Cut dispatch latency: add an event-triggered task (GitHub PR label) alongside the hourly one | Owner | [0007](0007-dispatch-latency-options.md) | **Owner action needed** |
