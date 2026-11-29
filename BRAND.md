@@ -27,7 +27,7 @@ A film is not uploaded until it passes all of these:
 
 **Picture**
 - At least 60% of shots are medium or closer; Jonah is never a small figure in an empty dark room for more than one shot in a row.
-- Every shot has motion that carries meaning (an action, a reaction or a camera move); no static hold longer than 4 s.
+- Every shot is intentional. Stillness is allowed when it is chosen (a held close-up after a hard line can beat any pan); a hold with nothing to look at is not. No camera move without a reason.
 - Faces read at phone size: emotions are pushed, not neutral.
 - Scenes are lit and readable. Darkness is used for one beat, not as the default.
 
@@ -43,5 +43,8 @@ A film is not uploaded until it passes all of these:
   - **9** = clearly better than Day One in that category.
   - **10** = best in the niche.
 - The reviewer sees Day One frames side by side with ours (public thumbnail-frame URLs viewed during the review, never committed). It must name, per category, where we are worse than the benchmark.
+- **What the review covers:** the actual animation, judged from sequential frame strips (not single stills); story; sound (voice, mix, score); emotional impact; and the thumbnail at phone size (about 168x94 px on a feed).
+- **Owner check:** an internal score alone doesn't prove we match Day One. Before upload, the owner watches the film on a phone next to a recent Day One video and confirms.
+- **The biggest edge:** viewers invested in Jonah's progress. The counter only supports this; the character and the stories must earn it.
 - Each round is logged in the episode folder as `qa-vN-review.md`, with the scores and the fix list.
 - Fixes that recur go into [production/quality-playbook.md](production/quality-playbook.md), so later films start closer to 8.
