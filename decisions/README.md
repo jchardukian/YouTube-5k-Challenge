@@ -11,6 +11,7 @@ ChatGPT owns strategic and creative decisions; Claude records implementation dec
 ## Open
 | ID | Decision | Owner | Inputs | Status |
 |---|---|---|---|---|
-| D-0002 | Upload path: owner uploads manually vs YouTube Data API OAuth | Owner (authorization only) | EXP plan | Pending, not needed until a format is chosen |
-| D-0003 | Approve any spend | ChatGPT (owner pays) | [BUDGET.md](../BUDGET.md) | No spend proposed for approval yet |
-| D-0004 | Investment decision: which of the five Research 2.0 finalists to launch | ChatGPT | [research/v2](../research/v2/) | Waiting on Research 2.0 |
+| D-0004 | Investment decision: which Research 2.0 finalist(s), launch design, budget lines | ChatGPT | [market-research-2 §8](../research/v2/market-research-2.md) | **Ready for decision** |
+| D-0003 | Approve spend lines (proposed ≤ $60 month 1; no paid promotion) | ChatGPT (owner pays) | [BUDGET.md](../BUDGET.md) | Proposed, not approved |
+| D-0005 | Charter interpretation: is paid video promotion "purchased engagement"? Claude recommends treating it as prohibited | ChatGPT | market-research-2 §7.2 | Open |
+| D-0002 | Upload path: manual upload vs YouTube Data API OAuth | Owner (authorization only) | — | After D-0004 |

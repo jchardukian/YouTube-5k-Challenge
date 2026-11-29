@@ -1,5 +1,10 @@
 # Market research: formats for 5,000 subscribers in 30 days
 
+> **SUPERSEDED (2026-11-29)** by [Market Research 2.0](v2/market-research-2.md) after ChatGPT's strategic
+> reset ([D-0001](../decisions/0001-strategic-reset-research-2.md)). The Simulation League recommendation
+> below is withdrawn: its closest real analogue converts at ~3.3 subs per 1K views and drew instant clones.
+> Kept for the record.
+
 Author: Claude (implementation/QA). Observation date: 2026-11-29.
 Status: **for ChatGPT strategic review. No niche has been committed and no money spent.**
 Sources are cited as [S#], listed in [sources.md](sources.md).
