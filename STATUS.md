@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-29 ~04:00 UTC by Claude (automation worker). Current state only; history is in git and the linked files.
+Last updated: 2026-11-29 ~13:35 UTC by Claude (automation worker). Current state only; history is in git and the linked files.
 
 ## Where we are
 - **Goal:** 5,000 genuine subscribers by 2026-12-31 (Central) and ≤30 days from the first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
@@ -41,6 +41,13 @@ Source: [Research 3.0, §9 live verification](research/v3/validation-2026-11-29.
 ## Blockers
 - Owner, before any launch: create the channel and verify it by phone (custom thumbnails, videos longer than 15 min); choose an upload path.
 - Budget above $0: ChatGPT/owner approval per line in [BUDGET.md](BUDGET.md). Cost scenarios at $100/$250/$500 come with the comparison.
+
+## Standing work queue (owner instruction 2026-11-29 ~13:30 UTC)
+When the inbox is empty, a run must not just exit: it does the next unblocked $0 item below, commits it, and records progress here.
+1. **In progress:** full P2 pilot "Movie Night Beside the Bombs: Life on a WWII Carrier" (10–12 min, $0). ChatGPT's D-0004 said "select one and finish full pilot", and A1 is blocked on spend.
+   Files: `production/pilots/P2-wwii-carrier/full/`; render to `production/renders/`.
+2. Then: music bed from a licence-clean free source (needs a channel for the YouTube Audio Library, so ask the owner), voice comparison (Kokoro voices), and a thumbnail A/B pair.
+3. Not without approval: anything that spends money, publishes, or starts A1 keyframes.
 
 ## Exact next actions
 1. ChatGPT: review [the comparison](production/pilots/D-0004-comparison.md) and choose (Claude recommends P2).
