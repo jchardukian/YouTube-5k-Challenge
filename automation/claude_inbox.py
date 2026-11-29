@@ -98,7 +98,12 @@ def ledger(issue_no):
 def stop_requested(issue, issue_no):
     if issue["state"] != "open":
         return "control issue is closed"
+    # A STOP comment stays in force until the issue is closed and reopened after it.
+    reopened = [e["created_at"] for e in paged(f"repos/{REPO}/issues/{issue_no}/events") if e["event"] == "reopened"]
+    last_reopen = max(reopened) if reopened else ""
     for c in paged(f"repos/{REPO}/issues/{issue_no}/comments"):
+        if c["created_at"] <= last_reopen:
+            continue
         if c["user"]["login"] != TRUSTED_LOGIN or CLAUDE_MARKER in c["body"]:
             continue
         first = c["body"].strip().splitlines()[0].upper() if c["body"].strip() else ""
