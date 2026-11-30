@@ -65,3 +65,4 @@ checked at the time of purchase.
 |---|---|---|
 | 2026-11-30 | Owner bought $10 of fal.ai credit (Black Friday bonus: $20 credit), one-time, auto-recharge off | $10.00 actual (owner) |
 | 2026-11-30 | fal nano-banana-2/edit: 2 master images of Big Willy | about $0.16 of credit, estimated from fal's listed ~125 images per $10; confirm on the fal dashboard |
+| 2026-11-30 | fal nano-banana-2/edit: 2 ripped masters + 12 kit images (poses, throne, mouths) | about $1.12 of credit, estimated; running total about $1.28 of the $20 credit |

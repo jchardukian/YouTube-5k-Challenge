@@ -34,3 +34,8 @@
 
 - **Backgrounds** are painted plates from free local generation, one per set, reused.
 - **Poses and expressions** come from the puppet kit; the throne needs a seated version of the kit.
+
+## Build (owner, 2026-11-30)
+- **6'6" and ripped:** shredded arms and shoulders, visible veins, a V-taper and a lean waist.
+- **Height shows in full-body shots:** the throne is scaled to him, and he towers over any other character and ducks under doorframes.
+- **He visibly practises what he preaches.** That's what earns him the right to call people out.
