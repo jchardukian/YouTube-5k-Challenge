@@ -59,3 +59,9 @@ checked at the time of purchase.
   - Expected use: about $3–8. The rest is held for retries. Nothing above $50 without new approval.
 - **After that, per video:** $0 for visuals (Claude animates the puppet locally) and $0 for voice if a free voice passes. Any paid voice is a separate decision.
 - **Actual spend to date:** $0.
+
+## Spend log
+| Date (UTC) | Item | Est. cost |
+|---|---|---|
+| 2026-11-30 | Owner bought $10 of fal.ai credit (Black Friday bonus: $20 credit), one-time, auto-recharge off | $10.00 actual (owner) |
+| 2026-11-30 | fal nano-banana-2/edit: 2 master images of Big Willy | about $0.16 of credit, estimated from fal's listed ~125 images per $10; confirm on the fal dashboard |
