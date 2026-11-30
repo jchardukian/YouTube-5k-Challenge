@@ -50,3 +50,12 @@ checked at the time of purchase.
 - **Stop rule:** if the test slice doesn't beat 8/10 on picture, no further spend.
 - **Full episode estimate if adopted:** about $12–15 per 2.5 min film. Within the unlocked $100, that is about 5–6 films before the next $20 unlock.
 - Exact prices are checked on fal's own model pages before the first call.
+
+## Owner approval, 2026-11-30: character creation, one-time, up to $50
+- **Owner's words:** "more than happy to pay up to $50 one time to create the character if there's no ongoing costs for other videos."
+- **Plan:**
+  - About $10 prepaid on fal.ai (the owner creates the account and saves the key in the environment's Network secrets).
+  - Use an image model with reference-based editing to make a consistent puppet kit: base poses, mouth shapes, blinks, expressions.
+  - Expected use: about $3–8. The rest is held for retries. Nothing above $50 without new approval.
+- **After that, per video:** $0 for visuals (Claude animates the puppet locally) and $0 for voice if a free voice passes. Any paid voice is a separate decision.
+- **Actual spend to date:** $0.
