@@ -26,3 +26,11 @@
 ## Rules
 - He must not resemble a real person.
 - Nothing sexual is ever drawn.
+
+## Sets (owner, 2026-11-30): super simple, reused every video
+1. **The throne (home set):** Big Willy in an oversized black-and-gold king's chair, legs wide, shaker in hand. It's the default for long rants and the channel's signature image.
+2. **Walk-and-talk:** waist-up as he walks toward the camera down a street. The background scrolls slowly and he has a slight bob, so no leg animation is needed.
+3. **Gym bench:** between sets, towel on his shoulder. For the fitness rants.
+
+- **Backgrounds** are painted plates from free local generation, one per set, reused.
+- **Poses and expressions** come from the puppet kit; the throne needs a seated version of the kit.
