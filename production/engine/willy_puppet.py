@@ -163,6 +163,13 @@ def render(args):
         i = int(t * FPS)
         lvl = float(env[i]) if i < len(env) else 0.0
         vm = (vis[n] if vis is not None else viseme(lvl, n)) if inf["lipsync"] else None
+        # calmer mouth (owner, 2026-11-30): the wide shapes only on loud, stressed sounds; otherwise a small opening
+        if vm in ("mouth_ah", "mouth_oh") and lvl < 0.65:
+            vm = "mouth_mid"
+        elif vm == "mouth_ee" and lvl < 0.5:
+            vm = "mouth_mid"
+        elif vm == "mouth_mid" and lvl < 0.18:
+            vm = None
         if pose == "base" and beat.get("smirk_end") and u > d - 0.6:
             src = load("smirk_tooth").copy()
         elif vm:
