@@ -108,6 +108,30 @@ def setup(spec):
     return box, info, bg
 
 
+LETTER = {**{c: "mouth_ah" for c in "AH"}, **{c: "mouth_ee" for c in "EIYCSZJ"}, **{c: "mouth_oh" for c in "OUWQR"},
+          **{c: "mouth_fv" for c in "FV"}, **{c: None for c in "MBP"}}
+
+
+def align_visemes(voice, sr, nframes):
+    """per-frame mouth shape from letter timings: a free wav2vec2 model transcribes the (clean) TTS audio with
+    per-character timestamps; letters map to mouth shapes; M/B/P close the lips; gaps over 0.12 s close the mouth."""
+    from transformers import pipeline
+    n16 = int(len(voice) * 16000 / sr)
+    a16 = np.interp(np.linspace(0, len(voice) - 1, n16), np.arange(len(voice)), voice).astype(np.float32)
+    asr = pipeline("automatic-speech-recognition", model="facebook/wav2vec2-base-960h", device=-1)
+    chunks = asr(a16, return_timestamps="char")["chunks"]
+    vis = [None] * nframes
+    events = [(float(c["timestamp"][0]), c["text"]) for c in chunks if c["text"] != " "]
+    for i, (t0, ch) in enumerate(events):
+        t1 = events[i + 1][0] if i + 1 < len(events) else t0 + 0.12
+        if t1 - t0 > 0.18:  # a pause follows: hold the shape briefly, then close
+            t1 = t0 + 0.12
+        shape = LETTER.get(ch.upper(), "mouth_mid")
+        for f in range(int(t0 * FPS), min(nframes, int(math.ceil(t1 * FPS)))):
+            vis[f] = shape
+    return vis
+
+
 def viseme(level, n):
     if level < 0.12:
         return None
@@ -117,7 +141,7 @@ def viseme(level, n):
 
 
 def render(args):
-    n, plan, env, box, info, bg, work = args
+    n, plan, env, box, info, bg, work, vis = args
     t = n / FPS
     beat = plan[-1]
     for b in plan:
@@ -138,7 +162,7 @@ def render(args):
         inf = info[pose]
         i = int(t * FPS)
         lvl = float(env[i]) if i < len(env) else 0.0
-        vm = viseme(lvl, n) if inf["lipsync"] else None
+        vm = (vis[n] if vis is not None else viseme(lvl, n)) if inf["lipsync"] else None
         if pose == "base" and beat.get("smirk_end") and u > d - 0.6:
             src = load("smirk_tooth").copy()
         elif vm:
@@ -199,13 +223,14 @@ def main():
     env = np.clip(env / (np.percentile(env[env > 0], 90) + 1e-9), 0, 1)
     env = np.convolve(env, [0.25, 0.5, 0.25], mode="same")
     box, info, bg = setup(spec)
+    vis = align_visemes(voice, SR, int(t * FPS))
     print("mouth box", box, {p: (v["dx"], v["dy"], v["lipsync"]) for p, v in info.items()})
     work = out + "_work"
     os.makedirs(work, exist_ok=True)
     raw = os.path.join(work, "voice.wav")
     sf.write(raw, voice, SR)
     with Pool(os.cpu_count() or 4) as pool:
-        pool.map(render, [(n, plan, env, box, info, bg, work) for n in range(int(t * FPS))], chunksize=6)
+        pool.map(render, [(n, plan, env, box, info, bg, work, vis) for n in range(int(t * FPS))], chunksize=6)
     pitch = spec.get("pitch", 1.0)
     af = f"asetrate={int(SR * pitch)},aresample={SR},atempo={1 / pitch:.4f}," if pitch != 1.0 else ""
     af += "highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5"
