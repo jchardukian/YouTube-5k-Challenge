@@ -2,21 +2,28 @@
 
 Last updated: 2026-12-01 ~04:45 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
-## Current focus (2026-12-01, updated ~13:40 UTC): direction chosen, pilot package awaiting approval
-- **Benchmark finished.** Five playable versions (A, B, D, E, F) and a 61 s side-by-side: `production/pilots/H1-microwave/bench/out/comparison-all.mp4`.
-  Seedance was skipped by the owner (out of budget).
-- **Finding:** stylised 3D art is the biggest quality lever. Kling 2.5 Turbo Standard on 3D art is the best value, at $0.075 per
-  usable second (measured).
-- **Reuse:** a 16:9 clip auto-reframed to 9:16 at $0 works (demo in `bench/out/`).
-- **Plan:** [`research/v4/production-economics-2026-12-01.md`](research/v4/production-economics-2026-12-01.md). Weekly schedules A–E,
-  long-form-first, about $35–47/week projected (not yet demonstrated).
-- **Spend:** benchmark ~$5.77 of the $10 approval. Evaluation total up to ~$12.6 of the $25 cap, counting the possibly billed
-  timeouts. About $7–10 of fal credit is left.
+## Current focus (2026-12-01, evening): first finished Short done, long-form awaiting approval
+- **V1 done** (not published): `production/pilots/P1-accidental-inventions/out/V1-microwave-short.mp4`, 46.6 s, 1080x1920.
+  - Cost: $4.68, plus up to $0.21 for a timed-out call.
+  - Report and publishing assets: [`V1-report.md`](production/pilots/P1-accidental-inventions/V1-report.md).
+- **Package plan:** [`storyboard.md`](production/pilots/P1-accidental-inventions/storyboard.md), plus the fact-check
+  [`fact-check.md`](production/pilots/P1-accidental-inventions/fact-check.md).
+  - V2 long-form: "5 Inventions That Were Complete Accidents", ~4:30.
+  - Adapted Shorts V3 (X-rays) and V4 (pacemaker).
+  - V1's 10 masters are reused in V2.
+- **New tools:**
+  - `captions_ass.py`: libass captions, real-time.
+  - `short_assemble.py`: EDL → finished Short, with reframes, MMAudio foley, ducking and a 2-pass loudness stage.
+  - `reframe.py`: static and pan modes.
+  - `fal_gen.py`: file inputs and audio outputs.
+- **Spend:** up to ~$17.5 of the $25 evaluation cap. fal credit left: about $2.5–5.6.
 - **Awaiting owner:**
-  1. Choose the art direction and model after watching the comparison.
-  2. Approve the polished Short ($10 cap; fits inside the evaluation cap).
-  3. Approve the long-form pilot plus 2 adapted Shorts ($25 cap; needs new approval and a fal top-up).
-- **Not needed now:** the queue.fal.run secret was only blocking Seedance. Veo, Kling and Hailuo run fine on the direct route.
+  1. Watch V1: picture, voice, foley.
+  2. Approve V2–V4 (cap $25). This requires raising the evaluation cap to ~$43 and a $25 fal top-up.
+  3. Confirm the ElevenLabs plan: the API reports Creator, not Starter.
+- **Next once approved:**
+  1. Character references for Röntgen, Fleming, Coover/Joyner and Greatbatch.
+  2. Then V2 shots, then V3 and V4.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.

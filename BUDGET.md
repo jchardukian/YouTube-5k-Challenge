@@ -80,3 +80,8 @@ checked at the time of purchase.
 | 2026-12-01 | Benchmark F: Hailuo 02 Standard 768p, 3 × 6 s ($0.045/s official) | $0.81 |
 | 2026-12-01 | Reframe test: 1 × 16:9 3D keyframe (~$0.08) + 1 × Kling Standard 5 s clip ($0.21) | ~$0.29 |
 | 2026-12-01 | **Benchmark total ~$5.77 of the $10 approval. fal total about $9.7 confirmed + up to $2.9 possibly billed timeouts = up to ~$12.6 of the $25 evaluation cap.** About $7–10 of the $20 prepaid fal credit remains | |
+| 2026-12-01 | Foley test (MMAudio, 5 s) | ~$0.01 |
+| 2026-12-01 | **V1 microwave Short (inside the evaluation cap, ≤ $10 owner limit):** 15 keyframes $1.20, 8 Kling Std clips $1.68, 1 Kling Pro $0.35, 2 Veo 3.1 Fast $1.00, 1 Hailuo $0.27, MMAudio foley ~$0.18 | $4.68 |
+| 2026-12-01 | V1 clip M2 timed out (HTTP 502 at 300 s); not resubmitted | up to $0.21, possibly billed |
+| 2026-12-01 | **Running evaluation total:** about $14.4 confirmed + up to $3.1 possibly billed timeouts = **up to ~$17.5 of the $25 cap**. fal prepaid credit left: about $2.5–5.6 of $20 | |
+| 2026-12-01 | **Pending owner decision:** V2–V4 (long-form + 2 adapted Shorts), cap $25. Needs (a) the evaluation cap raised to ~$43 and (b) a fal credit top-up of **$25** (the remaining $2.5–5.6 credit isn't enough) | not spent |

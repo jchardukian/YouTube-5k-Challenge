@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Subject-tracked 16:9 -> 9:16 reframe (no extra generation cost).
 
-  python3 reframe.py IN_16x9.mp4 OUT_9x16.mp4 [--x0 0.33]
+  python3 reframe.py IN_16x9.mp4 OUT_9x16.mp4 [--x0 0.33] [--static | --pan 0.7]
 
 Tracks the horizontal centre of on-screen motion (frame differences), weighted toward a starting
 subject position (--x0, fraction of width), smooths it heavily so the virtual camera glides, and
@@ -27,6 +27,8 @@ def frames(path, w, h):
 def main():
     src, out = sys.argv[1], sys.argv[2]
     x0 = float(sys.argv[sys.argv.index("--x0") + 1]) if "--x0" in sys.argv else 0.4
+    pan_to = float(sys.argv[sys.argv.index("--pan") + 1]) if "--pan" in sys.argv else None  # scripted pan x0 -> pan_to
+    static = "--static" in sys.argv
     W, H = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries",
                                     "stream=width,height", "-of", "csv=p=0", src], capture_output=True,
                                    text=True).stdout.strip().split(","))
@@ -42,6 +44,11 @@ def main():
         xs.append(cx)
         prev = f
     xs = np.array(xs or [x0])
+    if static:
+        xs = np.full(len(xs), x0)
+    if pan_to is not None:  # eased virtual pan instead of tracking
+        u = np.linspace(0, 1, len(xs))
+        xs = x0 + (pan_to - x0) * (3 * u ** 2 - 2 * u ** 3)
     k = np.ones(15) / 15  # extra smoothing so the virtual camera glides
     xs = np.convolve(np.pad(xs, 7, mode="edge"), k, mode="valid")
     cw = H * 9 / 16
@@ -53,7 +60,7 @@ def main():
                           "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip()
     icw = int(round(cw)) // 2 * 2
     p_out = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
-                              f"{icw}x{H}", "-r", fps, "-i", "-", "-vf", "scale=1080:1920:flags=lanczos",
+                              f"{icw}x{H}", "-r", fps, "-i", "-", "-vf", "scale=1080:1920:flags=lanczos,unsharp=5:5:0.6:5:5:0.0",
                               "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     i = 0
     while True:

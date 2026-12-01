@@ -52,6 +52,9 @@ def body_for(job):
     for field, key in ((job.get("image_field", "image_url"), "image"), (job.get("end_field", "end_image_url"), "end_image")):
         if job.get(key):
             body[field] = data_uri(job[key], job.get("fit"))
+    for field, path in job.get("files", {}).items():  # raw files (video/audio) sent as data URIs
+        mime = {".mp4": "video/mp4", ".wav": "audio/wav", ".mp3": "audio/mpeg"}.get(os.path.splitext(path)[1], "application/octet-stream")
+        body[field] = f"data:{mime};base64," + base64.b64encode(open(path, "rb").read()).decode()
     if job.get("images"):
         body[job.get("images_field", "image_urls")] = [data_uri(p) for p in job["images"]]
     return body
@@ -87,6 +90,12 @@ def save_outputs(out, name, res):
         p = os.path.join(out, f"{name}.mp4" if i == 0 else f"{name}_{i + 1}.mp4")
         urllib.request.urlretrieve(v["url"], p)
         paths.append(p)
+    for key, ext in (("audio", "wav"), ("audio_file", "wav")):
+        if isinstance(res.get(key), dict) and res[key].get("url"):
+            ext = os.path.splitext(res[key]["url"])[1] or "." + ext
+            p = os.path.join(out, f"{name}{ext}")
+            urllib.request.urlretrieve(res[key]["url"], p)
+            paths.append(p)
     for i, im in enumerate(res.get("images", [])):
         p = os.path.join(out, f"{name}_{i + 1}.png")
         urllib.request.urlretrieve(im["url"], p)

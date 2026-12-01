@@ -1,0 +1,137 @@
+{
+ "narration": {
+  "audio": "narration/v1_brian.mp3",
+  "alignment": "narration/v1_brian_alignment.json",
+  "start": 0.15
+ },
+ "shots": [
+  {
+   "clip": "clips/M0.mp4",
+   "in": 0.0,
+   "dur": 3.4
+  },
+  {
+   "clip": "clips/M1.mp4",
+   "in": 0.3,
+   "dur": 1.9,
+   "x0": 0.22,
+   "static": true
+  },
+  {
+   "clip": "clips/M1.mp4",
+   "in": 1.0,
+   "dur": 4.0,
+   "x0": 0.58,
+   "static": true
+  },
+  {
+   "clip": "clips/M11.mp4",
+   "in": 0.5,
+   "dur": 3.1,
+   "x0": 0.5
+  },
+  {
+   "clip": "clips/M2c.mp4",
+   "in": 0.3,
+   "dur": 3.9,
+   "x0": 0.55,
+   "static": true
+  },
+  {
+   "clip": "clips/M3.mp4",
+   "in": 0.3,
+   "dur": 2.6,
+   "x0": 0.5
+  },
+  {
+   "clip": "clips/M4.mp4",
+   "in": 0.0,
+   "dur": 2.6,
+   "x0": 0.5
+  },
+  {
+   "clip": "clips/M5.mp4",
+   "in": 0.5,
+   "dur": 1.9,
+   "x0": 0.5,
+   "pan": 0.3
+  },
+  {
+   "clip": "clips/M6.mp4",
+   "in": 1.0,
+   "dur": 2.2,
+   "x0": 0.45
+  },
+  {
+   "clip": "clips/M7.mp4",
+   "in": 0.9,
+   "dur": 3.0,
+   "x0": 0.4
+  },
+  {
+   "clip": "clips/M8.mp4",
+   "in": 0.3,
+   "dur": 3.0,
+   "x0": 0.55
+  },
+  {
+   "clip": "prog/patent_card_v.mp4",
+   "in": 0.0,
+   "dur": 2.8
+  },
+  {
+   "clip": "clips/M9.mp4",
+   "in": 0.0,
+   "dur": 5.0,
+   "x0": 0.3,
+   "pan": 0.62
+  },
+  {
+   "clip": "clips/M10.mp4",
+   "in": 0.0,
+   "dur": 4.6,
+   "x0": 0.5,
+   "vf": "colorbalance=rm=0.04:gm=-0.07:bm=0.02:rh=0.02:gh=-0.05"
+  },
+  {
+   "clip": "clips/M0.mp4",
+   "in": 1.5,
+   "dur": 2.6
+  }
+ ],
+ "hits": [
+  {
+   "t": 3.4,
+   "kind": "whoosh"
+  },
+  {
+   "t": 23.9,
+   "kind": "pop"
+  },
+  {
+   "t": 24.25,
+   "kind": "pop",
+   "gain": 0.8
+  },
+  {
+   "t": 24.6,
+   "kind": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 26.7,
+   "kind": "boom"
+  },
+  {
+   "t": 31.6,
+   "kind": "whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 40.85,
+   "kind": "sting"
+  }
+ ],
+ "foley_prompt": "1940s electronics laboratory: low electrical hum of radar equipment, clicks of dials and switches, footsteps, fabric rustle, paper wrapper crinkle, sticky melting chocolate, popcorn popping, an egg bursting with a wet splat, metal cabinet door creak",
+ "music_seed": 21
+}

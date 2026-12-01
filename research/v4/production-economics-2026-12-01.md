@@ -116,3 +116,72 @@ paid (ElevenLabs, Claude).
 - **Step 1 fits inside the existing $25 evaluation cap.** Up to ~$12.6 of the cap is used, counting the possibly billed timeouts.
 - **Steps 2–3 would exceed the cap and need a separate approval.**
 - The fal prepaid credit ($20) has about $7–10 left, so step 2 also needs a top-up.
+
+## 7. Update after the first finished Short (measured, 2026-12-01 evening)
+**V1 is finished:** "This candy bar invented the microwave", 46.6 s ([report](../../production/pilots/P1-accidental-inventions/V1-report.md)).
+- **Measured cost:** $4.68 completed, plus up to $0.21 for one timed-out call.
+- **Per second:** **$0.107 per second of finished animation**, counting every keyframe, the reject fixes, 3 premium shots,
+  1 Pro shot and foley.
+- **Upscaling (measured):** Kling Standard 720p, upscaled with lanczos + unsharp, looked as crisp as Kling Pro's native 1080p on
+  our stylised 3D art. So no shot is generated twice; Pro is kept only for close-ups that get cropped hard.
+
+### Reconciling the $0.14/s concern
+| Rate | Source | 4 min of all-new animation | 5 min |
+|---|---|---|---|
+| $0.14/s | Benchmark D: Kling Pro on every shot, 1 of 4 clips rejected | $33.60 | $42.00 |
+| **$0.107/s** | **V1 actual: mostly Kling Standard, 3 premium shots, foley** | **$25.70** | **$32.10** |
+| $0.075/s | Benchmark E: Kling Standard only | $18.00 | $22.50 |
+
+The long-form does **not** reach its budget by using stills.
+
+**What the long-form (V2, ~270 s) will be made of:**
+| Source | Seconds | Share |
+|---|---|---|
+| New lower-cost animation | ~150 s | 56% |
+| New premium animation | ~20 s | 7% |
+| **Reused V1 masters** | ~45 s | 17% |
+| **Reused segment shots** (cold open and outro) | ~25 s | 9% |
+| Short programmatic inserts (each under 7 s, cut between animated shots) | ~20 s | 7% |
+| Titles over motion | ~10 s | 4% |
+
+- **Projected V2 cost at the measured V1 rate:** about 170 s new × $0.107 ≈ $18.20, plus about 10% contingency ≈ **$20**.
+- **V3 + V4 (adapted Shorts):** about $1 each (1 vertical hook clip + foley each).
+- **V2–V4 projected total: about $22, within the proposed $25.**
+
+### Weekly operating cost (projected from V1 actuals)
+| Item | Cost |
+|---|---|
+| 2 standalone Shorts at ~$5 | $10 |
+| 1 long-form of 4–5 min | ~$18–20 |
+| 2 adapted Shorts | ~$2 |
+| Foley | included above |
+| Narration | $0 incremental (see below) |
+| Storage | < $0.25 |
+| 20% regeneration contingency | ~$6 |
+| **Total** | **≈ $36–38/week**, under $50 |
+
+**The long-form figure stays projected until V2 is actually made.**
+
+**Recommended schedule:** B (2 standalone + 2 adapted Shorts + 1 long-form of 4–5 min). Move to 2 long-forms only if the
+measured V2 cost is ≤ $20 and the audience data justifies it.
+
+### ElevenLabs requirement (measured reading via the API, 2026-12-01)
+- **The account behind the stored key reports tier `creator`, not Starter:**
+  - Limit: 147,826 characters this cycle (Creator's 100,000/month plus rollover is the likely explanation; unconfirmed).
+  - Used: 90,572 before V1, resetting on 3 Dec 2026.
+  - The owner believes the plan is Starter (30,000/month), so this needs a check in the ElevenLabs account page.
+- **What schedule B needs** with eleven_multilingual_v2 (1 credit per character):
+  | Item | Characters |
+  |---|---|
+  | 2 standalone Shorts | ~1,400 |
+  | 1 long-form | ~4,500 |
+  | 2 adapted Shorts | ~1,200 |
+  | **Per week** | **~7,100** |
+  | With about 40% retakes | **~10,000 a week, ~43,000 a month** |
+- **Fit against each plan:**
+  - **Starter (30,000/month): would not fit**, even before the owner's other projects.
+  - **Creator: it fits only if the other projects use under ~57,000 a month.** This cycle they had already used ~90,000.
+- **Options before any upgrade:**
+  - Use the Flash/Turbo v2.5 models, which cost about 0.5 credit per character, for drafts and retakes.
+  - Keep multilingual v2 for final takes only. That would bring the channel's need to about 25,000–30,000 a month.
+  - No upgrade recommended until the owner confirms the plan and the other projects' typical monthly usage.
