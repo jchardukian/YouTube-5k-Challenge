@@ -1,0 +1,75 @@
+{
+ "jobs": [
+  {
+   "name": "kf_G1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_coover_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot, 1942 Eastman Kodak chemistry lab: glass flasks, fume hood, wooden benches, daylight through tall windows. The chemist stands at a bench holding up a small glass vial of clear liquid, examining it closely. Stylised 3D animated-film still in exactly the art style of the character reference (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character reference. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_coover_1.png",
+    "production/pilots/P1-accidental-inventions/refs/ref_joyner_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot, 1951 chemistry lab with a brass and black-enamel laboratory refractometer (an optical instrument with two hinged glass prisms and an eyepiece) on the bench. The sandy-haired chemist (second reference) stands at the instrument; the dark-haired chemist with glasses (first reference) watches beside him. Stylised 3D animated-film still in exactly the art style of the character reference (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character reference. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_rontgen_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot, 1895 physics laboratory at night, dark wood, brass apparatus, a single oil lamp. The bearded physicist carefully wraps a pear-shaped glass cathode-ray tube in black cardboard on his workbench, concentrating. Stylised 3D animated-film still in exactly the art style of the character reference (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character reference. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_P1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_greatbatch_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot, 1956 small electronics workshop in a converted barn: cluttered workbench with vacuum-tube oscilloscope, soldering iron, wires, parts trays, warm desk lamp. The engineer with horn-rimmed glasses sits soldering a small circuit. Stylised 3D animated-film still in exactly the art style of the character reference (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character reference. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_fleming_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot, 1928 cramped London hospital laboratory: cluttered bench stacked with glass petri dishes, microscope, bottles, window with grey daylight. The scientist with a bow tie walks in carrying a small suitcase and a hat, back from holiday. Stylised 3D animated-film still in exactly the art style of the character reference (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character reference. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

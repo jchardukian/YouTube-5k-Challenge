@@ -1,0 +1,387 @@
+{
+ "jobs": [
+  {
+   "name": "kf_G2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_coover_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_G1b_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up insert: the chemist's fingers press two small clear plastic pieces together with a drop of clear liquid between them on a lab bench. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_coover_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_G1b_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the chemist frowns in annoyance and drops the small glass vial into a metal waste bin beside the bench. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G0",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_coover_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_G1b_1.png"
+   ],
+   "params": {
+    "prompt": "Vertical 9:16 close-up: a man's hand in a white lab-coat sleeve dropping a small glass vial of clear liquid into a metal wastebasket, 1942 chemistry lab blurred behind. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_joyner_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_G5_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up insert: the sandy-haired chemist's hands squeeze a drop of clear liquid from a glass dropper onto the lower glass prism of the brass refractometer, the upper prism hinged open. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_joyner_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_G5_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: the sandy-haired chemist grips the closed refractometer prisms with both hands, straining to pull them apart, face scrunched with effort. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G8",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_coover_1.png",
+    "production/pilots/P1-accidental-inventions/refs/ref_joyner_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_G5_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: the dark-haired chemist with glasses (first reference) has a sudden look of delighted realisation, pointing at the instrument; the sandy-haired chemist (second reference) looks at him puzzled. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_G9",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_G5_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 product shot: a small 1950s glass bottle of glue with a plain white label and a metal cap on a wooden shelf in warm light, a few lab instruments softly blurred behind. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_rontgen_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of the same dark lab: on the workbench the black-cardboard-wrapped tube hums with a faint violet light leaking at its ends; across the room a small paper screen on a stand glows bright green in the darkness; the physicist stands between them. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_rontgen_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the physicist turns from the bench, startled, staring at the green-glowing screen across the dark room, lamp light on his face. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_rontgen_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: the physicist's hand held in front of the bright green glowing fluorescent screen; on the screen the dark shadow of the bones of his hand is visible; his amazed face partly lit in green at the edge of frame. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_rontgen_1.png",
+    "production/pilots/P1-accidental-inventions/refs/ref_anna_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the woman (second reference) stands at the lab bench as the physicist gently guides her left hand onto a flat photographic plate wrapped in black paper; the cardboard-wrapped tube hangs above. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_anna_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: the woman's left hand resting perfectly still on the black photographic plate, a gold wedding ring on her finger, eerie faint glow from the tube above, her sleeve visible. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: a glass photographic plate lifted from a developing tray in a dim red-lit darkroom, showing an eerie X-ray image of a human hand's bones with a dark ring on one finger. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X8",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_anna_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: the woman stares at something off-screen with a haunted, unsettled expression, hand at her throat, dim warm lamp light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_X0",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_rontgen_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png"
+   ],
+   "params": {
+    "prompt": "Vertical 9:16 close-up: a ghostly glowing blue-white X-ray image of a human hand's bones with a dark wedding ring on one finger, floating in darkness, the bearded physicist's face dimly visible behind it. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_P2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_greatbatch_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_P1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up insert: the engineer's fingers pick one small striped resistor out of a cluttered metal parts tray full of resistors. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_P3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_greatbatch_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_P1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: the engineer flips a toggle switch on his small circuit board, the vacuum-tube oscilloscope beside it lighting up green, his face lit by the lamp. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_P5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_greatbatch_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_P1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: the engineer leans toward the green oscilloscope, eyes widening behind horn-rimmed glasses in astonished realisation, green light on his face. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_P6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_chardack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot, 1960 hospital operating room with round surgical lights and green tiles: the surgeon holds up a small round epoxy-encased pacemaker device in gloved fingers, examining it. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_P7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_chardack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot, 1960 hospital recovery room: an elderly man in a hospital bed opens his eyes and breathes calmly while a nurse in a white cap checks the pulse at his wrist; soft morning light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/refs/ref_fleming_1.png",
+    "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: the scientist (now in a white lab coat) picks one glass petri dish from a stack and holds it up to the grey window light, peering at it curiously. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up insert: a glass petri dish of yellowish agar with many small bacterial colonies, and one fuzzy blue-green mould colony with a clear empty ring around it where no bacteria grow. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 shot of an old stone stairwell in the same building: tiny glowing mould spores drift slowly upward through a beam of grey window light from the floor below. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot, 1940 Oxford University laboratory: three scientists in lab coats working with improvised glass apparatus, rows of flasks and flat vessels of yellow broth, tubing, determined focus. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot, 1941 hospital ward: a middle-aged British policeman patient lies in a hospital bed, pale, as a nurse gives him an injection; he manages a weak smile. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot, 1944 pharmaceutical factory: huge stainless-steel fermentation tanks, workers in white caps and coats, small glass vials moving along a conveyor in the foreground. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting, soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the references, and keep the environment consistent with the scene reference. Main action and faces inside the central third of the frame. Only the described people. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

@@ -85,3 +85,8 @@ checked at the time of purchase.
 | 2026-12-01 | V1 clip M2 timed out (HTTP 502 at 300 s); not resubmitted | up to $0.21, possibly billed |
 | 2026-12-01 | **Running evaluation total:** about $14.4 confirmed + up to $3.1 possibly billed timeouts = **up to ~$17.5 of the $25 cap**. fal prepaid credit left: about $2.5–5.6 of $20 | |
 | 2026-12-01 | **Pending owner decision:** V2–V4 (long-form + 2 adapted Shorts), cap $25. Needs (a) the evaluation cap raised to ~$43 and (b) a fal credit top-up of **$25** (the remaining $2.5–5.6 credit isn't enough) | not spent |
+| 2026-12-01 | **Owner approval:** V2–V4 production, ≤ $25 additional (10–15% reserve), evaluation cap raised to $43 including possibly billed timeouts. $25 fal top-up by the owner (funding, not extra authorisation) | — |
+| 2026-12-01 | V2–V4: 7 character references + 30 keyframes (nano-banana-2 edit, $0.08 each) | ~$2.96 |
+| 2026-12-01 | fal balance exhausted mid-batch (2 keyframes refused, $0). Ledgered spend now ≈ $20.5 against the $20 credit, so **the earlier timed-out calls are treated as billed** ($3.1 moved from "possible" to "spent") | — |
+| 2026-12-01 | **Running evaluation total ≈ $20.5 of $43. V2–V4 spend so far ≈ $2.96 of $25.** Remaining V2–V4 plan ≈ $12.6 (13 keyframes, 42 clips, foley), leaving ≈ $9 reserve | |
+| 2026-12-01 | ElevenLabs: 9 takes, 5,071 characters (V2 4,958 + V3 571 + V4 542; all first takes, no retakes), plus V1's 673. Creator plan, no upgrade | $0 incremental |

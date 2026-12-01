@@ -174,11 +174,10 @@ def main():
          "[v2][2:a][fo][md]amix=inputs=4:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", f"{W}/mix.mp4"])
-    # second loudness pass: measure, then apply exact gain to hit -14 LUFS (single-pass loudnorm lands ~2 dB low)
-    m = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{W}/mix.mp4", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
-    I = float(m.split("Integrated loudness:")[1].split("I:")[1].split("LUFS")[0])
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{W}/mix.mp4", "-c:v", "copy", "-af", f"volume={-13.4 - I:.2f}dB,alimiter=limit=0.8:level=false",
-         "-c:a", "aac", "-b:a", "192k", out])
+    sys.path.insert(0, HERE)
+    from mastering import master
+    I, tp = master(f"{W}/mix.mp4", out, target_lufs=-14.0, max_tp=-1.0)
+    print(f"master: {I:.1f} LUFS, {tp:.1f} dBTP")
     json.dump(words, open(os.path.splitext(out)[0] + "_words.json", "w"))
     subprocess.run(["cp", f"{W}/cap.ass", os.path.splitext(out)[0] + ".ass"])
     subprocess.run(["rm", "-rf", W])
