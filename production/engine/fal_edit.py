@@ -29,9 +29,12 @@ def main():
     os.makedirs(out, exist_ok=True)
     model = spec.get("model", "fal-ai/nano-banana-2/edit")
     for job in spec["jobs"]:
-        body = {"prompt": job["prompt"], "image_urls": [uri(p) for p in job["refs"]], "num_images": job.get("n", 1),
-                "output_format": "png"}
-        req = urllib.request.Request("https://fal.run/" + model, data=json.dumps(body).encode(),
+        body = {"prompt": job["prompt"], "num_images": job.get("n", 1), "output_format": "png"}
+        if job.get("refs"):
+            body["image_urls"] = [uri(p) for p in job["refs"]]
+        body.update(job.get("params", {}))
+        jm = job.get("model", model)
+        req = urllib.request.Request("https://fal.run/" + jm, data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=600) as r:
             res = json.load(r)
@@ -40,7 +43,7 @@ def main():
             urllib.request.urlretrieve(im["url"], p)
             print(p)
         with open(os.path.join(out, "calls.log"), "a") as f:
-            f.write(f"{model}\t{job['name']}\t{len(res.get('images', []))}\n")
+            f.write(f"{jm}\t{job['name']}\t{len(res.get('images', []))}\n")
 
 
 if __name__ == "__main__":
