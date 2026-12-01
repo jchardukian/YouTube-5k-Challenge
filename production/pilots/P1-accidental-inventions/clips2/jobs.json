@@ -210,8 +210,8 @@
   },
   {
    "name": "X4",
-   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
-   "est_cost": 0.21,
+   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "est_cost": 0.35,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X4_1.png",
    "fit": [
     1920,
@@ -258,8 +258,8 @@
   },
   {
    "name": "X7",
-   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
-   "est_cost": 0.21,
+   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "est_cost": 0.35,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X7_1.png",
    "fit": [
     1920,

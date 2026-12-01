@@ -1,0 +1,91 @@
+# P1 launch package: publishing assets (draft until owner approval; nothing uploaded)
+
+**Order:**
+1. V2 long-form (day 1, the anchor).
+2. V1 microwave Short (day 1–2).
+3. V3 X-ray Short (day 3).
+4. V4 super-glue Short (day 5).
+
+V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
+
+## AI disclosure (all four videos)
+- Turn on YouTube's **"Altered or synthetic content"** setting at upload. The videos show realistic-looking AI depictions of
+  real historical people (Spencer, Coover, Joyner, Röntgen, Anna Bertha Röntgen, Greatbatch, Chardack, Fleming) doing things
+  that were not filmed.
+- Description line: *"Animated with AI-assisted tools. Dramatised recreation of real events; sources below."*
+
+## Commercial usage rights (status)
+| Asset | Source | Status |
+|---|---|---|
+| Images (nano-banana-2), video (Kling 2.5 Turbo Std/Pro, Veo 3.1 Fast, Hailuo 02), foley (MMAudio v2) | fal.ai | fal lists each model with `licenseType: commercial` (model pages read 2026-12-01). Subject to fal's terms of service |
+| Narration | ElevenLabs, owner's paid Creator plan | Paid plans include commercial use (per ElevenLabs' published plan terms; the owner should confirm in their account) |
+| Music bed and designed SFX | Generated locally by our own code (`score.py`, procedural accents) | Original; no third-party licence |
+| Fonts | Inter (SIL Open Font License) | Free for commercial use |
+| Scripts, storyboards, edits | Original | — |
+
+## V1: Short
+- **Title:** This Candy Bar Invented the Microwave
+- **Description:**
+  > In 1945, a self-taught radar engineer noticed the candy bar in his pocket had melted. What he did next is why you own a
+  > microwave. (And it probably wasn't even chocolate.)
+  >
+  > Full story of 5 world-changing accidents: [link to V2]
+  >
+  > Sources: US Patent 2,495,429 (filed Oct 8, 1945) · Smithsonian Magazine · Lemelson-MIT · Library of Congress "Inside
+  > Adams" blog · Business Insider interview with Rod Spencer.
+  > Animated with AI-assisted tools. Dramatised recreation of real events.
+  > #shorts #history #inventions
+- **Cover:** `out/V1-thumbnail.jpg`
+
+## V2: long-form
+- **Title:** 5 Accidents That Changed the World (And What Really Happened)
+- **Thumbnail:** `out/V2-thumbnail.jpg`
+  - Shocked Percy holding the melting bar on the left; a glowing X-ray hand with a ring on the right.
+  - Text: "ALL ACCIDENTS".
+- **Chapters:** filled in from the final cut. Planned:
+  - 0:00 Five accidents
+  - 0:20 The melted candy bar
+  - 0:55 Too sticky to use
+  - 1:44 A screen glowing in the dark
+  - 2:31 The wrong resistor
+  - 3:16 A dirty dish
+  - 4:12 None of them were the plan
+- **Description:**
+  > The microwave, super glue, X-rays, the pacemaker and penicillin: five inventions that changed your life, and every one
+  > started with something going wrong. Plus the myths most people still believe about them.
+  >
+  > Sources:
+  > Microwave: US Patent 2,495,429; Smithsonian; Lemelson-MIT; Library of Congress; IEEE Spectrum.
+  > Super glue: Lemelson-MIT; Popular Science.
+  > X-rays: NobelPrize.org; Britannica; PBS NewsHour; German Patent and Trade Mark Office.
+  > Pacemaker: Heart Rhythm Society; ETHW; National MagLab.
+  > Penicillin: Fleming 1929 (Br J Exp Pathol); Science History Institute; University of Oxford; Medical Journal of Australia
+  > (2002).
+  > Animated with AI-assisted tools. Dramatised recreation of real events.
+- **Subtitles:** upload `out/V2-long-form.srt` (English) as a subtitle track.
+
+## V3: adapted Short
+- **Title:** He Photographed His Wife's Skeleton
+- **Description:**
+  > In 1895, Wilhelm Röntgen discovered a ray that could see through skin, and his wife's hand became one of the first
+  > X-ray images ever made.
+  >
+  > Full episode: [link to V2]
+  >
+  > Sources: NobelPrize.org · Britannica · PBS NewsHour · DPMA.
+  > Animated with AI-assisted tools. Dramatised recreation of real events.
+  > #shorts #history #science
+- **Cover:** frame from the hook (glowing hand with ring) plus the text "HIS WIFE'S SKELETON".
+
+## V4: adapted Short
+- **Title:** This Glue Was Thrown Out for Being Too Sticky
+- **Description:**
+  > In 1942, Harry Coover rejected a chemical because it stuck to everything. Nine years later, it ruined an expensive lab
+  > instrument, and became super glue.
+  >
+  > Full episode: [link to V2]
+  >
+  > Sources: Lemelson-MIT · Popular Science · National Inventors Hall of Fame.
+  > Animated with AI-assisted tools. Dramatised recreation of real events.
+  > #shorts #inventions #science
+- **Cover:** frame of the stuck prisms plus the text "TOO STICKY".
