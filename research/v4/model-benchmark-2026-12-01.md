@@ -14,14 +14,21 @@ Every version uses the same assembly: ElevenLabs narration (Brian), the same SFX
 |---|---|---|---|
 | A, baseline | Kling 2.5 Turbo Pro | Done | `bench/out/A-kling25turbo.mp4` |
 | B | Veo 3.1 (standard, not Fast) | Done | `bench/out/B-veo31.mp4` |
-| C | Seedance 2.5 (standard) | **Not run yet. Waiting for queue access (see below)** | Jobs ready: `bench/seedance/jobs.json` |
+| C | Seedance 2.5 (standard) | **Skipped by owner decision, 2026-12-01: out of budget** (~$0.47/s). Jobs kept in `bench/seedance/jobs.json`; nothing spent | — |
+| E | Stylised 3D + Kling 2.5 Turbo **Standard** ($0.042/s) | Done (added after owner review) | `bench/out/E-3d-kling25std.mp4` |
+| F | Stylised 3D + Hailuo 02 Standard ($0.045/s) | Done (added after owner review) | `bench/out/F-3d-hailuo02.mp4` |
+| Reframe | 16:9 Kling Standard clip auto-reframed to 9:16 | Done | `bench/out/reframe-demo-16x9-to-9x16.mp4` |
 | D | Stylised 3D keyframes + Kling 2.5 Turbo Pro | Done | `bench/out/D-3d-kling25turbo.mp4` |
-| Side by side | A, B, D in sequence, with labels | Done | `bench/out/comparison-A-B-D.mp4` |
+| Side by side | A, B, D, E, F in sequence, with labels (61 s) | Done | `bench/out/comparison-all.mp4` |
 
 **Why Seedance is waiting.** On this network a direct call is cut at about 300 s, and a cut call may still be billed with no
 video returned. You asked me not to risk that, and Seedance's generation time is unknown. The jobs are prepared with the same
 keyframes and prompts, and `fal_gen.py` runs them through the queue as soon as `queue.fal.run` has its secret. Veo
 (~50 s per clip) and Kling (130–200 s per clip) are measured to finish well inside the limit, so they ran directly.
+
+> Follow-up (same day): E, F, the reframing test and the weekly production economics are in
+> [`production-economics-2026-12-01.md`](production-economics-2026-12-01.md). The cheap Kling Standard tier on 3D art (E)
+> measured **$0.075 per usable second**, the best value of any version.
 
 ## Is Zelva made with Seedance? Unverified
 - **Creator's own statements (YouTube About page, read 2026-12-01):** "Filmmaker and animator by trade. Too scared of AI taking

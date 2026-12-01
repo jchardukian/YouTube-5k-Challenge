@@ -75,3 +75,8 @@ checked at the time of purchase.
 | 2026-12-01 | Benchmark D: 3 nano-banana-2 3D keyframes (~$0.24) + 4 Kling 2.5 Turbo 5 s clips incl. 1 rejected retake ($1.40) | ~$1.64 |
 | 2026-12-01 | **Running fal total:** about $7.9 confirmed + up to $2.9 possibly billed timeouts = up to ~$10.8 of the $25 cap. Seedance test (~$5.55) reserved, not yet run | |
 | 2026-12-01 | ElevenLabs narration, 272 characters, owner's existing subscription (no new charge) | $0 incremental |
+| 2026-12-01 | Owner: skip the Seedance test (out of budget). Nothing was spent on it | $0 |
+| 2026-12-01 | Benchmark E: Kling 2.5 Turbo Standard, 3 × 5 s on the 3D keyframes ($0.042/s official) | $0.63 |
+| 2026-12-01 | Benchmark F: Hailuo 02 Standard 768p, 3 × 6 s ($0.045/s official) | $0.81 |
+| 2026-12-01 | Reframe test: 1 × 16:9 3D keyframe (~$0.08) + 1 × Kling Standard 5 s clip ($0.21) | ~$0.29 |
+| 2026-12-01 | **Benchmark total ~$5.77 of the $10 approval. fal total about $9.7 confirmed + up to $2.9 possibly billed timeouts = up to ~$12.6 of the $25 evaluation cap.** About $7–10 of the $20 prepaid fal credit remains | |
