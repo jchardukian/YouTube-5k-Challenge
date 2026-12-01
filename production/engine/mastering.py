@@ -23,7 +23,7 @@ def measure(path):
 GLUE = "acompressor=threshold=0.125:ratio=2.5:attack=8:release=120:makeup=1"
 
 
-def master(src, out, target_lufs=-14.0, max_tp=-1.0, attempts=4):
+def master(src, out, target_lufs=-14.0, max_tp=-1.0, attempts=6):
     # bus compression first (tames transient SFX so the limiter isn't eating loudness), then measure
     glued = out + ".glue.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:v", "copy", "-af", GLUE,
@@ -32,7 +32,7 @@ def master(src, out, target_lufs=-14.0, max_tp=-1.0, attempts=4):
     I, _ = measure(src)
     gain = target_lufs - I
     for _ in range(attempts):
-        limit = 10 ** ((max_tp - 1.4) / 20)  # limiter ceiling below the true-peak target
+        limit = 10 ** ((max_tp - 1.4 - 0.4 * _) / 20)  # limiter ceiling below the true-peak target
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:v", "copy", "-af",
                         f"volume={gain:.2f}dB,alimiter=limit={limit:.4f}:level=false:attack=3:release=60",
                         "-c:a", "aac", "-b:a", "192k", out], check=True)
@@ -40,7 +40,7 @@ def master(src, out, target_lufs=-14.0, max_tp=-1.0, attempts=4):
         if tp2 <= max_tp and I2 >= target_lufs - 0.7:
             break
         if tp2 > max_tp:
-            gain -= (tp2 - max_tp) + 0.2
+            gain -= (tp2 - max_tp) + 0.4
         else:
             gain += target_lufs - I2
     import os

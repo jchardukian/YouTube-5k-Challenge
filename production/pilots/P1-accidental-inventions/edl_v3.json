@@ -1,14 +1,14 @@
 {
  "narration": {
-  "audio": "narration/v3_xray_short.mp3",
-  "alignment": "narration/v3_xray_short_alignment.json",
+  "audio": "narration/v3_xray_short_final.mp3",
+  "alignment": "narration/v3_xray_short_final_alignment.json",
   "start": 0.15
  },
  "shots": [
   {
    "clip": "clips2/X0.mp4",
    "in": 0.0,
-   "dur": 2.9
+   "dur": 3.4
   },
   {
    "clip": "clips2/X1.mp4",
@@ -20,7 +20,8 @@
    "clip": "clips2/X2.mp4",
    "in": 0.0,
    "dur": 4.0,
-   "x0": 0.45
+   "x0": 0.5,
+   "pan": 0.72
   },
   {
    "clip": "clips2/X11.mp4",
@@ -74,16 +75,16 @@
    "gain": 0.8
   },
   {
-   "t": 6.6,
+   "t": 7.1,
    "kind": "whoosh"
   },
   {
-   "t": 22.3,
+   "t": 22.8,
    "kind": "sting",
    "gain": 0.7
   },
   {
-   "t": 27.0,
+   "t": 27.5,
    "kind": "boom",
    "gain": 0.5
   }

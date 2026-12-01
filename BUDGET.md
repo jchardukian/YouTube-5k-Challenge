@@ -91,3 +91,7 @@ checked at the time of purchase.
 | 2026-12-01 | **Running evaluation total ≈ $20.5 of $43. V2–V4 spend so far ≈ $2.96 of $25.** Remaining V2–V4 plan ≈ $12.6 (13 keyframes, 42 clips, foley), leaving ≈ $9 reserve | |
 | 2026-12-01 | ElevenLabs: 9 takes, 5,071 characters (V2 4,958 + V3 571 + V4 542; all first takes, no retakes), plus V1's 673. Creator plan, no upgrade | $0 incremental |
 | 2026-12-01 | **Owner directive: limits are ceilings, not targets; finish V2–V4 for ~$13–16.** Plan cut: Kling Pro→Standard (12 shots) and Veo→Standard (2 shots; escalate only on diagnosed failure). Remaining projection ≈ $10.5 (13 keyframes $1.04, 42 clips $9.00, foley ~$0.45) + ~$3 correction reserve ≈ **$13.5**. Smallest sensible fal top-up: **$15** | not spent |
+| 2026-12-01 | Owner topped up fal $25 (balance was −$0.47) | funding |
+| 2026-12-01 | **V2–V4 final:** 51 refs/keyframes $4.08, 40 Kling Std $8.40, 2 Kling Pro $0.70, 1 Hailuo $0.27, foley $0.46, 2 Hailuo timeouts $0.54 (counted as billed) | **$14.45** (plan $13.76; reserve used $0.69 of $3) |
+| 2026-12-01 | V1 remaster foley | ~$0.03 |
+| 2026-12-01 | **Cumulative evaluation spend ≈ $32.0 of $43.** About $11–13 of fal credit left, carried forward. No new package started | |

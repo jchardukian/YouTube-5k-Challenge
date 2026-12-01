@@ -2,23 +2,18 @@
 
 Last updated: 2026-12-01 ~04:45 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
-## Current focus (2026-12-01, ~16:00 UTC): V2–V4 production, cost-minimised
-- **Blocked:** fal balance $0. **Owner action:** the smallest sensible top-up is **$15**. A background job
-  (`production/pilots/P1-accidental-inventions/run_p1b.sh`) starts generation automatically once fal unlocks.
-- **Ready:** locked scripts, narration (5,071 chars, no retakes), 7 character references, 30 keyframes, programmatic scope shot,
-  EDLs for V2/V3/V4, long-form assembler, mastering (−14 LUFS, ≤ −1 dBTP).
-- **Remaining cost:** ≈ $10.5 + ≈ $3 reserve. All shots on Kling Standard except 3 Hailuo reactions. Premium models are used only
-  after a diagnosed failure.
-- **Retake rule (owner, 2026-12-01):**
-  - Regenerate only material defects: distracting morphing, visibly wrong physics, objects disappearing or duplicating, the
-    action not reading, or a weak hook or payoff.
-  - Fix colour and softness programmatically.
-  - Before any retry, diagnose the cause and change the prompt, reference or composition.
-- **After approval of the package:**
-  - Launch and start tracking: views, viewed vs. swiped, retention, AVD, subscribers, shares, CTR, cost per video and per 1,000
-    views.
-  - Weekly target: 1 long-form + 2 adapted Shorts + 1 standalone Short at ~$20–25/week.
-- **Spend:** evaluation ≈ $20.5 of the $43 cap. V2–V4 ≈ $2.96 so far.
+## Current focus (2026-12-01 evening): launch package complete, awaiting owner review
+- All four P1 videos are finished, QC'd and not published. Report:
+  [`package-report.md`](production/pilots/P1-accidental-inventions/package-report.md). Publishing assets:
+  [`publishing.md`](production/pilots/P1-accidental-inventions/publishing.md).
+- **Spend:** V2–V4 $14.45 (reserve used $0.69). Cumulative ≈ $32.0 of $43. fal credit ≈ $11–13 carried forward.
+- **Owner:**
+  1. Watch and listen to all four.
+  2. Approve titles and thumbnails (A/B for the long-form).
+  3. Create the channel when ready.
+  4. Approve publishing.
+- **After launch:** track at 24 h, 72 h, 7 d, 14 d and 30 d (metrics and thresholds as set by the owner on 2026-12-01). No new
+  paid package until the owner approves.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.

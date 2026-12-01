@@ -49,13 +49,13 @@
   {
    "clip": "clips2/G7.mp4",
    "in": 0.0,
-   "dur": 3.4,
+   "dur": 3.8,
    "x0": 0.5
   },
   {
-   "clip": "clips2/G8.mp4",
+   "clip": "clips2/G8k.mp4",
    "in": 0.0,
-   "dur": 5.4,
+   "dur": 5.0,
    "x0": 0.38,
    "static": true
   },
@@ -63,7 +63,7 @@
    "clip": "clips2/G9.mp4",
    "in": 0.0,
    "dur": 4.8,
-   "x0": 0.6,
+   "x0": 0.5,
    "static": true
   }
  ],

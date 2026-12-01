@@ -157,7 +157,7 @@
     {
      "clip": "clips2/G2.mp4",
      "in": 0.0,
-     "dur": 4.3
+     "dur": 3.9
     },
     {
      "clip": "clips2/G4.mp4",
@@ -167,12 +167,12 @@
     {
      "clip": "clips2/G3.mp4",
      "in": 0.0,
-     "dur": 4.5
+     "dur": 4.9
     },
     {
      "clip": "clips2/G10.mp4",
      "in": 0.0,
-     "dur": 4.2
+     "dur": 4.6
     },
     {
      "clip": "clips2/G6.mp4",
@@ -182,17 +182,17 @@
     {
      "clip": "clips2/G7.mp4",
      "in": 0.0,
-     "dur": 4.0
+     "dur": 4.8
     },
     {
-     "clip": "clips2/G8.mp4",
+     "clip": "clips2/G8k.mp4",
      "in": 0.0,
-     "dur": 5.8
+     "dur": 5.0
     },
     {
      "clip": "clips2/G9.mp4",
      "in": 0.0,
-     "dur": 6.15
+     "dur": 5.75
     }
    ],
    "text": [
@@ -241,8 +241,8 @@
    "tail": 0.6,
    "shots": [
     {
-     "clip": "clips2/G8.mp4",
-     "in": 4.0,
+     "clip": "clips2/G8k.mp4",
+     "in": 3.2,
      "dur": 1.8
     },
     {
@@ -266,7 +266,7 @@
      "dur": 4.0
     },
     {
-     "clip": "clips2/X3.mp4",
+     "clip": "clips2/X3b.mp4",
      "in": 0.0,
      "dur": 3.8
     },
@@ -381,14 +381,14 @@
      "dur": 3.85
     },
     {
-     "clip": "clips2/P5.mp4",
+     "clip": "clips2/P5k.mp4",
      "in": 0.0,
-     "dur": 5.3
+     "dur": 5.0
     },
     {
      "clip": "clips2/P6.mp4",
      "in": 0.0,
-     "dur": 4.7
+     "dur": 5.0
     },
     {
      "clip": "clips2/P7.mp4",

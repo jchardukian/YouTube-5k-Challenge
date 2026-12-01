@@ -1,12 +1,20 @@
 # P1 launch package: publishing assets (draft until owner approval; nothing uploaded)
 
-**Order:**
-1. V2 long-form (day 1, the anchor).
-2. V1 microwave Short (day 1–2).
-3. V3 X-ray Short (day 3).
-4. V4 super-glue Short (day 5).
+**Order (approved):**
+1. Day 1: V2 long-form.
+2. Day 1, +4–6 h: V1.
+3. Day 3: V3.
+4. Day 5: V4.
 
-V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
+All three Shorts link V2 as their **related video**, if the channel has the feature.
+
+No paid promotion.
+
+**Title fact checks:**
+- **V3:** the image was Anna Bertha's *hand*. The narration's opening line was re-recorded to match: "took an X-ray of his
+  wife's hand".
+- **V4:** "rejected for being too sticky" is supported for the 1942 gunsight work (Lemelson-MIT, Popular Science); the title
+  claims one rejection only.
 
 ## AI disclosure (all four videos)
 - Turn on YouTube's **"Altered or synthetic content"** setting at upload. The videos show realistic-looking AI depictions of
@@ -24,7 +32,7 @@ V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
 | Scripts, storyboards, edits | Original | — |
 
 ## V1: Short
-- **Title:** This Candy Bar Invented the Microwave
+- **Title:** How a Melted Candy Bar Led to the Microwave
 - **Description:**
   > In 1945, a self-taught radar engineer noticed the candy bar in his pocket had melted. What he did next is why you own a
   > microwave. (And it probably wasn't even chocolate.)
@@ -35,21 +43,22 @@ V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
   > Adams" blog · Business Insider interview with Rod Spencer.
   > Animated with AI-assisted tools. Dramatised recreation of real events.
   > #shorts #history #inventions
-- **Cover:** `out/V1-thumbnail.jpg`
+- **Cover:** `out/V1-thumbnail.jpg`. Subtitles: `out/V1-microwave-short.srt` (captions are also burned in).
 
 ## V2: long-form
-- **Title:** 5 Accidents That Changed the World (And What Really Happened)
-- **Thumbnail:** `out/V2-thumbnail.jpg`
-  - Shocked Percy holding the melting bar on the left; a glowing X-ray hand with a ring on the right.
-  - Text: "ALL ACCIDENTS".
-- **Chapters:** filled in from the final cut. Planned:
+- **Title:** 5 Accidental Discoveries That Changed the World
+- **Thumbnails (A/B; both composited at $0 from existing assets):**
+  - **A** `out/V2-thumbnail-A.jpg`: Percy holding the melting bar, with a glowing X-ray hand behind. Text "ALL ACCIDENTS".
+  - **B** `out/V2-thumbnail-B.jpg`: three panels (bursting popcorn, X-ray hand, stuck refractometer). Text "5 ACCIDENTS".
+  - Use YouTube's "Test & compare" for thumbnails if the channel has it; otherwise start with A.
+- **Chapters (from the final cut):**
   - 0:00 Five accidents
-  - 0:20 The melted candy bar
-  - 0:55 Too sticky to use
-  - 1:44 A screen glowing in the dark
-  - 2:31 The wrong resistor
-  - 3:16 A dirty dish
-  - 4:12 None of them were the plan
+  - 0:19 The melted candy bar
+  - 0:54 Too sticky to use
+  - 1:42 A screen glowing in the dark
+  - 2:29 The wrong resistor
+  - 3:14 A dirty dish
+  - 4:09 None of them were the plan
 - **Description:**
   > The microwave, super glue, X-rays, the pacemaker and penicillin: five inventions that changed your life, and every one
   > started with something going wrong. Plus the myths most people still believe about them.
@@ -62,10 +71,11 @@ V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
   > Penicillin: Fleming 1929 (Br J Exp Pathol); Science History Institute; University of Oxford; Medical Journal of Australia
   > (2002).
   > Animated with AI-assisted tools. Dramatised recreation of real events.
+- **Upload file:** `out/V2-long-form-MASTER.mp4` (full quality; kept out of git because of size). `out/V2-long-form.mp4` is a smaller preview copy.
 - **Subtitles:** upload `out/V2-long-form.srt` (English) as a subtitle track.
 
 ## V3: adapted Short
-- **Title:** He Photographed His Wife's Skeleton
+- **Title:** He Took an X-Ray of His Wife's Hand
 - **Description:**
   > In 1895, Wilhelm Röntgen discovered a ray that could see through skin, and his wife's hand became one of the first
   > X-ray images ever made.
@@ -75,10 +85,10 @@ V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
   > Sources: NobelPrize.org · Britannica · PBS NewsHour · DPMA.
   > Animated with AI-assisted tools. Dramatised recreation of real events.
   > #shorts #history #science
-- **Cover:** frame from the hook (glowing hand with ring) plus the text "HIS WIFE'S SKELETON".
+- **Cover:** `out/V3-cover.jpg`. Subtitles: `out/V3-xray-short.srt` (captions are also burned in).
 
 ## V4: adapted Short
-- **Title:** This Glue Was Thrown Out for Being Too Sticky
+- **Title:** This Glue Was Rejected for Being Too Sticky
 - **Description:**
   > In 1942, Harry Coover rejected a chemical because it stuck to everything. Nine years later, it ruined an expensive lab
   > instrument, and became super glue.
@@ -88,4 +98,4 @@ V3 and V4 each link V2 as their **related video**, set in YouTube Studio.
   > Sources: Lemelson-MIT · Popular Science · National Inventors Hall of Fame.
   > Animated with AI-assisted tools. Dramatised recreation of real events.
   > #shorts #inventions #science
-- **Cover:** frame of the stuck prisms plus the text "TOO STICKY".
+- **Cover:** `out/V4-cover.jpg`. Subtitles: `out/V4-glue-short.srt` (captions are also burned in).
