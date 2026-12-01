@@ -109,7 +109,7 @@
      "clip": "clips/M10.mp4",
      "in": 0.0,
      "dur": 5.0,
-     "vf": "colorbalance=rm=0.04:gm=-0.07:bm=0.02:rh=0.02:gh=-0.05"
+     "vf": "colorchannelmixer=rr=1.12:gg=0.97:bb=1.05"
     },
     {
      "clip": "clips/M8.mp4",
@@ -550,7 +550,7 @@
      "clip": "clips/M10.mp4",
      "in": 1.5,
      "dur": 1.5,
-     "vf": "colorbalance=rm=0.04:gm=-0.07:bm=0.02:rh=0.02:gh=-0.05"
+     "vf": "colorchannelmixer=rr=1.12:gg=0.97:bb=1.05"
     },
     {
      "clip": "clips2/G7.mp4",

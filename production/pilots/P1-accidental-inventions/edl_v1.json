@@ -91,7 +91,7 @@
    "in": 0.0,
    "dur": 4.6,
    "x0": 0.5,
-   "vf": "colorbalance=rm=0.04:gm=-0.07:bm=0.02:rh=0.02:gh=-0.05"
+   "vf": "colorchannelmixer=rr=1.12:gg=0.97:bb=1.05"
   },
   {
    "clip": "clips/M0.mp4",

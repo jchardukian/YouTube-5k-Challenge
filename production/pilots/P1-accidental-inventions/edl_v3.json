@@ -1,0 +1,93 @@
+{
+ "narration": {
+  "audio": "narration/v3_xray_short.mp3",
+  "alignment": "narration/v3_xray_short_alignment.json",
+  "start": 0.15
+ },
+ "shots": [
+  {
+   "clip": "clips2/X0.mp4",
+   "in": 0.0,
+   "dur": 2.9
+  },
+  {
+   "clip": "clips2/X1.mp4",
+   "in": 0.0,
+   "dur": 3.7,
+   "x0": 0.5
+  },
+  {
+   "clip": "clips2/X2.mp4",
+   "in": 0.0,
+   "dur": 4.0,
+   "x0": 0.45
+  },
+  {
+   "clip": "clips2/X11.mp4",
+   "in": 0.5,
+   "dur": 1.5,
+   "x0": 0.5,
+   "static": true
+  },
+  {
+   "clip": "clips2/X4.mp4",
+   "in": 0.0,
+   "dur": 3.8,
+   "x0": 0.55
+  },
+  {
+   "clip": "clips2/X5.mp4",
+   "in": 0.0,
+   "dur": 3.0,
+   "x0": 0.5
+  },
+  {
+   "clip": "clips2/X6.mp4",
+   "in": 0.0,
+   "dur": 3.0,
+   "x0": 0.5,
+   "static": true
+  },
+  {
+   "clip": "clips2/X7.mp4",
+   "in": 0.5,
+   "dur": 4.1,
+   "x0": 0.55
+  },
+  {
+   "clip": "clips2/X8.mp4",
+   "in": 0.0,
+   "dur": 4.0,
+   "x0": 0.45
+  },
+  {
+   "clip": "clips2/X10.mp4",
+   "in": 0.0,
+   "dur": 4.2,
+   "x0": 0.5
+  }
+ ],
+ "hits": [
+  {
+   "t": 0.05,
+   "kind": "sting",
+   "gain": 0.8
+  },
+  {
+   "t": 6.6,
+   "kind": "whoosh"
+  },
+  {
+   "t": 22.3,
+   "kind": "sting",
+   "gain": 0.7
+  },
+  {
+   "t": 27.0,
+   "kind": "boom",
+   "gain": 0.5
+  }
+ ],
+ "foley_prompt": "dark 1895 laboratory at night: oil lamp flicker, crackling electrical sparks from an induction coil, buzzing glass tube, footsteps on wooden floor, fabric rustle, glass plate in liquid tray",
+ "music_seed": 41
+}
