@@ -1,6 +1,24 @@
 # Status
 
-Last updated: 2026-11-29 ~18:25 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+Last updated: 2026-12-01 ~04:45 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+
+## Current focus (2026-12-01): animation model benchmark
+- **Direction (owner + ChatGPT):** one channel, "fascinating stories and questions brought to life", with three pillars: true
+  stories; body, science and engineering; what-ifs. Plan is 2–3 exceptional Shorts a week. Day One and Big Willy are shelved.
+  No recurring spend is approved yet.
+- **Done:** benchmark versions A (Kling 2D), B (Veo 3.1 2D) and D (stylised 3D + Kling), plus a side-by-side video. Report:
+  [`research/v4/model-benchmark-2026-12-01.md`](research/v4/model-benchmark-2026-12-01.md). Files are in
+  `production/pilots/H1-microwave/bench/out/`.
+- **Spent today:** about $4.04 of the owner's $10 benchmark approval. Evaluation total up to about $10.8 of the $25 cap,
+  including timeouts that may have been billed.
+- **Blocked: test C (Seedance 2.5).** It needs a network secret for `queue.fal.run`, added by the owner in the Default
+  environment: host `queue.fal.run`, header `Authorization`, value `Key <fal key>`. Then run:
+  `python3 production/engine/fal_gen.py run production/pilots/H1-microwave/bench/seedance/jobs.json production/pilots/H1-microwave/bench/seedance --mode queue`
+  followed by `... resume production/pilots/H1-microwave/bench/seedance`. Estimated cost about $5.55.
+- **ElevenLabs:** the owner's key exists as a network secret on another environment. A one-off helper session there made the
+  narration (272 characters) and committed only the audio. No key was copied or exposed.
+- **Next:** run Seedance, assemble C, owner picks the winning method, then a projected-cost approval request for one polished
+  45–60 s Short.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.

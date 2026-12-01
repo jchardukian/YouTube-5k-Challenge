@@ -70,3 +70,8 @@ checked at the time of purchase.
 | 2026-11-30 | Owner-approved calm avatar re-test (7.5 s) | Cut off after 5 min (HTTP 502) through fal.run. Unknown whether billed (up to about $0.43). queue.fal.run is still not on this environment's secret, so no retry |
 | 2026-12-01 | Evaluation prototypes (fal, within the owner's $25 evaluation cap): 13 nano-banana-2 images + 6 background removals for the history Short | About $1.10 estimated. Running fal total about $2.8 confirmed plus up to $2.9 possible from timed-out avatar calls; check the dashboard |
 | 2026-12-01 | Animation benchmark: 1 nano-banana-2 keyframe + 3 Kling 2.5 Turbo Pro 5 s image-to-video clips | About $1.13 estimated. Running fal total about $3.9 confirmed plus up to about $2.9 possibly billed for timed-out calls (within the owner's $25 evaluation cap) |
+| 2026-12-01 | Owner approved up to $10 more for the benchmark, inside the $25 evaluation cap | — |
+| 2026-12-01 | Benchmark B: Veo 3.1 image-to-video, 3 × 4 s at 720p, no audio ($0.20/s, official fal price) | $2.40 |
+| 2026-12-01 | Benchmark D: 3 nano-banana-2 3D keyframes (~$0.24) + 4 Kling 2.5 Turbo 5 s clips incl. 1 rejected retake ($1.40) | ~$1.64 |
+| 2026-12-01 | **Running fal total:** about $7.9 confirmed + up to $2.9 possibly billed timeouts = up to ~$10.8 of the $25 cap. Seedance test (~$5.55) reserved, not yet run | |
+| 2026-12-01 | ElevenLabs narration, 272 characters, owner's existing subscription (no new charge) | $0 incremental |
