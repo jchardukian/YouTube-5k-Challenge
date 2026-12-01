@@ -2,8 +2,8 @@
  "jobs": [
   {
    "name": "G1",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_G1b_1.png",
    "fit": [
     1920,
@@ -18,8 +18,8 @@
   },
   {
    "name": "G2",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_G2_1.png",
    "fit": [
     1920,
@@ -34,8 +34,8 @@
   },
   {
    "name": "G3",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_G3_1.png",
    "fit": [
     1920,
@@ -50,8 +50,8 @@
   },
   {
    "name": "G4",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_G4_1.png",
    "fit": [
     1920,
@@ -82,8 +82,8 @@
   },
   {
    "name": "G6",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_G6_1.png",
    "fit": [
     1920,
@@ -98,8 +98,8 @@
   },
   {
    "name": "G7",
-   "model": "fal-ai/veo3.1/fast/image-to-video",
-   "est_cost": 0.4,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_G7_1.png",
    "fit": [
     1920,
@@ -107,11 +107,9 @@
    ],
    "params": {
     "prompt": "He grips the closed refractometer prisms and pulls hard to open them, straining with all his strength, but they are completely stuck together; he stares at them in disbelief. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
-    "duration": "4s",
-    "resolution": "1080p",
-    "aspect_ratio": "16:9",
-    "generate_audio": false,
-    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people"
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
    }
   },
   {
@@ -164,8 +162,8 @@
   },
   {
    "name": "X1",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png",
    "fit": [
     1920,
@@ -180,8 +178,8 @@
   },
   {
    "name": "X2",
-   "model": "fal-ai/veo3.1/fast/image-to-video",
-   "est_cost": 0.4,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X2_1.png",
    "fit": [
     1920,
@@ -189,17 +187,15 @@
    ],
    "params": {
     "prompt": "In the dark lab the cardboard-wrapped tube flickers with faint violet light, and across the room the small screen suddenly glows bright green; the physicist turns his head toward it, astonished. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
-    "duration": "4s",
-    "resolution": "1080p",
-    "aspect_ratio": "16:9",
-    "generate_audio": false,
-    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people"
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
    }
   },
   {
    "name": "X3",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X3_1.png",
    "fit": [
     1920,
@@ -214,8 +210,8 @@
   },
   {
    "name": "X4",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X4_1.png",
    "fit": [
     1920,
@@ -230,8 +226,8 @@
   },
   {
    "name": "X5",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X5_1.png",
    "fit": [
     1920,
@@ -246,8 +242,8 @@
   },
   {
    "name": "X6",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X6_1.png",
    "fit": [
     1920,
@@ -262,8 +258,8 @@
   },
   {
    "name": "X7",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X7_1.png",
    "fit": [
     1920,
@@ -326,8 +322,8 @@
   },
   {
    "name": "X11",
-   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "est_cost": 0.35,
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
    "image": "production/pilots/P1-accidental-inventions/kf2/kf_X11_1.png",
    "fit": [
     1920,

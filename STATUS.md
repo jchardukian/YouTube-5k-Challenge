@@ -2,28 +2,23 @@
 
 Last updated: 2026-12-01 ~04:45 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
 
-## Current focus (2026-12-01, evening): first finished Short done, long-form awaiting approval
-- **V1 done** (not published): `production/pilots/P1-accidental-inventions/out/V1-microwave-short.mp4`, 46.6 s, 1080x1920.
-  - Cost: $4.68, plus up to $0.21 for a timed-out call.
-  - Report and publishing assets: [`V1-report.md`](production/pilots/P1-accidental-inventions/V1-report.md).
-- **Package plan:** [`storyboard.md`](production/pilots/P1-accidental-inventions/storyboard.md), plus the fact-check
-  [`fact-check.md`](production/pilots/P1-accidental-inventions/fact-check.md).
-  - V2 long-form: "5 Inventions That Were Complete Accidents", ~4:30.
-  - Adapted Shorts V3 (X-rays) and V4 (pacemaker).
-  - V1's 10 masters are reused in V2.
-- **New tools:**
-  - `captions_ass.py`: libass captions, real-time.
-  - `short_assemble.py`: EDL → finished Short, with reframes, MMAudio foley, ducking and a 2-pass loudness stage.
-  - `reframe.py`: static and pan modes.
-  - `fal_gen.py`: file inputs and audio outputs.
-- **Spend:** up to ~$17.5 of the $25 evaluation cap. fal credit left: about $2.5–5.6.
-- **Awaiting owner:**
-  1. Watch V1: picture, voice, foley.
-  2. Approve V2–V4 (cap $25). This requires raising the evaluation cap to ~$43 and a $25 fal top-up.
-  3. Confirm the ElevenLabs plan: the API reports Creator, not Starter.
-- **Next once approved:**
-  1. Character references for Röntgen, Fleming, Coover/Joyner and Greatbatch.
-  2. Then V2 shots, then V3 and V4.
+## Current focus (2026-12-01, ~16:00 UTC): V2–V4 production, cost-minimised
+- **Blocked:** fal balance $0. **Owner action:** the smallest sensible top-up is **$15**. A background job
+  (`production/pilots/P1-accidental-inventions/run_p1b.sh`) starts generation automatically once fal unlocks.
+- **Ready:** locked scripts, narration (5,071 chars, no retakes), 7 character references, 30 keyframes, programmatic scope shot,
+  EDLs for V2/V3/V4, long-form assembler, mastering (−14 LUFS, ≤ −1 dBTP).
+- **Remaining cost:** ≈ $10.5 + ≈ $3 reserve. All shots on Kling Standard except 3 Hailuo reactions. Premium models are used only
+  after a diagnosed failure.
+- **Retake rule (owner, 2026-12-01):**
+  - Regenerate only material defects: distracting morphing, visibly wrong physics, objects disappearing or duplicating, the
+    action not reading, or a weak hook or payoff.
+  - Fix colour and softness programmatically.
+  - Before any retry, diagnose the cause and change the prompt, reference or composition.
+- **After approval of the package:**
+  - Launch and start tracking: views, viewed vs. swiped, retention, AVD, subscribers, shares, CTR, cost per video and per 1,000
+    views.
+  - Weekly target: 1 long-form + 2 adapted Shorts + 1 standalone Short at ~$20–25/week.
+- **Spend:** evaluation ≈ $20.5 of the $43 cap. V2–V4 ≈ $2.96 so far.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
