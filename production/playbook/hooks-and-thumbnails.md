@@ -4,6 +4,25 @@
 - These rules are QC gates. A video that fails one isn't published.
 - They're starting rules. Real retention data from P1 replaces guesses after 72 hours.
 
+## Standing rule (owner, 2026-12-02): consistent quality over volume
+**Nothing is published just to fill a slot.** Every Short and long-form has to hold up as a viewer's first video. A missed
+slot is better than a weaker upload.
+
+Each upload must pass every check:
+1. **Visuals match the P1 standard.**
+   - Stylised-3D animation, consistent characters and no morphing.
+   - No flat or "computer-graphics" inserts. Explainer shots use generated plates plus simulation, as in the P2 inserts.
+2. **Motion everywhere:** no still frames held over narration, and no slideshow feel.
+3. **Audio:** the same narrator voice; mastered to −14 LUFS and ≤ −1 dBTP; foley and music under every shot.
+4. **Accuracy:** every claim checked against a primary source, with disputed claims avoided or flagged.
+5. **Hook and thumbnail** pass the rules above.
+6. **Side-by-side check:** watched at normal speed next to a P1 video. If it looks or sounds weaker, it doesn't ship.
+
+**Consequences:**
+- Weekly targets (4 uploads) are a ceiling, not a quota. A video that fails the check is fixed or dropped, never posted as-is.
+- Cut-down Shorts made from existing footage get the same check as new ones. The pacemaker cut is dropped because the topic
+  is weak. A penicillin Short is made only if it passes.
+
 ## First 2 seconds (Shorts)
 1. **Frame 1 is the payoff object, not a setup.**
    - Examples: the melted candy bar, the X-ray hand, the ship already sinking.
