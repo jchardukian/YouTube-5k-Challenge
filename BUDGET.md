@@ -99,4 +99,5 @@ checked at the time of purchase.
 | 2026-12-02 | Accuracy pickups: ~75 ElevenLabs characters (V2/V4) + 64 (V3). V4 re-render foley ~$0.04 | ~$0.04 |
 | 2026-12-02 | **Owner approval:** up to **$3** for P2 explainer inserts at P1 quality (flooding, turning, Mariana pressure) | — |
 | 2026-12-02 | P2 inserts: 9 nano-banana-2 edit plates ($0.08 each; 1 request refused with HTTP 422, no output, not counted) | **$0.72 of $3** |
-| 2026-12-02 | **Cumulative ≈ $32.8.** fal balance ≈ $12.3–12.9. Paid P2 production (≈ $16) still not authorised | |
+| 2026-12-02 | Insert sound beds: 5 MMAudio foley calls (owner noticed the inserts were silent) | ~$0.10 (inserts total ≈ $0.82 of $3) |
+| 2026-12-02 | **Cumulative ≈ $32.9.** fal balance ≈ $12.2–12.8. Paid P2 production (≈ $16) still not authorised | |
