@@ -66,15 +66,31 @@ channel a recognisable "explainer layer".
 | Foley | ~$0.001/s |
 | Measured P1 rates | Reject rate ~7% of clips; keyframe rework ~8% |
 
-## 5. Flooding cutaway: draft status (2026-12-02)
-- **Draft:** `prog/flooding-draft.mp4`, 15 s, made with `production/engine/prog_flooding.py` ($0).
-- **Working:** shaded hull, 16 compartments, bulkheads stopping short of the deck, damage glints, progressive flooding, bow
-  tilt and settling, spill-over streams, underwater tint, bubbles, slow push-in, captions in the brand palette.
-- **Must fix before use (accuracy):**
-  - Water inside flooded compartments must level with the outside sea, not rise above it.
-  - The spill-over must be shown happening *because* the sinking bow brings each bulkhead top below the waterline.
-- **Polish still to do:**
-  - Hull plating and rivet texture to match our stylised-3D look.
-  - A caustic shimmer on the water.
-  - Cut-ins: a close-up of the water crossing one bulkhead top.
-  - Vertical (9:16) version for Short B: same script, `--vertical`.
+## 5. Flooding cutaway: v2 status (2026-12-02)
+**Files:**
+- `prog/flooding-v2.mp4` (16:9) and `prog/flooding-v2-vertical.mp4` (9:16), 16 s each.
+- Made with `production/engine/prog_flooding.py` ($0, ~80 s to render).
+
+**Physics fixes from the draft (now a causal simulation, not keyframed curves):**
+- **Trim direction:** the draft rotated the ship bow-**up**. It now trims bow-down.
+- **Water level:** water in the 6 opened compartments rises to the outside sea level and never above it. Inflow ~ √head.
+- **Trim and sinkage** come from the flooded volume each step, with inertia. Mostly trim, little parallel sinkage.
+- **Spill-over:** happens only when the water in the compartment ahead rises above the next bulkhead's top. The weir flow
+  fills the next compartment from the bottom.
+  - Simulated cascade: bulkhead 6 at 9.7 s, 7 at 12.5 s, 8 at 14.5 s.
+  - Final trim is 14°. That is steep, but the cutaway compresses the whole sinking.
+- **All water surfaces are world-horizontal.** Portholes go dark once they are under the sea.
+
+**Readability without narration:**
+- Captions in sequence: 16 compartments → the iceberg opened 6 → built to float with 4 → the walls stop short (the bulkhead
+  tops pulse) → as the bow sinks, water spills over.
+- A 16-cell compartment tally with a "SAFE LIMIT" marker after 4 and a red "FLOODED: n" count.
+
+**Camera:** a smooth push-in that tracks the ship, so the bow stays framed. The vertical cut frames the bow half.
+
+**Simplifications (stated, acceptable for a stylised explainer):**
+- All bulkheads have equal height. In reality the forward ones rose higher.
+- Inflow rates are illustrative.
+- The time is compressed: 16 s for about 2.5 hours.
+
+**Polish later only if time allows:** hull plating and rivet texture, and a caustic shimmer.
