@@ -1,20 +1,23 @@
 # P1 launch package: publishing assets (draft until owner approval; nothing uploaded)
 
-**Order (approved):**
+**Order (approved, revised):**
 1. Day 1: V2 long-form.
-2. Day 1, +4–6 h: V1.
-3. Day 3: V3.
-4. Day 5: V4.
+2. Day 1, +4–6 h: V3 X-ray Short.
+3. Day 3: V1 microwave Short.
+4. Day 5: V4 super-glue Short.
 
-All three Shorts link V2 as their **related video**, if the channel has the feature.
+All three Shorts link V2 as their **related video** (if the feature is available).
 
-No paid promotion.
+No paid promotion. **Long-form thumbnail A is the default**; test A vs. B if the channel has "Test & compare".
 
 **Title fact checks:**
 - **V3:** the image was Anna Bertha's *hand*. The narration's opening line was re-recorded to match: "took an X-ray of his
   wife's hand".
-- **V4:** "rejected for being too sticky" is supported for the 1942 gunsight work (Lemelson-MIT, Popular Science); the title
-  claims one rejection only.
+- **V4:** sources support "rejected / set aside as too sticky" (Lemelson-MIT, Popular Science, Hobart and William Smith
+  Colleges), not literal disposal. Fixes:
+  - V4's opening line is re-recorded to "This glue was rejected for being too sticky."
+  - The wastebasket shot is replaced with existing footage of Coover's frustrated tug at the stuck pieces.
+  - V2's "So he throws it out" is re-recorded as "So he sets it aside."
 
 ## AI disclosure (all four videos)
 - Turn on YouTube's **"Altered or synthetic content"** setting at upload. The videos show realistic-looking AI depictions of
@@ -75,7 +78,8 @@ No paid promotion.
 - **Subtitles:** upload `out/V2-long-form.srt` (English) as a subtitle track.
 
 ## V3: adapted Short
-- **Title:** He Took an X-Ray of His Wife's Hand
+- **Title:** He Saw His Wife's Bones for the First Time
+  - Supported: the narration shows her hand X-ray, "her bones, and her wedding ring". Earlier accurate fallback: "He Took an X-Ray of His Wife's Hand".
 - **Description:**
   > In 1895, Wilhelm Röntgen discovered a ray that could see through skin, and his wife's hand became one of the first
   > X-ray images ever made.

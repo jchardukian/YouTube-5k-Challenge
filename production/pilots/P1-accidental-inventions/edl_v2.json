@@ -139,8 +139,8 @@
    ]
   },
   {
-   "narration": "narration/v2_03_glue.mp3",
-   "alignment": "narration/v2_03_glue_alignment.json",
+   "narration": "narration/v2_03_glue_final.mp3",
+   "alignment": "narration/v2_03_glue_final_alignment.json",
    "lead": 0.3,
    "tail": 0.6,
    "shots": [

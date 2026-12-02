@@ -95,3 +95,5 @@ checked at the time of purchase.
 | 2026-12-01 | **V2–V4 final:** 51 refs/keyframes $4.08, 40 Kling Std $8.40, 2 Kling Pro $0.70, 1 Hailuo $0.27, foley $0.46, 2 Hailuo timeouts $0.54 (counted as billed) | **$14.45** (plan $13.76; reserve used $0.69 of $3) |
 | 2026-12-01 | V1 remaster foley | ~$0.03 |
 | 2026-12-01 | **Cumulative evaluation spend ≈ $32.0 of $43.** About $11–13 of fal credit left, carried forward. No new package started | |
+| 2026-12-02 | **fal reconciliation:**<br>– $20 original credit − ~$6.8 early unledgered work − $13.63 ledgered pre-lock ≈ −$0.4 (fal showed −$0.47).<br>– Owner then added **$25 (not $15)** → $24.53.<br>– Since then: $10.97 completed + $0.54 timeouts.<br>– **Balance ≈ $13.0–13.6**, carried forward. | — |
+| 2026-12-02 | Accuracy pickups: ~75 ElevenLabs characters (V2/V4) + 64 (V3). V4 re-render foley ~$0.04 | ~$0.04 |

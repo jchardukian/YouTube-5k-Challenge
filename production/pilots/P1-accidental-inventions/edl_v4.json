@@ -1,14 +1,15 @@
 {
  "narration": {
-  "audio": "narration/v4_glue_short.mp3",
-  "alignment": "narration/v4_glue_short_alignment.json",
+  "audio": "narration/v4_glue_short_final.mp3",
+  "alignment": "narration/v4_glue_short_final_alignment.json",
   "start": 0.15
  },
  "shots": [
   {
-   "clip": "clips2/G0.mp4",
-   "in": 0.5,
-   "dur": 2.4
+   "clip": "clips2/G4.mp4",
+   "in": 2.2,
+   "dur": 2.4,
+   "x0": 0.5
   },
   {
    "clip": "clips2/G1.mp4",
@@ -25,13 +26,13 @@
   {
    "clip": "clips2/G4.mp4",
    "in": 0.0,
-   "dur": 3.1,
+   "dur": 2.2,
    "x0": 0.5
   },
   {
    "clip": "clips2/G3.mp4",
-   "in": 1.0,
-   "dur": 2.5,
+   "in": 0.0,
+   "dur": 3.4,
    "x0": 0.75
   },
   {
