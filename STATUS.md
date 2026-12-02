@@ -12,11 +12,11 @@ Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1
 - **Launch schedule (approved, Central Time):**
   | When (CT) | Video |
   |---|---|
-  | Wed Dec 2, 12:00 pm | V2 |
-  | Wed Dec 2, 6:00 pm | V3 |
-  | Fri Dec 4, 12:00 pm | V1 |
-  | Sun Dec 6, 12:00 pm | V4 |
-  - Shift the times if channel setup or playback approval runs late.
+  | Thu Dec 3, 12:00 pm | V2 |
+  | Thu Dec 3, 6:00 pm | V3 |
+  | Sat Dec 5, 12:00 pm | V1 |
+  | Mon Dec 7, 12:00 pm | V4 |
+  - Moved one day later: the owner creates the channel on Dec 3. Shift again if needed.
   - Upload checklist in `publishing.md`. The upload files were sent to the owner on 2026-12-02.
 - **Owner actions:**
   1. Normal-speed watch and listen approval.
