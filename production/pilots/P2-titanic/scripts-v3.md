@@ -56,3 +56,13 @@ v3 changes only the long-form's cold open and its close. The Shorts in `scripts-
     - IMO, *SOLAS* conference history.
 - **The survival line names structural factors** (location, side, class, timing), so survival is never framed as purely
   individual choice. The separate class-percentage sentence is dropped to keep the close emotional rather than statistical.
+
+## Short A cold open (owner idea, 2026-12-02): urgency from frame 1
+- **0.0–0.9 s:** the crow's-nest bell, three strikes.
+- **About 1.0–2.0 s:** the lookout yells into the phone, **"Iceberg, right ahead!"** This is Fleet's documented call.
+- **About 2.2 s:** the narrator comes in: "This ship saw the iceberg. Why couldn't she miss it?"
+- **On the bridge beat:** the officer shouts the turn order, and the engine telegraph rings.
+
+**Accuracy:** urgency and shouting, yes; screaming and panic, no. Panic came later, at the boats, and none is invented at the
+moment of sighting. Character voice lines are recorded with the narration (ElevenLabs credits, no extra cost) when P2 is
+approved.

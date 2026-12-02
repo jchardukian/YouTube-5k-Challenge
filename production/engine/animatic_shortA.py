@@ -27,14 +27,17 @@ GOLD, CREAM = (255, 196, 58), (248, 240, 224)
 
 # (narration line, visual) ; visual = ("card", text) or ("clip", file, in_s)
 LINES = [
+    # cold open, frame 1: the warning bell (3 strikes) and the lookout's documented shout, before any narration
+    ("ICEBERG, RIGHT AHEAD!",
+     ("card", "FRAME 1, CROW'S NEST: the lookout\nhammers the bell three times and\nYELLS into the phone, breath fogging.\nA dark shape fills the sea ahead.")),
     ("This ship saw the iceberg. Why couldn't she miss it?",
-     ("card", "CLOSE-UP: the lookout's eyes widen.\nA pale iceberg is reflected in them.\nBlack, glassy sea.")),
+     ("card", "CLOSE-UP: the lookout's eyes widen.\nA pale iceberg is reflected in them.")),
     ("It was a flat-calm, moonless night, with no waves breaking at the iceberg's base, so the lookouts spotted it late.",
-     ("card", "THE CROW'S NEST, NIGHT.\nTwo lookouts in the freezing dark.\nOne rings the bell three times\nand grabs the phone.")),
+     ("card", "WIDE: the iceberg looms out of\nflat black water. No surf at its base,\nno moon. Officers rush to the rail.")),
     ("She was moving at about twenty-two knots.",
      ("clip", "prog/turning-v1-vertical.mp4", 0.0)),
     ("The wheel went hard over,",
-     ("card", "THE BRIDGE.\nThe officer shouts the order.\nThe quartermaster spins the wheel.")),
+     ("card", "THE BRIDGE: the officer SHOUTS\nthe order to turn hard. The\nquartermaster spins the wheel;\nthe engine telegraph rings.")),
     ("but a ship nearly nine hundred feet long turns slowly. Seconds later, the ice scraped along her side, below the waterline.",
      ("clip", "prog/turning-v1-vertical.mp4", 4.4)),
     ("The British inquiry blamed excessive speed. But it was a combination: speed, darkness, a calm sea, and a ship that simply couldn't turn fast enough.",
@@ -88,12 +91,12 @@ def main():
     T = tempfile.mkdtemp()
     bg = bg_plate()
     words, segs, audio = [], [], []
-    t = 0.15
+    t = 1.05                                   # after the three bell strikes
     for i, (line, vis) in enumerate(LINES):
         ws = line.split()
         start = t
         for w in ws:
-            dur = SEC_PER_WORD + (0.12 if w[-1] in ",:" else 0) + (0.2 if w[-1] in ".?" else 0)
+            dur = (0.28 if i == 0 else SEC_PER_WORD) + (0.12 if w[-1] in ",:" else 0) + (0.2 if w[-1] in ".?!" else 0)
             words.append({"w": w, "s": round(t, 3), "e": round(t + dur - 0.05, 3)})
             t += dur
         t += GAP
@@ -119,10 +122,20 @@ def main():
     open(f"{T}/cap.ass", "w").write(captions_ass.to_ass(words, W, H))
     subprocess.run([sys.executable, os.path.join(HERE, "score.py"), f"{T}/score.wav", str(int(total) + 2), "--seed", "42"],
                    check=True, capture_output=True)
-    inputs, filt, labels = ["-i", f"{T}/pic.mp4", "-i", f"{T}/score.wav"], ["[1:a]volume=0.45[m]"], ["[m]"]
+    bell = np.zeros(int(48000 * 3.5))
+    tt = np.arange(int(48000 * 2.5)) / 48000
+    strike = sum(a * np.sin(2 * np.pi * f * tt) * np.exp(-tt * d) for f, a, d in
+                 [(880, 0.5, 2.5), (2132, 0.3, 4), (2740, 0.2, 5), (4180, 0.12, 7), (1320, 0.25, 3)])
+    for st in (0.05, 0.38, 0.71):
+        a = int(st * 48000)
+        bell[a:a + len(strike)] += strike[:len(bell) - a]
+    import soundfile as sf
+    sf.write(f"{T}/bell.wav", (bell / np.abs(bell).max() * 0.7).astype(np.float32), 48000)
+    inputs, filt, labels = (["-i", f"{T}/pic.mp4", "-i", f"{T}/score.wav", "-i", f"{T}/bell.wav"],
+                            ["[1:a]volume=0.45,afade=t=in:st=1.0:d=1.5[m]", "[2:a]volume=0.9[b]"], ["[m]", "[b]"])
     for k, (fz, ss, dd, at) in enumerate(audio):
         inputs += ["-ss", f"{ss:.2f}", "-t", f"{dd:.2f}", "-i", fz]
-        filt.append(f"[{k + 2}:a]loudnorm=I=-22:TP=-4,adelay={int(at * 1000)}|{int(at * 1000)}[f{k}]")
+        filt.append(f"[{k + 3}:a]loudnorm=I=-22:TP=-4,adelay={int(at * 1000)}|{int(at * 1000)}[f{k}]")
         labels.append(f"[f{k}]")
     filt.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0[a]")
     fontsdir = os.path.dirname(FB)
