@@ -1,10 +1,25 @@
-# P1 launch package: publishing assets (draft until owner approval; nothing uploaded)
+# P1 launch package: publishing assets (approved 2026-12-02; uploaded by the owner via YouTube Studio)
 
-**Order (approved, revised):**
-1. Day 1: V2 long-form.
-2. Day 1, +4–6 h: V3 X-ray Short.
-3. Day 3: V1 microwave Short.
-4. Day 5: V4 super-glue Short.
+**Launch schedule (approved; Central Time). Shift it if channel setup or playback approval runs late, keeping the gaps.**
+| # | When (CT) | UTC | Video |
+|---|---|---|---|
+| 1 | **Wed Dec 2, 12:00 pm** | 18:00 Dec 2 | V2 long-form |
+| 2 | **Wed Dec 2, 6:00 pm** | 00:00 Dec 3 | V3 X-ray Short |
+| 3 | **Fri Dec 4, 12:00 pm** | 18:00 Dec 4 | V1 microwave Short |
+| 4 | **Sun Dec 6, 12:00 pm** | 18:00 Dec 6 | V4 super-glue Short |
+
+**Owner upload checklist (per video, ~5 min):**
+1. **Upload the file:** V2 is `out/V2-long-form-MASTER.mp4`. It is gitignored because it is too big for GitHub; Claude sends it directly.
+2. **Text:** paste the title and description from this file.
+3. **Long-form only:**
+   - Thumbnail A. Add B under "Test & compare" if offered.
+   - Subtitles: upload `out/V2-long-form-MASTER.srt` as English.
+4. **Settings:**
+   - "Altered or synthetic content": **Yes**.
+   - Audience: not made for kids.
+5. **Visibility:** **Schedule** for the time above. All four can be uploaded and scheduled in one sitting.
+6. **Shorts:** set the related video to V2. If Studio only offers it once V2 is public, set it right after 12:00 pm on
+   Dec 2. V3 can be edited after it is scheduled.
 
 All three Shorts link V2 as their **related video** (if the feature is available).
 

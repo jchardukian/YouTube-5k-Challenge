@@ -9,19 +9,27 @@ Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1
 - **P1 launch package:** four videos, finished and approved.
   [`launch-readiness.md`](production/pilots/P1-accidental-inventions/launch-readiness.md) and
   [`publishing.md`](production/pilots/P1-accidental-inventions/publishing.md).
-- **Launch schedule after the owner's playback approval:**
-  | When | Video |
+- **Launch schedule (approved, Central Time):**
+  | When (CT) | Video |
   |---|---|
-  | Day 1 | V2 long-form |
-  | Day 1, +4–6 h | V3 |
-  | Day 3 | V1 |
-  | Day 5 | V4 |
-  - Shorts link to V2 as the related video. Thumbnail A is the default. No paid promotion.
+  | Wed Dec 2, 12:00 pm | V2 |
+  | Wed Dec 2, 6:00 pm | V3 |
+  | Fri Dec 4, 12:00 pm | V1 |
+  | Sun Dec 6, 12:00 pm | V4 |
+  - Shift the times if channel setup or playback approval runs late.
+  - Upload checklist in `publishing.md`. The upload files were sent to the owner on 2026-12-02.
 - **Owner actions:**
   1. Normal-speed watch and listen approval.
   2. Trademark check.
   3. Create the channel with phone verification, and apply the avatar, banner and description.
   4. Upload in YouTube Studio per `publishing.md`, with "Altered or synthetic content" on.
+- **After the channel exists:** evaluate securely reusing the owner's existing YouTube API and publishing (Buffer)
+  infrastructure instead of building new. Target: automated production, QC, scheduling and reporting, with the owner approving
+  weekly content and budget.
+- **Weekly operating targets:**
+  - 1 long-form, 2 adapted Shorts and 1 standalone Short (4 uploads).
+  - $17–20 a week, hard ceiling $25.
+  - Paid P2 production, top-ups and subscriptions still need the owner's approval.
 - **P2 (Titanic):** no-cost preparation only: scripts, protagonist design and programmatic cutaways. Paid generation is not
   authorised.
 - **Spend:** cumulative ≈ $32.0 of $43. No new spend.
