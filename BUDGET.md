@@ -97,3 +97,6 @@ checked at the time of purchase.
 | 2026-12-01 | **Cumulative evaluation spend ≈ $32.0 of $43.** About $11–13 of fal credit left, carried forward. No new package started | |
 | 2026-12-02 | **fal reconciliation:**<br>– $20 original credit − ~$6.8 early unledgered work − $13.63 ledgered pre-lock ≈ −$0.4 (fal showed −$0.47).<br>– Owner then added **$25 (not $15)** → $24.53.<br>– Since then: $10.97 completed + $0.54 timeouts.<br>– **Balance ≈ $13.0–13.6**, carried forward. | — |
 | 2026-12-02 | Accuracy pickups: ~75 ElevenLabs characters (V2/V4) + 64 (V3). V4 re-render foley ~$0.04 | ~$0.04 |
+| 2026-12-02 | **Owner approval:** up to **$3** for P2 explainer inserts at P1 quality (flooding, turning, Mariana pressure) | — |
+| 2026-12-02 | P2 inserts: 9 nano-banana-2 edit plates ($0.08 each; 1 request refused with HTTP 422, no output, not counted) | **$0.72 of $3** |
+| 2026-12-02 | **Cumulative ≈ $32.8.** fal balance ≈ $12.3–12.9. Paid P2 production (≈ $16) still not authorised | |
