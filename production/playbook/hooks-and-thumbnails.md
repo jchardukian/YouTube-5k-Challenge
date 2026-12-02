@@ -23,6 +23,18 @@ Each upload must pass every check:
 - Cut-down Shorts made from existing footage get the same check as new ones. The pacemaker cut is dropped because the topic
   is weak. A penicillin Short is made only if it passes.
 
+## Tone and the one dry line (owner, 2026-12-02)
+- **The tone is educational and serious first.** Fact-led, cinematic, and taken seriously, in the spirit of Zack D. Films.
+  Viewers come for the story and leave having learned something real.
+- **At most one dry, witty line per video, woven into the narration where it fits naturally** (a setup or mechanics beat).
+  - It must be understated, delivered in the narrator's normal voice, and under about 12 words.
+  - It gives people something to quote or react to in the comments.
+  - It must never undercut the story or change the mood.
+- **Never** next to deaths, victims or suffering. No slapstick, and no joke that turns the video into a comedy.
+- **Pop-culture nods** (e.g. the "Titanic door" meme) only in setup beats, never mixed into factual claims.
+- **A closing comment question is optional.** It has to be specific to the topic (e.g. "turn or ram it?").
+- **QC check:** remove the line. If the video is better without it, cut it.
+
 ## First 2 seconds (Shorts)
 1. **Frame 1 is the payoff object, not a setup.**
    - Examples: the melted candy bar, the X-ray hand, the ship already sinking.
