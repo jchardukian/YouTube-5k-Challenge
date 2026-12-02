@@ -1,3 +1,5 @@
+> **Superseded (2026-12-02):** the channel is **Son of a Story** (@SonOfAStory). See `brand/naming-and-branding.md`. This file documents the shelved Starting Monday Films concept.
+
 # Brand: Starting Monday Films
 
 Decided 2026-11-29 by the owner (name) and Claude as lead (D-0010). Rule for every upload.

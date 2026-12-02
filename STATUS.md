@@ -1,19 +1,33 @@
 # Status
 
-Last updated: 2026-12-01 ~04:45 UTC by Claude (automation worker). Current state only; history is in git, PR #1 and `decisions/`.
+Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1 and `decisions/`.
 
-## Current focus (2026-12-01 evening): launch package complete, awaiting owner review
-- All four P1 videos are finished, QC'd and not published. Report:
-  [`package-report.md`](production/pilots/P1-accidental-inventions/package-report.md). Publishing assets:
+## Current focus (2026-12-02): get the channel live
+- **Channel:** **Son of a Story**, @SonOfAStory, "Extraordinary stories. Extraordinary worlds."
+  - Avatar, banner and description are final in [`brand/`](brand/naming-and-branding.md) ($0).
+  - Pending: the owner's trademark check.
+- **P1 launch package:** four videos, finished and approved.
+  [`launch-readiness.md`](production/pilots/P1-accidental-inventions/launch-readiness.md) and
   [`publishing.md`](production/pilots/P1-accidental-inventions/publishing.md).
-- **Spend:** V2–V4 $14.45 (reserve used $0.69). Cumulative ≈ $32.0 of $43. fal credit ≈ $11–13 carried forward.
-- **Owner:**
-  1. Watch and listen to all four.
-  2. Approve titles and thumbnails (A/B for the long-form).
-  3. Create the channel when ready.
-  4. Approve publishing.
-- **After launch:** track at 24 h, 72 h, 7 d, 14 d and 30 d (metrics and thresholds as set by the owner on 2026-12-01). No new
-  paid package until the owner approves.
+- **Launch schedule after the owner's playback approval:**
+  | When | Video |
+  |---|---|
+  | Day 1 | V2 long-form |
+  | Day 1, +4–6 h | V3 |
+  | Day 3 | V1 |
+  | Day 5 | V4 |
+  - Shorts link to V2 as the related video. Thumbnail A is the default. No paid promotion.
+- **Owner actions:**
+  1. Normal-speed watch and listen approval.
+  2. Trademark check.
+  3. Create the channel with phone verification, and apply the avatar, banner and description.
+  4. Upload in YouTube Studio per `publishing.md`, with "Altered or synthetic content" on.
+- **P2 (Titanic):** no-cost preparation only: scripts, protagonist design and programmatic cutaways. Paid generation is not
+  authorised.
+- **Spend:** cumulative ≈ $32.0 of $43. No new spend.
+
+> The sections below are older context. The launch plan, brand and strategy sections from before 2026-12-01 are superseded
+> by the above.
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
