@@ -65,3 +65,16 @@ channel a recognisable "explainer layer".
 | Hailuo 6 s | $0.27, but 2 of 3 timed out in P1. Use only when a reaction shot is critical, and prefer Kling first |
 | Foley | ~$0.001/s |
 | Measured P1 rates | Reject rate ~7% of clips; keyframe rework ~8% |
+
+## 5. Flooding cutaway: draft status (2026-12-02)
+- **Draft:** `prog/flooding-draft.mp4`, 15 s, made with `production/engine/prog_flooding.py` ($0).
+- **Working:** shaded hull, 16 compartments, bulkheads stopping short of the deck, damage glints, progressive flooding, bow
+  tilt and settling, spill-over streams, underwater tint, bubbles, slow push-in, captions in the brand palette.
+- **Must fix before use (accuracy):**
+  - Water inside flooded compartments must level with the outside sea, not rise above it.
+  - The spill-over must be shown happening *because* the sinking bow brings each bulkhead top below the waterline.
+- **Polish still to do:**
+  - Hull plating and rivet texture to match our stylised-3D look.
+  - A caustic shimmer on the water.
+  - Cut-ins: a close-up of the water crossing one bulkhead top.
+  - Vertical (9:16) version for Short B: same script, `--vertical`.
