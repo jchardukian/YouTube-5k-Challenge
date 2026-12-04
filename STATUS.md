@@ -9,15 +9,16 @@ Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1
 - **P1 launch package:** four videos, finished and approved.
   [`launch-readiness.md`](production/pilots/P1-accidental-inventions/launch-readiness.md) and
   [`publishing.md`](production/pilots/P1-accidental-inventions/publishing.md).
-- **Launch schedule (approved, Central Time):**
-  | When (CT) | Video |
-  |---|---|
-  | Thu Dec 3, 12:00 pm | V2 |
-  | Thu Dec 3, 6:00 pm | V3 |
-  | Sat Dec 5, 12:00 pm | V1 |
-  | Mon Dec 7, 12:00 pm | V4 |
-  - Moved one day later: the owner creates the channel on Dec 3. Shift again if needed.
-  - Upload checklist in `publishing.md`. The upload files were sent to the owner on 2026-12-02.
+- **P1 is uploaded and scheduled** through the YouTube API publish queue (`publish-queue` branch), with thumbnail, captions
+  and the AI disclosure set:
+  | Publishes (CT) | Video | ID |
+  |---|---|---|
+  | Sat Dec 5, 12:00 pm | V2 long-form | jbn5yGEktFg |
+  | Sat Dec 5, 6:00 pm | V3 X-ray | bgz6M7t8EcQ |
+  | Mon Dec 7, 12:00 pm | V1 microwave | iI1CGaNDnaE |
+  | Wed Dec 9, 12:00 pm | V4 glue | 1-bCfaOcP-s |
+  - The channel is the owner's verified channel, renamed Son of a Story (@SonOfAStory).
+  - To publish more videos, add a manifest and a queue entry on `publish-queue` and push.
 - **Owner actions:**
   1. Normal-speed watch and listen approval.
   2. Trademark check.
