@@ -13,7 +13,7 @@ Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1
   and the AI disclosure set:
   | Publishes (CT) | Video | ID |
   |---|---|---|
-  | Sat Dec 5, 12:00 pm | V2 long-form | jbn5yGEktFg |
+  | **Published Thu Dec 3, ~7:55 pm** (moved up at the owner's request) | V2 long-form | jbn5yGEktFg |
   | Sat Dec 5, 6:00 pm | V3 X-ray | bgz6M7t8EcQ |
   | Mon Dec 7, 12:00 pm | V1 microwave | iI1CGaNDnaE |
   | Wed Dec 9, 12:00 pm | V4 glue | 1-bCfaOcP-s |
