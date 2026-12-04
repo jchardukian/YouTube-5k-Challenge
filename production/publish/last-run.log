@@ -1,8 +1,7 @@
-2026-12-04T01:59:39.584Z
+2026-12-04T02:10:22.589Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
 skip p1-v4-glue: already uploaded (1-bCfaOcP-s)
 skip op v2-publish-now-2026-12-03: done
-FAIL op v4-move-wed-7am: Unfilled placeholders: {{V2_URL}} (pass --vars)
-
+ok op v4-move-wed-7am-retry: updated https://youtu.be/1-bCfaOcP-s -> private publishes 2026-12-09T13:00:00Z
