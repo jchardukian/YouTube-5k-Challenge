@@ -105,8 +105,9 @@ async function main() {
   if (!o.slug) throw new Error("usage: youtube-upload.mjs <slug> [--privacy unlisted] [--publish-at ISO] [--vars K=V;...]");
   const man = JSON.parse(fs.readFileSync(path.join(HERE, "manifests", `${o.slug}.json`), "utf8"));
   const vars = Object.fromEntries(String(o.vars || "").split(";").filter(Boolean).map((kv) => kv.split(/=(.*)/s).slice(0, 2)));
-  const title = fill(man.title, vars).slice(0, 100);
-  const description = fill(man.description, vars).slice(0, 5000);
+  const isUpdate = Boolean(o["video-id"]); // visibility change only: no title/description needed
+  const title = isUpdate ? "" : fill(man.title, vars).slice(0, 100);
+  const description = isUpdate ? "" : fill(man.description, vars).slice(0, 5000);
   const publishAt = o["publish-at"] && o["publish-at"] !== true ? o["publish-at"] : "";
   if (publishAt && !(Date.parse(publishAt) > Date.now() + 15 * 60000)) throw new Error("--publish-at must be at least 15 minutes in the future");
   const privacy = publishAt ? "private" : (o.privacy || "private");

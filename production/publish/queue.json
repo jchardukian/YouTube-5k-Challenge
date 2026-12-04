@@ -20,7 +20,7 @@
   },
   {
    "slug": "p1-v4-glue",
-   "publish_at": "2026-12-09T18:00:00Z",
+   "publish_at": "2026-12-09T13:00:00Z",
    "vars": {
     "V2_URL": "@p1-v2-longform"
    }
@@ -31,6 +31,11 @@
    "op": "v2-publish-now-2026-12-03",
    "slug": "p1-v2-longform",
    "privacy": "public"
+  },
+  {
+   "op": "v4-move-wed-7am-retry",
+   "slug": "p1-v4-glue",
+   "publish_at": "2026-12-09T13:00:00Z"
   }
  ]
 }
