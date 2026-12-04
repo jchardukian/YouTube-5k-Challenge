@@ -20,7 +20,9 @@ import { fileURLToPath } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "../..");
-const queue = JSON.parse(fs.readFileSync(path.join(HERE, "queue.json"), "utf8"));
+const raw = JSON.parse(fs.readFileSync(path.join(HERE, "queue.json"), "utf8"));
+const queue = Array.isArray(raw) ? raw : raw.videos || [];
+const updates = Array.isArray(raw) ? [] : raw.updates || [];
 const statePath = path.join(HERE, "state.json");
 const state = fs.existsSync(statePath) ? JSON.parse(fs.readFileSync(statePath, "utf8")) : {};
 const log = [];
@@ -64,6 +66,25 @@ for (const item of queue) {
     failed = true;
     log.push(`FAIL ${item.slug}: ${(e.stderr || e.message || String(e)).toString().slice(0, 600)}`);
     break; // stop at the first failure so order is kept
+  }
+}
+// Visibility changes: queue.json may be {"videos": [...], "updates": [{"op": "...", "slug": "...", "privacy": "public"}]}
+for (const u of updates) {
+  state._ops = state._ops || {};
+  if (state._ops[u.op]) { log.push(`skip op ${u.op}: done`); continue; }
+  const id = state[u.slug];
+  if (!id) { log.push(`wait op ${u.op}: ${u.slug} not uploaded`); continue; }
+  const args = [path.join(HERE, "youtube-upload.mjs"), u.slug, "--video-id", id];
+  if (u.privacy) args.push("--privacy", u.privacy);
+  if (u.publish_at) args.push("--publish-at", u.publish_at);
+  try {
+    const out = execFileSync("node", args, { cwd: ROOT, encoding: "utf8" });
+    state._ops[u.op] = new Date().toISOString();
+    fs.writeFileSync(statePath, JSON.stringify(state, null, 1) + "\n");
+    log.push(`ok op ${u.op}: ${out.trim()}`);
+  } catch (e) {
+    failed = true;
+    log.push(`FAIL op ${u.op}: ${(e.stderr || e.message || String(e)).toString().slice(0, 600)}`);
   }
 }
 fs.writeFileSync(path.join(HERE, "last-run.log"), `${new Date().toISOString()}\n${log.join("\n")}\n`);

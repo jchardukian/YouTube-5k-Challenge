@@ -112,6 +112,19 @@ async function main() {
   const privacy = publishAt ? "private" : (o.privacy || "private");
   if (man.contains_synthetic_media !== true) throw new Error("Policy: every Son of a Story upload declares containsSyntheticMedia=true");
 
+  // Change an uploaded video's visibility: --video-id ID (--privacy public | --publish-at ISO)
+  if (o["video-id"]) {
+    const token = await accessToken();
+    const id = o["video-id"];
+    const status = { privacyStatus: publishAt ? "private" : (o.privacy || "private"), ...(publishAt ? { publishAt } : {}),
+      selfDeclaredMadeForKids: false, embeddable: true, license: "youtube", publicStatsViewable: true, containsSyntheticMedia: true };
+    const res = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", {
+      method: "PUT", headers: { authorization: `Bearer ${token}`, "content-type": "application/json" }, body: JSON.stringify({ id, status }),
+    });
+    if (!res.ok) throw new Error(`Status update failed (${res.status}): ${(await res.text()).slice(0, 300)}`);
+    console.log(`updated https://youtu.be/${id} -> ${status.privacyStatus}${publishAt ? ` publishes ${publishAt}` : ""}`);
+    return;
+  }
   if (o["dry-run"]) {
     console.log(JSON.stringify({ title, privacy, publishAt, video: man.video, thumbnail: man.thumbnail, captions: man.captions, description }, null, 2));
     return;
