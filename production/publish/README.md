@@ -37,3 +37,9 @@ Adapted from ReccoDesk's free YouTube Data API v3 workflow.
 - Run V2 first; its run summary prints the video ID that the three Shorts use.
 - Shorts can go to TikTok through Buffer. YouTube itself goes through this workflow, so the AI disclosure is set
   automatically.
+
+## Platform rule (owner, 2026-12-04)
+| Platform | What gets posted | How |
+|---|---|---|
+| **YouTube (Son of a Story)** | Shorts and long-form | This API workflow (`publish-queue` branch) |
+| **TikTok (@sonofastory)** | Shorts only, at the same times as YouTube | Buffer (channel `6b12b6ff8541f09ecb427da1`), with `isAiGenerated: true` and video URLs from the media branch |
