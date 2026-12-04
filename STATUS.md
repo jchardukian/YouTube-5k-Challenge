@@ -40,7 +40,7 @@ Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1
 
 ## Goal and constraints
 - 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
-- **No channel exists. Nothing published. $0 spent.** Unlocked budget $100 ([BUDGET.md](BUDGET.md)).
+- (Superseded) Budget is now **$25/week** (owner, 2026-12-04); see [BUDGET.md](BUDGET.md).
 
 ## Launch plan (D-0010, Claude leading)
 | When | What | Who |

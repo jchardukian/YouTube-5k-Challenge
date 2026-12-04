@@ -1,6 +1,7 @@
 # Budget ledger
 
-Rule (CLAUDE.md): $100 initial; +$20 per 1,000 genuine subscribers achieved. Never exceed the unlocked
+**Rule (owner, 2026-12-04): up to $25 per week for production. This replaces the old $100 lifetime cap (+$20 per 1,000
+subscribers).** Weekly spend is reported in each Monday review. Old rule, kept for history: $100 initial; +$20 per 1,000 genuine subscribers achieved. Never exceed the unlocked
 budget. No spending before a documented strategy and budget allocation.
 
 | Item | Value |
@@ -101,3 +102,4 @@ checked at the time of purchase.
 | 2026-12-02 | P2 inserts: 9 nano-banana-2 edit plates ($0.08 each; 1 request refused with HTTP 422, no output, not counted) | **$0.72 of $3** |
 | 2026-12-02 | Insert sound beds: 5 MMAudio foley calls (owner noticed the inserts were silent) | ~$0.10 (inserts total ≈ $0.82 of $3) |
 | 2026-12-02 | **Cumulative ≈ $32.9.** fal balance ≈ $12.2–12.8. Paid P2 production (≈ $16) still not authorised | |
+| 2026-12-04 | **Owner:** P2 approved (≈$16); fal credit added by owner; weekly budget $25/week replaces the $100 lifetime cap | — |
