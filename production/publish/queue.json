@@ -33,7 +33,7 @@
    "privacy": "public"
   },
   {
-   "op": "v4-move-wed-7am",
+   "op": "v4-move-wed-7am-retry",
    "slug": "p1-v4-glue",
    "publish_at": "2026-12-09T13:00:00Z"
   }
