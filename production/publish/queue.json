@@ -92,6 +92,15 @@
    "requires": [
     "p2-l1-titanic-v2"
    ]
+  },
+  {
+   "op": "titanic-v1-clear-schedule",
+   "slug": "p2-l1-titanic",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p2-l1-titanic-v2"
+   ]
   }
  ]
 }
