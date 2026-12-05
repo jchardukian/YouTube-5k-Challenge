@@ -90,8 +90,8 @@ def main():
     t0 = 0.0
     cut_times = []
     for si, seg in enumerate(edl["segments"]):
-        vo = load(P(seg["narration"]))
-        seg_len = seg.get("lead", 0.3) + len(vo) / SR + seg.get("tail", 0.6)
+        vo = load(P(seg["narration"])) if seg.get("narration") else np.zeros(0, np.float32)
+        seg_len = seg["len"] if not seg.get("narration") else seg.get("lead", 0.3) + len(vo) / SR + seg.get("tail", 0.6)
         shots = seg["shots"]
         total_shots = sum(s["dur"] for s in shots)
         if abs(total_shots - seg_len) > 0.05:  # stretch the last shot's duration to fit the narration exactly
@@ -112,8 +112,9 @@ def main():
             t0_shot = t0
             t0 += sh["dur"]
         seg_start = t0 - seg_len
-        voice_parts.append((seg_start + seg.get("lead", 0.3), vo))
-        words += words_from_alignment(json.load(open(P(seg["alignment"]))), seg_start + seg.get("lead", 0.3))
+        if seg.get("narration"):
+            voice_parts.append((seg_start + seg.get("lead", 0.3), vo))
+            words += words_from_alignment(json.load(open(P(seg["alignment"]))), seg_start + seg.get("lead", 0.3))
         for e in seg.get("text", []):
             texts.append(dict(e, t=seg_start + e["t"]))
     total = t0
@@ -126,6 +127,15 @@ def main():
     for at, vo in voice_parts:
         s0 = int(at * SR)
         voice[s0:s0 + len(vo)] += vo[:len(voice) - s0] * 0.95
+    for ev in edl.get("audio", []):
+        clip = load(P(ev["file"])) * ev.get("gain", 1.0)
+        s0 = int(ev["t"] * SR)
+        tgt = voice if ev.get("track", "fx") == "voice" else None
+        if tgt is not None:
+            tgt[s0:s0 + len(clip)] += clip[:max(0, len(tgt) - s0)]
+            if ev.get("alignment"):
+                words += words_from_alignment(json.load(open(P(ev["alignment"]))), ev["t"])
+    words.sort(key=lambda w: w["s"])
     sf.write(f"{W}/voice.wav", voice, SR)
 
     fx = np.zeros_like(voice)
@@ -142,6 +152,11 @@ def main():
         c = kinds[h["kind"]] * h.get("gain", 1.0)
         a = int(h["t"] * SR)
         fx[a:a + len(c)] += c[:max(0, len(fx) - a)]
+    for ev in edl.get("audio", []):
+        if ev.get("track", "fx") == "fx":
+            clip = load(P(ev["file"])) * ev.get("gain", 1.0)
+            s0 = int(ev["t"] * SR)
+            fx[s0:s0 + len(clip)] += clip[:max(0, len(fx) - s0)]
     sf.write(f"{W}/fx.wav", fx, SR)
 
     foley = np.zeros_like(voice)
