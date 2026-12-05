@@ -67,10 +67,24 @@ def main():
             if seg == "L1_07_final":
                 audio.append(dict(file="audio/sfx_ship_break.mp3", t=t + 9.0, gain=0.5))
                 audio.append(dict(file="audio/sfx_cries.mp3", t=t + a - 3.0, gain=0.4))
-        tw = sum(x["w"] for x in items)
+        # split the segment by weight, honouring per-shot caps (maxd); surplus goes to the uncapped shots
+        durs = {id(x): None for x in items}
+        free = list(items)
+        remaining = length
+        while True:
+            tw = sum(x["w"] for x in free)
+            over = [x for x in free if x.get("maxd") and remaining * x["w"] / tw > x["maxd"]]
+            if not over:
+                break
+            for x in over:
+                durs[id(x)] = x["maxd"]
+                remaining -= x["maxd"]
+                free.remove(x)
+        for x in free:
+            durs[id(x)] = remaining * x["w"] / tw
         shots = []
         for x in items:
-            d = round(length * x["w"] / tw, 3)
+            d = round(durs[id(x)], 3)
             if x["kind"] == "ins":
                 shots.append(dict(clip=rel(x["file"]), dur=d, **{"in": x["inp"]}))
                 continue
@@ -82,6 +96,7 @@ def main():
             if d > avail:
                 k = min(1.4, d / avail)
                 sh["vf"] = f"setpts={k:.3f}*PTS"
+            print(f"  {x['id']:3s} {d:5.2f}s  clip {avail:4.1f}s  {'slow x%.2f' % min(1.4, d / avail) if d > avail else ''}{'  HOLD %.1fs' % (d - 1.4 * avail) if d > 1.4 * avail else ''}")
             shots.append(sh)
         if seg in TEXT:
             s["text"] = TEXT[seg]

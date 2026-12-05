@@ -115,6 +115,11 @@ def main():
         "sting": (0.22 * (np.sin(2 * np.pi * 660 * t) + np.sin(2 * np.pi * 990 * t)) * np.exp(-t * 5)).astype(np.float32),
         "boom": (0.6 * np.sin(2 * np.pi * (70 - 40 * t) * t) * np.exp(-t * 7)).astype(np.float32),
     }
+    for ev in edl.get("audio", []):  # designed SFX files at absolute times
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", P(ev["file"]), "-ac", "1", "-ar", str(SR), f"{W}/ev.wav"])
+        c, _ = sf.read(f"{W}/ev.wav", dtype="float32")
+        a = int(ev["t"] * SR)
+        fx[a:a + len(c)] += c[:max(0, len(fx) - a)] * ev.get("gain", 1.0)
     for hit in edl.get("hits", []):
         c = kinds[hit["kind"]] * hit.get("gain", 1.0)
         a = int(hit["t"] * SR)
