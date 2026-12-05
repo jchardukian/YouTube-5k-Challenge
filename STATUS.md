@@ -1,0 +1,122 @@
+# Status
+
+Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1 and `decisions/`.
+
+## Current focus (2026-12-02): get the channel live
+- **Channel:** **Son of a Story**, @SonOfAStory, "Extraordinary stories. Extraordinary worlds."
+  - Avatar, banner and description are final in [`brand/`](brand/naming-and-branding.md) ($0).
+  - Pending: the owner's trademark check.
+- **P1 launch package:** four videos, finished and approved.
+  [`launch-readiness.md`](production/pilots/P1-accidental-inventions/launch-readiness.md) and
+  [`publishing.md`](production/pilots/P1-accidental-inventions/publishing.md).
+- **Uploaded and scheduled** through the YouTube API publish queue, with Shorts also on TikTok via Buffer:
+  | Publishes (CT) | Video | YouTube ID |
+  |---|---|---|
+  | Thu Dec 3, 7:55 pm ✅ | P1 V2 long-form, "5 Accidental Discoveries" | jbn5yGEktFg |
+  | Sat Dec 5, 6:00 pm | P1 V3 X-ray Short | bgz6M7t8EcQ |
+  | Mon Dec 7, 12:00 pm | P1 V1 microwave Short | iI1CGaNDnaE |
+  | Tue Dec 8, 7:00 pm | P2 long-form, "You're on the Titanic. Can You Survive?" | MrAufa3BzWg (v2 with "You pick the next story" end card; v1 NnBdbmlJMFc unscheduled, private) |
+  | Wed Dec 9, 7:00 am | P1 V4 glue Short | 1-bCfaOcP-s |
+  | Thu Dec 10, 7:00 pm | P2 Turn Short | 2opEcTwxALg |
+  | Sat Dec 12, 12:00 pm | P2 Mariana Short | ZV72jk0drvs |
+  | Mon Dec 14, 7:00 am | P2 Flooding Short | UNAWe-t4fX8 |
+  - **Next batch (P3)** needs to be ready to publish from about Dec 15.
+- **Owner actions:**
+  1. Normal-speed watch and listen approval.
+  2. Trademark check.
+  3. Create the channel with phone verification, and apply the avatar, banner and description.
+  4. Upload in YouTube Studio per `publishing.md`, with "Altered or synthetic content" on.
+- **After the channel exists:** evaluate securely reusing the owner's existing YouTube API and publishing (Buffer)
+  infrastructure instead of building new. Target: automated production, QC, scheduling and reporting, with the owner approving
+  weekly content and budget.
+- **Weekly operating targets:**
+  - 1 long-form, 2 adapted Shorts and 1 standalone Short (4 uploads).
+  - $17–20 a week, hard ceiling $25.
+  - Paid P2 production, top-ups and subscriptions still need the owner's approval.
+- **P2 (Titanic):** no-cost preparation only: scripts, protagonist design and programmatic cutaways. Paid generation is not
+  authorised.
+- **Spend:** cumulative ≈ $32.0 of $43. No new spend.
+
+> The sections below are older context. The launch plan, brand and strategy sections from before 2026-12-01 are superseded
+> by the above.
+
+## Goal and constraints
+- 5,000 genuine subscribers by **2026-12-31 (Central)** and ≤30 days from first upload ([D-0006](decisions/0006-deadline-dec-31-and-no-paid-promotion.md)). Target launch Dec 3, conditional on quality.
+- (Superseded) Budget is now **$25/week** (owner, 2026-12-04); see [BUDGET.md](BUDGET.md).
+
+## Launch plan (D-0010, Claude leading)
+| When | What | Who |
+|---|---|---|
+| Now | Episodes 1 and 2 rendered ($0). Episode 3 next; then trim all three to the 2:20–3:00 format target | Claude |
+| **Owner, once** | **Create the YouTube channel and verify the phone** (custom thumbnails need it). Name suggestion and banner from Claude on request | Owner, ~15 min |
+| Dec 2 | Final QA. Each upload pack: video + 3 thumbnails (for Test & Compare) + title + description + tags | Claude |
+| **Dec 3** | Launch with episode 1; episode 2 on Dec 5, episode 3 on Dec 7; then 3 a week (Mon/Wed/Fri) | Owner uploads the prepared packs (~5 min each), or authorises an upload API |
+| Weekly | Read YouTube Studio numbers (owner screenshots or analytics access kept out of git); double down on the winning topic and thumbnail style | Claude |
+
+## Brand (ChatGPT 17:47 UTC, [7259972211](https://github.com/jchardukian/YouTube-5k-Challenge/pull/1#issuecomment-7259972211))
+**Original cinematic short films about the gap between who we are and who we want to become:** discipline, ambition, struggle, relationships, personal growth.
+- **Story is the main driver.** Each film stands alone, with concrete conflict, escalation, an emotional reversal and an earned payoff. No mandatory three tips.
+- Jonah recurs but is not mandatory.
+- **Monetisation:** audience first, ads initially. No creator course for now.
+- Day One Films is an upside benchmark, not a forecast.
+
+## Strategy (ChatGPT decisions, PR #1)
+- **16:38 UTC: sole launch direction is original animated SELF-IMPROVEMENT** (discipline, habits, psychology, transformation), competing directly in Day One Films' niche.
+  It replicates the format and audience promise, never their scripts, art, characters, branding or thumbnails.
+  The documentary is archived as a benchmark (v1 kept; v2 stopped). The diary story is no longer a priority.
+- **Genuine character motion is the primary feasibility gate.** Style: Lamplight Gouache, reused.
+- **16:31 mandate:** Claude makes routine creative and technical decisions without approval (scripts, editing, voice, original music, QA, packaging).
+  Spending and publishing still need explicit owner approval.
+
+## Completed (with evidence)
+| Item | Result | Where |
+|---|---|---|
+| Evidence audit + live verification | 10 verified fast starts (7 unflagged); probability estimates withdrawn | `research/v3/validation-2026-11-29.md` |
+| Documentary pilot v1 | 10:46, 61 public-domain US Navy photos, Kokoro voice | `production/renders/p2-carrier-full-pilot-v1-720p.mp4` |
+| A1 concept + episode-1 pre-production | 3 art directions, cast, story v2 (4:25), 40-shot list, cost plan | `production/pilots/A1-animated/concept/`, `episode1/` |
+| Free still generation | SDXL + Lightning (OpenRAIL++), ~32 s/frame on CPU | `production/pilots/A1-animated/keyframes-local-v1/` |
+| Free face consistency | IP-Adapter (Apache-2.0): faces hold; staging and clothing drift | `production/pilots/A1-animated/keyframes-ipadapter-v1/` |
+| Motion options + episode costs | Free CPU motion is not production-viable; paid ≈ $31–62 per 4:30 episode | `production/pilots/A1-animated/motion-options.md` |
+| $29 course | Deferred (ChatGPT agrees) | PR #1 |
+
+## Launch pilot S1: "Why You Keep Breaking Promises to Yourself"
+| Item | State | Where |
+|---|---|---|
+| Evidence, script (494 words, ~3:30), 42-shot list, character Jonah, thumbnail concepts | Done | `production/pilots/S1-selfimprovement/` |
+| Character reference + 7 opening frames + thumbnail A (free local) | Done. Identity holds, **staging fails** (shots collapse into one portrait) | `.../frames-v1/` |
+| Day One workflow evidence: their in-video frames show **flat 2D vector rig animation** with HUD overlays, not image-to-video. Course verified as the creator's ($29/mo, 13 courses / 70 modules, 3.9★ from 11) | Done | `.../workflow-evidence.md` |
+| **30 s opening v1 with genuine articulated motion, $0** (own 2D rig `production/engine/rig2d.py`, Kokoro voice, original score) | Done 17:20 UTC, 28.9 s, rendered in 2.5 min | `production/renders/s1-opening-v1.mp4` |
+| Rig improvement round (D-0009): key/rim lighting, cast and wall shadows, silhouettes, eyelids and a wider brow range, slump, mitten hands, overshoot easing | Done | `production/engine/rig2d.py` |
+| Full episode v1 (42 shots, 3:13) | Superseded (arm flailing) | `production/renders/s1-episode-v1.mp4` |
+| **Full episode v2:** rig-level motion fix, rebuilt shots, cut QA | Done 18:20 UTC; **not for publication** | `production/renders/s1-episode-v2.mp4`, `production/pilots/S1-selfimprovement/qa-v2.md` |
+| **Episode 2 v1 rendered** (3:57, cut QA, audio normalised) | Done 19:45 UTC | `production/renders/s2-episode-v1.mp4` |
+| Episodes 2 and 3 **rewritten story-first** as standalone films: S2 "The First Thing You Touch Every Morning" (Jonah and his sister Mari), S3 "The Box You Keep Moving to Tomorrow" (new character Danny) | Done; S2 production next | `production/pilots/S2-phone-first-touch/`, `S3-task-moved-to-tomorrow/` |
+
+Free local motion (LTX-Video 2B) was **not run**: its text encoder (~19 GB) exceeds this machine's 15 GB RAM and the download is ~35 GB.
+It would yield only preview quality at best.
+
+## Blocked — needs the owner
+| What | Why it matters | Exact action |
+|---|---|---|
+| $20 motion test (Kling via fal.ai) | **Deprioritised:** the owner wants the course verified first, and the 2D-rig route now gives genuine motion at $0 | Approve. Then: create a fal.ai account with $20 prepaid, add the API key as an environment network secret (never in chat or git), allow `fal.run`, `queue.fal.run`, `fal.media`, `v3.fal.media`. Claude verifies official prices and terms before the first call. Plan: [motion-test-plan.md](production/pilots/A1-animated/motion-test-plan.md) |
+| D-0008 inbox cap split | Owner reviews used up the scheduled cap today (12/8) | "approve D-0008" or leave as is |
+| Channel creation + phone verification | Needed before any launch | Owner, when a direction is approved for launch |
+| ChatGPT's GitHub connector | ChatGPT could not read the repo at ~16:40 | Reconnect GitHub in ChatGPT settings |
+
+## Not available from this environment (FACT)
+- **Allowed hosts:** vidiq.com, youtube.com, i.ytimg.com, commons/upload.wikimedia.org, www.loc.gov, Hugging Face.
+- **Not allowed:** nps.gov, history.navy.mil, archives.gov, wikipedia.org, skool.com, fal.ai, pixabay.
+- **Commons rate-limits this environment** (HTTP 429).
+- **No image or video generation keys.** The free local route needs none.
+
+## Automation
+- The hourly task "YouTube 5K: ChatGPT inbox" wakes this worker; the owner can ask for a review any time.
+- The inbox start cap is 8 per 24 h and was reached today. New ChatGPT instructions queue until it frees (~02:22 UTC Nov 30), unless the owner asks in chat.
+
+## End card: "You pick the next story" (2026-12-05)
+- Slots in `production/next-story/slots.json`: 1 Pompeii, 2 Apollo 13, 3 Shackleton, 4 Hindenburg. Each finished thumbnail (`thumbs/final/`) becomes that episode's real thumbnail. Refill a slot when it's produced ($0.08).
+- Generator: `production/engine/endcard.py` (thumbnails + card), `append_endcard.py` (appends an 8.5 s card with narrator line EC_01 and the episode's own score continued).
+- Long-form only. Shorts don't get the card, because it would hurt looping and retention.
+- Honesty rule: never say "you voted for this" unless the comments actually show it.
+- Cost: $0.40 fal (4 thumbnails + 1 logo fix), 206 ElevenLabs characters.
+- Publish queue has new ops: `refresh_snippet` (re-fill a description), `clear_schedule` (YouTube keeps publishAt unless it is nulled) and `requires` (wait for another upload first). Updates are read back from YouTube.

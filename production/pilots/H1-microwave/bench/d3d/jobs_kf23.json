@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "name": "d3d_kf2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/kf/kf2.png",
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Re-render the FIRST image exactly (same pose, expression, hand position, chocolate bar, camera framing, laboratory background) in the stylised 3D animated-film look of the SECOND image: same 3D character design for the man (face, curly grey-brown hair, round glasses, eyebrows, clothing materials), same matte clay-like skin, warm cinematic lighting and depth of field. No text, no borders. Vertical 9:16 full-frame.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "d3d_kf3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/kf/kf3.png",
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Re-render the FIRST image exactly (same pose, expression, hand position, chocolate bar, camera framing, laboratory background) in the stylised 3D animated-film look of the SECOND image: same 3D character design for the man (face, curly grey-brown hair, round glasses, eyebrows, clothing materials), same matte clay-like skin, warm cinematic lighting and depth of field. No text, no borders. Vertical 9:16 full-frame.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  }
+ ]
+}

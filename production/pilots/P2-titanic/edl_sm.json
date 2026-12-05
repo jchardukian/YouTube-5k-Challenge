@@ -1,0 +1,53 @@
+{
+ "narration": {
+  "audio": "audio/SM_mix.wav",
+  "alignment": "audio/SM_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/M1.mp4",
+   "dur": 3.954
+  },
+  {
+   "clip": "prog/mariana-pressure-v1-vertical-nocap.mp4",
+   "in": 0.0,
+   "dur": 21.629,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "clips/M2.mp4",
+   "dur": 3.285
+  },
+  {
+   "clip": "clips/M3.mp4",
+   "dur": 1.393
+  },
+  {
+   "clip": "clips/M4.mp4",
+   "in": 2.5,
+   "dur": 1.904
+  },
+  {
+   "clip": "clips/M5.mp4",
+   "dur": 1.718
+  },
+  {
+   "clip": "clips/M7.mp4",
+   "dur": 3.739
+  },
+  {
+   "clip": "clips/M6.mp4",
+   "dur": 4.508
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_deep_ambience.mp3",
+   "t": 0.0,
+   "gain": 0.5
+  }
+ ],
+ "foley_prompt": "deep ocean: muffled underwater rumble, bubbles, creaking steel sphere, near silence",
+ "music_seed": 54
+}

@@ -1,0 +1,7 @@
+M1: ok 63 s -> ['production/pilots/P1-accidental-inventions/clips/M1.mp4']
+M2: HTTP 502 after 300 s upstream request failed
+M3: ok 52 s -> ['production/pilots/P1-accidental-inventions/clips/M3.mp4']
+M5: ok 86 s -> ['production/pilots/P1-accidental-inventions/clips/M5.mp4']
+M9: ok 46 s -> ['production/pilots/P1-accidental-inventions/clips/M9.mp4']
+M10: ok 79 s -> ['production/pilots/P1-accidental-inventions/clips/M10.mp4']
+M0: ok 85 s -> ['production/pilots/P1-accidental-inventions/clips/M0.mp4']

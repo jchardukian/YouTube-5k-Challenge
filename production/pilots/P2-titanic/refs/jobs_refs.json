@@ -1,0 +1,186 @@
+{
+ "jobs": [
+  {
+   "name": "ref_you",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Reference sheet for an original stylised 3D animated film, in EXACTLY the same art style and materials as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, painterly textures, cinematic lighting). Character turnaround: the SAME character shown three times side by side (front, three-quarter, side), full body, plain light-grey studio background. An original unnamed young adult in their late 20s, gender-ambiguous, average height, slightly lanky; big expressive brown eyes, strong dark eyebrows, a small notch scar through the LEFT eyebrow, short messy dark-brown hair with one stubborn cowlick at the crown, light freckles, warm medium skin tone. 1912 second-class passenger clothes: brown tweed coat, flat cap held in hand, mustard-yellow knitted scarf, dark trousers, boots. No text.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_you_faces",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Reference sheet for an original stylised 3D animated film, in EXACTLY the same art style and materials as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, painterly textures, cinematic lighting). Expression sheet: the SAME character's head and shoulders in a 4x2 grid with eight expressions: neutral, curious, alarmed, terrified, determined, exhausted, relieved, awed. An original unnamed young adult in their late 20s, gender-ambiguous; big expressive brown eyes, strong dark eyebrows, a small notch scar through the LEFT eyebrow, short messy dark-brown hair with a cowlick, light freckles, warm medium skin, mustard-yellow knitted scarf. Plain light-grey background. No text, no labels.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_fleet",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Reference sheet for an original stylised 3D animated film, in EXACTLY the same art style and materials as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, painterly textures, cinematic lighting). Full body, three-quarter view, neutral expression, plain light-grey background, one character only, no text. Frederick Fleet, 24-year-old English ship's lookout in 1912: lean, clean-shaven, short dark hair, navy wool sailor's jersey and heavy dark pea coat, knit cap.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_murdoch",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Reference sheet for an original stylised 3D animated film, in EXACTLY the same art style and materials as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, painterly textures, cinematic lighting). Full body, three-quarter view, serious calm expression, plain light-grey background, one character only, no text. First Officer William Murdoch, 39-year-old Scottish ship's officer in 1912: clean-shaven, strong jaw, short dark hair, dark navy officer's uniform greatcoat with brass buttons and officer's cap.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_andrews",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Reference sheet for an original stylised 3D animated film, in EXACTLY the same art style and materials as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, painterly textures, cinematic lighting). Full body, three-quarter view, worried thoughtful expression, plain light-grey background, one character only, no text. Thomas Andrews, 39-year-old Irish shipbuilder in 1912: kind face, dark hair combed back, small moustache, dark three-piece suit and overcoat, holding rolled ship plans.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_boatdeck",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no people: the boat deck of a huge four-funnel 1912 ocean liner at night, wooden deck, white lifeboats hanging from davits along the rail, tall buff funnels with black tops venting white steam, warm deck lamps, freezing still air, stars, black glassy sea beyond the rail. Cold blue night grade with warm lamp pools. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_crowsnest",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no people: a small round crow's nest high on a ship's mast at night, iron rail, a brass ship's bell and an old candlestick telephone mounted inside, the dark sea and stars far below and ahead, cold breath mist. Cold blue night grade. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_bridge",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no people: the bridge of a 1912 ocean liner at night, large wooden ship's wheel, brass engine order telegraphs, compass binnacle, tall windows looking out on black sea, dim warm lamps. Cold blue night grade with warm brass highlights. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_boiler",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no people: a ship's boiler room in 1912, rows of huge riveted boilers with glowing furnace doors, coal piles, shovels, steel ladders and pipes, a watertight door in a steel bulkhead, hot orange furnace light against dark steel. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_corridor",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no people: a narrow second-class corridor on a 1912 ocean liner at night, white-painted panels, dark wood handrails, small electric lamps, cabin doors, a slight tilt to the floor. Muted warm lamplight with cold shadows. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_ocean_iceberg",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no ships, no people: a vast flat-calm black ocean on a moonless night, dense stars, faint mist on the horizon, a huge dark iceberg rising out of the glassy water, pale ice catching starlight. Cold, silent, menacing. Cold blue-black grade. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_lifeboat_dawn",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference: a wooden lifeboat with a few huddled survivors in blankets on calm water at dawn, scattered small ice floes, pink and grey sky, a distant steamship with lights on the horizon. Cold, quiet, mournful. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_trench",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf2/kf_P8_1.png"
+   ],
+   "params": {
+    "prompt": "Stylised 3D animated-film still in EXACTLY the art style and materials of the reference image (soft rounded sculpted forms, painterly textures, cinematic lighting with soft global illumination, gentle depth of field), but with the lighting and colour described here. 16:9. Environment reference, no people: the bottom of the Mariana Trench, near-total darkness, steep faint rock walls, soft pale sediment floor lit by a single cone of light from above, drifting marine snow, tiny pale shrimp-like amphipods on the sediment. Vast, mysterious, isolated. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

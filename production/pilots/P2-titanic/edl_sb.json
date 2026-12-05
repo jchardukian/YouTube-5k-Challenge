@@ -1,0 +1,45 @@
+{
+ "narration": {
+  "audio": "audio/SB_mix.wav",
+  "alignment": "audio/SB_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/HB.mp4",
+   "dur": 5.067,
+   "vf": "setpts=1.005*PTS"
+  },
+  {
+   "clip": "prog/flooding-v3-vertical.mp4",
+   "in": 2.6,
+   "dur": 15.007,
+   "vf": "setpts=1.120*PTS"
+  },
+  {
+   "clip": "clips/F1.mp4",
+   "x0": 0.6,
+   "dur": 3.552
+  },
+  {
+   "clip": "clips/E1.mp4",
+   "x0": 0.5,
+   "dur": 1.382
+  },
+  {
+   "clip": "clips/E5.mp4",
+   "x0": 0.5,
+   "static": true,
+   "dur": 4.682
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_groan_rush.mp3",
+   "t": 0.0,
+   "gain": 0.8
+  }
+ ],
+ "foley_prompt": "inside a ship's boiler room flooding: rushing seawater, groaning steel, hissing furnaces, splashing",
+ "music_seed": 53
+}

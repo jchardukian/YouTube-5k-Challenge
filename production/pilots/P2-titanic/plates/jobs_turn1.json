@@ -1,0 +1,11 @@
+{"jobs": [
+ {"name": "turn_ship_a", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/pilots/P2-titanic/plates/turn_ship_ref.png"],
+  "params": {"prompt": "Re-render this exact layout as a premium stylised 3D animated-film still: a straight-down top view (bird's-eye, orthographic) of a 1912 four-funnel ocean liner, bow pointing to the right. KEEP EXACTLY the same position, length, width, outline and the four funnel positions. Details: warm wooden decks with plank lines, cream deckhouses with tiny lit skylights, buff funnels with black tops seen from above, white lifeboats in rows along both sides, black hull edges, warm lights glowing on deck. Night lighting: cool moonlight-free starlight from above plus warm deck lamps. Soft rounded sculpted forms, painterly textures. Background: plain flat even medium grey. No water, no wake, no text.", "num_images": 1, "aspect_ratio": "16:9", "output_format": "png"}},
+ {"name": "turn_ice_a", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/pilots/P2-titanic/plates/turn_ice_ref.png"],
+  "params": {"prompt": "Re-render this exact shape as a premium stylised 3D animated-film still: a straight-down top view (bird's-eye, orthographic) of a jagged iceberg seen from directly above, keeping exactly the same outline, position and size. Craggy white and pale blue ice with dark blue crevasses and soft rounded sculpted forms, painterly textures, cold blue night lighting, faint frost glow at the edges. Background: plain flat even medium grey. No water, no text.", "num_images": 1, "aspect_ratio": "1:1", "output_format": "png"}},
+ {"name": "turn_ocean_a", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/pilots/P2-titanic/plates/turn_ocean_ref.png"],
+  "params": {"prompt": "A premium stylised 3D animated-film still: a straight-down top view (bird's-eye, orthographic) of a perfectly calm, glassy, black-blue North Atlantic at night, filling the entire frame edge to edge. Very subtle long low swells, tiny glints of reflected starlight scattered evenly, faint thin mist patches, uniform even texture everywhere so it can tile. Cold, dark, suspenseful. Nothing else in frame: no ship, no ice, no horizon, no text.", "num_images": 1, "aspect_ratio": "16:9", "output_format": "png"}}
+]}

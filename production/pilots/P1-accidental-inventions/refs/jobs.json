@@ -1,0 +1,102 @@
+{
+ "jobs": [
+  {
+   "name": "ref_coover",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Harry Coover, a 25-year-old American industrial chemist in 1942: short neat dark-brown hair parted on the side, round friendly face, thin wire glasses, white lab coat over a light-blue shirt and dark tie, grey trousers.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_joyner",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Fred Joyner, a 30-year-old American research chemist in 1951: sandy-blond crew cut, lean face, freckles, white lab coat with rolled sleeves, white shirt, brown slacks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_rontgen",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Wilhelm R\u00f6ntgen, a 50-year-old German physicist in 1895: full dark-brown beard, short swept-back dark hair, serious deep-set eyes, dark three-piece wool suit with high white collar.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_anna",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Anna Bertha R\u00f6ntgen, a 56-year-old German woman in 1895: greying hair in a neat bun, kind tired eyes, high-collared dark-burgundy Victorian dress, a simple gold wedding ring on her left hand.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_greatbatch",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Wilson Greatbatch, a 37-year-old American electrical engineer in 1956: short dark hair, black horn-rimmed glasses, white short-sleeved shirt, thin dark tie, pocket protector with pens, grey slacks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_chardack",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Dr. William Chardack, a 45-year-old American heart surgeon in 1960: green surgical scrubs and cap, surgical mask pulled down under the chin, dark eyebrows, calm focused face.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_fleming",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference for an original stylised 3D animated short film, in EXACTLY the same art style, materials and lighting as the reference image (sculpted 3D characters, soft rounded forms, slightly exaggerated proportions, matte clay-like skin, warm soft lighting). Full body, standing, three-quarter view, neutral friendly expression, plain warm light-grey studio background. One character only, no text. Alexander Fleming, a 47-year-old Scottish scientist in 1928: slicked-back light-grey hair, small round face, light-blue eyes, dark bow tie, white lab coat over a grey waistcoat and white shirt.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  }
+ ]
+}
