@@ -10,7 +10,7 @@
    "dur": 3.954
   },
   {
-   "clip": "prog/mariana-pressure-v1-vertical.mp4",
+   "clip": "prog/mariana-pressure-v1-vertical-nocap.mp4",
    "in": 0.0,
    "dur": 21.629,
    "vf": "setpts=1.400*PTS"

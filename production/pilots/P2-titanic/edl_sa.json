@@ -61,13 +61,14 @@
    "dur": 4.992
   },
   {
-   "clip": "prog/turning-v1-vertical.mp4",
+   "clip": "prog/turning-v1-vertical-nocap.mp4",
    "in": 9.0,
    "dur": 3.379
   },
   {
    "clip": "clips/E3.mp4",
    "x0": 0.45,
+   "in": 1.5,
    "dur": 1.762
   },
   {

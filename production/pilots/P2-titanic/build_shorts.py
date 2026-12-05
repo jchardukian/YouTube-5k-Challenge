@@ -107,7 +107,7 @@ def sa():
         (at(w, "seconds later"), dict(clip="clips/C3.mp4", x0=0.6)),
         (at(w, "the british inquiry"), dict(clip="clips/I4.mp4", x0=0.5, **{"in": 2.0})),
         (at(w, "but it was a combination"), dict(clip="clips/C6.mp4", x0=0.5, static=True)),
-        (at(w, "and a ship that"), dict(clip="prog/turning-v1-vertical.mp4", **{"in": 9.0})),
+        (at(w, "and a ship that"), dict(clip="prog/turning-v1-vertical-nocap.mp4", **{"in": 9.0})),
         (at(w, "two hours"), dict(clip="clips/E3.mp4", x0=0.45, **{"in": 1.5})),
         (at(w, "the titanic was gone") - 0.2, dict(clip="clips/E5.mp4", x0=0.5, static=True)),
     ]
@@ -138,7 +138,7 @@ def sm():
     total = round(end + 1.2, 2)
     cuts = [
         (0.0, dict(clip="clips/M1.mp4")),
-        (at(w, "the water presses"), dict(clip="prog/mariana-pressure-v1-vertical.mp4", **{"in": 0.0})),
+        (at(w, "the water presses"), dict(clip="prog/mariana-pressure-v1-vertical-nocap.mp4", **{"in": 0.0})),
         (at(w, "inside a sealed"), dict(clip="clips/M2.mp4")),
         (at(w, "two men did"), dict(clip="clips/M3.mp4")),
         (at(w, "in 1960") if any(x[0] == "1960" for x in w) else at(w, "in nineteen"), dict(clip="clips/M4.mp4", **{"in": 2.5})),

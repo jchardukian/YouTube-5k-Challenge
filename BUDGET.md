@@ -103,3 +103,5 @@ checked at the time of purchase.
 | 2026-12-02 | Insert sound beds: 5 MMAudio foley calls (owner noticed the inserts were silent) | ~$0.10 (inserts total ≈ $0.82 of $3) |
 | 2026-12-02 | **Cumulative ≈ $32.9.** fal balance ≈ $12.2–12.8. Paid P2 production (≈ $16) still not authorised | |
 | 2026-12-04 | **Owner:** P2 approved (≈$16); fal credit added by owner; weekly budget $25/week replaces the $100 lifetime cap | — |
+| 2026-12-05 | **P2 production:** 13 refs $1.04; 44 keyframes $3.52; 43 clips (Kling Std + 3 Veo Fast) $9.60; 1 dropped-connection request counted as possibly billed $0.21; foley $0.56 | **$14.93** (approved ≈ $16, ceiling $18). Plus earlier inserts $0.82 |
+| 2026-12-05 | **Week of Dec 1–7:** ≈ $15.75 of the $25 weekly budget | |
