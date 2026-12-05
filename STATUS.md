@@ -15,7 +15,7 @@ Last updated: 2026-12-02 by Claude. Current state only; history is in git, PR #1
   | Thu Dec 3, 7:55 pm ✅ | P1 V2 long-form, "5 Accidental Discoveries" | jbn5yGEktFg |
   | Sat Dec 5, 6:00 pm | P1 V3 X-ray Short | bgz6M7t8EcQ |
   | Mon Dec 7, 12:00 pm | P1 V1 microwave Short | iI1CGaNDnaE |
-  | Tue Dec 8, 7:00 pm | P2 long-form, "You're on the Titanic. Can You Survive?" | NnBdbmlJMFc |
+  | Tue Dec 8, 7:00 pm | P2 long-form, "You're on the Titanic. Can You Survive?" | MrAufa3BzWg (v2 with "You pick the next story" end card; v1 NnBdbmlJMFc unscheduled, private) |
   | Wed Dec 9, 7:00 am | P1 V4 glue Short | 1-bCfaOcP-s |
   | Thu Dec 10, 7:00 pm | P2 Turn Short | 2opEcTwxALg |
   | Sat Dec 12, 12:00 pm | P2 Mariana Short | ZV72jk0drvs |
@@ -112,3 +112,11 @@ It would yield only preview quality at best.
 ## Automation
 - The hourly task "YouTube 5K: ChatGPT inbox" wakes this worker; the owner can ask for a review any time.
 - The inbox start cap is 8 per 24 h and was reached today. New ChatGPT instructions queue until it frees (~02:22 UTC Nov 30), unless the owner asks in chat.
+
+## End card: "You pick the next story" (2026-12-05)
+- Slots in `production/next-story/slots.json`: 1 Pompeii, 2 Apollo 13, 3 Shackleton, 4 Hindenburg. Each finished thumbnail (`thumbs/final/`) becomes that episode's real thumbnail. Refill a slot when it's produced ($0.08).
+- Generator: `production/engine/endcard.py` (thumbnails + card), `append_endcard.py` (appends an 8.5 s card with narrator line EC_01 and the episode's own score continued).
+- Long-form only. Shorts don't get the card, because it would hurt looping and retention.
+- Honesty rule: never say "you voted for this" unless the comments actually show it.
+- Cost: $0.40 fal (4 thumbnails + 1 logo fix), 206 ElevenLabs characters.
+- Publish queue has new ops: `refresh_snippet` (re-fill a description), `clear_schedule` (YouTube keeps publishAt unless it is nulled) and `requires` (wait for another upload first). Updates are read back from YouTube.

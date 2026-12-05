@@ -127,7 +127,8 @@ async function main() {
       console.log(`updated snippet https://youtu.be/${id}`);
       return;
     }
-    const status = { privacyStatus: publishAt ? "private" : (o.privacy || "private"), ...(publishAt ? { publishAt } : {}),
+    // --clear-schedule: YouTube keeps an existing publishAt when the field is omitted, so null it explicitly
+    const status = { privacyStatus: publishAt ? "private" : (o.privacy || "private"), ...(publishAt ? { publishAt } : o["clear-schedule"] ? { publishAt: null } : {}),
       selfDeclaredMadeForKids: false, embeddable: true, license: "youtube", publicStatsViewable: true, containsSyntheticMedia: true };
     const res = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", {
       method: "PUT", headers: { authorization: `Bearer ${token}`, "content-type": "application/json" }, body: JSON.stringify({ id, status }),
