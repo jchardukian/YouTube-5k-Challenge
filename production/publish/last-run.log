@@ -1,4 +1,4 @@
-2026-12-05T21:51:17.877Z
+2026-12-05T21:57:35.131Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -7,11 +7,10 @@ skip p2-l1-titanic: already uploaded (NnBdbmlJMFc)
 skip p2-sa-turn: already uploaded (2opEcTwxALg)
 skip p2-sm-mariana: already uploaded (ZV72jk0drvs)
 skip p2-sb-flood: already uploaded (UNAWe-t4fX8)
-ok p2-l1-titanic-v2: https://youtu.be/MrAufa3BzWg publishes 2026-12-09T01:00:00Z
-thumbnail set
-captions added
+skip p2-l1-titanic-v2: already uploaded (MrAufa3BzWg)
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
-ok op titanic-v1-unschedule-2026-12-05: updated https://youtu.be/NnBdbmlJMFc -> private publishes 2026-12-09T01:00:00Z
-ok op turn-link-titanic-v2: updated snippet https://youtu.be/2opEcTwxALg
-ok op flood-link-titanic-v2: updated snippet https://youtu.be/UNAWe-t4fX8
+skip op titanic-v1-unschedule-2026-12-05: done
+skip op turn-link-titanic-v2: done
+skip op flood-link-titanic-v2: done
+ok op titanic-v1-clear-schedule: updated https://youtu.be/NnBdbmlJMFc -> private (no scheduled publish)
