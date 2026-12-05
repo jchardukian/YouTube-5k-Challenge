@@ -3,3 +3,4 @@ __pycache__/
 production/renders/*_work/
 production/renders/*.plan.txt
 *-MASTER.mp4
+*-MASTER-ec.mp4
