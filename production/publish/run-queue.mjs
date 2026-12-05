@@ -80,6 +80,7 @@ for (const u of updates) {
   const args = [path.join(HERE, "youtube-upload.mjs"), u.slug, "--video-id", id];
   if (u.privacy) args.push("--privacy", u.privacy);
   if (u.publish_at) args.push("--publish-at", u.publish_at);
+  if (u.clear_schedule) args.push("--clear-schedule");
   if (u.refresh_snippet) {
     // re-write title/description/tags from the manifest, e.g. to point a Short at a re-uploaded long-form
     const vs = Object.entries(u.vars || {}).map(([k, v]) => `${k}=${String(v).startsWith("@") ? `https://youtu.be/${state[v.slice(1)]}` : v}`).join(";");
