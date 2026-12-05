@@ -105,7 +105,7 @@ async function main() {
   if (!o.slug) throw new Error("usage: youtube-upload.mjs <slug> [--privacy unlisted] [--publish-at ISO] [--vars K=V;...]");
   const man = JSON.parse(fs.readFileSync(path.join(HERE, "manifests", `${o.slug}.json`), "utf8"));
   const vars = Object.fromEntries(String(o.vars || "").split(";").filter(Boolean).map((kv) => kv.split(/=(.*)/s).slice(0, 2)));
-  const isUpdate = Boolean(o["video-id"]); // visibility change only: no title/description needed
+  const isUpdate = Boolean(o["video-id"]) && !o["refresh-snippet"]; // visibility change only: no title/description needed
   const title = isUpdate ? "" : fill(man.title, vars).slice(0, 100);
   const description = isUpdate ? "" : fill(man.description, vars).slice(0, 5000);
   const publishAt = o["publish-at"] && o["publish-at"] !== true ? o["publish-at"] : "";
@@ -117,13 +117,26 @@ async function main() {
   if (o["video-id"]) {
     const token = await accessToken();
     const id = o["video-id"];
+    if (o["refresh-snippet"]) {
+      // Snippet-only update (title, description, tags); visibility is left as it is.
+      const snippet = { title, description, tags: man.tags || [], categoryId: man.categoryId || "27", defaultLanguage: "en", defaultAudioLanguage: "en" };
+      const r = await fetch("https://www.googleapis.com/youtube/v3/videos?part=snippet", {
+        method: "PUT", headers: { authorization: `Bearer ${token}`, "content-type": "application/json" }, body: JSON.stringify({ id, snippet }),
+      });
+      if (!r.ok) throw new Error(`Snippet update failed (${r.status}): ${(await r.text()).slice(0, 300)}`);
+      console.log(`updated snippet https://youtu.be/${id}`);
+      return;
+    }
     const status = { privacyStatus: publishAt ? "private" : (o.privacy || "private"), ...(publishAt ? { publishAt } : {}),
       selfDeclaredMadeForKids: false, embeddable: true, license: "youtube", publicStatsViewable: true, containsSyntheticMedia: true };
     const res = await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", {
       method: "PUT", headers: { authorization: `Bearer ${token}`, "content-type": "application/json" }, body: JSON.stringify({ id, status }),
     });
     if (!res.ok) throw new Error(`Status update failed (${res.status}): ${(await res.text()).slice(0, 300)}`);
-    console.log(`updated https://youtu.be/${id} -> ${status.privacyStatus}${publishAt ? ` publishes ${publishAt}` : ""}`);
+    // read back, so the log shows what YouTube actually stored (e.g. that a schedule was really cleared)
+    const chk = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, { headers: { authorization: `Bearer ${token}` } })).json();
+    const st = chk.items?.[0]?.status || {};
+    console.log(`updated https://youtu.be/${id} -> ${st.privacyStatus}${st.publishAt ? ` publishes ${st.publishAt}` : " (no scheduled publish)"}`);
     return;
   }
   if (o["dry-run"]) {

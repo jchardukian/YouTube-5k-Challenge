@@ -41,7 +41,7 @@ def thumb(slot, w=1280, h=720):
     """Finished slot thumbnail with its two-line title."""
     im = Image.open(os.path.join(NS, slot["image"])).convert("RGB").resize((w, h), Image.LANCZOS)
     d = ImageDraw.Draw(im)
-    box_w = int(w * (0.40 if slot.get("text_side") == "bottom-left" else 0.46))
+    box_w = int(w * 0.46)
     size = int(h * 0.17)
     f1 = fit_font(slot["line1"], BLACK, box_w, size)
     f2 = fit_font(slot["line2"], BLACK, box_w, size)
