@@ -24,6 +24,28 @@
    "vars": {
     "V2_URL": "@p1-v2-longform"
    }
+  },
+  {
+   "slug": "p2-l1-titanic",
+   "publish_at": "2026-12-09T01:00:00Z"
+  },
+  {
+   "slug": "p2-sa-turn",
+   "publish_at": "2026-12-11T01:00:00Z",
+   "vars": {
+    "L1_URL": "@p2-l1-titanic"
+   }
+  },
+  {
+   "slug": "p2-sm-mariana",
+   "publish_at": "2026-12-12T18:00:00Z"
+  },
+  {
+   "slug": "p2-sb-flood",
+   "publish_at": "2026-12-14T13:00:00Z",
+   "vars": {
+    "L1_URL": "@p2-l1-titanic"
+   }
   }
  ],
  "updates": [
