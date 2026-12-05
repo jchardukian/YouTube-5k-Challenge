@@ -1,0 +1,1 @@
+{"event": "completed", "name": "C1", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "hash": "67a952c61845d15d", "est_cost": 0.21, "secs": 54, "outputs": ["production/pilots/P2-titanic/clips/C1.mp4"], "seed": null, "ts": "2026-12-05T17:39:31Z"}
