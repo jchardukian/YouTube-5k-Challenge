@@ -215,10 +215,10 @@ def main():
             img.paste(lab, (int(ex + 4), int((gy(MAX_D) + gy(MAX_D - 8849)) / 2 - 130)), lab)
         d_.polygon([(gx - 14, gy(d)), (gx - 34, gy(d) - 12), (gx - 34, gy(d) + 12)], fill=CYAN)
         zone = [z for z0, z in ZONES if d >= z0][-1]
-        d_.text((50, int(H * 0.80) - 70), zone, font=f_small, fill=CYAN + (230,), anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0))
+        d_.text((50, int(H * (0.645 if "--no-captions" in sys.argv else 0.80)) - 70), zone, font=f_small, fill=CYAN + (230,), anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0))
 
         # readouts
-        ry = int(H * 0.80)
+        ry = int(H * (0.645 if "--no-captions" in sys.argv else 0.80))
         d_.text((50, ry), f"DEPTH  {int(round(d)):,} m", font=f_mid, fill=CREAM, anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
         d_.text((50, ry + 66), f"PRESSURE  {P:,.0f}×" if P >= 10 else f"PRESSURE  {P:.1f}×", font=f_mid, fill=GOLD,
                 anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
@@ -227,6 +227,8 @@ def main():
                 anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
 
         def caption(text, t0, t1, col):
+            if "--no-captions" in sys.argv:
+                return
             if t0 <= t <= t1:
                 al = min(1, (t - t0) / 0.3, (t1 - t) / 0.3)
                 for n_, ln in enumerate(text.split("\n")):

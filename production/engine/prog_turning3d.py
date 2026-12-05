@@ -257,6 +257,8 @@ def main():
             d.line([scr(bow), scr(bow + 900 * hd)], fill=GOLD + (al,), width=4)
 
         def caption(text, t0, t1, col):
+            if "--no-captions" in sys.argv:
+                return
             if t0 <= t <= t1:
                 al = min(1, (t - t0) / 0.3, (t1 - t) / 0.3)
                 y = int(H * (0.09 if not VERT else 0.12))
