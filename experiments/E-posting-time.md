@@ -8,6 +8,10 @@
 | V3 X-ray | Short | Sat Dec 5, 6:00 pm | Weekend evening |
 | V1 microwave | Short | Mon Dec 7, 12:00 pm | Weekday lunch |
 | V4 glue | Short | Wed Dec 9, 7:00 am | Weekday morning |
+| P2 Titanic | Long | Tue Dec 8, 7:00 pm | Weekday evening |
+| P2 Turn | Short | Thu Dec 10, 7:00 pm | Weekday evening |
+| P2 Mariana | Short | Sat Dec 12, 12:00 pm | Weekend lunch |
+| P2 Flooding | Short | Mon Dec 14, 7:00 am | Weekday morning |
 
 **What gets measured** (from YouTube Studio; numbers stay out of this public repo):
 - Views and the "viewed vs. swiped away" rate at 2 h, 24 h and 72 h after publish.
