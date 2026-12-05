@@ -74,9 +74,18 @@ for (const u of updates) {
   if (state._ops[u.op]) { log.push(`skip op ${u.op}: done`); continue; }
   const id = state[u.slug];
   if (!id) { log.push(`wait op ${u.op}: ${u.slug} not uploaded`); continue; }
+  // "requires": slugs that must be uploaded first (e.g. never unschedule a video before its replacement is up)
+  const missing = (u.requires || []).filter((s) => !state[s]);
+  if (missing.length) { log.push(`wait op ${u.op}: needs ${missing.join(", ")} uploaded first`); continue; }
   const args = [path.join(HERE, "youtube-upload.mjs"), u.slug, "--video-id", id];
   if (u.privacy) args.push("--privacy", u.privacy);
   if (u.publish_at) args.push("--publish-at", u.publish_at);
+  if (u.refresh_snippet) {
+    // re-write title/description/tags from the manifest, e.g. to point a Short at a re-uploaded long-form
+    const vs = Object.entries(u.vars || {}).map(([k, v]) => `${k}=${String(v).startsWith("@") ? `https://youtu.be/${state[v.slice(1)]}` : v}`).join(";");
+    args.push("--refresh-snippet");
+    if (vs) args.push("--vars", vs);
+  }
   try {
     const out = execFileSync("node", args, { cwd: ROOT, encoding: "utf8" });
     state._ops[u.op] = new Date().toISOString();

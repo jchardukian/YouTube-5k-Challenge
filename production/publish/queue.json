@@ -46,6 +46,10 @@
    "vars": {
     "L1_URL": "@p2-l1-titanic"
    }
+  },
+  {
+   "slug": "p2-l1-titanic-v2",
+   "publish_at": "2026-12-09T01:00:00Z"
   }
  ],
  "updates": [
@@ -58,6 +62,36 @@
    "op": "v4-move-wed-7am-retry",
    "slug": "p1-v4-glue",
    "publish_at": "2026-12-09T13:00:00Z"
+  },
+  {
+   "op": "titanic-v1-unschedule-2026-12-05",
+   "slug": "p2-l1-titanic",
+   "privacy": "private",
+   "requires": [
+    "p2-l1-titanic-v2"
+   ]
+  },
+  {
+   "op": "turn-link-titanic-v2",
+   "slug": "p2-sa-turn",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   },
+   "requires": [
+    "p2-l1-titanic-v2"
+   ]
+  },
+  {
+   "op": "flood-link-titanic-v2",
+   "slug": "p2-sb-flood",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   },
+   "requires": [
+    "p2-l1-titanic-v2"
+   ]
   }
  ]
 }
