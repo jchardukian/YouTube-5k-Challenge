@@ -115,6 +115,68 @@
    "requires": [
     "p2-l1-titanic-v2"
    ]
+  },
+  {
+   "op": "retitle-p1-v3-xray-2026-12-06",
+   "slug": "p1-v3-xray",
+   "refresh_snippet": true,
+   "vars": {
+    "V2_URL": "@p1-v2-longform"
+   }
+  },
+  {
+   "op": "retitle-p1-v1-microwave-2026-12-06",
+   "slug": "p1-v1-microwave",
+   "refresh_snippet": true,
+   "vars": {
+    "V2_URL": "@p1-v2-longform"
+   }
+  },
+  {
+   "op": "retitle-p1-v4-glue-2026-12-06",
+   "slug": "p1-v4-glue",
+   "refresh_snippet": true,
+   "vars": {
+    "V2_URL": "@p1-v2-longform"
+   }
+  },
+  {
+   "op": "retitle-p2-sa-turn-2026-12-06",
+   "slug": "p2-sa-turn",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "retitle-p2-sb-flood-2026-12-06",
+   "slug": "p2-sb-flood",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "retitle-p2-sl-lifeboats-2026-12-06",
+   "slug": "p2-sl-lifeboats",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "retitle-p2-sm-mariana-2026-12-06",
+   "slug": "p2-sm-mariana",
+   "refresh_snippet": true,
+   "vars": {}
+  },
+  {
+   "op": "retitle-p2-sr-rescue-2026-12-06",
+   "slug": "p2-sr-rescue",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
   }
  ]
 }
