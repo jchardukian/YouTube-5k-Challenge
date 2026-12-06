@@ -92,3 +92,19 @@ Each upload must pass every check:
 - Enforced in the edit builders: a 5 s clip may be slowed to at most 1.4x (7 s). Any shot that would need a freeze-frame
   hold is capped and the extra time goes to the next shot. The builder fails if a hold remains in 0-10 s, or if any hold
   is longer than 5 s.
+
+## Retention lessons from data
+**X-ray Short, first 21 h (owner screenshot, 2026-12-06):**
+- 74.4% stayed to watch, 25.6% swiped away.
+- Average view duration 0:22 of 0:35 (63.8%).
+- Retention starts above 100%, which means early rewatches.
+
+The one big drop (roughly 95% to 75%) is at about 0:04-0:07. That's exactly where the narration leaves the hook ("a man
+took an X-ray of his wife's hand") for background ("Wilhelm Röntgen noticed something impossible…").
+
+Rules from this, a single data point so still to be confirmed:
+- **After the hook, escalate; don't rewind.** The 2-10 s line must raise the stakes or show the promised payoff. Put names,
+  dates and background after the 10 s mark.
+- **Narration starts by 0.3 s.** No silent openings, even with SFX. The flooding Short started at 1.8 s; fixed.
+- **Bridge into calm sections with tension:** e.g. Pompeii's town section now opens "This morning, nobody was worried."
+- Shorts already uploaded with a name-and-date second line (Microwave Mon, Glue Wed) post as they are, as a comparison.
