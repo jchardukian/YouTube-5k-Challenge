@@ -135,7 +135,14 @@ async function main() {
     });
     if (!res.ok) throw new Error(`Status update failed (${res.status}): ${(await res.text()).slice(0, 300)}`);
     // read back, so the log shows what YouTube actually stored (e.g. that a schedule was really cleared)
-    const chk = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, { headers: { authorization: `Bearer ${token}` } })).json();
+    let chk = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, { headers: { authorization: `Bearer ${token}` } })).json();
+    if (o["clear-schedule"] && chk.items?.[0]?.status?.publishAt) {
+      // YouTube often keeps publishAt after the first update; a second identical update clears it
+      await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", {
+        method: "PUT", headers: { authorization: `Bearer ${token}`, "content-type": "application/json" }, body: JSON.stringify({ id, status }),
+      });
+      chk = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, { headers: { authorization: `Bearer ${token}` } })).json();
+    }
     const st = chk.items?.[0]?.status || {};
     console.log(`updated https://youtu.be/${id} -> ${st.privacyStatus}${st.publishAt ? ` publishes ${st.publishAt}` : " (no scheduled publish)"}`);
     return;
