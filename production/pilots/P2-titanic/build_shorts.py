@@ -8,6 +8,7 @@ Cuts are anchored to the first word of a phrase in the merged alignment, so visu
 import json
 import os
 import subprocess
+import sys
 
 import numpy as np
 import soundfile as sf
@@ -150,14 +151,57 @@ def sm():
     return "SM", total, cuts, audio
 
 
+def sl():
+    end, w = mix([("SL_01.mp3", 0.15)], "SL")
+    total = round(end + 1.0, 2)
+    cuts = [
+        (0.0, dict(clip="clips/B4.mp4", x0=0.42)),
+        (at(w, "it left with"), dict(clip="clips/B6.mp4", x0=0.25, static=True)),
+        (at(w, "it's a quarter"), dict(clip="clips/C6.mp4", x0=0.5, static=True)),
+        (at(w, "the lights are on"), dict(clip="clips/B2.mp4", x0=0.5)),
+        (at(w, "so most passengers"), dict(clip="clips/B5.mp4", x0=0.45)),
+        (at(w, "some officers"), dict(clip="clips/B3.mp4", x0=0.4)),
+        (at(w, "so the early"), dict(clip="clips/B4.mp4", x0=0.6, **{"in": 2.0})),
+        (at(w, "lifeboat one"), dict(clip="clips/B6.mp4", x0=0.3, static=True, **{"in": 2.5})),
+        (at(w, "by the end"), dict(clip="clips/D1.mp4", x0=0.5)),
+        (at(w, "would you have"), dict(clip="clips/E4.mp4", x0=0.45)),
+    ]
+    audio = [dict(file="audio/sfx_boatdeck_steam.mp3", t=0.0, gain=0.3)]
+    return "SL", total, cuts, audio
+
+
+def sr():
+    end, w = mix([("SR_01.mp3", 0.15)], "SR")
+    total = round(end + 1.0, 2)
+    cuts = [
+        (0.0, dict(clip="clips/B1.mp4", x0=0.6)),
+        (at(w, "she was fifty-eight") if any(x[0] == "fifty-eight" for x in w) else at(w, "she was"), dict(clip="clips/C6.mp4", x0=0.5, static=True, **{"in": 1.0})),
+        (at(w, "her captain"), dict(clip="clips/D7.mp4", x0=0.6, static=True)),
+        (at(w, "to squeeze"), dict(clip="clips/R1.mp4", x0=0.42)),
+        (at(w, "and posted"), dict(clip="clips/R2.mp4", x0=0.5)),
+        (at(w, "then he drove"), dict(clip="clips/R2.mp4", x0=0.3, static=True, **{"in": 2.5})),
+        (at(w, "she arrived"), dict(clip="clips/D1.mp4", x0=0.5)),
+        (at(w, "the titanic had"), dict(clip="clips/D4.mp4", x0=0.45)),
+        (at(w, "by half past"), dict(clip="clips/D3.mp4", x0=0.45)),
+        (at(w, "would you have"), dict(clip="clips/D5.mp4", x0=0.5)),
+    ]
+    audio = [dict(file="audio/sfx_telegraph.mp3", t=0.0, gain=0.5)]
+    return "SR", total, cuts, audio
+
+
 def main():
     prompts = {"SA": "night at sea aboard a 1912 ocean liner: cold wind, creaking, a ship's bow cutting water, ice grinding on steel",
                "SB": "inside a ship's boiler room flooding: rushing seawater, groaning steel, hissing furnaces, splashing",
-               "SM": "deep ocean: muffled underwater rumble, bubbles, creaking steel sphere, near silence"}
-    for fn in (sa, sb, sm):
+               "SM": "deep ocean: muffled underwater rumble, bubbles, creaking steel sphere, near silence",
+               "SL": "night on the deck of a 1912 ocean liner: roaring steam vents, cold wind, creaking davit ropes, murmuring crowd, a wooden lifeboat lowered",
+               "SR": "a 1912 steamship at sea at night and dawn: engine thrum, wireless telegraph clicks, wind, calm water lapping, oars"}
+    only = sys.argv[1:]
+    for fn in (sa, sb, sm, sl, sr):
+        if only and fn.__name__ not in only:
+            continue
         tag, total, cuts, audio = fn()
         edl = dict(narration=dict(audio=f"audio/{tag}_mix.wav", alignment=f"audio/{tag}_mix_alignment.json", start=0.0),
-                   shots=shots_from_cuts(cuts, total), audio=audio, foley_prompt=prompts[tag], music_seed={"SA": 52, "SB": 53, "SM": 54}[tag])
+                   shots=shots_from_cuts(cuts, total), audio=audio, foley_prompt=prompts[tag], music_seed={"SA": 52, "SB": 53, "SM": 54, "SL": 55, "SR": 56}[tag])
         json.dump(edl, open(os.path.join(HERE, f"edl_{tag.lower()}.json"), "w"), indent=1)
         print(tag, f"{total:.1f}s", [(s["clip"].split("/")[-1], s["dur"]) for s in edl["shots"]])
 

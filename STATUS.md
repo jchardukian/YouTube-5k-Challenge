@@ -120,3 +120,12 @@ It would yield only preview quality at best.
 - Honesty rule: never say "you voted for this" unless the comments actually show it.
 - Cost: $0.40 fal (4 thumbnails + 1 logo fix), 206 ElevenLabs characters.
 - Publish queue has new ops: `refresh_snippet` (re-fill a description), `clear_schedule` (YouTube keeps publishAt unless it is nulled) and `requires` (wait for another upload first). Updates are read back from YouTube.
+
+## Titanic spin-off Shorts (2026-12-06)
+| When (CT) | Short | YouTube | TikTok |
+|---|---|---|---|
+| Fri Dec 11, 4:00 pm | "Titanic's First Lifeboat Left Half Empty" | 00c-NzcEWGQ | Buffer, same time |
+| Sun Dec 13, 10:00 am | "The Ship That Raced Through Ice to Save Titanic's Survivors" | ulmRjEznvq0 | Buffer, same time |
+- Built from existing P2 footage plus new narration. Two new Carpathia shots (R1 ship at speed, R2 bow lookouts) were made because the old dawn shot shows a four-funnel ship. Cost $0.58.
+- Both are new slots for the posting-time experiment (Fri afternoon, Sun morning).
+- Week Dec 1-7 spend: about $16.75 of $25.
