@@ -64,6 +64,13 @@
    "vars": {
     "L1_URL": "@p2-l1-titanic-v2"
    }
+  },
+  {
+   "slug": "p2-sb-flood-v2",
+   "publish_at": "2026-12-14T13:00:00Z",
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
   }
  ],
  "updates": [
@@ -191,6 +198,15 @@
    "slug": "p2-sm-mariana",
    "refresh_snippet": true,
    "vars": {}
+  },
+  {
+   "op": "flood-v1-unschedule",
+   "slug": "p2-sb-flood",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p2-sb-flood-v2"
+   ]
   }
  ]
 }
