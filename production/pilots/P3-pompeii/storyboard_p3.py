@@ -8,7 +8,7 @@ kind: gen  = new keyframe (nano-banana-2 edit) + Kling 2.5 Std 5 s clip
 Refs to make first: ref_you_roman (protagonist in tunic, from the slot-1 painting), env_street, env_vesuvius_bay, ref_pliny.
 """
 R = "production/pilots/P3-pompeii/refs/"
-YOU = [R + "ref_you_roman_1.png", "production/pilots/P2-titanic/refs/ref_you_faces_1.png"]
+YOU = [R + "ref_you_roman3_1.png", "production/pilots/P2-titanic/refs/ref_you_faces_1.png"]
 ST = [R + "env_street_1.png"]
 BAY = [R + "env_vesuvius_bay_1.png"]
 
@@ -127,7 +127,7 @@ SEGMENTS = [
     ("P3_07_after", None, [
         dict(id="A1", kind="gen", w=1, refs=BAY,
              desc="Centuries later: grassy fields over the buried town, the mountain smoking faintly",
-             prompt="16:9 wide pastoral shot: rolling grassy fields and a few trees where the town once stood, nothing of it visible, the mountain behind with a faint wisp of smoke, soft light.",
+             prompt="16:9 wide pastoral landscape with NO people at all: rolling grassy fields, a few trees and grazing sheep where a town once stood, nothing of the town visible, the mountain behind with a faint wisp of smoke, soft light. Empty of people.",
              motion="grass swaying, clouds drifting"),
         dict(id="A2", kind="gen", w=1, refs=[],
              desc="1800s excavators uncover column tops",
@@ -135,11 +135,11 @@ SEGMENTS = [
              motion="workers digging and carrying baskets"),
         dict(id="A3", kind="gen", w=1, refs=[],
              desc="Fiorelli pours plaster into a hollow in the ash",
-             prompt="16:9 medium shot: a 19th-century archaeologist with a beard and waistcoat carefully pours liquid white plaster from a bucket into a small opening in hardened grey ash, assistants watching.",
+             prompt="16:9 medium shot at a 19th-century excavation pit (year 1863): a bearded archaeologist in a dark 1860s frock coat and waistcoat kneels and carefully pours liquid white plaster from a bucket into a small opening in a wall of hardened grey volcanic ash; two workmen in 1860s shirts, waistcoats and flat caps watch. Grey ash walls, ruined walls partly dug out behind. Everyone wears 19th-century clothing, nobody in Roman clothes.",
              motion="plaster pouring slowly into the hole"),
         dict(id="A4", kind="gen", w=1, refs=[],
              desc="Plaster casts in a museum case, soft light, respectful",
-             prompt="16:9 medium-wide respectful shot of a quiet museum hall: white plaster casts of curled human figures inside glass cases, soft daylight, visitors standing back silently. Not graphic, no faces in detail.",
+             prompt="16:9 medium-wide respectful shot of a quiet, empty modern museum hall with plain white walls: a few white plaster casts of curled-up human figures inside glass display cases, soft daylight from high windows, no visitors. Not graphic, no faces in detail.",
              motion="very slow push-in, dust motes in the light"),
         dict(id="A5", kind="gen", w=1.1, refs=YOU,
              desc="Refugees on a coastal road reach Naples; protagonist looks back",
@@ -147,7 +147,7 @@ SEGMENTS = [
              motion="people walking, protagonist turning to look back"),
         dict(id="A6", kind="gen", w=1, refs=BAY,
              desc="Today: Pompeii's ruins in sun, Vesuvius behind",
-             prompt="16:9 wide shot of the excavated ruins of a Roman town today in bright sun: roofless walls, a forum with broken columns, the mountain rising behind under a blue sky.",
+             prompt="16:9 wide shot of the excavated archaeological RUINS of a Roman town as they are today, in bright sun: roofless broken brick and stone walls with no roofs at all, a forum with broken column stumps, grass between the stones, a few modern tourists in sunhats far away, the mountain rising behind under a blue sky.",
              motion="slow drift across the ruins"),
     ]),
     ("P3_08_close", None, [

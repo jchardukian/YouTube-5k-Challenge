@@ -105,3 +105,4 @@ checked at the time of purchase.
 | 2026-12-04 | **Owner:** P2 approved (≈$16); fal credit added by owner; weekly budget $25/week replaces the $100 lifetime cap | — |
 | 2026-12-05 | **P2 production:** 13 refs $1.04; 44 keyframes $3.52; 43 clips (Kling Std + 3 Veo Fast) $9.60; 1 dropped-connection request counted as possibly billed $0.21; foley $0.56 | **$14.93** (approved ≈ $16, ceiling $18). Plus earlier inserts $0.82 |
 | 2026-12-05 | **Week of Dec 1–7:** ≈ $15.75 of the $25 weekly budget | |
+| 2026-12-06 | End card: 4 slot thumbnails + logo fix $0.40; Titanic spin-off Shorts Carpathia shots $0.58; P3 Pompeii refs $0.40 + 31 keyframes $2.48 + 4 keyframe fixes $0.32 | **Week of Dec 1–7: ≈ $19.95 of $25.** The P3 clips (≈ $7.08) are held until Dec 8 so this week stays under $25 |

@@ -84,3 +84,11 @@ Each upload must pass every check:
 - Use one simple frame: "Why…", "How… Actually…", "What's at the bottom of…", "The first…", "…by accident".
 - No clever phrasing that hides the topic. The title must say what the video is about to someone who has never heard of us.
 - The YouTube autocomplete endpoint is blocked from the sandbox. For keyword checks, ask the owner for a quick YouTube search-bar screenshot, or use vidIQ/TubeBuddy if one gets connected.
+
+## Motion rule (owner, 2026-12-06), applies to every Short and long-form
+- **The first 10 seconds are always full animation**, with audio and picture both hooking. No still images, title cards,
+  freeze-frames or held frames at all in 0-10 s.
+- **After 10 s, no still or held image stays on screen more than 5 s** before the next animated shot.
+- Enforced in the edit builders: a 5 s clip may be slowed to at most 1.4x (7 s). Any shot that would need a freeze-frame
+  hold is capped and the extra time goes to the next shot. The builder fails if a hold remains in 0-10 s, or if any hold
+  is longer than 5 s.

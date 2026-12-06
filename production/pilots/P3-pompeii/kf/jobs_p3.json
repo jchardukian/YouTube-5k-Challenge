@@ -1,0 +1,454 @@
+{
+ "jobs": [
+  {
+   "name": "kf_O1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png",
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot over the red-tiled rooftops of a Roman town in afternoon sun: the mountain behind erupts, a colossal grey-white column of ash shooting straight up and spreading at the top like an umbrella pine. Warm afternoon sunlight turning ominous. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_O2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a sunny Roman street: the protagonist (as in the character references, plain wool tunic) shades their eyes and stares up in alarm; townspeople behind them stop and point at the sky. Warm afternoon sunlight turning ominous. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_O3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 very wide shot from the calm Bay of Naples: a small Roman merchant ship in the foreground, and on the coast the mountain's enormous pine-tree-shaped eruption cloud towering into a blue sky. Warm afternoon sunlight turning ominous. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_T1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png",
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 high wide shot of a bustling Roman town in morning light: red-tiled roofs, a forum with columns, people in streets, and behind it a peaceful green mountain covered in vineyards. Warm, bright, cheerful morning light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_T2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot inside a Roman bakery: a baker pulls round segmented loaves from a domed brick oven with a long wooden paddle, stone grain mills behind, warm light. Warm, bright, cheerful morning light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_T3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 street-level shot of a Roman street corner: a stone fountain where women fill clay jars, large stepping stones across the paved road, a cart passing. Warm, bright, cheerful morning light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_T4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the protagonist (as in the character references) stands before a plastered street wall covered in big red painted Roman election slogans and small scratched graffiti, reading with an amused half-smile. Text on the wall is illegible decorative scribbles, no readable words. Warm, bright, cheerful morning light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot: Roman builders on wooden scaffolding repair a cracked temple facade, a toppled column drum on the ground, ropes and baskets of stone. Warm, calm daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-medium shot of a Roman tavern counter with clay jars set into it: a cup of wine trembles and ripples, two customers glance at it and shrug, laughing. Warm, calm daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot on the slopes of a green mountain covered in vineyards above the sea, a farmer picking grapes into a basket, peaceful sunny day, no smoke. Warm, calm daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_K2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of a Roman forum in the afternoon as the sky darkens to brown-grey dusk, crowds frozen looking up, columns and statues, an eerie dim light. Light dimming to a brown-grey dusk under the ash cloud. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_K3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up at ground level on a Roman stone street: pale frothy pumice pebbles rain down and bounce on the paving stones, dim grey light. Light dimming to a brown-grey dusk under the ash cloud. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_K4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot at a Roman town gate under a darkening sky: a family hurries out carrying bundles and a child, a mule cart behind, pumice falling, cloth held over heads. Light dimming to a brown-grey dusk under the ash cloud. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_K5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the protagonist (as in the character references) stands in a house doorway, torn, looking out at the falling stones and back into the lamp-lit room, pumice bouncing on the step. Light dimming to a brown-grey dusk under the ash cloud. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_K6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot inside a Roman house: a man pulls wooden shutters closed while his family sits close together by a small flickering oil lamp, stones pattering outside. Light dimming to a brown-grey dusk under the ash cloud. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of a Roman street at night, filled knee-deep with grey pumice, a few people with torches wading through it, stones still falling, red glow on the horizon. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 low interior shot of a Roman house roof at night: the wooden beams bow and crack under a heavy load of pumice, roof tiles sliding, dust pouring through gaps. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at night: townspeople, and the protagonist (as in the character references), walk through falling pumice with pillows tied onto their heads with cloth strips, carrying torches. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_pliny_1.png",
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot on the deck of a Roman warship with oars and a red sail: an older commander in a toga (as in the reference) points firmly toward the glowing, ash-covered coast while oarsmen row; other galleys follow behind under a dark sky. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-medium shot: a 17-year-old Roman youth in a villa writes on a wax tablet with a stylus by a small oil lamp at night, an open window behind showing a distant glow across the water. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot at night: the protagonist (as in the character references), a pillow tied on their head, climbs determinedly over a slope of grey pumice toward a dark town gate, torchlight. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot at a dim grey dawn: the eruption column collapses and a vast grey-brown avalanche of hot ash and gas pours down the slopes of the mountain toward the coast. Murky grey-brown dawn light, ash-filled air. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot from outside the Roman town walls: an immense rolling wall of grey ash cloud, taller than the walls, advancing toward the town in murky morning light. No people visible. Murky grey-brown dawn light, ash-filled air. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 street-level shot of an empty Roman street half-buried in pumice, filled with thick grey haze, everything still and silent. No people. Murky grey-brown dawn light, ash-filled air. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide pastoral landscape with NO people at all: rolling grassy fields, a few trees and grazing sheep where a town once stood, nothing of the town visible, the mountain behind with a faint wisp of smoke, soft light. Empty of people. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of a 19th-century excavation: workers with shovels and baskets dig through grey hardened ash, uncovering the tops of Roman columns and walls, a man in a top hat supervising. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at a 19th-century excavation pit (year 1863): a bearded archaeologist in a dark 1860s frock coat and waistcoat kneels and carefully pours liquid white plaster from a bucket into a small opening in a wall of hardened grey volcanic ash; two workmen in 1860s shirts, waistcoats and flat caps watch. Grey ash walls, ruined walls partly dug out behind. Everyone wears 19th-century clothing, nobody in Roman clothes. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide respectful shot of a quiet, empty modern museum hall with plain white walls: a few white plaster casts of curled-up human figures inside glass display cases, soft daylight from high windows, no visitors. Not graphic, no faces in detail. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot on a coastal road at sunrise: a column of Roman refugees with carts and bundles arrives at a harbour town; the protagonist (as in the character references) turns to look back at the distant smoking mountain. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of the excavated archaeological RUINS of a Roman town as they are today, in bright sun: roofless broken brick and stone walls with no roofs at all, a forum with broken column stumps, grass between the stones, a few modern tourists in sunhats far away, the mountain rising behind under a blue sky. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_you_roman3_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot at dusk: the protagonist (as in the character references) stands on a hilltop above the bay, seen from behind and side, looking at the distant mountain under a grey-orange sky. Grey-orange dusk light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}
