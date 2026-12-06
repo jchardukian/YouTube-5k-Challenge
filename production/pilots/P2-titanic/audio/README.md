@@ -26,3 +26,10 @@ Files: L1_01_cold, L1_02_dry, L1_03_iceberg_a, L1_04_iceberg_b, L1_05_flooding, 
 SFX (`/v1/sound-generation`, prompt_influence 0.5): sfx_groan_rush.mp3 (3.5 s), sfx_boatdeck_steam.mp3 (8 s), sfx_ship_break.mp3 (6 s), sfx_deep_ambience.mp3 (8 s).
 
 Total characters sent: 5,305 (TTS 4,908, SFX 397). 16 generation requests, no failures.
+
+## Spin-off Shorts narration (ElevenLabs, requests_s2.json)
+
+- `SL_01.mp3` + `SL_01_alignment.json` (548 characters)
+- `SR_01.mp3` + `SR_01_alignment.json` (603 characters)
+
+Model `eleven_multilingual_v2`, voice `nPczCjzI2devNBz1zQrb`. Total characters sent: 1,151.
