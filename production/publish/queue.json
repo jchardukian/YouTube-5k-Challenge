@@ -207,6 +207,15 @@
    "requires": [
     "p2-sb-flood-v2"
    ]
+  },
+  {
+   "op": "flood-v1-clear-schedule-2",
+   "slug": "p2-sb-flood",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p2-sb-flood-v2"
+   ]
   }
  ]
 }
