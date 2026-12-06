@@ -78,3 +78,9 @@ Each upload must pass every check:
 
 - **Thresholds and windows** are as approved (24 h, 72 h, 7 d, 14 d, 30 d).
 - **After each window:** compare hook styles (claim-first vs. date-first) and thumbnail variants, then update these rules.
+
+## Shorts titles (owner, 2026-12-06)
+- 25-45 characters. Put the searched noun first (Titanic, Mariana Trench, X-Ray, Microwave).
+- Use one simple frame: "Why…", "How… Actually…", "What's at the bottom of…", "The first…", "…by accident".
+- No clever phrasing that hides the topic. The title must say what the video is about to someone who has never heard of us.
+- The YouTube autocomplete endpoint is blocked from the sandbox. For keyword checks, ask the owner for a quick YouTube search-bar screenshot, or use vidIQ/TubeBuddy if one gets connected.
