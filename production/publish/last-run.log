@@ -1,4 +1,4 @@
-2026-12-06T13:11:35.069Z
+2026-12-06T21:25:15.572Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -10,6 +10,8 @@ skip p2-sb-flood: already uploaded (UNAWe-t4fX8)
 skip p2-l1-titanic-v2: already uploaded (MrAufa3BzWg)
 skip p2-sl-lifeboats: already uploaded (00c-NzcEWGQ)
 skip p2-sr-rescue: already uploaded (ulmRjEznvq0)
+ok p2-sb-flood-v2: https://youtu.be/LTSxPaC7SWw publishes 2026-12-14T13:00:00Z
+
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
@@ -24,5 +26,6 @@ skip op retitle-p2-sb-flood-2026-12-06: done
 skip op retitle-p2-sl-lifeboats-2026-12-06: done
 skip op retitle-p2-sm-mariana-2026-12-06: done
 skip op retitle-p2-sr-rescue-2026-12-06: done
-ok op retitle2-p2-sb-flood: updated snippet https://youtu.be/UNAWe-t4fX8
-ok op retitle2-p2-sm-mariana: updated snippet https://youtu.be/ZV72jk0drvs
+skip op retitle2-p2-sb-flood: done
+skip op retitle2-p2-sm-mariana: done
+ok op flood-v1-unschedule: updated https://youtu.be/UNAWe-t4fX8 -> private publishes 2026-12-14T13:00:00Z
