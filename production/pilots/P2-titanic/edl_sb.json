@@ -7,8 +7,7 @@
  "shots": [
   {
    "clip": "clips/HB.mp4",
-   "dur": 5.067,
-   "vf": "setpts=1.005*PTS"
+   "dur": 3.567
   },
   {
    "clip": "prog/flooding-v3-vertical.mp4",

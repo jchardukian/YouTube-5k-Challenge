@@ -119,7 +119,7 @@ def sa():
 
 
 def sb():
-    t1 = 1.8
+    t1 = 0.3
     end, w = mix([("SB_01.mp3", t1)], "SB")
     total = round(end + 1.0, 2)
     cuts = [

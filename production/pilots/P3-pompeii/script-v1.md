@@ -21,7 +21,7 @@ Thumbnail: end-card slot 1 painting ("ESCAPE POMPEII?"), already made.
 - On screen: **79 AD · Pompeii, Roman Empire**
 
 **[A NORMAL TOWN 0:20-0:55]**
-Pompeii is a busy town of around eleven thousand people on the Bay of Naples, with bakeries, bathhouses, taverns and
+This morning, nobody was worried. Pompeii is a busy town of around eleven thousand people on the Bay of Naples, with bakeries, bathhouses, taverns and
 fountains on every corner.
 - Dry line (QC: cut if the video is better without it): Its walls are covered in graffiti: election slogans, ads, and
   complaints about the local innkeeper. Some things never change.
