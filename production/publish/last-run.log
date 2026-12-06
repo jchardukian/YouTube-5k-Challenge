@@ -1,4 +1,4 @@
-2026-12-06T02:07:14.450Z
+2026-12-06T02:26:09.804Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -8,13 +8,19 @@ skip p2-sa-turn: already uploaded (2opEcTwxALg)
 skip p2-sm-mariana: already uploaded (ZV72jk0drvs)
 skip p2-sb-flood: already uploaded (UNAWe-t4fX8)
 skip p2-l1-titanic-v2: already uploaded (MrAufa3BzWg)
-ok p2-sl-lifeboats: https://youtu.be/00c-NzcEWGQ publishes 2026-12-11T22:00:00Z
-
-ok p2-sr-rescue: https://youtu.be/ulmRjEznvq0 publishes 2026-12-13T16:00:00Z
-
+skip p2-sl-lifeboats: already uploaded (00c-NzcEWGQ)
+skip p2-sr-rescue: already uploaded (ulmRjEznvq0)
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
 skip op turn-link-titanic-v2: done
 skip op flood-link-titanic-v2: done
 skip op titanic-v1-clear-schedule: done
+ok op retitle-p1-v3-xray-2026-12-06: updated snippet https://youtu.be/bgz6M7t8EcQ
+ok op retitle-p1-v1-microwave-2026-12-06: updated snippet https://youtu.be/iI1CGaNDnaE
+ok op retitle-p1-v4-glue-2026-12-06: updated snippet https://youtu.be/1-bCfaOcP-s
+ok op retitle-p2-sa-turn-2026-12-06: updated snippet https://youtu.be/2opEcTwxALg
+ok op retitle-p2-sb-flood-2026-12-06: updated snippet https://youtu.be/UNAWe-t4fX8
+ok op retitle-p2-sl-lifeboats-2026-12-06: updated snippet https://youtu.be/00c-NzcEWGQ
+ok op retitle-p2-sm-mariana-2026-12-06: updated snippet https://youtu.be/ZV72jk0drvs
+ok op retitle-p2-sr-rescue-2026-12-06: updated snippet https://youtu.be/ulmRjEznvq0
