@@ -12,3 +12,5 @@ Generated from `requests_p3.json`. TTS: model eleven_multilingual_v2, voice nPcz
 - Total: 3228 (excludes `previous_text` context, which is sent but not synthesized)
 
 12 requests, all succeeded on first attempt; no failures.
+
+- Re-recorded P3_02_town (requests_p3b.json): 304 TTS characters sent, 1 request, succeeded first attempt.
