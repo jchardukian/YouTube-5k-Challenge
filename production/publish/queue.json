@@ -177,6 +177,20 @@
    "vars": {
     "L1_URL": "@p2-l1-titanic-v2"
    }
+  },
+  {
+   "op": "retitle2-p2-sb-flood",
+   "slug": "p2-sb-flood",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "retitle2-p2-sm-mariana",
+   "slug": "p2-sm-mariana",
+   "refresh_snippet": true,
+   "vars": {}
   }
  ]
 }
