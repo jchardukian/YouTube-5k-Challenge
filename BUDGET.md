@@ -106,3 +106,9 @@ checked at the time of purchase.
 | 2026-12-05 | **P2 production:** 13 refs $1.04; 44 keyframes $3.52; 43 clips (Kling Std + 3 Veo Fast) $9.60; 1 dropped-connection request counted as possibly billed $0.21; foley $0.56 | **$14.93** (approved ≈ $16, ceiling $18). Plus earlier inserts $0.82 |
 | 2026-12-05 | **Week of Dec 1–7:** ≈ $15.75 of the $25 weekly budget | |
 | 2026-12-06 | End card: 4 slot thumbnails + logo fix $0.40; Titanic spin-off Shorts Carpathia shots $0.58; P3 Pompeii refs $0.40 + 31 keyframes $2.48 + 4 keyframe fixes $0.32 | **Week of Dec 1–7: ≈ $19.95 of $25.** The P3 clips (≈ $7.08) are held until Dec 8 so this week stays under $25 |
+
+**Note (2026-12-07):**
+- The fal account and its credits are shared with another of the owner's channels, so fal's "usage this month" ($90.98 on Dec 7) includes that channel.
+- This project's spend is tracked from our own fal ledgers (`*/ledger.jsonl`), at estimated per-job prices.
+- The owner's fal account is on the Standard plan ($50/month, 5% off). Combined usage across both channels is above $50/month, so the plan pays for itself.
+- Risk: the other channel can drain the shared balance. If a job fails with "Exhausted balance", tell the owner; never retry blindly.
