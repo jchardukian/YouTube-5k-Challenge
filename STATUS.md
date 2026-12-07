@@ -129,3 +129,11 @@ It would yield only preview quality at best.
 - Built from existing P2 footage plus new narration. Two new Carpathia shots (R1 ship at speed, R2 bow lookouts) were made because the old dawn shot shows a four-funnel ship. Cost $0.58.
 - Both are new slots for the posting-time experiment (Fri afternoon, Sun morning).
 - Week Dec 1-7 spend: about $16.75 of $25.
+
+## P3 Pompeii: clip QC, batch 1 (2026-12-07, 21 clips, ≈ $4.98)
+- Passed: O1, N4, M1 (the Veo hero shots), O2, O3, T1, T2, T4, Q1, Q2, Q3, K2-K6, N1, N5.
+- Trimmed (free fixes):
+  - T3: a splash glitch at 2.5 s; capped at 1.9 s.
+  - N2: ends on people under the collapsing roof, too direct; capped at 2.0 s.
+  - N3: a blurry head crosses the camera at the end; capped at 3.4 s.
+- Remaining: 10 Kling clips plus 3 Short shots, Dec 8 at 7 a.m. CT (new budget week).

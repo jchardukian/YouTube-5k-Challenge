@@ -112,3 +112,4 @@ checked at the time of purchase.
 - This project's spend is tracked from our own fal ledgers (`*/ledger.jsonl`), at estimated per-job prices.
 - The owner's fal account is on the Standard plan ($50/month, 5% off). Combined usage across both channels is above $50/month, so the plan pays for itself.
 - Risk: the other channel can drain the shared balance. If a job fails with "Exhausted balance", tell the owner; never retry blindly.
+| 2026-12-07 | P3 Pompeii clips batch 1 (3 Veo + 18 Kling) | ≈ $4.98; **week of Dec 1–7 total ≈ $24.93 of $25** |
