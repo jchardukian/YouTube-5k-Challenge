@@ -25,3 +25,4 @@ Voice nPczCjzI2devNBz1zQrb; settings stability 0.5, similarity 0.8, style 0.3, s
 | SP3_01.mp3 | SP3_01_alignment.json | 642 |
 
 Total characters: 1,719.
+- SP2_01 re-recorded (requests_sp2b.json, eleven_multilingual_v2); 634 characters sent.
