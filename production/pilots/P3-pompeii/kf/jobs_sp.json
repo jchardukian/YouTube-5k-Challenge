@@ -8,7 +8,7 @@
     "production/pilots/P3-pompeii/kf/kf_A4_1.png"
    ],
    "params": {
-    "prompt": "16:9 close-up, respectful and quiet: a single white plaster cast of a curled-up human figure lying inside a glass display case, soft daylight slowly sweeping across it, dust motes in the air, dark plain background. Not graphic, no facial detail. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
+    "prompt": "16:9 close-up, respectful and quiet: a white plaster cast of a seated adult with a small child on their lap, inside a glass display case, soft daylight slowly sweeping across it, dust motes in the air, dark plain background. Not graphic, no facial detail. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
     "num_images": 1,
     "aspect_ratio": "16:9",
     "output_format": "png"

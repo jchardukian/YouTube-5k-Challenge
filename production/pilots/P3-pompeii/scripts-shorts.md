@@ -7,9 +7,9 @@ Rules applied: narration from 0.3 s; the hook escalates (no names or dates befor
 Visual hook: O1 eruption (Veo) at 0 s, then the pumice insert (vertical) with its ticking clock.
 > One p.m. The mountain above Pompeii explodes. You have about eighteen hours. Within the hour, it's raining stones. Not lava: pumice. By evening, the streets are knee-deep. By midnight, roofs are collapsing under the weight, and people tie pillows to their heads just to walk outside. Then, just after seven in the morning, a cloud of scorching gas and ash pours down the mountain, faster than anyone can run. Most of the people who left in those first hours survived. When would you have left?
 
-## SP2 "How the Pompeii Body Casts Were Made"
-Visual hook: NEW shot H2a, a slow light sweep across a white plaster cast in a glass case (respectful, not graphic).
-> These aren't statues. They're the exact shapes of people who lived in Pompeii almost two thousand years ago. When the ash buried them, it hardened around their bodies. Over time, the bodies decayed, leaving perfect hollow spaces inside the rock. In 1863, archaeologist Giuseppe Fiorelli had an idea: pour liquid plaster into the holes. When it set, his team chipped away the ash, and there they were. Folds of clothing. Sandal straps. The way they held each other. More than a hundred casts have been made since, and many still have bones inside. Would you want to see them in person?
+## SP2 "These Pompeii Victims Were Never Mother and Child" (v2: 2024 DNA twist as the hook; owner weekly review 2026-12-07)
+Visual hook: NEW shot H2a, a slow light sweep across a plaster cast of an adult with a small child on their lap, in a glass case (respectful, not graphic).
+> For years, these two were called a mother and her child. Then DNA showed they weren't related at all. The adult was a man. These aren't statues. They're the exact shapes of people from Pompeii, almost two thousand years ago. When the ash buried them, it hardened around their bodies. Over time the bodies decayed, leaving hollow spaces in the rock. In 1863, archaeologist Giuseppe Fiorelli poured plaster into the holes, and the people of Pompeii appeared again. Many casts still have bones inside, and that's how scientists in 2024 could read their DNA and rewrite the stories we'd told about them. Who do you think they really were?
 
 ## SP3 "The Admiral Who Sailed Toward Vesuvius"
 Visual hook: N4 (Veo) Pliny pointing as the fleet rows toward the glowing coast; NEW shot H3a, pumice raining on the deck while the helmsman pleads.
@@ -21,6 +21,7 @@ Visual hook: N4 (Veo) Pliny pointing as the fleet rows toward the glowing coast;
 | Eruption about 1 p.m.; pumice falls for about 18 hours; surge shortly after 7 a.m. | Pliny 6.16; Michigan Tech; Scientific American |
 | Pillows tied to heads | Pliny 6.16 |
 | Casts: Fiorelli 1863, plaster poured into voids in the ash | Standard (Pompeii Sites / park) |
+| 'Mother and child' cast (House of the Golden Bracelet) were an unrelated adult man and child | Pilli et al., Current Biology, Nov 2024; NPR, Harvard Medical School, Smithsonian |
 | "More than a hundred casts"; many contain skeletal remains | Park figure about 100+ casts; 2015 CT-scan project showed bones inside |
 | Pliny: commander at Misenum, author of *Natural History*, first planned to investigate, then got a message from Rectina and launched quadriremes to rescue people | Pliny 6.16 |
 | Helmsman advised turning back; "Fortune favours the brave"; went to Pomponianus at Stabiae; died there | Pliny 6.16 |
