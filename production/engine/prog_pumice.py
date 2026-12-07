@@ -82,7 +82,7 @@ def main():
         fx, fh = person_outline
         d.ellipse([fx - fh * 0.07, ground - fh, fx + fh * 0.07, ground - fh + fh * 0.14], outline=OL, width=4)
         d.rounded_rectangle([fx - fh * 0.11, ground - fh * 0.86, fx + fh * 0.11, ground - fh * 0.38], 10, outline=OL, width=4)
-        d.text((fx, ground - fh - 18), "1.7 m person", font=f_small, fill=CREAM, anchor="md", stroke_width=3, stroke_fill=INK)
+        d.text((fx + fh * 0.16, ground - fh * 0.62), "1.7 m person", font=f_small, fill=CREAM, anchor="lm", stroke_width=3, stroke_fill=INK)
         # falling stones
         if t > 0.4:
             for x, y0, r, sp in stones:
