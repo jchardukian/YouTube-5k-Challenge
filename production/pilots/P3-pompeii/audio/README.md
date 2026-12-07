@@ -14,3 +14,14 @@ Generated from `requests_p3.json`. TTS: model eleven_multilingual_v2, voice nPcz
 12 requests, all succeeded on first attempt; no failures.
 
 - Re-recorded P3_02_town (requests_p3b.json): 304 TTS characters sent, 1 request, succeeded first attempt.
+
+## Shorts narration (requests_sp.json, ElevenLabs eleven_multilingual_v2)
+Voice nPczCjzI2devNBz1zQrb; settings stability 0.5, similarity 0.8, style 0.3, speaker boost on.
+
+| File | Alignment | Characters sent |
+|---|---|---|
+| SP1_01.mp3 | SP1_01_alignment.json | 493 |
+| SP2_01.mp3 | SP2_01_alignment.json | 584 |
+| SP3_01.mp3 | SP3_01_alignment.json | 642 |
+
+Total characters: 1,719.
