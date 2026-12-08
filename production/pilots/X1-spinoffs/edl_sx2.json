@@ -1,0 +1,73 @@
+{
+ "narration": {
+  "audio": "audio/SX2_mix.wav",
+  "alignment": "audio/SX2_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/HX2a.mp4",
+   "x0": 0.5,
+   "dur": 3.516
+  },
+  {
+   "clip": "clips/HX2a.mp4",
+   "x0": 0.68,
+   "static": true,
+   "in": 1.5,
+   "dur": 4.203,
+   "vf": "setpts=1.187*PTS"
+  },
+  {
+   "clip": "clips/HX2b.mp4",
+   "x0": 0.4,
+   "dur": 3.204
+  },
+  {
+   "clip": "../P2-titanic/clips/E2.mp4",
+   "x0": 0.5,
+   "dur": 4.679
+  },
+  {
+   "clip": "../P2-titanic/clips/B5.mp4",
+   "x0": 0.45,
+   "dur": 3.378
+  },
+  {
+   "clip": "../P2-titanic/clips/E5.mp4",
+   "x0": 0.5,
+   "dur": 1.777
+  },
+  {
+   "clip": "../P2-titanic/clips/D4.mp4",
+   "x0": 0.45,
+   "dur": 4.481
+  },
+  {
+   "clip": "clips/HX2a.mp4",
+   "x0": 0.5,
+   "in": 2.0,
+   "dur": 2.752
+  },
+  {
+   "clip": "../P2-titanic/clips/C6.mp4",
+   "x0": 0.5,
+   "dur": 5.027
+  },
+  {
+   "clip": "clips/HX2b.mp4",
+   "x0": 0.55,
+   "in": 2.5,
+   "dur": 2.273
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_violin_far.mp3",
+   "t": 0.0,
+   "gain": 0.35
+  }
+ ],
+ "foley_prompt": "night on the deck of a 1912 ocean liner: wind, creaking, footsteps on deck, distant voices, waves",
+ "music_seed": 82
+}
