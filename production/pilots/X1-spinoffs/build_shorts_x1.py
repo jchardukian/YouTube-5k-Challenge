@@ -119,7 +119,7 @@ def sx2():
     cuts = [(0.0, dict(clip="clips/HX2a.mp4", x0=0.5)),
             (at(w, "in 2013") if any(x[0] == "2013" for x in w) else at(w, "it sold"), dict(clip="clips/HX2a.mp4", x0=0.68, static=True, **{"in": 1.5})),
             (at(w, "it belonged"), dict(clip="clips/HX2b.mp4", x0=0.4)),
-            (at(w, "as the titanic"), dict(clip=P2 + "clips/E2.mp4", x0=0.5)),
+            (at(w, "as the titanic"), dict(clip="clips/HX2b.mp4", x0=0.68, **{"in": 1.0})),  # P2 E2 has baked-in letterbox bars
             (at(w, "to keep passengers"), dict(clip=P2 + "clips/B5.mp4", x0=0.45)),
             (at(w, "none of the eight"), dict(clip=P2 + "clips/E5.mp4", x0=0.5)),
             (at(w, "when hartley's") if any(x[0] == "hartley's" for x in w) else at(w, "when"), dict(clip=P2 + "clips/D4.mp4", x0=0.45)),

@@ -24,9 +24,11 @@
    "dur": 3.204
   },
   {
-   "clip": "../P2-titanic/clips/E2.mp4",
-   "x0": 0.5,
-   "dur": 4.679
+   "clip": "clips/HX2b.mp4",
+   "x0": 0.68,
+   "in": 1.0,
+   "dur": 4.679,
+   "vf": "setpts=1.158*PTS"
   },
   {
    "clip": "../P2-titanic/clips/B5.mp4",

@@ -18,6 +18,7 @@ A failure gets regenerated or cut; it is never "good enough".
 - [ ] **Characters consistent:** the protagonist matches the reference sheet (face, scar, hair, adult age). No face
       morphing, extra limbs or fingers.
 - [ ] **No stray objects:** extra boats, duplicate people, bodies where the scene should be empty.
+- [ ] **No baked-in letterbox bars** (check the top and bottom edges of every clip; e.g. P2 E2 had them).
 - [ ] **No readable gibberish text, logos or trademarks** (e.g. a NASA logo); decorative script only.
 - [ ] **Not graphic:** deaths are implied (sound, empty scenes, aftermath), never shown.
 
