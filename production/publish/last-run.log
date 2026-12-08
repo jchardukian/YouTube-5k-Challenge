@@ -1,4 +1,4 @@
-2026-12-08T14:47:42.618Z
+2026-12-08T17:55:04.080Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -11,14 +11,37 @@ skip p2-l1-titanic-v2: already uploaded (MrAufa3BzWg)
 skip p2-sl-lifeboats: already uploaded (00c-NzcEWGQ)
 skip p2-sr-rescue: already uploaded (ulmRjEznvq0)
 skip p2-sb-flood-v2: already uploaded (LTSxPaC7SWw)
-ok p3-l1-pompeii: https://youtu.be/P4oon4osXHw publishes 2026-12-15T23:00:00Z
+skip p3-l1-pompeii: already uploaded (P4oon4osXHw)
+skip p3-sp1-18hours: already uploaded (abRsOtQfl8k)
+skip p3-sp2-dna: already uploaded (OOQaHguDvLg)
+skip p3-sp3-admiral: already uploaded (yE9mCoK2Dvg)
+ok p3-sp1-18hours-v2: https://youtu.be/s_NDcAf2MbE publishes 2026-12-17T00:00:00Z
+
+ok p4-l1-apollo13: https://youtu.be/IyMNbsMrQM8 publishes 2026-12-22T23:00:00Z
 thumbnail set
 captions added
-ok p3-sp1-18hours: https://youtu.be/abRsOtQfl8k publishes 2026-12-17T00:00:00Z
+ok p4-sa1-quote: https://youtu.be/-Mo7QwhMNMg publishes 2026-12-19T18:00:00Z
 
-ok p3-sp2-dna: https://youtu.be/OOQaHguDvLg publishes 2026-12-17T18:00:00Z
+ok x1-sx1-herculaneum: https://youtu.be/3p8CP2rhrEE publishes 2026-12-20T16:00:00Z
 
-ok p3-sp3-admiral: https://youtu.be/yE9mCoK2Dvg publishes 2026-12-18T14:00:00Z
+ok p4-sa2-ducttape: https://youtu.be/I8SQeIMuupU publishes 2026-12-22T01:00:00Z
+
+ok p4-sa3-lifeboat: https://youtu.be/7Ow_Z9Yi_Iw publishes 2026-12-22T13:00:00Z
+
+FAIL x1-sx2-violin: Upload start failed (400): {
+  "error": {
+    "code": 400,
+    "message": "The user has exceeded the number of videos they may upload.",
+    "errors": [
+      {
+        "message": "The user has exceeded the number of videos they may upload.",
+        "domain": "youtube.video",
+        "reason": "uploadLimitExceeded"
+      }
+    ]
+  }
+}
+
 
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
@@ -38,3 +61,4 @@ skip op retitle2-p2-sb-flood: done
 skip op retitle2-p2-sm-mariana: done
 skip op flood-v1-unschedule: done
 skip op flood-v1-clear-schedule-2: done
+ok op sp1-v1-clear-schedule: updated https://youtu.be/abRsOtQfl8k -> private (no scheduled publish)
