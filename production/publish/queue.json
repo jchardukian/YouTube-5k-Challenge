@@ -71,6 +71,31 @@
    "vars": {
     "L1_URL": "@p2-l1-titanic-v2"
    }
+  },
+  {
+   "slug": "p3-l1-pompeii",
+   "publish_at": "2026-12-15T23:00:00Z"
+  },
+  {
+   "slug": "p3-sp1-18hours",
+   "publish_at": "2026-12-17T00:00:00Z",
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "slug": "p3-sp2-dna",
+   "publish_at": "2026-12-17T18:00:00Z",
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "slug": "p3-sp3-admiral",
+   "publish_at": "2026-12-18T14:00:00Z",
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
   }
  ],
  "updates": [
