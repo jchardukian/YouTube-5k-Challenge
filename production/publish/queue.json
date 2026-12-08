@@ -96,6 +96,63 @@
    "vars": {
     "L_URL": "@p3-l1-pompeii"
    }
+  },
+  {
+   "slug": "p3-sp1-18hours-v2",
+   "publish_at": "2026-12-17T00:00:00Z",
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "slug": "p4-l1-apollo13",
+   "publish_at": "2026-12-22T23:00:00Z"
+  },
+  {
+   "slug": "p4-sa1-quote",
+   "publish_at": "2026-12-19T18:00:00Z",
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "slug": "x1-sx1-herculaneum",
+   "publish_at": "2026-12-20T16:00:00Z",
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "slug": "p4-sa2-ducttape",
+   "publish_at": "2026-12-22T01:00:00Z",
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "slug": "p4-sa3-lifeboat",
+   "publish_at": "2026-12-22T13:00:00Z",
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "slug": "x1-sx2-violin",
+   "publish_at": "2026-12-23T18:00:00Z",
+   "vars": {
+    "L_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "slug": "p4-sa4-turnaround",
+   "publish_at": "2026-12-24T22:00:00Z",
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "slug": "x1-sx3-marianalife",
+   "publish_at": "2026-12-25T16:00:00Z"
   }
  ],
  "updates": [
@@ -240,6 +297,15 @@
    "clear_schedule": true,
    "requires": [
     "p2-sb-flood-v2"
+   ]
+  },
+  {
+   "op": "sp1-v1-clear-schedule",
+   "slug": "p3-sp1-18hours",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p3-sp1-18hours-v2"
    ]
   }
  ]
