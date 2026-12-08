@@ -1,0 +1,31 @@
+{
+ "tts": [
+  {
+   "name": "SX1_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "For two hundred years, archaeologists thought the people of Herculaneum had escaped Vesuvius. Then, in 1980, they dug down to the ancient beach. Inside stone boat sheds at the water's edge, they found skeletons. Hundreds of them. Families who had fled to the shore that night, hoping to get away by sea. While Pompeii was being buried by falling stones, Herculaneum, closer to the mountain, was hit in the middle of the night by a scorching surge of gas and ash. The remains of more than three hundred people have now been found on that beach. Would you have run for the sea?"
+  },
+  {
+   "name": "SX2_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "This violin is said to have been on the Titanic. In 2013, it sold for about one point four million dollars. It belonged to Wallace Hartley, the ship's bandleader. As the Titanic went down, he and his seven fellow musicians kept playing, to keep passengers calm while the lifeboats were loaded. None of the eight survived. When Hartley's body was recovered, a leather music case was strapped to him, and this violin is said to be the one inside. Experts still debate whether it's genuine, and which song the band played last. Would you have kept playing?"
+  },
+  {
+   "name": "SX3_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "At the bottom of the Mariana Trench, the pressure would crush most submarines. And yet, things live down here. Five miles down, small pink snailfish glide over the mud, soft and almost see-through. They're the deepest fish ever filmed, more than eight thousand meters down. Below that, it's too deep for any fish. But not for these: swarms of shrimp-like amphipods, scavenging anything that sinks. And in the mud at the very bottom, almost eleven kilometers down, scientists have found bacteria. Life, in the deepest place on Earth. Which one would you want to see?"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "sfx_violin_far",
+   "seconds": 8.0,
+   "text": "a small string ensemble playing a slow gentle waltz heard faintly across a ship's deck at night, wind, distant murmur, no singing"
+  },
+  {
+   "name": "sfx_deep_sea",
+   "seconds": 8.0,
+   "text": "deep ocean ambience at the bottom of a trench, low muffled rumble, faint clicks, slow bubbles, near silence"
+  }
+ ]
+}
