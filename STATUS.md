@@ -161,3 +161,10 @@ QC record (all four checklist gates):
 - **Publish:** AI disclosure, sources, synthetic flag.
 
 Total P3 cost ≈ $12.30. Next-story grid is now Apollo 13, Shackleton, Hindenburg, Chernobyl. vidIQ credits are at 0 until Jan 6.
+
+## P4 Apollo 13 week: queued (2026-12-08)
+YouTube (CT): SA1 Sat Dec 19 12pm (-Mo7QwhMNMg) · SX1 Sun Dec 20 10am (3p8CP2rhrEE) · SA2 Mon Dec 21 7pm (I8SQeIMuupU) · SA3 Tue Dec 22 7am (7Ow_Z9Yi_Iw) · Apollo long-form Tue Dec 22 5pm (IyMNbsMrQM8, thumbnail + captions set).
+Pompeii SP1 v2 (s_NDcAf2MbE) replaces v1 in the Wed Dec 16 6pm slot; v1 (abRsOtQfl8k) set private, unscheduled.
+**Blocked by YouTube daily upload cap (uploadLimitExceeded, 7 uploads in one day):** SX2 violin (Dec 23 12pm), SA4 (Dec 24 4pm), SX3 (Dec 25 10am) are still in queue.json. Next action: re-trigger the publish-queue workflow on Dec 9 (any queue.json touch); upload ≤ ~5/day from now on.
+TikTok (Buffer): all 7 Apollo-week Shorts scheduled at the same CT times; SP1 post now uses media-p4/S-SP1b.mp4.
+Spend week Dec 8–14: ≈ $18.96 of $25.
