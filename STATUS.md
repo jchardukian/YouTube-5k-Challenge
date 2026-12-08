@@ -137,3 +137,27 @@ It would yield only preview quality at best.
   - N2: ends on people under the collapsing roof, too direct; capped at 2.0 s.
   - N3: a blurry head crosses the camera at the end; capped at 3.4 s.
 - Remaining: 10 Kling clips plus 3 Short shots, Dec 8 at 7 a.m. CT (new budget week).
+
+## P3 Pompeii: QC passed, scheduled (2026-12-08)
+| When (CT) | Video | YouTube | TikTok |
+|---|---|---|---|
+| Tue Dec 15, 5:00 pm | "You're in Pompeii. Can You Survive?" (long-form, 3:10 incl. end card) | P4oon4osXHw | n/a |
+| Wed Dec 16, 6:00 pm | "Pompeii's Final 18 Hours" | abRsOtQfl8k | Buffer |
+| Thu Dec 17, 12:00 pm | "These Pompeii Victims Were Never Mother and Child" | OOQaHguDvLg | Buffer |
+| Fri Dec 18, 8:00 am | "The Admiral Who Sailed Toward Vesuvius" | yE9mCoK2Dvg | Buffer |
+
+QC record (all four checklist gates):
+- **Script:** facts sourced.
+- **Visuals:**
+  - Lava removed in N8: regenerated, then trimmed.
+  - Fiery wall in M2: trimmed.
+  - Collage keyframe H2b: regenerated.
+  - Overly direct roof moment N2: trimmed.
+  - Glitches T3 and N3: trimmed.
+  - Child-like protagonist ref: regenerated.
+  - Wrong-era extras in the afterward keyframes: regenerated.
+- **Edit:** motion rule enforced by the builders. Night and morning sections got 2 new shots and a reuse instead of holds.
+- **Audio:** -14 to -15 LUFS.
+- **Publish:** AI disclosure, sources, synthetic flag.
+
+Total P3 cost ≈ $12.30. Next-story grid is now Apollo 13, Shackleton, Hindenburg, Chernobyl. vidIQ credits are at 0 until Jan 6.
