@@ -309,6 +309,38 @@
    }
   },
   {
+   "name": "N7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P3-pompeii/kf/kf_N7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lightning flickering inside the ash cloud, ash drifting, slow push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "N8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P3-pompeii/kf/kf_N8_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Galleys rowing forward, pumice splashing into the water, ash drifting. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
    "name": "N5",
    "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
    "est_cost": 0.21,

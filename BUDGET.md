@@ -113,3 +113,4 @@ checked at the time of purchase.
 - The owner's fal account is on the Standard plan ($50/month, 5% off). Combined usage across both channels is above $50/month, so the plan pays for itself.
 - Risk: the other channel can drain the shared balance. If a job fails with "Exhausted balance", tell the owner; never retry blindly.
 | 2026-12-07 | P3 Pompeii clips batch 1 (3 Veo + 18 Kling) | ≈ $4.98; **week of Dec 1–7 total ≈ $24.93 of $25** |
+| 2026-12-08 | P3: last 10 clips $2.10; 2 extra night shots (kf+clip) $0.66 incl. N8 regen; Short shots 3 kf + regen $0.32 + 3 clips $0.63; Chernobyl slot $0.08; foley ≈ $0.30 | ≈ $4.09; **week of Dec 8–14: ≈ $4.09 of $25** |

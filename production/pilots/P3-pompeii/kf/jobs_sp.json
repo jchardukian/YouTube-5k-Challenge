@@ -22,7 +22,7 @@
     "production/pilots/P3-pompeii/kf/kf_A3_1.png"
    ],
    "params": {
-    "prompt": "16:9 extreme close-up: liquid white plaster pouring from a wooden bucket in a thin stream into a dark opening in a wall of hardened grey volcanic ash, 1860s excavation, a hand in a dark coat sleeve holding the bucket. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
+    "prompt": "ONE single continuous 16:9 image (not a collage, not split into panels), close-up: liquid white plaster pouring from a wooden bucket in a thin stream into a dark opening in a wall of hardened grey volcanic ash, 1860s excavation, a hand in a dark coat sleeve holding the bucket. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
     "num_images": 1,
     "aspect_ratio": "16:9",
     "output_format": "png"

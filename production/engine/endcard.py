@@ -50,10 +50,10 @@ def thumb(slot, w=1280, h=720):
     lines = [(slot["line1"], CREAM), (slot["line2"], GOLD)]
     lh = int(f.size * 1.02)
     side = slot.get("text_side", "right")
-    y0 = {"left": int(h * 0.62 - lh), "top-left": int(h * 0.07), "bottom-left": int(h * 0.94 - 2 * lh)}.get(side, int(h * 0.5 - lh))
+    y0 = {"left": int(h * 0.62 - lh), "top-left": int(h * 0.07), "top-right": int(h * 0.07), "bottom-left": int(h * 0.94 - 2 * lh)}.get(side, int(h * 0.5 - lh))
     for i, (t, col) in enumerate(lines):
         tw = f.getlength(t)
-        x = w * 0.955 - tw if side == "right" else w * 0.045
+        x = w * 0.955 - tw if side in ("right", "top-right") else w * 0.045
         y = y0 + i * lh
         # soft shadow, then outlined text
         sh = Image.new("L", im.size, 0)
