@@ -99,7 +99,7 @@ def sp1():
         (0.0, dict(clip="clips/O1.mp4", x0=0.5)),
         (at(w, "within the hour"), dict(clip="clips/K3.mp4", x0=0.5)),
         (at(w, "not lava"), dict(clip="prog/pumice-v1-vertical.mp4", **{"in": 1.0})),
-        (at(w, "by midnight"), dict(clip="clips/N2.mp4", x0=0.5, vf="setpts=0.78*PTS")),  # only the clean first ~2 s of N2
+        (at(w, "by midnight"), dict(clip="clips/N2.mp4", x0=0.5, vf="setpts=1.30*PTS")),  # stretch only the clean first ~2 s of N2 over the slot
         (at(w, "and people tie"), dict(clip="clips/N3.mp4", x0=0.45)),
         (at(w, "then just after"), dict(clip="clips/M1.mp4", x0=0.5)),
         (at(w, "faster than anyone"), dict(clip="clips/M3.mp4", x0=0.5)),

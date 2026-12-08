@@ -101,12 +101,13 @@ def sa1():
     total = round(end + 1.0, 2)
     cuts = [(0.0, dict(clip=X + "HA1.mp4", x0=0.45)),
             (at(w, "april 1970"), dict(clip="clips/Q1.mp4", x0=0.5)),
-            (at(w, "an oxygen tank"), dict(clip="clips/O1.mp4", x0=0.4)),
+            (at(w, "an oxygen tank"), dict(clip="clips/O1.mp4", x0=0.4, vf="setpts=1.34*PTS")),  # blast moment only (first 1.6 s stretched)
             (at(w, "astronaut jack swigert"), dict(clip="clips/B1.mp4", x0=0.6)),
+            (at(w, "okay houston"), dict(clip=X + "HA1.mp4", x0=0.6, **{"in": 1.0})),
             (at(w, "jim lovell"), dict(clip="clips/O2.mp4", x0=0.5)),
             (at(w, "had, not have") if any(x[0] == "had" for x in w) else at(w, "the present"), dict(clip=X + "HA1.mp4", x0=0.45, **{"in": 2.0})),
             (at(w, "the present tense"), dict(clip="clips/Q3.mp4", x0=0.6)),
-            (at(w, "what really happened"), dict(clip="clips/L1.mp4", x0=0.5)),
+            (at(w, "what really happened"), dict(clip="clips/B4.mp4", x0=0.45)),
             (at(w, "three men"), dict(clip="clips/A4.mp4", x0=0.5)),
             (at(w, "did you know"), dict(clip="clips/R7.mp4", x0=0.5))]
     return "SA1", total, cuts, [dict(file="audio/sfx_bang_alarm.mp3", t=at(w, "an oxygen tank"), gain=0.6)]
@@ -130,7 +131,8 @@ def sa2():
 def sa3():
     end, w = mix([("SA3_01.mp3", 0.3)], "SA3")
     total = round(end + 1.0, 2)
-    cuts = [(0.0, dict(clip="clips/L1.mp4", x0=0.55)),
+    cuts = [(0.0, dict(clip="clips/L1.mp4", x0=0.55, vf="setpts=1.30*PTS")),  # L1 clean for 1.8 s only
+            (at(w, "two men"), dict(clip="clips/H2.mp4", x0=0.45)),
             (at(w, "on apollo 13"), dict(clip="clips/L2.mp4", x0=0.5)),
             (at(w, "after an oxygen"), dict(clip="clips/B4.mp4", x0=0.35)),
             (at(w, "so the crew"), dict(clip="clips/L2.mp4", x0=0.5, **{"in": 2.0})),
@@ -147,7 +149,7 @@ def sa4():
     total = round(end + 1.0, 2)
     cuts = [(0.0, dict(clip="clips/B4.mp4", x0=0.4)),
             (at(w, "in space"), dict(clip="clips/O3.mp4", x0=0.55)),
-            (at(w, "turning around would"), dict(clip="clips/O1.mp4", x0=0.35, **{"in": 1.0})),
+            (at(w, "turning around would"), dict(clip="clips/B5.mp4", x0=0.5)),
             (at(w, "so they did"), dict(clip="clips/H1.mp4", x0=0.5)),
             (at(w, "they kept going"), dict(clip="prog/freereturn-v1-vertical.mp4", **{"in": 1.5})),
             (at(w, "four days later"), dict(clip="clips/R5.mp4", x0=0.5)),

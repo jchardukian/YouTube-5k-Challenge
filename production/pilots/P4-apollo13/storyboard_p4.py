@@ -9,10 +9,11 @@ CM, LM, MOCR, STACK = [R + "env_cm_1.png"], [R + "env_lm_1.png"], [R + "env_mocr
 
 SEGMENTS = [
     ("P4_01_cold", None, [
-        dict(id="O1", kind="veo", w=1.3, refs=STACK,
+        dict(id="O1", kind="veo", w=1.3, maxd=1.6, refs=STACK,
              desc="Space: a panel blows off the service module; a white cloud of oxygen sprays into space",
              prompt="16:9 dramatic shot in deep space: a white 1970 Apollo command and service module docked nose-to-nose with a spidery gold lunar module; a rectangular panel on the side of the long white CYLINDRICAL SERVICE MODULE at the back (the section with the engine bell) bursts outward and a bright white cloud of gas and debris sprays into the black void; the cone-shaped crew capsule at the front and the lunar module stay completely intact and closed, no people visible; the Moon in the distance.",
              motion="the panel bursts off and tumbles away, white gas jetting out, the spacecraft shuddering"),
+        dict(id="O1b", kind="reuse", w=1.0, of="B4", inp=0.0, maxd=4.5, desc="Venting oxygen, stack still docked (reused B4; O1 drifts into a break-up)"),
         dict(id="O2", kind="gen", w=1, refs=YOU + CREW + CM,
              desc="Inside: warning lights flash; the crew and the protagonist grab handholds",
              prompt="16:9 medium shot inside a cramped 1970 spacecraft cabin: amber master-alarm lights flashing on grey switch panels, three astronauts in white coveralls (as in the crew reference) and the protagonist (as in the character references) grabbing handholds, startled.",
@@ -41,11 +42,13 @@ SEGMENTS = [
              motion="controllers relaxed, one stretching, smoke drifting"),
     ]),
     ("P4_03_bang_a", None, [
-        dict(id="B1", kind="gen", w=1, refs=CREW + CM,
+        dict(id="B1", kind="gen", w=1, maxd=2.5, refs=CREW + CM,
              desc="Swigert flips the switch to stir the oxygen tanks",
              prompt="16:9 close-medium shot: an astronaut (as in the crew reference, the one with short light hair) reaches up and flips a toggle switch on a grey 1970 spacecraft panel, calm and routine.",
              motion="hand flipping the switch, then a sudden jolt shakes the cabin"),
-        dict(id="B2", kind="reuse", w=0.8, of="O1", inp=1.5, desc="The blast outside (reused O1)"),
+        dict(id="B2", kind="reuse", w=0.8, of="O1", inp=0.0, maxd=1.6, desc="The blast outside (reused O1, blast moment only)"),
+        dict(id="B2c", kind="reuse", w=0.8, of="O2", inp=1.0, maxd=5.6, desc="Alarms in the cabin (reused O2)"),
+        dict(id="B2b", kind="reuse", w=0.8, of="B5", inp=1.0, maxd=4.0, desc="Gauges dropping (reused B5)"),
     ]),
     ("P4_04_bang_b", None, [
         dict(id="B3", kind="gen", w=1, refs=MOCR,
@@ -66,7 +69,7 @@ SEGMENTS = [
              motion="slow push-in on the protagonist's face, Moon light shifting"),
     ]),
     ("P4_05_lifeboat", None, [
-        dict(id="L1", kind="gen", w=1, refs=STACK,
+        dict(id="L1", kind="gen", w=1, maxd=1.8, refs=STACK,
              desc="The docked lunar module, gold and spidery, attached to the command module",
              prompt="16:9 wide shot in space: a spidery gold-foil lunar module docked to the nose of a white cone-shaped command module, sunlit against black space, Earth small in the distance.",
              motion="slow orbit around the docked spacecraft"),
@@ -156,6 +159,7 @@ SEGMENTS = [
              motion="astronauts waving, sailors clapping"),
     ]),
     ("P4_09_close", None, [
+        dict(id="C0", kind="reuse", w=0.8, of="H1", inp=0.0, maxd=4.4, desc="The Moon they never landed on (reused H1)"),
         dict(id="C1", kind="gen", w=1, refs=YOU,
              desc="Dusk on deck: the protagonist looks up at the Moon",
              prompt="16:9 medium-wide shot at dusk on the deck of a ship at sea: the protagonist (as in the character references, in a flight coverall) seen from behind and side, looking up at the Moon rising over the ocean.",

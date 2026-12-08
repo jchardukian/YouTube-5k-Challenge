@@ -24,7 +24,7 @@
   {
    "clip": "clips/N2.mp4",
    "x0": 0.5,
-   "vf": "setpts=0.78*PTS",
+   "vf": "setpts=1.30*PTS",
    "dur": 2.531
   },
   {

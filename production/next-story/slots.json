@@ -3,15 +3,6 @@
  "slots": [
   {
    "n": 1,
-   "key": "apollo13",
-   "title": "You're on Apollo 13. Can You Survive?",
-   "image": "thumbs/slot_apollo13_nologo_1.png",
-   "line1": "NO WAY",
-   "line2": "HOME?",
-   "text_side": "right"
-  },
-  {
-   "n": 2,
    "key": "shackleton",
    "title": "Trapped in Antarctica: Shackleton's Escape",
    "image": "thumbs/slot_shackleton_1.png",
@@ -20,7 +11,7 @@
    "text_side": "right"
   },
   {
-   "n": 3,
+   "n": 2,
    "key": "hindenburg",
    "title": "You're on the Hindenburg. Can You Survive?",
    "image": "thumbs/slot_hindenburg_1.png",
@@ -35,6 +26,15 @@
    "line1": "SURVIVE",
    "line2": "CHERNOBYL?",
    "text_side": "top-right",
+   "n": 3
+  },
+  {
+   "key": "everest",
+   "title": "You're in Everest's Death Zone. Can You Survive?",
+   "image": "thumbs/slot_everest_1.png",
+   "line1": "THE DEATH",
+   "line2": "ZONE",
+   "text_side": "top-right",
    "n": 4
   }
  ],
@@ -48,6 +48,17 @@
    "line2": "POMPEII?",
    "text_side": "right",
    "episode": "P3 Pompeii's Last Day",
+   "left_grid": "2026-12-08"
+  },
+  {
+   "n": 1,
+   "key": "apollo13",
+   "title": "You're on Apollo 13. Can You Survive?",
+   "image": "thumbs/slot_apollo13_nologo_1.png",
+   "line1": "NO WAY",
+   "line2": "HOME?",
+   "text_side": "right",
+   "episode": "P4 Apollo 13",
    "left_grid": "2026-12-08"
   }
  ]
