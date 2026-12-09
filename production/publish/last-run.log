@@ -1,4 +1,4 @@
-2026-12-09T16:37:28.358Z
+2026-12-09T22:40:03.871Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -26,6 +26,16 @@ skip x2-sh1-hachiko: already uploaded (mMp-tsTUHdI)
 skip x1-sx2-violin: already uploaded (C4MhUqHZ34s)
 skip p4-sa4-turnaround: already uploaded (g-6vNa_NEQ8)
 skip x1-sx3-marianalife: already uploaded (0LJADT5OzAs)
+ok x3-sw1-wojtek: https://youtu.be/64X2XYQVdy8 publishes 2026-12-14T13:00:00Z
+
+ok x3-sy1-yamaguchi: https://youtu.be/sQtSCTAEUXk publishes 2026-12-18T14:00:00Z
+
+ok x3-sb1-bagenholm: https://youtu.be/_tWmjIu0TOI publishes 2026-12-20T16:00:00Z
+
+ok x3-sl1-peigneur: https://youtu.be/99ujUi1NAoo publishes 2026-12-23T18:00:00Z
+
+ok x3-sk1-laika: https://youtu.be/v0g7MAIYG6w publishes 2026-12-25T16:00:00Z
+
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
@@ -47,5 +57,10 @@ skip op flood-v1-clear-schedule-2: done
 skip op sp1-v1-clear-schedule: done
 skip op mariana-to-dec26: done
 skip op rescue-to-dec27: done
-ok op mariana-to-dec26-b: updated https://youtu.be/ZV72jk0drvs -> private publishes 2026-12-26T18:00:00Z
-ok op rescue-to-dec27-b: updated https://youtu.be/ulmRjEznvq0 -> private publishes 2026-12-27T16:00:00Z
+skip op mariana-to-dec26-b: done
+skip op rescue-to-dec27-b: done
+ok op p2-sb-flood-v2-to-2026-12-28: updated https://youtu.be/LTSxPaC7SWw -> private publishes 2026-12-28T13:00:00Z
+ok op p3-sp3-admiral-to-2026-12-29: updated https://youtu.be/yE9mCoK2Dvg -> private publishes 2026-12-29T14:00:00Z
+ok op x1-sx1-herculaneum-to-2026-12-30: updated https://youtu.be/3p8CP2rhrEE -> private publishes 2026-12-30T16:00:00Z
+ok op x1-sx2-violin-to-2027-01-01: updated https://youtu.be/C4MhUqHZ34s -> private publishes 2027-01-01T18:00:00Z
+ok op x1-sx3-marianalife-to-2026-12-31: updated https://youtu.be/0LJADT5OzAs -> private publishes 2026-12-31T16:00:00Z
