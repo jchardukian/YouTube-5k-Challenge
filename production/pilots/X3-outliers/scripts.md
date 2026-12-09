@@ -32,7 +32,7 @@ Facts (Gilbert et al., *The Lancet* 2000;355:375; BBC 2000; CNN 2010; University
 - Core temperature 13.7 °C, the lowest recorded survived accidental hypothermia; rewarmed on cardiopulmonary bypass at Tromsø; recovered and later worked there as a radiologist.
 
 ## SL1 Lake Peigneur (3 channels at 1M+)
-> In 1980, a lake in Louisiana drained into a hole in the ground. Lake Peigneur, November 20th. A Texaco drilling rig into the lake bed hits something it shouldn't: a working salt mine below. Water pours in. The hole widens into a giant whirlpool. It swallows the drilling rig, eleven barges, a tugboat, and acres of land. Underground, fifty-five miners race for the exits, and every one of them makes it out. The canal to the Gulf starts flowing backwards, creating a waterfall around fifty meters high. Within two days, nine of the barges popped back up. Would you have stayed on that rig?
+> In 1980, a lake in Louisiana drained into a hole in the ground. Lake Peigneur, November 20th. A Texaco drilling rig, boring into the lake bed, hits something it shouldn't: a working salt mine below. Water pours in. The hole widens into a giant whirlpool. It swallows the drilling rig, eleven barges, a tugboat, and acres of land. Underground, fifty-five miners race for the exits, and every one of them makes it out. The canal to the Gulf starts flowing backwards, creating a waterfall around fifty meters high. Within two days, nine of the barges popped back up. Would you have stayed on that rig?
 
 Facts (US Mine Safety and Health Administration report, 1981; USGS; NYT 21 Nov 1980; Smithsonian Magazine):
 - 20 Nov 1980: a Texaco rig drilling near Jefferson Island punctured the Diamond Crystal salt mine; the lake drained into the mine.
