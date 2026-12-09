@@ -59,48 +59,66 @@ def shots(cuts, total):
         d = round(t1 - t, 3)
         sh = {"clip": f"clips/{clip}.mp4", "in": tin, "dur": d}
         avail = dur(os.path.join(HERE, sh["clip"])) - tin - 0.05
-        if len(c) > 3:  # usable source seconds (clip drifts off-model after that)
+        if len(c) > 3 and c[3]:  # usable source seconds (clip drifts off-model after that)
             avail = min(avail, c[3])
+        zoom = c[4] if len(c) > 4 else 1.0
         if d > avail:
             k = min(1.4, d / avail)
             sh["vf"] = f"setpts={k:.3f}*PTS"
             hold = d - 1.4 * avail
             if hold > 0.05:
                 raise SystemExit(f"motion rule: {clip}@{tin} at {t:.1f}s is {hold:.1f}s short; add a cut")
+        if zoom != 1.0:
+            z = f"crop=iw/{zoom}:ih/{zoom},scale=720:1280"
+            sh["vf"] = f"{sh['vf']},{z}" if sh.get("vf") else z
         out.append(sh)
     return out
 
 
-def sd1():
-    a, w, end = prep("SD1_01")
-    A = lambda p, **k: at(w, p, **k)
-    cuts = [(0.0, "kl_D1", 0.0), (A("and the room"), "kl_D1", 2.3), (A("the ball underneath"), "D4", 0.0),
-            (A("it has already"), "D8", 0.0), (A("los alamos"), "D2", 0.0), (A("physicist louis"), "D3", 0.0),
-            (A("a risky test"), "D3", 2.4), (A("he lowers"), "D4", 2.2), (A("and the only"), "D1b", 0.0), (A("then it slips"), "kl_D1", 2.0),
-            (A("slotin knocks"), "D5", 0.0, 2.3), (A("stopping the reaction"), "D6", 0.0), (A("the seven others"), "D6", 2.0),
-            (A("slotin died"), "D7", 0.0), (A("nine months earlier"), "D8", 1.8), (A("after that"), "kl_D1", 0.4),
-            (A("would you have"), "D3", 1.0)]
-    return "SD1", a, end, cuts, "1940s laboratory: metal clinks, electrical hum, Geiger counter clicks, footsteps on wooden floor", 91
+def mk(name, spec, foley, seed):
+    a, w, end = prep(name)
+    cuts = [(0.0,) + tuple(spec[0][1:])] + [(at(w, ph),) + tuple(rest) for ph, *rest in spec[1:]]
+    return name[:3], a, end, cuts, foley, seed
 
 
-def sh1():
-    a, w, end = prep("SH1_01")
-    A = lambda p, **k: at(w, p, **k)
-    cuts = [(0.0, "kl_H1", 0.0), (A("for his owner"), "kl_H1", 2.4), (A("one day"), "H3", 0.0), (A("tokyo"), "H2b", 0.0),
-            (A("met professor"), "H2", 0.0), (A("at shibuya"), "H2", 2.3), (A("then, in may"), "H3", 2.3), (A("the next evening"), "H4", 0.0),
-            (A("and the next"), "H4", 2.5), (A("for almost"), "H5", 0.0), (A("watching every"), "H5", 2.4),
-            (A("at first"), "H6", 0.0), (A("then a newspaper"), "H7", 0.0), (A("and he became"), "H7", 2.5),
-            (A("in 1934"), "H8f", 0.0), (A("and he was there"), "H8f", 2.5), (A("he died"), "H5", 1.2),
-            (A("would you have"), "kl_H1", 1.0)]
-    return "SH1", a, end, cuts, "1930s Japanese train station: steam train, footsteps, murmuring crowd, a dog's paws on stone", 92
+SPECS = {
+ "SW1": ([(None, "W1", 0.0), ("he was a bear", "W1", 2.6), ("iran", "W4", 0.0), ("polish soldiers", "W4", 2.0),
+          ("buy a bear", "W2", 0.0), ("they name", "W2", 2.3), ("he grows", "W3", 0.0), ("riding in", "W3", 2.4),
+          ("drinking beer", "W5", 0.0), ("in 1944", "W6", 0.0), ("and animals", "W6", 2.8), ("so the army", "W5", 2.4),
+          ("with a name", "W8", 0.0), ("at monte cassino", "W7", 0.0), ("soldiers said", "W1", 0.8, None, 1.25),
+          ("after that", "W8", 2.3), ("would you", "W7", 2.4)],
+         "1940s army camp and battlefield: distant artillery, truck engines, soldiers' voices, a bear's grunts, wind", 93),
+ "SY1": ([(None, "Y3", 0.0), ("three days later", "Y6", 0.0), ("hiroshima", "Y2", 0.0), ("engineer tsutomu", "Y2", 2.4),
+          ("about three kilometers", "Y3", 2.6), ("it badly", "Y4", 0.0), ("he makes it", "Y4", 3.1), ("on august 9th", "Y5", 0.0),
+          ("telling his boss", "Y5", 2.5), ("then the room", "Y1", 0.0), ("a second bomb", "Y6", 2.4), ("yamaguchi survived", "Y1", 2.6),
+          ("he lived", "Y7", 0.0), ("speaking out", "Y7", 2.4), ("would you", "Y4", 1.0, None, 1.3)],
+         "1945 Japan: city street ambience, tram bell, distant deep rumble, office room tone, train rattling", 94),
+ "SB1": ([(None, "B1", 0.0), ("her heart stopped", "B7", 0.0, None, 1.3), ("norway", "B2", 0.0), ("anna", "B2", 2.3),
+          ("when she falls", "B3", 0.0), ("her friends grab", "B4", 0.0), ("but the current", "B4", 2.2),
+          ("she finds", "B1", 0.6, None, 1.25), ("then she stops", "B3", 3.3), ("after eighty", "B5", 0.0), ("rescuers cut", "B6", 0.0),
+          ("no pulse", "B6", 2.0), ("at the hospital", "B7", 1.0), ("hours after", "B7", 3.0, None, 1.25), ("she went on", "B8", 0.0),
+          ("would you", "B8", 2.6)],
+         "frozen mountain stream: rushing water under ice, wind, cracking ice, helicopter rotor, hospital machine beeps", 95),
+ "SL1": ([(None, "L1", 0.0), ("lake peigneur", "L2", 0.0), ("a texaco", "L2", 2.2), ("a working salt", "L3", 0.0),
+          ("water pours", "L3", 2.2), ("the hole widens", "L1", 2.0, None, 1.25), ("it swallows", "L5", 0.0), ("eleven barges", "L5", 2.2),
+          ("and acres", "L4", 0.0), ("underground", "L4", 2.4, None, 1.2), ("fifty-five miners", "L6", 0.0), ("and every one", "L6", 2.4),
+          ("the canal", "L7", 0.0), ("creating a", "L7", 2.3), ("within two days", "L8", 0.0), ("would you", "L8", 2.5)],
+         "a lake disaster: roaring whirlpool, rushing water, groaning metal, a waterfall, shouting workers", 96),
+ "SK1": ([(None, "K1", 0.0), ("and her mission", "K6", 0.0), ("moscow", "K2", 0.0), ("laika is", "K2", 2.4), ("because strays", "K3", 0.0),
+          ("scientists train", "K4", 0.0), ("on november", "K5", 0.0), ("sputnik 2", "K5", 2.0), ("for decades", "K7", 0.0),
+          ("in 1998", "K8", 0.0), ("in 2002", "K6", 2.4), ("she most", "K1", 2.4), ("would you", "K3", 2.6, None, 1.25)],
+         "1957 Moscow and space: snow and wind, lab room tone, rocket roar, quiet electronic hum", 97),
+}
 
 
 def main():
     only = sys.argv[1:]
-    for fn in (sd1, sh1):
-        if only and fn.__name__ not in only:
+    for tag0, (spec, foley0, seed0) in SPECS.items():
+        if only and tag0 not in only:
             continue
-        tag, audio, end, cuts, foley, seed = fn()
+        name = "SL1_02" if tag0 == "SL1" and os.path.exists(os.path.join(AUD, "SL1_02.mp3")) else tag0 + "_01"
+        tag, audio, end, cuts, foley, seed = mk(name, spec, foley0, seed0)
+        tag = tag0
         total = round(end + 0.3 + 1.0, 2)
         edl = dict(narration=dict(audio=audio, alignment=audio.replace(".wav", "_alignment.json"), start=0.3),
                    shots=shots(cuts, total), hits=[{"t": max(0.0, t - 0.12), "kind": "whoosh", "gain": 0.6} for t, *_ in cuts[1:]],
