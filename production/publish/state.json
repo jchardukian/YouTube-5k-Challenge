@@ -22,7 +22,9 @@
   "retitle2-p2-sm-mariana": "2026-12-06T13:11:35.069Z",
   "flood-v1-unschedule": "2026-12-06T21:25:15.571Z",
   "flood-v1-clear-schedule-2": "2026-12-06T21:25:52.758Z",
-  "sp1-v1-clear-schedule": "2026-12-08T17:55:04.080Z"
+  "sp1-v1-clear-schedule": "2026-12-08T17:55:04.080Z",
+  "mariana-to-dec26": "2026-12-09T16:36:42.737Z",
+  "rescue-to-dec27": "2026-12-09T16:36:44.031Z"
  },
  "p2-l1-titanic": "NnBdbmlJMFc",
  "p2-sa-turn": "2opEcTwxALg",
@@ -41,5 +43,10 @@
  "p4-sa1-quote": "-Mo7QwhMNMg",
  "x1-sx1-herculaneum": "3p8CP2rhrEE",
  "p4-sa2-ducttape": "I8SQeIMuupU",
- "p4-sa3-lifeboat": "7Ow_Z9Yi_Iw"
+ "p4-sa3-lifeboat": "7Ow_Z9Yi_Iw",
+ "x2-sd1-demoncore": "pnY0rzczCLk",
+ "x2-sh1-hachiko": "mMp-tsTUHdI",
+ "x1-sx2-violin": "C4MhUqHZ34s",
+ "p4-sa4-turnaround": "g-6vNa_NEQ8",
+ "x1-sx3-marianalife": "0LJADT5OzAs"
 }
