@@ -168,3 +168,21 @@ Pompeii SP1 v2 (s_NDcAf2MbE) replaces v1 in the Wed Dec 16 6pm slot; v1 (abRsOtQ
 **Blocked by YouTube daily upload cap (uploadLimitExceeded, 7 uploads in one day):** SX2 violin (Dec 23 12pm), SA4 (Dec 24 4pm), SX3 (Dec 25 10am) are still in queue.json. Next action: re-trigger the publish-queue workflow on Dec 9 (any queue.json touch); upload ≤ ~5/day from now on.
 TikTok (Buffer): all 7 Apollo-week Shorts scheduled at the same CT times; SP1 post now uses media-p4/S-SP1b.mp4.
 Spend week Dec 8–14: ≈ $18.96 of $25.
+
+## X2: proven-topic Shorts in the new realistic style (2026-12-09)
+- **New format**:
+  - realistic 3D look;
+  - about 17 cuts per Short from 8–9 Kling clips, two shots per clip;
+  - narration at 1.08x;
+  - a whoosh on each cut;
+  - word captions;
+  - about $2 per Short.
+  - Keyframes come from 4K 2x2 grids (4 frames per $0.16 call), split by `v2/split.py`.
+- **Scheduled on YouTube and TikTok**:
+  - Demon Core: Sat Dec 12, 12 pm CT (pnY0rzczCLk)
+  - Hachiko: Sun Dec 13, 10 am CT (mMp-tsTUHdI)
+- **Moved to Week B**: Mariana pressure Short to Dec 26 and Rescue Short to Dec 27, on YouTube and TikTok.
+- **Upload cap cleared**: SX2 C4MhUqHZ34s (Dec 23), SA4 g-6vNa_NEQ8 (Dec 24) and SX3 0LJADT5OzAs (Dec 25) are now uploaded.
+- **Publisher fix**: moving a schedule now repeats the update until YouTube reads it back. The first attempt silently kept the old dates.
+- **Spend**: week of Dec 8–14 ≈ $25.39 of $25 (≈ $0.39 over; owner told).
+- **Next**: 5 more proven topics for Week B (Wojtek, Yamaguchi, Bågenholm, Lake Peigneur, Laika) in the same format.
