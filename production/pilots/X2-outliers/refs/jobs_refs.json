@@ -1,0 +1,94 @@
+{
+ "jobs": [
+  {
+   "name": "ref_slotin",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet for an original stylised 3D animated film: one 1946 American physicist in his mid-thirties, slim, short dark wavy hair, clean-shaven, serious focused eyes, wearing a light short-sleeved button shirt and dark trousers, shown three times (front, three-quarter, side), full body, plain light-grey background. Original character, not a likeness of a real person. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_observers",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet for an original stylised 3D animated film: seven different 1946 American scientists and technicians standing in a row, full body, plain light-grey background, men in white shirts, some with ties or rolled sleeves, one in a lab coat, varied ages and builds. Original characters, not likenesses of real people. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_lab",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Environment reference for an original stylised 3D animated film: a plain 1946 wooden-floored laboratory room at a remote New Mexico research site, a sturdy metal table in the middle with a small stand holding a silver metal sphere the size of a grapefruit, a half-dome metal shell beside it, simple 1940s instruments and a clicking radiation counter on a side bench, window showing a dry mesa. No people. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_hachiko",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet for an original stylised 3D animated film: one adult Japanese Akita dog with a thick cream-white coat, curled tail over the back, small triangular ears, dark gentle eyes, sturdy and loyal, shown three times (front, three-quarter sitting, side standing), plain light-grey background. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_ueno",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet for an original stylised 3D animated film: one 1925 Japanese university professor in his early fifties, kind face, short greying hair, small round glasses, dark three-piece Western suit with a bowler hat in one hand and a leather briefcase, shown three times (front, three-quarter, side), full body, plain light-grey background. Original character, not a likeness of a real person. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_shibuya",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Environment reference for an original stylised 3D animated film: the small wooden-and-plaster entrance plaza of a 1920s Tokyo suburban railway station at evening, a low station building with a tiled roof, a few gas street lamps, a steam commuter train at the platform behind, commuters in 1920s Japanese clothing (kimono, suits, hats) in the distance. No readable signs. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

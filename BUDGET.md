@@ -115,3 +115,4 @@ checked at the time of purchase.
 | 2026-12-07 | P3 Pompeii clips batch 1 (3 Veo + 18 Kling) | ≈ $4.98; **week of Dec 1–7 total ≈ $24.93 of $25** |
 | 2026-12-08 | P3: last 10 clips $2.10; 2 extra night shots (kf+clip) $0.66 incl. N8 regen; Short shots 3 kf + regen $0.32 + 3 clips $0.63; Chernobyl slot $0.08; foley ≈ $0.30 | ≈ $4.09; **week of Dec 8–14: ≈ $4.09 of $25** |
 | 2026-12-08 | P4 Apollo 13: refs $0.48, 33 keyframes $2.64 + 6 accuracy fixes $0.48, 33 clips $7.69; X1 spin-offs: 10 hook keyframes + 1 fix $0.88, 10 clips $2.10; Everest slot $0.08; foley ≈ $0.52 | ≈ $14.87; **week of Dec 8–14: ≈ $18.96 of $25** |
+| 2026-12-09 | X2 (Demon Core + Hachiko): 6 refs $0.48, 14 keyframes $1.12; 4 keyframes refused (fal "Exhausted balance", 403, not billed) | ≈ $1.60; **week of Dec 8–14: ≈ $20.56 of $25** |
