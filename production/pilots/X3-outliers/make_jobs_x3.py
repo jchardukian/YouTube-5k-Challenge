@@ -42,7 +42,7 @@ S = {
    "rescuers lifting the pale, motionless woman on a stretcher out of an ice hole, wrapping her in blankets",
    "a 1999 hospital operating room: doctors around the woman connected by tubes to a heart-lung machine, warm lights",
    "years later: the same woman, now in a white doctor's coat, walking down a bright hospital corridor, smiling"]),
- "L": ("20 November 1980, Lake Peigneur, Louisiana: a shallow freshwater lake with a small wooded island and a Texaco-style oil drilling rig (no logos).", [
+ "L": ("20 November 1980, Lake Peigneur, Louisiana: a shallow freshwater lake with a small wooded island and an oil drilling rig on a platform.", [
    "aerial view of a huge whirlpool in the middle of a lake, sucking down a tilted oil drilling rig and barges",
    "a calm Louisiana lake on a misty morning in 1980, an oil drilling rig on a platform, a wooded island with a house",
    "an underground salt mine tunnel with white salt walls, miners with helmet lamps turning as muddy water bursts in",

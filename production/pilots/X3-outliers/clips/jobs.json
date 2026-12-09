@@ -1,0 +1,472 @@
+{
+ "jobs": [
+  {
+   "name": "W1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W1.png",
+   "params": {
+    "prompt": "the bear walks forward carrying the heavy crate, soldiers stare and point, smoke drifting. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W2.png",
+   "params": {
+    "prompt": "the boy hands the tiny cub to the smiling soldier, who cradles it gently. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W3.png",
+   "params": {
+    "prompt": "the bear and the soldier wrestle and roll playfully, soldiers laugh and cheer. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W4.png",
+   "params": {
+    "prompt": "the truck drives along the desert road, the bear sways in the back with the soldiers, dust trailing. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W5.png",
+   "params": {
+    "prompt": "the bear tips the bottle up and drinks, soldiers laugh and clap, firelight flickering. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W6.png",
+   "params": {
+    "prompt": "the bear climbs the gangway beside the soldiers, the officer looks up from his clipboard in surprise. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W7.png",
+   "params": {
+    "prompt": "the artillery gun fires with a flash and recoil, smoke and dust billow, soldiers reload. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "W8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/W8.png",
+   "params": {
+    "prompt": "soldiers walk past the truck, slow push in on the painted bear emblem on the door. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y1.png",
+   "params": {
+    "prompt": "blinding white light suddenly floods through the window, the two men turn and shield their eyes, papers fly. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y2.png",
+   "params": {
+    "prompt": "the engineer walks along the street, the tram passes behind him, people going about their morning. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y3.png",
+   "params": {
+    "prompt": "the mushroom cloud slowly billows upward, the man stands frozen watching, grass moving in the wind. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y4.png",
+   "params": {
+    "prompt": "the train sways, the bandaged man stares out of the window, exhausted. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y5.png",
+   "params": {
+    "prompt": "the bandaged man gestures urgently while explaining, the boss frowns, unconvinced. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y6.png",
+   "params": {
+    "prompt": "the mushroom cloud rises and spreads over the harbour, cranes silhouetted. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Y7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/Y7.png",
+   "params": {
+    "prompt": "the old man speaks calmly at the podium, the audience listens in silence. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B1.png",
+   "params": {
+    "prompt": "bubbles rise past her face under the ice, water rushing, she presses up into the air pocket gasping. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B2.png",
+   "params": {
+    "prompt": "the three skiers glide down the valley beside the frozen stream. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B3.png",
+   "params": {
+    "prompt": "the ice cracks and the woman plunges headfirst into the water, her friends lunge forward. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B4.png",
+   "params": {
+    "prompt": "the friends pull hard on the skis, water churning violently in the hole. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B5.png",
+   "params": {
+    "prompt": "the helicopter lands, rotor wash blowing snow, rescuers run toward the stream. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B6.png",
+   "params": {
+    "prompt": "rescuers lift the stretcher out of the ice hole and wrap her in blankets. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B7.png",
+   "params": {
+    "prompt": "the doctors work around the heart-lung machine, tubes pulse, the monitor line begins to show a heartbeat. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/B8.png",
+   "params": {
+    "prompt": "the woman walks down the bright corridor toward the camera, smiling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L1.png",
+   "params": {
+    "prompt": "the whirlpool spins faster, the drilling rig tilts and sinks into the vortex. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L2.png",
+   "params": {
+    "prompt": "the calm lake, mist drifting, the drilling rig working, birds flying. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L3.png",
+   "params": {
+    "prompt": "muddy water bursts into the salt tunnel, the miners turn and run, helmet lamps swinging. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L4.png",
+   "params": {
+    "prompt": "the rig tilts, the crew grip the railings and shout, water swirling below. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L5.png",
+   "params": {
+    "prompt": "the barges are dragged in a circle toward the centre of the whirlpool. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L6.png",
+   "params": {
+    "prompt": "the elevator cage rises toward daylight, the miners look up in relief. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L7.png",
+   "params": {
+    "prompt": "the muddy waterfall roars down into the drained lake bed, spray rising. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/L8.png",
+   "params": {
+    "prompt": "barges burst up out of the muddy water and bob on the surface. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K1.png",
+   "params": {
+    "prompt": "the small dog looks around the cramped cabin, ears twitching, instrument lights blinking. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K2.png",
+   "params": {
+    "prompt": "the man gently lifts the stray dog from the snow and holds her close, snow falling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K3.png",
+   "params": {
+    "prompt": "the scientists gently stroke the dog, she wags her tail. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K4.png",
+   "params": {
+    "prompt": "the dog shifts inside the small cage and looks up at the camera. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K5.png",
+   "params": {
+    "prompt": "the rocket lifts off on a pillar of fire, smoke billowing across the snowy pad. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K6.png",
+   "params": {
+    "prompt": "the spacecraft drifts slowly across the curve of the Earth, sunlight glinting. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K7.png",
+   "params": {
+    "prompt": "the announcer speaks seriously into the microphone, studio lights glowing. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "K8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X3-outliers/kf/K8.png",
+   "params": {
+    "prompt": "the old scientist looks down at the photo, sighs and lowers it slowly. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}
