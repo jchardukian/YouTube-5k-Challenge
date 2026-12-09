@@ -107,3 +107,12 @@ Rules from this, a single data point so still to be confirmed:
 - **Narration starts by 0.3 s.** No silent openings, even with SFX. The flooding Short started at 1.8 s; fixed.
 - **Bridge into calm sections with tension:** e.g. Pompeii's town section now opens "This morning, nobody was worried."
 - Shorts already uploaded with a name-and-date second line (Microwave Mon, Glue Wed) post as they are, as a comparison.
+
+### Lesson: X-ray vs Microwave Shorts (2026-12-08, qualitative)
+X-ray Short took off on day 2; Microwave Short (posted two days later) stayed far lower.
+Working hypotheses, not yet confirmed (waiting on Microwave's per-video stayed-to-watch %):
+- Topic saturation: "microwave invented by accident" is a heavily repeated fun fact; the X-ray story (his wife's hand, her ring) was less known.
+- Title gives away the payoff ("invented by accident") instead of opening a question ("The First X-Ray Ever Taken").
+- Microwave cover is a cartoon/comic character; X-ray's is realistic and serious, which matches the channel.
+- Distribution on a new channel is uneven, so one Short is a weak signal. Judge at 72 h, not day 1.
+Rule going forward: prefer less-known angles of known events, curiosity titles that hold back the answer, and realistic covers.
