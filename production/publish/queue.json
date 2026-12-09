@@ -331,6 +331,22 @@
    "requires": [
     "x2-sh1-hachiko"
    ]
+  },
+  {
+   "op": "mariana-to-dec26-b",
+   "slug": "p2-sm-mariana",
+   "publish_at": "2026-12-26T18:00:00Z",
+   "requires": [
+    "x2-sd1-demoncore"
+   ]
+  },
+  {
+   "op": "rescue-to-dec27-b",
+   "slug": "p2-sr-rescue",
+   "publish_at": "2026-12-27T16:00:00Z",
+   "requires": [
+    "x2-sh1-hachiko"
+   ]
   }
  ]
 }
