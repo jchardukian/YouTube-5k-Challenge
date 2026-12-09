@@ -136,14 +136,21 @@ async function main() {
     if (!res.ok) throw new Error(`Status update failed (${res.status}): ${(await res.text()).slice(0, 300)}`);
     // read back, so the log shows what YouTube actually stored (e.g. that a schedule was really cleared)
     let chk = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, { headers: { authorization: `Bearer ${token}` } })).json();
-    if (o["clear-schedule"] && chk.items?.[0]?.status?.publishAt) {
-      // YouTube often keeps publishAt after the first update; a second identical update clears it
+    // YouTube often keeps the old publishAt after the first update (both when clearing and when moving a
+    // schedule); repeat the identical update until the read-back matches, at most twice more.
+    const wrong = (c) => {
+      const got = c.items?.[0]?.status?.publishAt;
+      if (publishAt) return !got || Date.parse(got) !== Date.parse(publishAt);
+      return o["clear-schedule"] && !!got;
+    };
+    for (let k = 0; k < 2 && wrong(chk); k++) {
       await fetch("https://www.googleapis.com/youtube/v3/videos?part=status", {
         method: "PUT", headers: { authorization: `Bearer ${token}`, "content-type": "application/json" }, body: JSON.stringify({ id, status }),
       });
       chk = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`, { headers: { authorization: `Bearer ${token}` } })).json();
     }
     const st = chk.items?.[0]?.status || {};
+    if (wrong(chk)) throw new Error(`Schedule not applied: YouTube still shows ${st.publishAt || "no publish time"} for https://youtu.be/${id}`);
     console.log(`updated https://youtu.be/${id} -> ${st.privacyStatus}${st.publishAt ? ` publishes ${st.publishAt}` : " (no scheduled publish)"}`);
     return;
   }
