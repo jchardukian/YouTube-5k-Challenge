@@ -1,0 +1,140 @@
+{
+ "narration": {
+  "audio": "audio/SK1_01_fast.wav",
+  "alignment": "audio/SK1_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/K1.mp4",
+   "in": 0.0,
+   "dur": 2.45
+  },
+  {
+   "clip": "clips/K6.mp4",
+   "in": 0.0,
+   "dur": 2.881
+  },
+  {
+   "clip": "clips/K2.mp4",
+   "in": 0.0,
+   "dur": 2.676
+  },
+  {
+   "clip": "clips/K2.mp4",
+   "in": 2.4,
+   "dur": 2.441
+  },
+  {
+   "clip": "clips/K3.mp4",
+   "in": 0.0,
+   "dur": 3.01
+  },
+  {
+   "clip": "clips/K4.mp4",
+   "in": 0.0,
+   "dur": 3.129
+  },
+  {
+   "clip": "clips/K5.mp4",
+   "in": 0.0,
+   "dur": 0.967
+  },
+  {
+   "clip": "clips/K5.mp4",
+   "in": 2.0,
+   "dur": 2.548
+  },
+  {
+   "clip": "clips/K7.mp4",
+   "in": 0.0,
+   "dur": 3.838
+  },
+  {
+   "clip": "clips/K8.mp4",
+   "in": 0.0,
+   "dur": 4.611
+  },
+  {
+   "clip": "clips/K6.mp4",
+   "in": 2.4,
+   "dur": 2.043
+  },
+  {
+   "clip": "clips/K1.mp4",
+   "in": 2.4,
+   "dur": 2.73,
+   "vf": "setpts=1.053*PTS"
+  },
+  {
+   "clip": "clips/K3.mp4",
+   "in": 2.6,
+   "dur": 1.946,
+   "vf": "crop=iw/1.25:ih/1.25,scale=720:1280"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.33,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.211,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 7.887,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 10.328000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 13.338000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 16.467,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 17.433999999999997,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 19.982,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 23.82,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 28.430999999999997,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 30.474,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 33.204,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "1957 Moscow and space: snow and wind, lab room tone, rocket roar, quiet electronic hum",
+ "music_seed": 97
+}

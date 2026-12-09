@@ -77,15 +77,15 @@ def shots(cuts, total):
 
 def mk(name, spec, foley, seed):
     a, w, end = prep(name)
-    cuts = [(0.0,) + tuple(spec[0][1:])] + [(at(w, ph),) + tuple(rest) for ph, *rest in spec[1:]]
+    cuts = [(0.0,) + tuple(spec[0][1:])] + [(at(w, ph.split("@")[0], after=float(ph.split("@")[1]) if "@" in ph else 0.0),) + tuple(rest) for ph, *rest in spec[1:]]
     return name[:3], a, end, cuts, foley, seed
 
 
 SPECS = {
- "SW1": ([(None, "W1", 0.0), ("he was a bear", "W1", 2.6), ("iran", "W4", 0.0), ("polish soldiers", "W4", 2.0),
-          ("buy a bear", "W2", 0.0), ("they name", "W2", 2.3), ("he grows", "W3", 0.0), ("riding in", "W3", 2.4),
+ "SW1": ([(None, "W1", 0.0), ("iran", "W4", 0.0), ("polish soldiers", "W4", 2.0),
+          ("buy a bear", "W2", 0.0), ("they name", "W2", 2.3), ("he grows", "W3", 0.0, 1.6), ("riding in", "W4", 3.0, None, 1.25),
           ("drinking beer", "W5", 0.0), ("in 1944", "W6", 0.0), ("and animals", "W6", 2.8), ("so the army", "W5", 2.4),
-          ("with a name", "W8", 0.0), ("at monte cassino", "W7", 0.0), ("soldiers said", "W1", 0.8, None, 1.25),
+          ("with a name", "W8", 0.0), ("at monte cassino@20", "W7", 0.0), ("soldiers said", "W1", 0.8, None, 1.25),
           ("after that", "W8", 2.3), ("would you", "W7", 2.4)],
          "1940s army camp and battlefield: distant artillery, truck engines, soldiers' voices, a bear's grunts, wind", 93),
  "SY1": ([(None, "Y3", 0.0), ("three days later", "Y6", 0.0), ("hiroshima", "Y2", 0.0), ("engineer tsutomu", "Y2", 2.4),
@@ -94,14 +94,14 @@ SPECS = {
           ("he lived", "Y7", 0.0), ("speaking out", "Y7", 2.4), ("would you", "Y4", 1.0, None, 1.3)],
          "1945 Japan: city street ambience, tram bell, distant deep rumble, office room tone, train rattling", 94),
  "SB1": ([(None, "B1", 0.0), ("her heart stopped", "B7", 0.0, None, 1.3), ("norway", "B2", 0.0), ("anna", "B2", 2.3),
-          ("when she falls", "B3", 0.0), ("her friends grab", "B4", 0.0), ("but the current", "B4", 2.2),
-          ("she finds", "B1", 0.6, None, 1.25), ("then she stops", "B3", 3.3), ("after eighty", "B5", 0.0), ("rescuers cut", "B6", 0.0),
-          ("no pulse", "B6", 2.0), ("at the hospital", "B7", 1.0), ("hours after", "B7", 3.0, None, 1.25), ("she went on", "B8", 0.0),
-          ("would you", "B8", 2.6)],
+          ("she falls", "B3", 0.0, 2.4), ("her friends grab", "B4", 0.0), ("but the current", "B4", 2.2),
+          ("she finds", "B1", 0.0, None, 1.25), ("then she stops", "B4", 3.4, None, 1.2), ("after eighty", "B5", 0.0), ("rescuers cut", "B6", 0.0),
+          ("no pulse", "B6", 2.0), ("at the hospital", "B7", 1.0), ("hours after", "B7", 3.0, None, 1.25), ("her heart starts", "B8", 0.0),
+          ("would you", "B2", 2.8, None, 1.2)],
          "frozen mountain stream: rushing water under ice, wind, cracking ice, helicopter rotor, hospital machine beeps", 95),
- "SL1": ([(None, "L1", 0.0), ("lake peigneur", "L2", 0.0), ("a texaco", "L2", 2.2), ("a working salt", "L3", 0.0),
+ "SL1": ([(None, "L1", 0.0), ("lake peigneur", "L2", 0.0), ("a texaco", "L2", 1.5), ("a working salt", "L3", 0.0),
           ("water pours", "L3", 2.2), ("the hole widens", "L1", 2.0, None, 1.25), ("it swallows", "L5", 0.0), ("eleven barges", "L5", 2.2),
-          ("and acres", "L4", 0.0), ("underground", "L4", 2.4, None, 1.2), ("fifty-five miners", "L6", 0.0), ("and every one", "L6", 2.4),
+          ("and acres", "L4", 0.0, 2.4), ("underground", "L3", 0.0, None, 1.25), ("fifty-five miners", "L6", 0.0), ("and every one", "L6", 2.4),
           ("the canal", "L7", 0.0), ("creating a", "L7", 2.3), ("within two days", "L8", 0.0), ("would you", "L8", 2.5)],
          "a lake disaster: roaring whirlpool, rushing water, groaning metal, a waterfall, shouting workers", 96),
  "SK1": ([(None, "K1", 0.0), ("and her mission", "K6", 0.0), ("moscow", "K2", 0.0), ("laika is", "K2", 2.4), ("because strays", "K3", 0.0),
