@@ -161,6 +161,26 @@
   {
    "slug": "x1-sx3-marianalife",
    "publish_at": "2026-12-25T16:00:00Z"
+  },
+  {
+   "slug": "x3-sw1-wojtek",
+   "publish_at": "2026-12-14T13:00:00Z"
+  },
+  {
+   "slug": "x3-sy1-yamaguchi",
+   "publish_at": "2026-12-18T14:00:00Z"
+  },
+  {
+   "slug": "x3-sb1-bagenholm",
+   "publish_at": "2026-12-20T16:00:00Z"
+  },
+  {
+   "slug": "x3-sl1-peigneur",
+   "publish_at": "2026-12-23T18:00:00Z"
+  },
+  {
+   "slug": "x3-sk1-laika",
+   "publish_at": "2026-12-25T16:00:00Z"
   }
  ],
  "updates": [
@@ -346,6 +366,46 @@
    "publish_at": "2026-12-27T16:00:00Z",
    "requires": [
     "x2-sh1-hachiko"
+   ]
+  },
+  {
+   "op": "p2-sb-flood-v2-to-2026-12-28",
+   "slug": "p2-sb-flood-v2",
+   "publish_at": "2026-12-28T13:00:00Z",
+   "requires": [
+    "x3-sw1-wojtek"
+   ]
+  },
+  {
+   "op": "p3-sp3-admiral-to-2026-12-29",
+   "slug": "p3-sp3-admiral",
+   "publish_at": "2026-12-29T14:00:00Z",
+   "requires": [
+    "x3-sy1-yamaguchi"
+   ]
+  },
+  {
+   "op": "x1-sx1-herculaneum-to-2026-12-30",
+   "slug": "x1-sx1-herculaneum",
+   "publish_at": "2026-12-30T16:00:00Z",
+   "requires": [
+    "x3-sb1-bagenholm"
+   ]
+  },
+  {
+   "op": "x1-sx2-violin-to-2027-01-01",
+   "slug": "x1-sx2-violin",
+   "publish_at": "2027-01-01T18:00:00Z",
+   "requires": [
+    "x3-sl1-peigneur"
+   ]
+  },
+  {
+   "op": "x1-sx3-marianalife-to-2026-12-31",
+   "slug": "x1-sx3-marianalife",
+   "publish_at": "2026-12-31T16:00:00Z",
+   "requires": [
+    "x3-sk1-laika"
    ]
   }
  ]
