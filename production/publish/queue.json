@@ -137,6 +137,14 @@
    }
   },
   {
+   "slug": "x2-sd1-demoncore",
+   "publish_at": "2026-12-12T18:00:00Z"
+  },
+  {
+   "slug": "x2-sh1-hachiko",
+   "publish_at": "2026-12-13T16:00:00Z"
+  },
+  {
    "slug": "x1-sx2-violin",
    "publish_at": "2026-12-23T18:00:00Z",
    "vars": {
@@ -306,6 +314,22 @@
    "clear_schedule": true,
    "requires": [
     "p3-sp1-18hours-v2"
+   ]
+  },
+  {
+   "op": "mariana-to-dec26",
+   "slug": "p2-sm-mariana",
+   "publish_at": "2026-12-26T18:00:00Z",
+   "requires": [
+    "x2-sd1-demoncore"
+   ]
+  },
+  {
+   "op": "rescue-to-dec27",
+   "slug": "p2-sr-rescue",
+   "publish_at": "2026-12-27T16:00:00Z",
+   "requires": [
+    "x2-sh1-hachiko"
    ]
   }
  ]
