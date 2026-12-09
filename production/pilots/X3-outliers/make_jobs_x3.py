@@ -25,10 +25,10 @@ S = {
    "an artillery gun firing on a rocky slope below the ruins of a hilltop monastery in Italy, 1944, smoke and dust",
    "close-up of a 1940s army truck door with a painted emblem of a bear carrying an artillery shell, soldiers walking past"]),
  "Y": ("1945 Japan; Tsutomu Yamaguchi is a Japanese engineer in his late twenties with short black hair, white short-sleeved shirt and dark trousers.", [
-   "an office in a Nagasaki shipyard: the engineer, his face and arms bandaged, stands talking to his boss at a desk as blinding white light floods through the windows",
+   "an office in a Nagasaki shipyard: the engineer, his left arm, shoulder and the side of his face bandaged, stands talking to his boss at a desk as blinding white light floods through the windows",
    "a Hiroshima street on a sunny August morning in 1945: the engineer walks with a briefcase near a tram, ordinary people around",
    "a field at the edge of a city: the engineer, seen from behind, turns to look at a huge mushroom cloud rising over the distant city",
-   "a crowded 1945 train carriage: the engineer, face and arms wrapped in white bandages, sits exhausted by the window"],
+   "a crowded 1945 train carriage: the engineer, left arm and shoulder wrapped in white bandages, sits exhausted by the window"],
   ["the bandaged engineer explaining with his hands to his older boss in a 1945 office, both serious",
    "wide shot of Nagasaki harbour with shipyard cranes as a second mushroom cloud rises over the hills",
    "the same man aged about ninety, in a dark suit, speaking calmly at a podium to a seated audience in a modern hall",
