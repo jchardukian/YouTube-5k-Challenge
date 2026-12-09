@@ -186,3 +186,19 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
 - **Publisher fix**: moving a schedule now repeats the update until YouTube reads it back. The first attempt silently kept the old dates.
 - **Spend**: week of Dec 8–14 ≈ $25.39 of $25 (≈ $0.39 over; owner told).
 - **Next**: 5 more proven topics for Week B (Wojtek, Yamaguchi, Bågenholm, Lake Peigneur, Laika) in the same format.
+
+## X3: five more proven-topic Shorts (2026-12-09, owner approved generating now)
+- **Process**: fact-checked by a research pass that found six corrections, all applied before narration. Same realistic, fast-cut format as X2; about $2.06 per Short.
+- **Scheduled on YouTube and TikTok, each in an existing slot**:
+  - Wojtek: Dec 14, 7am CT (64X2XYQVdy8)
+  - Yamaguchi: Dec 18, 8am (sQtSCTAEUXk)
+  - Bågenholm: Dec 20, 10am (_tWmjIu0TOI)
+  - Lake Peigneur: Dec 23, noon (99ujUi1NAoo)
+  - Laika: Dec 25, 10am (v0g7MAIYG6w)
+- **Bumped Shorts moved on both platforms**:
+  - Flood v2 to Dec 28
+  - SP3 admiral to Dec 29
+  - SX1 Herculaneum to Dec 30
+  - SX3 Mariana life to Dec 31
+  - SX2 violin to Jan 1
+- **Next**: review the Demon Core and Hachiko results (Dec 12–14). If they work, the next batch comes from the research list: dancing plague, Little Albert, Rat Park, Tsar Bomba, Vesna Vulović.

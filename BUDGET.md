@@ -119,3 +119,4 @@ checked at the time of purchase.
 | 2026-12-09 | X2 v2 (realistic restyle): 4 refs $0.32; 4 keyframe grids (4K, 4 frames each) $0.64; 18 Kling clips $3.78; foley ≈ $0.09. LTXV test refused (endpoint retired, HTTP 410, not billed). The 14 earlier stylised keyframes ($1.12) were not used | ≈ $4.83; **week of Dec 8–14: ≈ $25.39 of $25 (≈ $0.39 over; owner to be told)** |
 | 2026-12-09 | **Owner approval:** generate the five X3 Shorts now, about $11 over this week's $25 | — |
 | 2026-12-09 | X3 grids: 10 × 4K grids $1.60 + 1 Laika cabin frame (2K) $0.12; 1 grid refused (HTTP 422, not billed) | ≈ $1.72 |
+| 2026-12-09 | X3 clips: 39 Kling clips $8.19 (1 refused, 422, not billed) + K7 retry $0.21; foley ≈ $0.20 | ≈ $8.60; X3 total ≈ $10.32. **Week of Dec 8–14 ≈ $35.71 (owner approved ≈ $11 over $25)** |
