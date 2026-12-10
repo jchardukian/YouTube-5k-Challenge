@@ -1,0 +1,176 @@
+{
+ "narration": {
+  "audio": "audio/M10_01_fast.wav",
+  "alignment": "audio/M10_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/M10_1.mp4",
+   "in": 0.0,
+   "dur": 1.655
+  },
+  {
+   "clip": "clips/M10_1.mp4",
+   "in": 1.655,
+   "dur": 2.849,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_2.mp4",
+   "in": 0.0,
+   "dur": 3.106
+  },
+  {
+   "clip": "clips/M10_2.mp4",
+   "in": 3.106,
+   "dur": 2.43,
+   "vf": "setpts=1.289*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_3.mp4",
+   "in": 0.0,
+   "dur": 2.773
+  },
+  {
+   "clip": "clips/M10_3.mp4",
+   "in": 2.773,
+   "dur": 2.419,
+   "vf": "setpts=1.090*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_4.mp4",
+   "in": 0.0,
+   "dur": 2.591
+  },
+  {
+   "clip": "clips/M10_4.mp4",
+   "in": 2.591,
+   "dur": 3.053,
+   "vf": "setpts=1.272*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_5.mp4",
+   "in": 0.0,
+   "dur": 2.214
+  },
+  {
+   "clip": "clips/M10_5.mp4",
+   "in": 2.214,
+   "dur": 2.161,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_6.mp4",
+   "in": 0.0,
+   "dur": 1.935
+  },
+  {
+   "clip": "clips/M10_6.mp4",
+   "in": 1.935,
+   "dur": 3.913,
+   "vf": "setpts=1.280*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_7.mp4",
+   "in": 0.0,
+   "dur": 1.677
+  },
+  {
+   "clip": "clips/M10_7.mp4",
+   "in": 1.677,
+   "dur": 2.978,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M10_8.mp4",
+   "in": 0.0,
+   "dur": 2.515
+  },
+  {
+   "clip": "clips/M10_8.mp4",
+   "in": 2.515,
+   "dur": 2.501,
+   "vf": "setpts=1.010*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  }
+ ],
+ "hits": [
+  {
+   "t": 1.5350000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 4.3839999999999995,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 7.49,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 9.92,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 12.693000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 15.112,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 17.703,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 20.756,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 22.97,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 25.131,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.066,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 30.979,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 32.656000000000006,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 35.634,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 38.149,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "Arctic drilling site: wind, heavy machinery humming, drill grinding, metal clanks",
+ "music_seed": 110
+}

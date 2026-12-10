@@ -77,7 +77,7 @@ def build(tag):
             tin = 0.0
         else:
             prev = shots[-1]
-            used = prev["dur"] / (float(prev["vf"].split("=")[1].split("*")[0]) if prev.get("vf") else 1.0)
+            used = prev["dur"] / (float(prev["vf"].split("=")[1].split("*")[0]) if prev.get("vf", "").startswith("setpts") else 1.0)
             tin = round(max(0.0, min(used, L - d / 1.4)), 3)
         sh = {"clip": clip, "in": tin, "dur": d}
         avail = L - tin
@@ -86,6 +86,9 @@ def build(tag):
             if d - 1.4 * avail > 0.05:
                 raise SystemExit(f"{tag}: cut {j} ({clip}) {d:.1f}s too long for {avail:.1f}s of clip")
             sh["vf"] = f"setpts={r:.3f}*PTS"
+        if j % 2 == 1:  # second half of the same clip: punch in so the cut reads as a new angle
+            z = "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+            sh["vf"] = f"{sh['vf']},{z}" if sh.get("vf") else z
         shots.append(sh)
     edl = dict(narration=dict(audio=audio, alignment=audio.replace(".wav", "_alignment.json"), start=off),
                shots=shots, hits=[{"t": max(0.0, t - 0.12), "kind": "whoosh", "gain": 0.6} for t in cuts[1:]],
