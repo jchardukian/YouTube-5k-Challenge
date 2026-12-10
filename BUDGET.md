@@ -120,3 +120,4 @@ checked at the time of purchase.
 | 2026-12-09 | **Owner approval:** generate the five X3 Shorts now, about $11 over this week's $25 | — |
 | 2026-12-09 | X3 grids: 10 × 4K grids $1.60 + 1 Laika cabin frame (2K) $0.12; 1 grid refused (HTTP 422, not billed) | ≈ $1.72 |
 | 2026-12-09 | X3 clips: 39 Kling clips $8.19 (1 refused, 422, not billed) + K7 retry $0.21; foley ≈ $0.20 | ≈ $8.60; X3 total ≈ $10.32. **Week of Dec 8–14 ≈ $35.71 (owner approved ≈ $11 over $25)** |
+| 2026-12-10 | Model comparison test (owner approved): 2 Seedance Pro Fast ≈ $0.21, 2 Wan 2.2 5B $0.30, 2 Hailuo-02 512p ≈ $0.20 | ≈ $0.71 |
