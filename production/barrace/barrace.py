@@ -60,7 +60,7 @@ def main(cfg_path, out):
     events = {ev["year"]: ev for ev in cfg.get("events", [])}
     vertical = H > W
     left, right = (70, W - 70)
-    chart_top, chart_bot = (int(H * 0.25), int(H * 0.86)) if vertical else (int(H * 0.22), int(H * 0.9))
+    chart_top, chart_bot = (int(H * 0.25), int(H * 0.86)) if vertical else (int(H * 0.27), int(H * 0.92))
     label_w = int(W * (0.30 if vertical else 0.22))
     bar_h = (chart_bot - chart_top) / top
     W_ = tempfile.mkdtemp(prefix="barrace_")

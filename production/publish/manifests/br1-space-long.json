@@ -1,0 +1,20 @@
+{
+ "video": "L-BR1.mp4",
+ "thumbnail": "L-BR1-thumb.jpg",
+ "captions": null,
+ "title": "USSR vs USA: Who Sent the Most Into Space? (1957-2025)",
+ "description": "Every satellite, probe, lander and crewed spacecraft from 1957 to 2025, country by country. The Soviet Union leads, the United States catches up, and then one company changes everything.\n\nMilestones: Sputnik (1957), the first human in space (1961), France (1965), Apollo 11 (1969), China's first satellite (1970), the UK's Black Arrow (1971), ESA (1975), India (1980), the end of the USSR (1991), the ISS (1998), China's first astronaut (2003), Starlink (2019).\n\nWhich milestone surprised you?\n\nData: United Nations Office for Outer Space Affairs, Online Index of Objects Launched into Outer Space, via Our World in Data (CC BY 4.0). Counts objects (satellites, probes, landers, crewed spacecraft, station modules) registered with the UN; the UN estimates the register covers about 88% of all objects. \"USSR / Russia\" includes the Soviet era.\nMusic: original score.",
+ "tags": [
+  "space race",
+  "ussr vs usa",
+  "satellites by country",
+  "bar chart race",
+  "space history",
+  "starlink",
+  "sputnik",
+  "data visualization"
+ ],
+ "release": "media-p8",
+ "categoryId": "27",
+ "contains_synthetic_media": true
+}
