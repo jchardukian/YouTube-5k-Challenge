@@ -1,4 +1,4 @@
-2026-12-10T14:10:39.748Z
+2026-12-10T23:17:34.235Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -31,7 +31,27 @@ skip x3-sy1-yamaguchi: already uploaded (sQtSCTAEUXk)
 skip x3-sb1-bagenholm: already uploaded (_tWmjIu0TOI)
 skip x3-sl1-peigneur: already uploaded (99ujUi1NAoo)
 skip x3-sk1-laika: already uploaded (v0g7MAIYG6w)
-FAIL x5-b1-onecell: Upload start failed (400): {
+ok x5-b1-onecell: https://youtu.be/UiozeusuWmU publishes 2026-12-15T01:00:00Z
+
+ok x4-m4-tunguska: https://youtu.be/EuLOADQOkw0 publishes 2026-12-16T14:00:00Z
+
+ok x5-b2-ivf: https://youtu.be/cBLfF3L3-_8 publishes 2026-12-20T01:00:00Z
+
+ok x4-m7-batbombs: https://youtu.be/pjdVqBRQ8Ko publishes 2026-12-21T16:00:00Z
+
+ok x4-m2-ham: https://youtu.be/Cdj8YJgcYPs publishes 2026-12-27T01:00:00Z
+
+ok x4-m3-ratpark: https://youtu.be/qeMsv1EfKRY publishes 2026-12-29T01:00:00Z
+
+ok x4-m8-dancingplague: https://youtu.be/xg3xilRnqxE publishes 2027-01-02T18:00:00Z
+
+ok x4-m6-beerflood: https://youtu.be/NuCBzfzlMYA publishes 2027-01-03T18:00:00Z
+
+ok x4-m5-pitchdrop: https://youtu.be/bEIzRjxqk3Y publishes 2027-01-04T18:00:00Z
+
+ok x4-m9-balloonfest: https://youtu.be/-e-evQHVBR8 publishes 2027-01-05T18:00:00Z
+
+FAIL x4-m10-kola: Upload start failed (400): {
   "error": {
     "code": 400,
     "message": "The user has exceeded the number of videos they may upload.",
