@@ -122,3 +122,7 @@ Rule going forward: prefer less-known angles of known events, curiosity titles t
 - Titles: 4–7 words, mechanism or outcome first; include one verified number where it fits. Avoid "The True Story of…" (the channel that made it famous has dropped it) and ALL CAPS.
 - Topics that are rising now: animals in history, lab history, strange physical mechanisms, everyday life in the past. Avoid mass-casualty disasters and anything "distressing" (non-monetisable since YouTube's July 2026 update). Imply harm, never show it.
 - Closing question: a real choice or moral debate, not a yes/no fact check.
+
+### Hook rule (owner, 2026-12-10)
+- Frame 0 must be the most visceral, curiosity-provoking image in the story: extreme close-up, motion toward camera, something unusual mid-action (e.g. a torrent of sperm racing through a tissue tunnel). Never open on a person at a desk, a lab bench, a building exterior or an establishing shot.
+- Body topics stay internal and clinical: cell- and organ-level views are fine; no external genitals or nudity, even in medical style. Age-restricted Shorts lose logged-out and under-18 reach, which kills distribution.

@@ -6,15 +6,14 @@
  },
  "shots": [
   {
-   "clip": "clips/B1_1.mp4",
+   "clip": "clips/B1_0.mp4",
    "in": 0.0,
    "dur": 2.429
   },
   {
    "clip": "clips/B1_1.mp4",
-   "in": 2.429,
-   "dur": 1.569,
-   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+   "in": 0.0,
+   "dur": 1.569
   },
   {
    "clip": "clips/B1_2.mp4",
