@@ -122,3 +122,6 @@ checked at the time of purchase.
 | 2026-12-09 | X3 clips: 39 Kling clips $8.19 (1 refused, 422, not billed) + K7 retry $0.21; foley ≈ $0.20 | ≈ $8.60; X3 total ≈ $10.32. **Week of Dec 8–14 ≈ $35.71 (owner approved ≈ $11 over $25)** |
 | 2026-12-10 | Model comparison test (owner approved): 2 Seedance Pro Fast ≈ $0.21, 2 Wan 2.2 5B $0.30, 2 Hailuo-02 512p ≈ $0.20 | ≈ $0.71 |
 | 2026-12-10 | **Owner approval:** 10 more Shorts on Seedance Pro Fast, about $12 (week of Dec 8–14 then ≈ $48) | — |
+| 2026-12-10 | X4 (10 topics, Seedance): 15 grids/frames at 2K ≈ $1.80; 85 Seedance clips ≈ $8.50 (4 dropped connections re-run; up to $0.40 possibly double-billed); foley ≈ $0.15. Mike the headless chicken dropped in QC (the video model re-adds the head); Little Albert replaced by Tunguska; Vulović replaced by Balloonfest | ≈ $10.45 (approved ≈ $12) |
+| 2026-12-10 | X5 body tests (owner approved ≈ $2.40): 7 frames/grids ≈ $0.84; 17 Seedance clips ≈ $1.70; foley ≈ $0.03 | ≈ $2.57 |
+| 2026-12-10 | fal balance exhausted again (shared account) while adding foley to Balloonfest and Kola (≈ $0.08 left to do) | — |

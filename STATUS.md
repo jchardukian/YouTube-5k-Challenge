@@ -202,3 +202,20 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
   - SX3 Mariana life to Dec 31
   - SX2 violin to Jan 1
 - **Next**: review the Demon Core and Hachiko results (Dec 12–14). If they work, the next batch comes from the research list: dancing plague, Little Albert, Rat Park, Tsar Bomba, Vesna Vulović.
+
+## X4 + X5 (2026-12-10)
+- **Built and QC'd**: 9 X4 Shorts (Ham, Rat Park, Tunguska, pitch drop, beer flood, bat bombs, dancing plague, Balloonfest, Kola) and 2 X5 body Shorts (one cell → you; first IVF baby). Mike dropped.
+- **Balloonfest and Kola**: assembled up to the foley step. They need a fal top-up (≈ $0.08), then rerun short_assemble.
+- **Uploads**: media on `media-p7`; queued on publish-queue, but YouTube's upload limit was hit (10 uploads in 24 h). The retry is scheduled for Dec 10 23:15 UTC.
+- **TikTok (Buffer)**: all 9 scheduled:
+  - Dec 14, 7 pm: One Cell
+  - Dec 16, 8 am: Tunguska
+  - Dec 19, 7 pm: IVF
+  - Dec 21, 10 am: Bat Bombs
+  - Dec 26, 7 pm: Ham
+  - Dec 28, 7 pm: Rat Park
+  - Jan 2: Dancing Plague
+  - Jan 3: Beer Flood
+  - Jan 4: Pitch Drop
+- **Pending slots**: Balloonfest Jan 5 and Kola Jan 6, noon CT.
+- **Disk**: about 6 GB free. Old caches in /tmp/claude-0 (sdxl, i2v) and the production/renders/*_work folders take about 20 GB; deletion was blocked by the permission check.
