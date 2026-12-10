@@ -181,6 +181,42 @@
   {
    "slug": "x3-sk1-laika",
    "publish_at": "2026-12-25T16:00:00Z"
+  },
+  {
+   "slug": "x5-b1-onecell",
+   "publish_at": "2026-12-15T01:00:00Z"
+  },
+  {
+   "slug": "x4-m4-tunguska",
+   "publish_at": "2026-12-16T14:00:00Z"
+  },
+  {
+   "slug": "x5-b2-ivf",
+   "publish_at": "2026-12-20T01:00:00Z"
+  },
+  {
+   "slug": "x4-m7-batbombs",
+   "publish_at": "2026-12-21T16:00:00Z"
+  },
+  {
+   "slug": "x4-m2-ham",
+   "publish_at": "2026-12-27T01:00:00Z"
+  },
+  {
+   "slug": "x4-m3-ratpark",
+   "publish_at": "2026-12-29T01:00:00Z"
+  },
+  {
+   "slug": "x4-m8-dancingplague",
+   "publish_at": "2027-01-02T18:00:00Z"
+  },
+  {
+   "slug": "x4-m6-beerflood",
+   "publish_at": "2027-01-03T18:00:00Z"
+  },
+  {
+   "slug": "x4-m5-pitchdrop",
+   "publish_at": "2027-01-04T18:00:00Z"
   }
  ],
  "updates": [
