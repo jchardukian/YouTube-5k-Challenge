@@ -219,3 +219,17 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
   - Jan 4: Pitch Drop
 - **Pending slots**: Balloonfest Jan 5 and Kola Jan 6, noon CT.
 - **Disk**: about 6 GB free. Old caches in /tmp/claude-0 (sdxl, i2v) and the production/renders/*_work folders take about 20 GB; deletion was blocked by the permission check.
+
+### 2026-12-10 23:17 UTC upload retry
+- **Uploaded and scheduled**:
+  - One Cell (UiozeusuWmU)
+  - Tunguska (EuLOADQOkw0)
+  - IVF (cBLfF3L3-_8)
+  - Bat Bombs (pjdVqBRQ8Ko)
+  - Ham (Cdj8YJgcYPs)
+  - Rat Park (qeMsv1EfKRY)
+  - Dancing Plague (xg3xilRnqxE)
+  - Beer Flood (NuCBzfzlMYA)
+  - Pitch Drop (bEIzRjxqk3Y)
+  - Balloonfest (-e-evQHVBR8)
+- **Kola**: hit the limit again (the cap appears to be 10 uploads per 24 h). Retry scheduled for Dec 11 23:30 UTC.
