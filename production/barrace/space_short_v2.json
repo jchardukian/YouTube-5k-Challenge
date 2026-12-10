@@ -1,0 +1,172 @@
+{
+ "csv": "data_space_objects.csv",
+ "value_col": "annual_launches",
+ "drop": [
+  "World",
+  "European Union",
+  "APSCO",
+  "Arabsat",
+  "EUMETSAT",
+  "Eutelsat",
+  "Inmarsat",
+  "Intelsat",
+  "Intersputnik",
+  "NATO"
+ ],
+ "start": 1957,
+ "end": 2025,
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "sec_per_year": 0.5,
+ "top": 8,
+ "title": "WHO SENT THE MOST TO SPACE?",
+ "subtitle": "Satellites, probes & spacecraft launched, by country",
+ "source": "Data: UNOOSA via Our World in Data (CC BY 4.0) \u00b7 Photos: NASA, SpaceX (public domain)",
+ "hook": "1957: the space race begins. Watch who takes the lead.",
+ "hook_years": 2.5,
+ "outro": "One country pulled away. Did you expect this?",
+ "outro_sec": 4,
+ "entities": {
+  "Russia": {
+   "label": "USSR",
+   "flag": "flags/USSR.png",
+   "color": "#dc2626",
+   "label_after": "Russia",
+   "flag_after": "flags/Russia.png",
+   "switch_year": 1992
+  },
+  "United States": {
+   "label": "USA",
+   "flag": "flags/United_States.png",
+   "color": "#2563eb"
+  },
+  "China": {
+   "label": "China",
+   "flag": "flags/China.png",
+   "color": "#f59e0b"
+  },
+  "United Kingdom": {
+   "label": "UK",
+   "flag": "flags/United_Kingdom.png",
+   "color": "#7c3aed"
+  },
+  "Japan": {
+   "label": "Japan",
+   "flag": "flags/Japan.png",
+   "color": "#f43f5e"
+  },
+  "France": {
+   "label": "France",
+   "flag": "flags/France.png",
+   "color": "#0ea5e9"
+  },
+  "India": {
+   "label": "India",
+   "flag": "flags/India.png",
+   "color": "#f97316"
+  },
+  "Germany": {
+   "label": "Germany",
+   "flag": "flags/Germany.png",
+   "color": "#eab308"
+  },
+  "Italy": {
+   "label": "Italy",
+   "flag": "flags/Italy.png",
+   "color": "#22c55e"
+  },
+  "Canada": {
+   "label": "Canada",
+   "flag": "flags/Canada.png",
+   "color": "#ef4444"
+  },
+  "European Space Agency": {
+   "label": "ESA",
+   "color": "#1d4ed8",
+   "badge": "ESA"
+  },
+  "Luxembourg": {
+   "label": "Luxembourg",
+   "flag": "flags/Luxembourg.png",
+   "color": "#38bdf8"
+  },
+  "Australia": {
+   "label": "Australia",
+   "flag": "flags/Australia.png",
+   "color": "#14b8a6"
+  },
+  "Indonesia": {
+   "label": "Indonesia",
+   "flag": "flags/Indonesia.png",
+   "color": "#e11d48"
+  },
+  "Brazil": {
+   "label": "Brazil",
+   "flag": "flags/Brazil.png",
+   "color": "#16a34a"
+  },
+  "South Korea": {
+   "label": "South Korea",
+   "flag": "flags/South_Korea.png",
+   "color": "#6366f1"
+  },
+  "Belgium": {
+   "label": "Belgium",
+   "flag": "flags/Belgium.png",
+   "color": "#facc15"
+  },
+  "Netherlands": {
+   "label": "Netherlands",
+   "flag": "flags/Netherlands.png",
+   "color": "#fb923c"
+  }
+ },
+ "events": [
+  {
+   "year": 1957,
+   "text": "Sputnik, the first satellite",
+   "photo": "photos/sputnik.jpg",
+   "hold": 0.6
+  },
+  {
+   "year": 1961,
+   "text": "First human in space",
+   "entity": "Russia",
+   "hold": 0.6
+  },
+  {
+   "year": 1969,
+   "text": "Apollo 11 lands on the Moon",
+   "entity": "United States",
+   "hold": 0.6
+  },
+  {
+   "year": 1970,
+   "text": "China's first satellite",
+   "entity": "China",
+   "hold": 0.6
+  },
+  {
+   "year": 1991,
+   "text": "The Soviet Union dissolves",
+   "entity": "Russia",
+   "hold": 0.6
+  },
+  {
+   "year": 1998,
+   "text": "First piece of the ISS",
+   "photo": "photos/iss.jpg",
+   "hold": 0.6
+  },
+  {
+   "year": 2019,
+   "text": "SpaceX starts launching Starlink",
+   "photo": "photos/starlink.jpg",
+   "hold": 0.8
+  }
+ ],
+ "music_seed": 31
+}
