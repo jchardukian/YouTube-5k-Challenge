@@ -1,0 +1,2 @@
+{"event": "completed", "name": "M1_1", "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video", "hash": "c81bbcdef28f260e", "est_cost": 0.1, "secs": 27, "outputs": ["production/pilots/X4-batch/clips/M1_1.mp4"], "seed": 1258933072, "ts": "2026-12-10T03:18:57Z"}
+{"event": "completed", "name": "M1_2", "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video", "hash": "1fa41893ebb031d4", "est_cost": 0.1, "secs": 33, "outputs": ["production/pilots/X4-batch/clips/M1_2.mp4"], "seed": 756600222, "ts": "2026-12-10T03:19:31Z"}
