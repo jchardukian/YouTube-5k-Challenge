@@ -12,7 +12,7 @@ Verification note: claims were checked by web search on 2026-12-10. Direct page 
 **Shots:**
 1. Farmyard at dusk: a headless rooster (neck shown only as a feathered silhouette, no wound) stands up and strides across the dirt, feathers ruffling.
 2. Next morning, dew on the coop: the same rooster pecks at the ground beside other hens; camera slowly circles.
-3. Explainer plate: stylised cutaway of a chicken's neck, glowing brain-stem region pulsing, a blood-clot shape forming (diagrammatic, not anatomical gore).
+3. The farmer kneels in the yard, staring in disbelief at the headless rooster walking past him, hat pushed back.
 4. Kitchen table, 1940s Colorado farmhouse: a farmer's hand squeezes an eyedropper; water drips; the rooster shifts on a towel.
 5. Rooster puffs its chest and flaps its wings on a fence post at sunrise (the "crow" attempt), dust drifting in the light.
 6. Travelling-show booth: a painted "Miracle Mike" banner flaps in the wind; a line of 1940s visitors shuffles forward.
@@ -99,36 +99,27 @@ Sources:
 - https://theoutline.com/post/2205/this-38-year-old-study-is-still-spreading-bad-ideas-about-addiction
 - https://www.scribd.com/document/522130277/1996-Petrie (Petrie 1996, as hosted; check against the journal before citing on screen)
 
-## M4 Little Albert (106 words)
-> Every time the baby reaches for the white rat, a steel bar is struck right behind his head. Soon, he cries at the sight of the rat alone. Johns Hopkins University, around 1920. John Watson and his student Rosalie Rayner want to prove fear can be taught. Their subject is an eleven-month-old they call Albert. After a few pairings, he turns away and crawls. Then, they report, the fear spreads to a rabbit, a dog, a fur coat, even a Santa Claus mask. Albert left before they tried to undo it. Who he grew up to be is still disputed. Should science ever frighten a child?
+## M4 The Tunguska event (replaces Little Albert: image model flagged it as distressing, same risk as YouTube's July 2026 rule)
+> A fireball explodes over Siberia, and eighty million trees fall flat. There's no crater, and no meteorite. June 30th, 1908. Near the Tunguska River, a blast flattens forest across more than two thousand square kilometres. About sixty-five kilometres away, a man at a trading post is thrown from his seat, and says the heat felt like his shirt was on fire. Nobody investigates for nineteen years. In 1927, scientist Leonid Kulik finally reaches the site and finds the trees lying in a giant ring, all pointing away from the centre. Today, most scientists think a space rock exploded in the air before it hit the ground. If it had exploded over a city, what then?
 
-**Title:** Little Albert: Baby Taught to Fear Rats
+**Title:** 80 Million Trees Fell. No Crater.
 
 **Shots:**
-1. A baby on a mattress reaches toward a white rat; behind him a hand swings a hammer toward a hanging steel bar (impact cut on the swing, no contact shown).
-2. The same baby, a few days later, sees the rat appear and turns his face away, lip trembling (no tears in close-up).
-3. Johns Hopkins, 1920: a man in a suit and a young woman in a lab coat write notes by a window, papers lifting in a breeze.
-4. Explainer plate: animated diagram, rat icon plus sound-wave icon combining into a "fear" icon, pulsing.
-5. A white rabbit hops onto the mattress; the baby shifts back on his hands.
-6. A fur coat on a chair, a dog wagging its tail, and a Santa Claus mask slowly lowered into frame, one after another.
-7. Hospital corridor: a mother carries the baby out through swinging doors; the doors swing shut behind them.
-8. Return to the mattress of shot 1, now empty; the white rat sniffs at the blanket (loop).
+1. Siberian taiga at dawn: a blinding fireball streaks across the sky and explodes high above the forest, a shockwave rippling outward.
+2. The shockwave flattens a pine forest, trees toppling outward in a wave, dust and needles flying.
+3. A small 1908 trading post of log cabins: a bearded man on the porch is knocked off his bench, shielding his face from a flash.
+4. The hot wind tears at his shirt; windows of the log cabin shatter; horses rear in a corral.
+5. 1927: a scientist in a fur hat and long coat leads a small expedition with pack horses through swampy forest.
+6. Aerial: an enormous area of fallen grey tree trunks lying in a radial pattern, all pointing away from a central point.
+7. The scientist stands among the fallen trunks, looking around, puzzled, no crater anywhere.
+8. Night sky over Earth: a small rocky asteroid enters the atmosphere, glowing, and bursts apart high in the air.
 
-Facts (Watson & Rayner 1920, *Journal of Experimental Psychology* 3(1):1–14, reprinted at York University Classics; APA Monitor 2010 and 2012; BPS *The Psychologist*; EBSCO Research Starters):
-- Watson and Rayner, Johns Hopkins; the paper was published Feb 1920. Albert B. was about 9 months at baseline tests and about 11 months when conditioning began.
-- A steel bar was struck "immediately behind his head" just as his hand touched the rat; he later showed fear of the rat without the noise.
-- Fear generalised (as reported) to a rabbit, a dog, a fur coat and a Santa Claus mask; later critics argue the evidence of a lasting phobia is weak, hence "they report".
-- Albert left the hospital before any attempt to remove the fear; the paper says the chance to recondition was lost. (Watson & Rayner; Wikipedia)
-- Identity disputed: Beck et al. (2009) proposed Douglas Merritte (died aged 6); Powell, Digdon et al. (2014) proposed William Albert Barger (lived to old age). Not resolved.
-- Policy note: a distressed infant is borderline for YouTube's "distressing content" monetisation rule; shots keep it to turning away, no crying close-ups.
-
-Sources:
-- https://psychclassics.yorku.ca/Watson/emotion.htm
-- https://www.apa.org/monitor/2010/01/little-albert
-- https://www.apa.org/monitor/2012/03/little-albert
-- https://bps.org.uk/research-digest/little-albert-one-most-famous-research-participants-psychologys-history-who-was-he
-- https://www.ebsco.com/research-starters/psychology/little-albert-study
-- https://en.wikipedia.org/wiki/Little_Albert_experiment
+Facts (NASA Science / CNEOS; Britannica; Encyclopaedia Britannica "Tunguska event"; Smithsonian Magazine; Natural History Museum London):
+- 30 Jun 1908, near the Podkamennaya Tunguska River, Siberia; an airburst flattened about 80 million trees over about 2,150 km²; no impact crater; no large meteorite fragments found.
+- At Vanavara trading post, about 65 km away, eyewitness S. Semenov was thrown from his seat and described heat as if his shirt were on fire.
+- First scientific expedition: Leonid Kulik, 1927; he found a radial pattern of fallen trees pointing away from the centre, and no crater.
+- Scientific consensus: the airburst of a stony asteroid or comet fragment several kilometres up.
+- Sources: https://science.nasa.gov/science-research/planetary-science/planetary-defense/115-years-ago-the-tunguska-asteroid-impact-event/ ; https://www.britannica.com/event/Tunguska-event ; https://www.smithsonianmag.com/science-nature/what-blew-up-over-russia-in-1908-109015427/
 
 ## M5 The pitch drop experiment (105 words)
 > This drop has been forming for more than a decade. You could watch it every day and never see it move. Brisbane, Australia. In 1927, physicist Thomas Parnell at the University of Queensland pours heated pitch into a sealed funnel. It looks solid. You can shatter it with a hammer. In 1930, he cuts the funnel's stem, and waits. The first drop falls eight years later. Parnell dies without ever seeing one fall. In 2000, a camera is finally watching, and it fails during the drop. Nine drops in ninety-six years. Nobody has ever seen one of them fall. Would you give your career to watching it?
@@ -287,7 +278,7 @@ Facts (Encyclopedia of Cleveland History, Case Western Reserve University; Wikip
 **Title:** Kola Borehole: Why Drilling Stopped at 12 km
 
 **Shots:**
-1. Deep underground cutaway: a spinning drill bit grinds into glowing orange rock that sags and closes around it.
+1. Deep underground: a spinning drill bit grinds into dark grey granite deep in a narrow borehole, steam and heat shimmer rising, the bit glowing faintly hot and slowing as the rock squeezes in.
 2. Surface, today: a small rusted metal cap bolted to a concrete slab; snow blows across it; a boot steps beside it for scale.
 3. Kola Peninsula, 1970: a tall drilling tower rises over the tundra; workers in fur hats guide a pipe section as it swings.
 4. Time passes: the derrick's lights through Arctic winters and summers, the sun circling low on the horizon.
