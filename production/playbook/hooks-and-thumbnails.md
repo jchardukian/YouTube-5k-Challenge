@@ -116,3 +116,9 @@ Working hypotheses, not yet confirmed (waiting on Microwave's per-video stayed-t
 - Microwave cover is a cartoon/comic character; X-ray's is realistic and serious, which matches the channel.
 - Distribution on a new channel is uneven, so one Short is a weak signal. Judge at 72 h, not day 1.
 Rule going forward: prefer less-known angles of known events, curiosity titles that hold back the answer, and realistic covers.
+
+### From the competitor study (2026-12-10; see experiments/E-competitor-learnings.md)
+- Frame 0: narration and caption start immediately, mid-event, leading with the strange outcome or action.
+- Titles: 4–7 words, mechanism or outcome first; include one verified number where it fits. Avoid "The True Story of…" (the channel that made it famous has dropped it) and ALL CAPS.
+- Topics that are rising now: animals in history, lab history, strange physical mechanisms, everyday life in the past. Avoid mass-casualty disasters and anything "distressing" (non-monetisable since YouTube's July 2026 update). Imply harm, never show it.
+- Closing question: a real choice or moral debate, not a yes/no fact check.
