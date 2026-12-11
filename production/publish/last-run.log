@@ -1,4 +1,4 @@
-2026-12-10T23:48:27.317Z
+2026-12-11T23:31:56.775Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -41,21 +41,20 @@ skip x4-m8-dancingplague: already uploaded (xg3xilRnqxE)
 skip x4-m6-beerflood: already uploaded (NuCBzfzlMYA)
 skip x4-m5-pitchdrop: already uploaded (bEIzRjxqk3Y)
 skip x4-m9-balloonfest: already uploaded (-e-evQHVBR8)
-FAIL x4-m10-kola: Upload start failed (400): {
-  "error": {
-    "code": 400,
-    "message": "The user has exceeded the number of videos they may upload.",
-    "errors": [
-      {
-        "message": "The user has exceeded the number of videos they may upload.",
-        "domain": "youtube.video",
-        "reason": "uploadLimitExceeded"
-      }
-    ]
-  }
-}
+ok x4-m10-kola: https://youtu.be/vB69UVU3c8c publishes 2027-01-06T18:00:00Z
 
+ok br1-space-short: https://youtu.be/fmV9z_nuOSM publishes 2026-12-24T01:00:00Z
 
+ok br1-space-long: https://youtu.be/IXVlEu4XDfs publishes 2027-01-05T23:00:00Z
+thumbnail set
+ok bld1-short: https://youtu.be/yOZpjK0_AmM publishes 2026-12-26T18:00:00Z
+
+ok bld1-long: https://youtu.be/ao93MPmY-z0 publishes 2027-01-12T23:00:00Z
+thumbnail set
+ok spd1-short: https://youtu.be/c3C4n3tarwg publishes 2026-12-30T18:00:00Z
+
+ok spd1-long: https://youtu.be/08YauPn84fc publishes 2027-01-19T23:00:00Z
+thumbnail set
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
