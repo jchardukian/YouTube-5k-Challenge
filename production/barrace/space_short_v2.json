@@ -28,7 +28,7 @@
  "hook": "USA vs USSR. The lead flips twice. Once by a single satellite.",
  "hook_years": 2.5,
  "outro": "One country pulled away. Did you expect this?",
- "outro_sec": 4,
+ "outro_sec": 2.4,
  "entities": {
   "Russia": {
    "label": "USSR",

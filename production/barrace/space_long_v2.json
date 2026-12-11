@@ -28,7 +28,7 @@
  "hook": "1957: the space race begins. Watch who takes the lead.",
  "hook_years": 2.5,
  "outro": "One country pulled away. Did you expect this?",
- "outro_sec": 6,
+ "outro_sec": 4,
  "entities": {
   "Russia": {
    "label": "USSR",

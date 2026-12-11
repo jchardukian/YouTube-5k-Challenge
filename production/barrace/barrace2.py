@@ -407,6 +407,31 @@ def main(cfg_path, out):
             if V:
                 yy = hero[3] + 18 + max(0, (170 - chh) // 2)
             img.paste(card, (cx0, int(yy)), card)
+        if tags[n] == "outro" and cfg.get("follow_button", True):
+            oi = n - tags.index("outro")
+            ot = oi / fps
+            app = ease(min(1.0, ot / 0.35))
+            clicked = ot >= 1.3
+            pulse = 1.0 + (0.06 * np.sin((ot - 0.35) * 2 * np.pi * 1.6) if 0.35 < ot < 1.3 else 0)
+            if 1.3 <= ot < 1.45:
+                pulse = 0.92
+            bw_, bh_ = (int(500 * pulse), int(110 * pulse)) if V else (int(480 * pulse), int(96 * pulse))
+            bcx = (60 + 250) if V else (hero[0] + hero[2]) // 2
+            bcy = int((year_xy[1] if V else hero[3] + 62) + (1 - app) * 120)
+            btn = Image.new("RGBA", (bw_ + 40, bh_ + 40), (0, 0, 0, 0))
+            bd = ImageDraw.Draw(btn)
+            bd.rounded_rectangle([20, 26, bw_ + 20, bh_ + 26], radius=bh_ // 2, fill=(0, 0, 0, 110))
+            fillc = (55, 60, 75, 255) if clicked else (229, 9, 20, 255)
+            bd.rounded_rectangle([20, 20, bw_ + 20, bh_ + 20], radius=bh_ // 2, fill=fillc)
+            txt = "FOLLOWING \u2713" if clicked else "FOLLOW FOR MORE"
+            bd.text((20 + bw_ // 2, 20 + bh_ // 2), txt, font=font(int(bh_ * 0.42)), fill="white", anchor="mm")
+            btn.putalpha(Image.eval(btn.getchannel("A"), lambda v: int(v * app)))
+            img.paste(btn, (bcx - btn.width // 2, bcy - btn.height // 2), btn)
+            if 1.2 <= ot < 1.7:  # tap ripple
+                rr = int(30 + (ot - 1.2) * 260)
+                rp = Image.new("RGBA", img.size, (0, 0, 0, 0))
+                ImageDraw.Draw(rp).ellipse([bcx + bw_ // 4 - rr, bcy - rr, bcx + bw_ // 4 + rr, bcy + rr], outline=(255, 255, 255, int(230 * (1.7 - ot) / 0.5)), width=6)
+                img = Image.alpha_composite(img.convert("RGBA"), rp).convert(img.mode)
         img.save(f"{work}/f{n:05d}.png")
     total = len(tl) / fps
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", f"{work}/f%05d.png", "-c:v", "libx264",
