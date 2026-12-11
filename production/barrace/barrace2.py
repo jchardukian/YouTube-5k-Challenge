@@ -261,7 +261,11 @@ def main(cfg_path, out):
                 nf = font(nf.size - 2)
             d.text((cx, hy1 - 100), label(leader, yr).upper(), font=nf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
             sub = hsub
-            d.text((cx, hy1 - 42), f"{int(round(vals[leader])):,}{cfg.get('unit', '')}" + (f"  ·  {sub}" if sub else ""), font=font(44 if V else 40, False), fill=(245, 158, 11, 255), anchor="mm")
+            vt = f"{int(round(vals[leader])):,}{cfg.get('unit', '')}" + (f"  ·  {sub}" if sub else "")
+            vf = font(44 if V else 40, False)
+            while d.textlength(vt, font=vf) > hx1 - hx0 - 40:
+                vf = font(vf.size - 2, False)
+            d.text((cx, hy1 - 42), vt, font=vf, fill=(245, 158, 11, 255), anchor="mm")
             if 0 < sec - leader_change_t < 0.35 and n > 5:
                 d.rounded_rectangle([hx0, hy0, hx1, hy1], radius=36, outline=(255, 255, 255, int(220 * (1 - (sec - leader_change_t) / 0.35))), width=8)
         elif leader:
