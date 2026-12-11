@@ -190,7 +190,7 @@ def main(cfg_path, out):
         title_y, sub_y = 110, 175
     else:
         hero = (1240, 230, W - 70, 860)
-        bars = (70, 230, 1180, 930)
+        bars = tuple(cfg.get("bars_box", (70, 230, 1180, 930)))
         year_xy = (W - 80, 1000)
         tline = (70, 1010, 1180)
         title_y, sub_y = 70, 130

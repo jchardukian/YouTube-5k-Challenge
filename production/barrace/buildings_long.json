@@ -478,5 +478,11 @@
  ],
  "sec_per_year": 1.5,
  "start_year": 1930,
- "hook_sec": 4
+ "hook_sec": 4,
+ "bars_box": [
+  70,
+  290,
+  1180,
+  960
+ ]
 }
