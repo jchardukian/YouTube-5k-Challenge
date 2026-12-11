@@ -255,6 +255,17 @@ def main(cfg_path, out):
             ph = Image.alpha_composite(ph, Image.composite(shade, Image.new("RGBA", ph.size, (0, 0, 0, 0)), ph.getchannel("A")))
             ph.putalpha(Image.eval(ph.getchannel("A"), lambda v: int(v * k)))
             img.paste(ph, (hx0 + 8, hy0 + 8), ph)
+            if cfg.get("hero_flag_badge") and ent[leader].get("flag"):
+                fbw, fbh = (150, 100) if V else (132, 88)
+                fb = rounded(flag(leader, yr, fbw, fbh), 10)
+                sh = Image.new("RGBA", (fbw + 24, fbh + 24), (0, 0, 0, 0))
+                ImageDraw.Draw(sh).rounded_rectangle([12, 14, fbw + 12, fbh + 14], radius=12, fill=(0, 0, 0, 150))
+                sh = sh.filter(ImageFilter.GaussianBlur(6))
+                fx_, fy_ = hx0 + 28, hy0 + 40
+                img.paste(sh, (fx_ - 12, fy_ - 12), sh)
+                fb.putalpha(Image.eval(fb.getchannel("A"), lambda v: int(v * k)))
+                img.paste(fb, (fx_, fy_), fb)
+                ImageDraw.Draw(img, "RGBA").rounded_rectangle([fx_, fy_, fx_ + fbw, fy_ + fbh], radius=10, outline=(255, 255, 255, int(200 * k)), width=3)
             d = ImageDraw.Draw(img, "RGBA")
             d.rounded_rectangle([cx - 70, hy0 - 26, cx + 70, hy0 + 26], radius=26, fill=(245, 158, 11, 255))
             d.text((cx, hy0), "#1 NOW", font=font(30), fill=(17, 24, 39), anchor="mm")
