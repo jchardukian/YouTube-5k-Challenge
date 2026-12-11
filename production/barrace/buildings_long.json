@@ -98,9 +98,11 @@
   },
   "msu": {
    "label": "Moscow State University",
-   "flag": "flags/Russia.png",
+   "flag": "flags/USSR.png",
    "color": "#a855f7",
-   "sub": "Moscow"
+   "sub": "Moscow",
+   "flag_after": "flags/Russia.png",
+   "switch_year": 1992
   },
   "liberty28": {
    "label": "28 Liberty Street",
@@ -174,9 +176,11 @@
   },
   "boc_hk": {
    "label": "Bank of China Tower",
-   "flag": "flags/Hong_Kong.png",
+   "flag": "flags/British_Hong_Kong.png",
    "color": "#f43f5e",
-   "sub": "Hong Kong"
+   "sub": "Hong Kong",
+   "flag_after": "flags/Hong_Kong.png",
+   "switch_year": 1997
   },
   "usbank": {
    "label": "U.S. Bank Tower",
@@ -192,9 +196,11 @@
   },
   "centralplaza": {
    "label": "Central Plaza",
-   "flag": "flags/Hong_Kong.png",
+   "flag": "flags/British_Hong_Kong.png",
    "color": "#f43f5e",
-   "sub": "Hong Kong"
+   "sub": "Hong Kong",
+   "flag_after": "flags/Hong_Kong.png",
+   "switch_year": 1997
   },
   "boa_atl": {
    "label": "Bank of America Plaza",
