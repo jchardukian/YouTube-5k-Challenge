@@ -233,3 +233,12 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
   - Pitch Drop (bEIzRjxqk3Y)
   - Balloonfest (-e-evQHVBR8)
 - **Kola**: hit the limit again (the cap appears to be 10 uploads per 24 h). Retry scheduled for Dec 11 23:30 UTC.
+
+## 2026-12-11 bar race series (Claude)
+- Uploaded and scheduled on YouTube (publish-queue run 2026-12-11 ~23:35Z), all OK:
+  - Kola Short (Jan 6 18:00Z); Space race Short v5 (Dec 24 01:00Z) + long (Jan 5 23:00Z)
+  - Tallest buildings Short v2 (Dec 26 18:00Z) + long (Jan 12 23:00Z): photo + country-flag badge per #1; Burj Khalifa photo CC0 (owner accepted UAE no-FoP risk)
+  - Fastest humans Short (Dec 30 18:00Z) + long (Jan 19 23:00Z): real photos only, no icons
+- TikTok (Buffer) posts scheduled for all three bar race Shorts, pointing at the final files on media-p8.
+- All bar races now end with an animated follow button (2.4 s hold on Shorts).
+- Pending: owner to connect Son of a Story to vidIQ for retention data (only "The Bible Lived" is connected; 20 credits left, 150 renew Jan 6). Next race candidates: astronauts by time in space, nuclear warheads, largest cities.
