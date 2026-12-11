@@ -1,0 +1,21 @@
+{
+ "video": "L-SPD1.mp4",
+ "thumbnail": "L-SPD1-thumb.jpg",
+ "captions": null,
+ "title": "The Fastest Humans Have Ever Gone (1923-2026)",
+ "description": "Every crewed speed record by vehicle type: cars, trains, boats, motorcycles, planes, rocket planes and spacecraft. Race planes lead until Chuck Yeager breaks the sound barrier, rocket planes take over, then Yuri Gagarin reaches orbit. Apollo 10 set the human speed record in 1969, and Artemis II fell 204 km/h short in 2026.\n\nWhich record surprised you?\n\nRecords: Wikipedia lists of land, rail, water, motorcycle and flight airspeed records; List of X-15 flights; Apollo 8, Apollo 10 and Artemis II articles. Crewed vehicles only. Spacecraft speeds are relative to Earth. Gagarin's speed is approximate (derived from Vostok 1's orbit). The Bell X-1 records were not official FAI records.\nPhotos: NASA, US Air Force, NACA and San Diego Air & Space Museum archives (public domain); Supermarine S.6 (L'Aérophile, 1929, public domain); Macchi M.C.72 (public domain, Italy); Gloster Meteor by Chris Phutully, CC BY 2.0; Messerschmitt Me 209 (Polish Aviation Museum) by Bergfalke2, CC BY-SA 3.0; Gagarin before launch, Mil.ru / RIA Novosti, CC BY 4.0. Photos cropped.\nMusic: original score.",
+ "tags": [
+  "fastest humans",
+  "speed records",
+  "apollo 10",
+  "artemis ii",
+  "x-15",
+  "sound barrier",
+  "land speed record",
+  "bar chart race",
+  "data visualization"
+ ],
+ "release": "media-p8",
+ "categoryId": "27",
+ "contains_synthetic_media": true
+}

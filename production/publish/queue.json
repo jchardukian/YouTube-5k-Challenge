@@ -233,6 +233,22 @@
   {
    "slug": "br1-space-long",
    "publish_at": "2027-01-05T23:00:00Z"
+  },
+  {
+   "slug": "bld1-short",
+   "publish_at": "2026-12-26T18:00:00Z"
+  },
+  {
+   "slug": "bld1-long",
+   "publish_at": "2027-01-12T23:00:00Z"
+  },
+  {
+   "slug": "spd1-short",
+   "publish_at": "2026-12-30T18:00:00Z"
+  },
+  {
+   "slug": "spd1-long",
+   "publish_at": "2027-01-19T23:00:00Z"
   }
  ],
  "updates": [
