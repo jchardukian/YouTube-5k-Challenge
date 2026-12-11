@@ -150,6 +150,12 @@
    "hold": 0.6
   },
   {
+   "year": 1973,
+   "text": "The USSR retakes the lead by ONE object",
+   "entity": "Russia",
+   "hold": 1.0
+  },
+  {
    "year": 1991,
    "text": "The Soviet Union dissolves",
    "entity": "Russia",
@@ -166,7 +172,22 @@
    "text": "SpaceX starts launching Starlink",
    "photo": "photos/starlink.jpg",
    "hold": 0.8
+  },
+  {
+   "year": 2020,
+   "text": "The USA takes the lead for good",
+   "entity": "United States",
+   "hold": 1.0
   }
  ],
- "music_seed": 31
+ "music_seed": 31,
+ "cold_open": {
+  "from": 2015,
+  "to": 2021,
+  "sec": 2.2,
+  "rewind_sec": 0.7
+ },
+ "cold_text": "The lead changed hands 3 times. Once by a single satellite.",
+ "fast_until": 1966,
+ "fast_spy": 0.25
 }

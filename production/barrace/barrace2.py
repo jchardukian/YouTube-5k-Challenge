@@ -132,17 +132,33 @@ def main(cfg_path, out):
             photos[ev["photo"]] = Image.open(os.path.join(base, ev["photo"])).convert("RGB")
 
     # timeline
-    tl = []
-    per = int(spy * fps)
+    tl, tags = [], []
+    co = cfg.get("cold_open")
+    if co:  # start on a full, moving board near the climax, then rewind to the start
+        N = int(co["sec"] * fps)
+        for k in range(N):
+            tl.append((co["from"] - y0) + (co["to"] - co["from"]) * k / N)
+            tags.append("cold")
+        R = int(co.get("rewind_sec", 0.6) * fps)
+        for k in range(R):
+            tl.append((co["to"] - y0) * (1 - ease((k + 1) / R)))
+            tags.append("rewind")
     ev_by_year = {ev["year"]: ev for ev in events}
     for i in range(n_years + 1):
         if i > 0:
+            yy = y0 + i
+            per = int((cfg.get("fast_spy", spy) if yy <= cfg.get("fast_until", 0) else spy) * fps)
             for k in range(per):
                 tl.append(i - 1 + (k + 1) / per)
+                tags.append(None)
         y = y0 + i
         if y in ev_by_year:
-            tl += [float(i)] * int(ev_by_year[y].get("hold", 0.8) * fps)
-    tl += [float(n_years)] * int(cfg.get("outro_sec", 4) * fps)
+            hold = int(ev_by_year[y].get("hold", 0.8) * fps)
+            tl += [float(i)] * hold
+            tags += [None] * hold
+    oc = int(cfg.get("outro_sec", 4) * fps)
+    tl += [float(n_years)] * oc
+    tags += ["outro"] * oc
 
     bg, stars = starfield(W, H)
     # layout
@@ -175,7 +191,7 @@ def main(cfg_path, out):
         ranked = sorted((e for e in vals if vals[e] > 0), key=lambda e: -vals[e])
         shown = ranked[:top]
         vmax = vals[shown[0]] if shown else 1
-        vmax_s = vmax if vmax_s is None else vmax_s + (vmax - vmax_s) * 0.15
+        vmax_s = vmax if (vmax_s is None or tags[n] == 'rewind') else max(vmax, vmax_s + (vmax - vmax_s) * 0.15)
         img = bg.copy()
         d = ImageDraw.Draw(img, "RGBA")
         for (sx, sy, sr, ph) in stars:
@@ -189,8 +205,8 @@ def main(cfg_path, out):
         d.text((W // 2, sub_y), cfg.get("subtitle", ""), font=font(30 if V else 28, False), fill=(170, 180, 205), anchor="mm")
         # hero: current leader
         leader = shown[0] if shown else None
-        if leader != leader_prev:
-            leader_change_t = sec
+        if leader != leader_prev and tags[n] != "rewind":
+            leader_change_t = sec if leader_prev is not None else -99
             leader_prev_old = leader_prev
             leader_prev = leader
         k = ease((sec - leader_change_t) / 0.6)
@@ -225,7 +241,7 @@ def main(cfg_path, out):
         for e in shown:
             r = shown.index(e)
             cur = smooth.get(e, float(r) if n == 0 else float(top))
-            cur += (r - cur) * 0.22
+            cur += (r - cur) * (1.0 if tags[n] == "rewind" else 0.22)
             smooth[e] = cur
         for e in sorted(shown, key=lambda e: -smooth[e]):
             cur = smooth[e]
@@ -258,6 +274,14 @@ def main(cfg_path, out):
                 d.text((x0 + bw + 14, yc), f"{int(round(vals[e])):,}", font=font(32 if V else 28, False), fill=(230, 235, 245), anchor="lm")
             else:
                 d.text((x0 + bw + 14, yc), f"{name}  {int(round(vals[e])):,}", font=font(30 if V else 26, False), fill=(230, 235, 245), anchor="lm")
+        if tags[n] == "rewind":
+            bx0_, by0_, bx1_, by1_ = bars
+            d.rectangle([0, by0_ - 20, W, by1_ + 20], fill=(5, 8, 20, 150))
+            cy_ = (by0_ + by1_) // 2
+            bt = f"REWIND TO {y0}"
+            bw_ = d.textlength(bt, font=font(58)) / 2 + 60
+            d.rounded_rectangle([W // 2 - bw_, cy_ - 70, W // 2 + bw_, cy_ + 70], radius=36, fill=(245, 158, 11, 235))
+            d.text((W // 2, cy_), bt, font=font(58), fill=(17, 24, 39), anchor="mm")
         # year + timeline
         d.text(year_xy, str(yr), font=font(150 if V else 110), fill=(255, 255, 255, 60), anchor="rm")
         tx0, ty, tx1 = tline
@@ -270,9 +294,11 @@ def main(cfg_path, out):
         d.text((W // 2, H - (40 if V else 28)), cfg.get("source", ""), font=font(22, False), fill=(120, 130, 155), anchor="mm")
         # hook / event / outro card
         msg, photo, ev_flag = None, None, None
-        if t < cfg.get("hook_years", 3):
+        if tags[n] in ("cold", "rewind"):
+            msg = cfg.get("cold_text")
+        elif not co and t < cfg.get("hook_years", 3):
             msg = cfg.get("hook")
-        elif n >= len(tl) - int(cfg.get("outro_sec", 4) * fps):
+        elif tags[n] == "outro":
             msg = cfg.get("outro")
         else:
             for ev in events:
