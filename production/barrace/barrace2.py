@@ -167,7 +167,11 @@ def main(cfg_path, out):
     for i in range(sy - y0, n_years + 1):
         if i > sy - y0:
             yy = y0 + i
-            per = int((cfg.get("fast_spy", spy) if yy <= cfg.get("fast_until", 0) else spy) * fps)
+            spy_y = cfg.get("fast_spy", spy) if yy <= cfg.get("fast_until", 0) else spy
+            for a_, b_, v_ in cfg.get("spy_ranges", []):
+                if a_ <= yy <= b_:
+                    spy_y = v_
+            per = int(spy_y * fps)
             for k in range(per):
                 tl.append(i - 1 + (k + 1) / per)
                 tags.append("hook" if len(tl) <= len(tags) + hook_n and sum(1 for g in tags if g == "hook") < hook_n and not co else None)
@@ -235,9 +239,13 @@ def main(cfg_path, out):
         pd = ImageDraw.Draw(panel)
         pd.rounded_rectangle([0, 0, panel.width - 1, panel.height - 1], radius=36, fill=(255, 255, 255, 18), outline=(255, 255, 255, 60), width=2)
         img.paste(panel, (hx0, hy0), panel)
-        if leader and ent.get(leader, {}).get("photo") and os.path.exists(os.path.join(base, ent[leader]["photo"])):
+        hp, hsub = (ent.get(leader, {}).get("photo"), ent.get(leader, {}).get("sub", "")) if leader else (None, "")
+        if leader and ent[leader].get("eras"):
+            era = [e_ for e_ in ent[leader]["eras"] if e_[0] <= yr] or ent[leader]["eras"][:1]
+            hsub, hp = era[-1][1], (era[-1][2] or ent[leader].get("hero_icon"))
+        if leader and hp and os.path.exists(os.path.join(base, hp)):
             cx = (hx0 + hx1) // 2
-            ph = hero_photo(ent[leader]["photo"], hx1 - hx0 - 16, hy1 - hy0 - 16)
+            ph = hero_photo(hp, hx1 - hx0 - 16, hy1 - hy0 - 16)
             gr = Image.new("L", (1, ph.height), 0)
             for yy in range(ph.height):
                 gr.putpixel((0, yy), int(235 * max(0, (yy - ph.height * 0.55) / (ph.height * 0.45)) ** 1.2))
@@ -252,7 +260,7 @@ def main(cfg_path, out):
             while d.textlength(label(leader, yr).upper(), font=nf) > hx1 - hx0 - 40:
                 nf = font(nf.size - 2)
             d.text((cx, hy1 - 100), label(leader, yr).upper(), font=nf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
-            sub = ent[leader].get("sub", "")
+            sub = hsub
             d.text((cx, hy1 - 42), f"{int(round(vals[leader])):,}{cfg.get('unit', '')}" + (f"  ·  {sub}" if sub else ""), font=font(44 if V else 40, False), fill=(245, 158, 11, 255), anchor="mm")
             if 0 < sec - leader_change_t < 0.35 and n > 5:
                 d.rounded_rectangle([hx0, hy0, hx1, hy1], radius=36, outline=(255, 255, 255, int(220 * (1 - (sec - leader_change_t) / 0.35))), width=8)
@@ -298,7 +306,7 @@ def main(cfg_path, out):
             d.text((bx0 + 22, yc), str(shown.index(e) + 1), font=font(34), fill=(150, 160, 190), anchor="mm")
             img.paste(fimg, (int(fx), int(yc - fh / 2)), fimg)
             x0 = fx + fw + 16
-            maxw = bx1 - x0 - 150
+            maxw = bx1 - x0 - cfg.get("value_pad", 150)
             bw = max(12, int(maxw * vals[e] / vmax_s))
             grad = Image.new("RGBA", (bw, int(yb - yt)))
             ga = np.zeros((grad.height, bw, 4), np.uint8)

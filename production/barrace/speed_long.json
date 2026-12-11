@@ -1,0 +1,670 @@
+{
+ "csv": "data_speed.csv",
+ "value_col": "delta",
+ "start": 1899,
+ "end": 2026,
+ "fps": 30,
+ "unit": " km/h",
+ "title": "THE FASTEST HUMANS HAVE EVER GONE",
+ "subtitle": "Speed record for each type of crewed vehicle",
+ "source": "Wikipedia record lists \u00b7 Space speeds relative to Earth \u00b7 Photos: NASA, USAF, Commons",
+ "hook": "No human has gone faster since 1969. Watch what happens.",
+ "outro": "Uncrewed, the Parker Solar Probe hit 690,000 km/h (relative to the Sun).",
+ "outro_sec": 6,
+ "music_seed": 53,
+ "entities": {
+  "car": {
+   "label": "Car",
+   "flag": "icons/car.png",
+   "color": "#ef4444",
+   "eras": [
+    [
+     1899,
+     "La Jamais Contente",
+     null
+    ],
+    [
+     1902,
+     "Mors Z",
+     null
+    ],
+    [
+     1903,
+     "Gobron-Brilli\u00e9",
+     null
+    ],
+    [
+     1904,
+     "Darracq",
+     null
+    ],
+    [
+     1905,
+     "Darracq",
+     null
+    ],
+    [
+     1906,
+     "Stanley Rocket (steam)",
+     null
+    ],
+    [
+     1922,
+     "Sunbeam 350HP",
+     null
+    ],
+    [
+     1924,
+     "Sunbeam 350HP",
+     null
+    ],
+    [
+     1925,
+     "Sunbeam 350HP",
+     null
+    ],
+    [
+     1926,
+     "Babs",
+     null
+    ],
+    [
+     1927,
+     "Sunbeam 1000hp",
+     null
+    ],
+    [
+     1928,
+     "Triplex Special",
+     null
+    ],
+    [
+     1929,
+     "Golden Arrow",
+     null
+    ],
+    [
+     1931,
+     "Blue Bird",
+     null
+    ],
+    [
+     1932,
+     "Blue Bird",
+     null
+    ],
+    [
+     1933,
+     "Blue Bird",
+     null
+    ],
+    [
+     1935,
+     "Blue Bird",
+     null
+    ],
+    [
+     1937,
+     "Thunderbolt",
+     null
+    ],
+    [
+     1938,
+     "Thunderbolt",
+     null
+    ],
+    [
+     1939,
+     "Railton Special",
+     null
+    ],
+    [
+     1947,
+     "Railton Mobil Special",
+     null
+    ],
+    [
+     1963,
+     "Spirit of America",
+     null
+    ],
+    [
+     1964,
+     "Green Monster",
+     null
+    ],
+    [
+     1965,
+     "Spirit of America",
+     null
+    ],
+    [
+     1970,
+     "Blue Flame",
+     null
+    ],
+    [
+     1983,
+     "Thrust2",
+     null
+    ],
+    [
+     1997,
+     "ThrustSSC",
+     null
+    ]
+   ],
+   "hero_icon": "icons_t/car.jpg"
+  },
+  "rail": {
+   "label": "Train",
+   "flag": "icons/rail.png",
+   "color": "#3b82f6",
+   "eras": [
+    [
+     1903,
+     "AEG electric railcar",
+     null
+    ],
+    [
+     1955,
+     "SNCF BB 9004",
+     null
+    ],
+    [
+     1974,
+     "LIMRV",
+     null
+    ],
+    [
+     1990,
+     "TGV Atlantique",
+     null
+    ],
+    [
+     2003,
+     "MLX01 maglev",
+     null
+    ],
+    [
+     2015,
+     "L0 Series maglev",
+     null
+    ]
+   ],
+   "hero_icon": "icons_t/rail.jpg"
+  },
+  "boat": {
+   "label": "Boat",
+   "flag": "icons/boat.png",
+   "color": "#06b6d4",
+   "eras": [
+    [
+     1903,
+     "Arrow",
+     null
+    ],
+    [
+     1911,
+     "Maple Leaf III",
+     null
+    ],
+    [
+     1919,
+     "HD-4",
+     null
+    ],
+    [
+     1920,
+     "Miss America",
+     null
+    ],
+    [
+     1921,
+     "Miss America II",
+     null
+    ],
+    [
+     1924,
+     "Farman Hydroglider",
+     null
+    ],
+    [
+     1928,
+     "Miss America VII",
+     null
+    ],
+    [
+     1929,
+     "Miss America VII",
+     null
+    ],
+    [
+     1930,
+     "Miss England II",
+     null
+    ],
+    [
+     1931,
+     "Miss England II",
+     null
+    ],
+    [
+     1932,
+     "Miss America X",
+     null
+    ],
+    [
+     1937,
+     "Blue Bird K3",
+     null
+    ],
+    [
+     1938,
+     "Blue Bird K3",
+     null
+    ],
+    [
+     1939,
+     "Blue Bird K4",
+     null
+    ],
+    [
+     1950,
+     "Slo-Mo-Shun IV",
+     null
+    ],
+    [
+     1952,
+     "Slo-Mo-Shun IV",
+     null
+    ],
+    [
+     1955,
+     "Bluebird K7",
+     null
+    ],
+    [
+     1964,
+     "Bluebird K7",
+     null
+    ],
+    [
+     1967,
+     "Hustler",
+     null
+    ],
+    [
+     1977,
+     "Spirit of Australia",
+     null
+    ],
+    [
+     1978,
+     "Spirit of Australia",
+     null
+    ]
+   ],
+   "hero_icon": "icons_t/boat.jpg"
+  },
+  "moto": {
+   "label": "Motorcycle",
+   "flag": "icons/moto.png",
+   "color": "#f97316",
+   "eras": [
+    [
+     1920,
+     "Indian",
+     null
+    ],
+    [
+     1924,
+     "Brough Superior",
+     null
+    ],
+    [
+     1930,
+     "Zenith-JAP",
+     null
+    ],
+    [
+     1936,
+     "BMW Type 255",
+     null
+    ],
+    [
+     1956,
+     "NSU Delphin III",
+     null
+    ],
+    [
+     1962,
+     "Triumph streamliner",
+     null
+    ],
+    [
+     1966,
+     "Gyronaut X-1",
+     null
+    ],
+    [
+     1975,
+     "Yamaha Silver Bird",
+     null
+    ],
+    [
+     1978,
+     "Lightning Bolt",
+     null
+    ],
+    [
+     1990,
+     "Easyriders streamliner",
+     null
+    ],
+    [
+     2006,
+     "Ack Attack",
+     null
+    ],
+    [
+     2010,
+     "Ack Attack",
+     null
+    ]
+   ],
+   "hero_icon": "icons_t/moto.jpg"
+  },
+  "plane": {
+   "label": "Airplane",
+   "flag": "icons/plane.png",
+   "color": "#a855f7",
+   "eras": [
+    [
+     1906,
+     "Santos-Dumont 14-bis",
+     null
+    ],
+    [
+     1907,
+     "Voisin-Farman I",
+     null
+    ],
+    [
+     1909,
+     "Bl\u00e9riot XI",
+     null
+    ],
+    [
+     1910,
+     "Bl\u00e9riot",
+     null
+    ],
+    [
+     1911,
+     "Nieuport IIN",
+     null
+    ],
+    [
+     1912,
+     "Deperdussin Monocoque",
+     null
+    ],
+    [
+     1913,
+     "Deperdussin Monocoque",
+     null
+    ],
+    [
+     1920,
+     "Nieuport-Delage 29V",
+     null
+    ],
+    [
+     1921,
+     "Nieuport-Delage Sesquiplan",
+     null
+    ],
+    [
+     1922,
+     "Curtiss R",
+     null
+    ],
+    [
+     1923,
+     "Curtiss R2C",
+     "photos_s/r2c.jpg"
+    ],
+    [
+     1927,
+     "Macchi M.52",
+     null
+    ],
+    [
+     1928,
+     "Macchi M.52bis",
+     null
+    ],
+    [
+     1929,
+     "Supermarine S.6",
+     null
+    ],
+    [
+     1931,
+     "Supermarine S.6B",
+     "photos_s/s6b.jpg"
+    ],
+    [
+     1933,
+     "Macchi M.C.72",
+     "photos_s/mc72.jpg"
+    ],
+    [
+     1934,
+     "Macchi M.C.72",
+     "photos_s/mc72.jpg"
+    ],
+    [
+     1939,
+     "Messerschmitt Me 209",
+     null
+    ],
+    [
+     1945,
+     "Gloster Meteor",
+     "photos_s/meteor.jpg"
+    ],
+    [
+     1946,
+     "Gloster Meteor",
+     "photos_s/meteor.jpg"
+    ],
+    [
+     1947,
+     "Douglas Skystreak",
+     null
+    ],
+    [
+     1948,
+     "F-86 Sabre",
+     null
+    ],
+    [
+     1952,
+     "F-86D Sabre",
+     null
+    ],
+    [
+     1953,
+     "F-100 Super Sabre",
+     null
+    ],
+    [
+     1955,
+     "F-100C Super Sabre",
+     null
+    ],
+    [
+     1956,
+     "Fairey Delta 2",
+     null
+    ],
+    [
+     1957,
+     "F-101A Voodoo",
+     null
+    ],
+    [
+     1958,
+     "YF-104A Starfighter",
+     null
+    ],
+    [
+     1959,
+     "F-106 Delta Dart",
+     null
+    ],
+    [
+     1961,
+     "F4H Phantom II",
+     null
+    ],
+    [
+     1962,
+     "Mikoyan Ye-166",
+     null
+    ],
+    [
+     1965,
+     "Lockheed YF-12A",
+     null
+    ],
+    [
+     1976,
+     "SR-71 Blackbird",
+     null
+    ]
+   ],
+   "hero_icon": "icons_t/plane.jpg"
+  },
+  "rocketplane": {
+   "label": "Rocket plane",
+   "flag": "icons/rocketplane.png",
+   "color": "#eab308",
+   "eras": [
+    [
+     1947,
+     "Bell X-1",
+     "photos_s/x1.jpg"
+    ],
+    [
+     1953,
+     "Bell X-1A",
+     null
+    ],
+    [
+     1956,
+     "Bell X-2",
+     "photos_s/x2.jpg"
+    ],
+    [
+     1961,
+     "X-15",
+     "photos_s/x15.jpg"
+    ],
+    [
+     1962,
+     "X-15",
+     "photos_s/x15.jpg"
+    ],
+    [
+     1966,
+     "X-15",
+     "photos_s/x15.jpg"
+    ],
+    [
+     1967,
+     "X-15",
+     "photos_s/x15.jpg"
+    ]
+   ],
+   "hero_icon": "icons_t/rocketplane.jpg"
+  },
+  "space": {
+   "label": "Spacecraft",
+   "flag": "icons/space.png",
+   "color": "#22c55e",
+   "eras": [
+    [
+     1961,
+     "Vostok 1 (Gagarin)",
+     null
+    ],
+    [
+     1968,
+     "Apollo 8",
+     "photos_s/apollo8crew.jpg"
+    ],
+    [
+     1969,
+     "Apollo 10",
+     "photos_s/apollo10.jpg"
+    ]
+   ],
+   "hero_icon": "icons_t/space.jpg"
+  }
+ },
+ "events": [
+  {
+   "year": 1947,
+   "text": "Chuck Yeager breaks the sound barrier in the Bell X-1",
+   "entity": "rocketplane"
+  },
+  {
+   "year": 1961,
+   "text": "Yuri Gagarin orbits Earth at about 28,000 km/h",
+   "entity": "space"
+  },
+  {
+   "year": 1969,
+   "text": "Apollo 10: 39,897 km/h. Still the human speed record",
+   "entity": "space",
+   "hold": 1.2
+  },
+  {
+   "year": 1997,
+   "text": "ThrustSSC: the first car to break the sound barrier",
+   "entity": "car"
+  },
+  {
+   "year": 2026,
+   "text": "Artemis II: 39,693 km/h, 204 km/h short of the record",
+   "entity": "space",
+   "hold": 1.4,
+   "photo": "photos_s/artemis2launch.jpg"
+  }
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "sec_per_year": 1.2,
+ "top": 7,
+ "start_year": 1903,
+ "hook_sec": 4,
+ "spy_ranges": [
+  [
+   1971,
+   2025,
+   0.4
+  ]
+ ],
+ "bars_box": [
+  70,
+  290,
+  1180,
+  960
+ ],
+ "value_pad": 230
+}
