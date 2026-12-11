@@ -306,10 +306,13 @@ def main(cfg_path, out):
             yc = (yt + yb) / 2
             col = hexrgb(ent.get(e, {}).get("color", "#3b82f6"))
             fx = bx0 + 56
-            fimg = rounded(flag(e, yr, fw, fh), 8)
             d.text((bx0 + 22, yc), str(shown.index(e) + 1), font=font(34), fill=(150, 160, 190), anchor="mm")
-            img.paste(fimg, (int(fx), int(yc - fh / 2)), fimg)
-            x0 = fx + fw + 16
+            if cfg.get("no_icons"):
+                x0 = fx
+            else:
+                fimg = rounded(flag(e, yr, fw, fh), 8)
+                img.paste(fimg, (int(fx), int(yc - fh / 2)), fimg)
+                x0 = fx + fw + 16
             maxw = bx1 - x0 - cfg.get("value_pad", 150)
             bw = max(12, int(maxw * vals[e] / vmax_s))
             grad = Image.new("RGBA", (bw, int(yb - yt)))

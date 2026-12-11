@@ -103,14 +103,14 @@ plane,1920-02-07,275.264,Nieuport-Delage 29V,,List of flight airspeed records
 plane,1921-09-26,330.275,Nieuport-Delage Sesquiplan,,List of flight airspeed records
 plane,1922-10-13,358.836,Curtiss R,,List of flight airspeed records
 plane,1923-11-02,417.07,Curtiss R2C,photos_s/r2c.jpg,List of flight airspeed records
-plane,1927-11-04,479.290,Macchi M.52,,List of flight airspeed records
-plane,1928-03-30,512.776,Macchi M.52bis,,List of flight airspeed records
-plane,1929-09-12,575.5,Supermarine S.6,,List of flight airspeed records
+plane,1927-11-04,479.290,Macchi M.52,photos_s/m52.jpg,List of flight airspeed records
+plane,1928-03-30,512.776,Macchi M.52bis,photos_s/m52.jpg,List of flight airspeed records
+plane,1929-09-12,575.5,Supermarine S.6,photos_s/s6.jpg,List of flight airspeed records
 plane,1931-09-13,655.8,Supermarine S.6B,photos_s/s6b.jpg,List of flight airspeed records
 plane,1933-04-10,682.078,Macchi M.C.72,photos_s/mc72.jpg,List of flight airspeed records
 plane,1934-10-23,709.209,Macchi M.C.72,photos_s/mc72.jpg,List of flight airspeed records
 plane,1939-03-30,746.60,Heinkel He 100,,List of flight airspeed records
-plane,1939-04-26,755.138,Messerschmitt Me 209,,List of flight airspeed records
+plane,1939-04-26,755.138,Messerschmitt Me 209,photos_s/me209.jpg,List of flight airspeed records
 plane,1945-11-07,975.9,Gloster Meteor,photos_s/meteor.jpg,List of flight airspeed records
 plane,1946-09-07,990.79,Gloster Meteor,photos_s/meteor.jpg,List of flight airspeed records
 plane,1947-06-19,1003.60,Lockheed P-80R,,List of flight airspeed records
@@ -136,7 +136,7 @@ plane,1965-05-01,3331.5,Lockheed YF-12A,,List of flight airspeed records
 plane,1976-07-28,3529.6,SR-71 Blackbird,,List of flight airspeed records
 rocketplane,1947-10-14,1078,Bell X-1,photos_s/x1.jpg,List of flight airspeed records (not an FAI record)
 rocketplane,1947-11-06,1434,Bell X-1,photos_s/x1.jpg,List of flight airspeed records (not an FAI record)
-rocketplane,1953-12-12,2610,Bell X-1A,,Bell X-1 article (Mach 2.44)
+rocketplane,1953-12-12,2610,Bell X-1A,photos_s/x1a.jpg,Bell X-1 article (Mach 2.44)
 rocketplane,1956-07-23,3050,Bell X-2,photos_s/x2.jpg,Bell X-2 article
 rocketplane,1956-09-27,3370,Bell X-2,photos_s/x2.jpg,Bell X-2 article
 rocketplane,1961-03-07,4675,X-15,photos_s/x15.jpg,List of X-15 flights (2905 mph)
@@ -145,6 +145,6 @@ rocketplane,1961-11-09,6587,X-15,photos_s/x15.jpg,List of X-15 flights (4093 mph
 rocketplane,1962-06-27,6605,X-15,photos_s/x15.jpg,List of X-15 flights (4104 mph)
 rocketplane,1966-11-18,6840,X-15,photos_s/x15.jpg,List of X-15 flights (4250 mph)
 rocketplane,1967-10-03,7274,X-15,photos_s/x15.jpg,North American X-15 article (4520 mph)
-space,1961-04-12,28000,Vostok 1 (Gagarin),,Derived: orbital speed from Vostok 1 orbit 181x327 km (vis-viva ~7.8 km/s); shown as 'about 28,000'
+space,1961-04-12,28000,Vostok 1 (Gagarin),photos_s/gagarin.jpg,Derived: orbital speed from Vostok 1 orbit 181x327 km (vis-viva ~7.8 km/s); shown as about 28000
 space,1968-12-21,38959,Apollo 8,photos_s/apollo8crew.jpg,Apollo 8 article: TLI 10822 m/s record relative to Earth
 space,1969-05-26,39897,Apollo 10,photos_s/apollo10.jpg,Apollo 10 article (relative to Earth)

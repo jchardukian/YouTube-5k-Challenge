@@ -153,8 +153,7 @@
      "ThrustSSC",
      null
     ]
-   ],
-   "hero_icon": "icons_t/car.jpg"
+   ]
   },
   "rail": {
    "label": "Train",
@@ -191,8 +190,7 @@
      "L0 Series maglev",
      null
     ]
-   ],
-   "hero_icon": "icons_t/rail.jpg"
+   ]
   },
   "boat": {
    "label": "Boat",
@@ -304,8 +302,7 @@
      "Spirit of Australia",
      null
     ]
-   ],
-   "hero_icon": "icons_t/boat.jpg"
+   ]
   },
   "moto": {
    "label": "Motorcycle",
@@ -372,8 +369,7 @@
      "Ack Attack",
      null
     ]
-   ],
-   "hero_icon": "icons_t/moto.jpg"
+   ]
   },
   "plane": {
    "label": "Airplane",
@@ -438,17 +434,17 @@
     [
      1927,
      "Macchi M.52",
-     null
+     "photos_s/m52.jpg"
     ],
     [
      1928,
      "Macchi M.52bis",
-     null
+     "photos_s/m52.jpg"
     ],
     [
      1929,
      "Supermarine S.6",
-     null
+     "photos_s/s6.jpg"
     ],
     [
      1931,
@@ -468,7 +464,7 @@
     [
      1939,
      "Messerschmitt Me 209",
-     null
+     "photos_s/me209.jpg"
     ],
     [
      1945,
@@ -545,8 +541,7 @@
      "SR-71 Blackbird",
      null
     ]
-   ],
-   "hero_icon": "icons_t/plane.jpg"
+   ]
   },
   "rocketplane": {
    "label": "Rocket plane",
@@ -561,7 +556,7 @@
     [
      1953,
      "Bell X-1A",
-     null
+     "photos_s/x1a.jpg"
     ],
     [
      1956,
@@ -588,8 +583,7 @@
      "X-15",
      "photos_s/x15.jpg"
     ]
-   ],
-   "hero_icon": "icons_t/rocketplane.jpg"
+   ]
   },
   "space": {
    "label": "Spacecraft",
@@ -599,7 +593,7 @@
     [
      1961,
      "Vostok 1 (Gagarin)",
-     null
+     "photos_s/gagarin.jpg"
     ],
     [
      1968,
@@ -611,8 +605,7 @@
      "Apollo 10",
      "photos_s/apollo10.jpg"
     ]
-   ],
-   "hero_icon": "icons_t/space.jpg"
+   ]
   }
  },
  "events": [
@@ -666,5 +659,6 @@
   1010,
   800
  ],
- "value_pad": 230
+ "value_pad": 230,
+ "no_icons": true
 }
