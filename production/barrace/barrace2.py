@@ -212,6 +212,8 @@ def main(cfg_path, out):
         a = ease(t - i0)
         vals = {e: c[i0] + (c[i1] - c[i0]) * a for e, c in cum.items()}
         yr = y0 + int(round(t)) if t - i0 > 0.5 else y0 + i0
+        if cfg.get("year_label") == "ceil":
+            yr = y0 + int(np.ceil(t - 1e-6))
         ranked = sorted((e for e in vals if vals[e] > 0), key=lambda e: -vals[e])
         shown = ranked[:top]
         vmax = vals[shown[0]] if shown else 1

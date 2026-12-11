@@ -612,28 +612,26 @@
   {
    "year": 1947,
    "text": "Chuck Yeager breaks the sound barrier in the Bell X-1",
-   "entity": "rocketplane"
+   "photo": "photos_s/x1.jpg"
   },
   {
    "year": 1961,
    "text": "Yuri Gagarin orbits Earth at about 28,000 km/h",
-   "entity": "space"
+   "photo": "photos_s/gagarin.jpg"
   },
   {
    "year": 1969,
    "text": "Apollo 10: 39,897 km/h. Still the human speed record",
-   "entity": "space",
-   "hold": 1.2
+   "hold": 1.2,
+   "photo": "photos_s/apollo10.jpg"
   },
   {
    "year": 1997,
-   "text": "ThrustSSC: the first car to break the sound barrier",
-   "entity": "car"
+   "text": "ThrustSSC: the first car to break the sound barrier"
   },
   {
    "year": 2026,
    "text": "Artemis II: 39,693 km/h, 204 km/h short of the record",
-   "entity": "space",
    "hold": 1.4,
    "photo": "photos_s/artemis2launch.jpg"
   }
@@ -660,5 +658,6 @@
   960
  ],
  "value_pad": 230,
- "no_icons": true
+ "no_icons": true,
+ "year_label": "ceil"
 }
