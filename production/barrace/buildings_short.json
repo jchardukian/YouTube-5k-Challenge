@@ -8,7 +8,7 @@
  "unit": " m",
  "title": "THE WORLD'S TALLEST BUILDINGS",
  "subtitle": "Top 8 by architectural height, as each was completed",
- "source": "Heights: CTBUH via Wikipedia \u00b7 Photos: Wikimedia Commons (credits in description)",
+ "source": "Heights: CTBUH via Wikipedia \u00b7 Photos: Wikimedia Commons, CC BY/BY-SA (credits in description)",
  "hook": "New York held #1 for over 60 years. Watch who takes it.",
  "outro": "Saudi Arabia is building one to pass 1,000 m. Will it ever be beaten?",
  "outro_sec": 4,
@@ -275,8 +275,7 @@
    "label": "Burj Khalifa",
    "flag": "flags/United_Arab_Emirates.png",
    "color": "#10b981",
-   "sub": "Dubai",
-   "photo": "photos_b/burj.jpg"
+   "sub": "Dubai"
   },
   "icc": {
    "label": "ICC Hong Kong",
@@ -409,6 +408,24 @@
    "flag": "flags/Poland.png",
    "color": "#ec4899",
    "sub": "Warsaw"
+  },
+  "terminal": {
+   "label": "Terminal Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Cleveland"
+  },
+  "chanin": {
+   "label": "Chanin Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "municipal": {
+   "label": "Municipal Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
   }
  },
  "events": [
@@ -429,7 +446,7 @@
   },
   {
    "year": 1998,
-   "text": "Asia takes the top spot for the first time",
+   "text": "First #1 outside the US since 1894",
    "entity": "petronas1"
   },
   {
@@ -461,5 +478,11 @@
  ],
  "sec_per_year": 0.36,
  "start_year": 1930,
- "hook_sec": 2.6
+ "hook_sec": 2.6,
+ "hero_box": [
+  70,
+  232,
+  1010,
+  800
+ ]
 }

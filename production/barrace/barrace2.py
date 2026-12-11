@@ -129,7 +129,7 @@ def main(cfg_path, out):
 
     def flag(e, yr, w, h):
         m = ent.get(e, {})
-        f = m.get("flag_after") if m.get("switch_year") and yr >= m["switch_year"] else m.get("flag")
+        f = m.get("flag_after") if m.get("flag_after") and m.get("switch_year") and yr >= m["switch_year"] else m.get("flag")
         k = (f, w, h)
         if k not in flag_cache:
             if f and os.path.exists(os.path.join(base, f)):
@@ -183,7 +183,7 @@ def main(cfg_path, out):
     bg, stars = starfield(W, H)
     # layout
     if V:
-        hero = (90, 260, W - 90, 800)          # leader panel box
+        hero = tuple(cfg.get("hero_box", (90, 260, W - 90, 800)))  # leader panel box
         bars = (60, 1000, W - 60, 1660)
         year_xy = (W - 70, 1760)
         tline = (90, 1800, W - 90)
@@ -237,18 +237,23 @@ def main(cfg_path, out):
         img.paste(panel, (hx0, hy0), panel)
         if leader and ent.get(leader, {}).get("photo") and os.path.exists(os.path.join(base, ent[leader]["photo"])):
             cx = (hx0 + hx1) // 2
-            ph = hero_photo(ent[leader]["photo"], hx1 - hx0 - 24, hy1 - hy0 - 190)
+            ph = hero_photo(ent[leader]["photo"], hx1 - hx0 - 16, hy1 - hy0 - 16)
+            gr = Image.new("L", (1, ph.height), 0)
+            for yy in range(ph.height):
+                gr.putpixel((0, yy), int(235 * max(0, (yy - ph.height * 0.55) / (ph.height * 0.45)) ** 1.2))
+            shade = Image.new("RGBA", ph.size, (5, 8, 20, 255)); shade.putalpha(gr.resize(ph.size))
+            ph = Image.alpha_composite(ph, Image.composite(shade, Image.new("RGBA", ph.size, (0, 0, 0, 0)), ph.getchannel("A")))
             ph.putalpha(Image.eval(ph.getchannel("A"), lambda v: int(v * k)))
-            img.paste(ph, (hx0 + 12, hy0 + 12), ph)
+            img.paste(ph, (hx0 + 8, hy0 + 8), ph)
             d = ImageDraw.Draw(img, "RGBA")
             d.rounded_rectangle([cx - 70, hy0 - 26, cx + 70, hy0 + 26], radius=26, fill=(245, 158, 11, 255))
             d.text((cx, hy0), "#1 NOW", font=font(30), fill=(17, 24, 39), anchor="mm")
             nf = font(56 if V else 50)
             while d.textlength(label(leader, yr).upper(), font=nf) > hx1 - hx0 - 40:
                 nf = font(nf.size - 2)
-            d.text((cx, hy1 - 118), label(leader, yr).upper(), font=nf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
+            d.text((cx, hy1 - 100), label(leader, yr).upper(), font=nf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
             sub = ent[leader].get("sub", "")
-            d.text((cx, hy1 - 52), f"{int(round(vals[leader])):,}{cfg.get('unit', '')}" + (f"  ·  {sub}" if sub else ""), font=font(44 if V else 40, False), fill=(245, 158, 11, 255), anchor="mm")
+            d.text((cx, hy1 - 42), f"{int(round(vals[leader])):,}{cfg.get('unit', '')}" + (f"  ·  {sub}" if sub else ""), font=font(44 if V else 40, False), fill=(245, 158, 11, 255), anchor="mm")
             if 0 < sec - leader_change_t < 0.35 and n > 5:
                 d.rounded_rectangle([hx0, hy0, hx1, hy1], radius=36, outline=(255, 255, 255, int(220 * (1 - (sec - leader_change_t) / 0.35))), width=8)
         elif leader:
@@ -272,7 +277,7 @@ def main(cfg_path, out):
             while d.textlength(label(leader, yr).upper(), font=lf) > hx1 - hx0 - 40:
                 lf = font(lf.size - 2)
             d.text((cx, hy1 - 120), label(leader, yr).upper(), font=lf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
-            d.text((cx, hy1 - 50), f"{int(round(vals[leader])):,}", font=font(52 if V else 46, False), fill=(245, 158, 11, 255), anchor="mm")
+            d.text((cx, hy1 - 50), f"{int(round(vals[leader])):,}{cfg.get('unit', '')}", font=font(52 if V else 46, False), fill=(245, 158, 11, 255), anchor="mm")
             if 0 < sec - leader_change_t < 0.35 and n > 5:
                 d.rounded_rectangle([hx0, hy0, hx1, hy1], radius=36, outline=(255, 255, 255, int(220 * (1 - (sec - leader_change_t) / 0.35))), width=8)
         # bars
