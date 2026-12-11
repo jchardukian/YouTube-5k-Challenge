@@ -109,6 +109,24 @@ def main(cfg_path, out):
 
     flag_cache = {}
 
+    photo_cache = {}
+
+    def hero_photo(path, w, h):
+        if (path, w, h) not in photo_cache:
+            src = Image.open(os.path.join(base, path)).convert("RGB")
+            s1 = max(w / src.width, h / src.height)
+            bg = src.resize((int(src.width * s1) + 1, int(src.height * s1) + 1), Image.LANCZOS)
+            bg = bg.crop(((bg.width - w) // 2, (bg.height - h) // 2, (bg.width - w) // 2 + w, (bg.height - h) // 2 + h))
+            bg = bg.filter(ImageFilter.GaussianBlur(22)).point(lambda v: int(v * 0.55))
+            s2 = min(w / src.width, h / src.height)
+            fg = src.resize((max(1, int(src.width * s2)), max(1, int(src.height * s2))), Image.LANCZOS)
+            bg.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
+            m = Image.new("L", (w, h), 0)
+            ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=28, fill=255)
+            bg = bg.convert("RGBA"); bg.putalpha(m)
+            photo_cache[(path, w, h)] = bg
+        return photo_cache[(path, w, h)].copy()
+
     def flag(e, yr, w, h):
         m = ent.get(e, {})
         f = m.get("flag_after") if m.get("switch_year") and yr >= m["switch_year"] else m.get("flag")
@@ -217,7 +235,23 @@ def main(cfg_path, out):
         pd = ImageDraw.Draw(panel)
         pd.rounded_rectangle([0, 0, panel.width - 1, panel.height - 1], radius=36, fill=(255, 255, 255, 18), outline=(255, 255, 255, 60), width=2)
         img.paste(panel, (hx0, hy0), panel)
-        if leader:
+        if leader and ent.get(leader, {}).get("photo") and os.path.exists(os.path.join(base, ent[leader]["photo"])):
+            cx = (hx0 + hx1) // 2
+            ph = hero_photo(ent[leader]["photo"], hx1 - hx0 - 24, hy1 - hy0 - 190)
+            ph.putalpha(Image.eval(ph.getchannel("A"), lambda v: int(v * k)))
+            img.paste(ph, (hx0 + 12, hy0 + 12), ph)
+            d = ImageDraw.Draw(img, "RGBA")
+            d.rounded_rectangle([cx - 70, hy0 - 26, cx + 70, hy0 + 26], radius=26, fill=(245, 158, 11, 255))
+            d.text((cx, hy0), "#1 NOW", font=font(30), fill=(17, 24, 39), anchor="mm")
+            nf = font(56 if V else 50)
+            while d.textlength(label(leader, yr).upper(), font=nf) > hx1 - hx0 - 40:
+                nf = font(nf.size - 2)
+            d.text((cx, hy1 - 118), label(leader, yr).upper(), font=nf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
+            sub = ent[leader].get("sub", "")
+            d.text((cx, hy1 - 52), f"{int(round(vals[leader])):,}{cfg.get('unit', '')}" + (f"  ·  {sub}" if sub else ""), font=font(44 if V else 40, False), fill=(245, 158, 11, 255), anchor="mm")
+            if 0 < sec - leader_change_t < 0.35 and n > 5:
+                d.rounded_rectangle([hx0, hy0, hx1, hy1], radius=36, outline=(255, 255, 255, int(220 * (1 - (sec - leader_change_t) / 0.35))), width=8)
+        elif leader:
             pw = int((hx1 - hx0) * 0.62)
             ph_ = int(pw * 2 / 3)
             fl = wave(flag(leader, yr, pw, ph_), sec)
@@ -234,7 +268,10 @@ def main(cfg_path, out):
             d = ImageDraw.Draw(img, "RGBA")
             d.rounded_rectangle([cx - 70, hy0 - 26, cx + 70, hy0 + 26], radius=26, fill=(245, 158, 11, 255))
             d.text((cx, hy0), "#1 NOW", font=font(30), fill=(17, 24, 39), anchor="mm")
-            d.text((cx, hy1 - 120), label(leader, yr).upper(), font=font(64 if V else 56), fill=(255, 255, 255, int(255 * k)), anchor="mm")
+            lf = font(64 if V else 56)
+            while d.textlength(label(leader, yr).upper(), font=lf) > hx1 - hx0 - 40:
+                lf = font(lf.size - 2)
+            d.text((cx, hy1 - 120), label(leader, yr).upper(), font=lf, fill=(255, 255, 255, int(255 * k)), anchor="mm")
             d.text((cx, hy1 - 50), f"{int(round(vals[leader])):,}", font=font(52 if V else 46, False), fill=(245, 158, 11, 255), anchor="mm")
             if 0 < sec - leader_change_t < 0.35 and n > 5:
                 d.rounded_rectangle([hx0, hy0, hx1, hy1], radius=36, outline=(255, 255, 255, int(220 * (1 - (sec - leader_change_t) / 0.35))), width=8)
@@ -273,9 +310,9 @@ def main(cfg_path, out):
             nf = font(32 if V else 28)
             if d.textlength(name, font=nf) + 30 < bw:
                 d.text((x0 + 18, yc), name, font=nf, fill="white", anchor="lm")
-                d.text((x0 + bw + 14, yc), f"{int(round(vals[e])):,}", font=font(32 if V else 28, False), fill=(230, 235, 245), anchor="lm")
+                d.text((x0 + bw + 14, yc), f"{int(round(vals[e])):,}{cfg.get('unit', '')}", font=font(32 if V else 28, False), fill=(230, 235, 245), anchor="lm")
             else:
-                d.text((x0 + bw + 14, yc), f"{name}  {int(round(vals[e])):,}", font=font(30 if V else 26, False), fill=(230, 235, 245), anchor="lm")
+                d.text((x0 + bw + 14, yc), f"{name}  {int(round(vals[e])):,}{cfg.get('unit', '')}", font=font(30 if V else 26, False), fill=(230, 235, 245), anchor="lm")
         if tags[n] == "rewind":
             bx0_, by0_, bx1_, by1_ = bars
             d.rectangle([0, by0_ - 20, W, by1_ + 20], fill=(5, 8, 20, 150))

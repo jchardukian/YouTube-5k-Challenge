@@ -1,0 +1,465 @@
+{
+ "csv": "data_buildings.csv",
+ "value_col": "height_delta",
+ "start": 1899,
+ "end": 2025,
+ "fps": 30,
+ "top": 10,
+ "unit": " m",
+ "title": "THE WORLD'S TALLEST BUILDINGS",
+ "subtitle": "Top 10 by architectural height, as each was completed",
+ "source": "Heights: CTBUH via Wikipedia \u00b7 Photos: Wikimedia Commons (credits in description)",
+ "hook": "New York held #1 for over 60 years. Watch who takes it.",
+ "outro": "Saudi Arabia is building one to pass 1,000 m. Will it ever be beaten?",
+ "outro_sec": 6,
+ "music_seed": 47,
+ "entities": {
+  "philly": {
+   "label": "Philadelphia City Hall",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Philadelphia"
+  },
+  "parkrow": {
+   "label": "Park Row Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "singer": {
+   "label": "Singer Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "metlife_tower": {
+   "label": "Met Life Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "woolworth": {
+   "label": "Woolworth Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York",
+   "photo": "photos_b/woolworth.jpg"
+  },
+  "wall40": {
+   "label": "40 Wall Street",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York",
+   "photo": "photos_b/wall40.jpg"
+  },
+  "chrysler": {
+   "label": "Chrysler Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York",
+   "photo": "photos_b/chrysler.jpg"
+  },
+  "grandcentral1": {
+   "label": "One Grand Central Place",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "esb": {
+   "label": "Empire State Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York",
+   "photo": "photos_b/esb.jpg"
+  },
+  "exchange20": {
+   "label": "20 Exchange Place",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "fifth500": {
+   "label": "500 Fifth Avenue",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "pine70": {
+   "label": "70 Pine Street",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "rock30": {
+   "label": "30 Rockefeller Plaza",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "msu": {
+   "label": "Moscow State University",
+   "flag": "flags/Russia.png",
+   "color": "#a855f7",
+   "sub": "Moscow"
+  },
+  "liberty28": {
+   "label": "28 Liberty Street",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "panam": {
+   "label": "MetLife Building",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "hancock": {
+   "label": "John Hancock Center",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago"
+  },
+  "ussteel": {
+   "label": "U.S. Steel Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Pittsburgh"
+  },
+  "wtc1": {
+   "label": "WTC North Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York",
+   "photo": "photos_b/wtc.jpg"
+  },
+  "wtc2": {
+   "label": "WTC South Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "aon": {
+   "label": "Aon Center",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago"
+  },
+  "sears": {
+   "label": "Sears Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago",
+   "switch_year": 2009,
+   "label_after": "Willis Tower",
+   "photo": "photos_b/sears.jpg"
+  },
+  "fcp": {
+   "label": "First Canadian Place",
+   "flag": "flags/Canada.png",
+   "color": "#dc2626",
+   "sub": "Toronto"
+  },
+  "jpm_houston": {
+   "label": "JPMorgan Chase Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Houston"
+  },
+  "franklin": {
+   "label": "Franklin Center",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago"
+  },
+  "boc_hk": {
+   "label": "Bank of China Tower",
+   "flag": "flags/Hong_Kong.png",
+   "color": "#f43f5e",
+   "sub": "Hong Kong"
+  },
+  "usbank": {
+   "label": "U.S. Bank Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Los Angeles"
+  },
+  "pru2": {
+   "label": "Two Prudential Plaza",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago"
+  },
+  "centralplaza": {
+   "label": "Central Plaza",
+   "flag": "flags/Hong_Kong.png",
+   "color": "#f43f5e",
+   "sub": "Hong Kong"
+  },
+  "boa_atl": {
+   "label": "Bank of America Plaza",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Atlanta"
+  },
+  "shunhing": {
+   "label": "Shun Hing Square",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Shenzhen"
+  },
+  "citic_gz": {
+   "label": "CITIC Plaza",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Guangzhou"
+  },
+  "tc85": {
+   "label": "T&C Tower",
+   "flag": "flags/Taiwan.png",
+   "color": "#6366f1",
+   "sub": "Kaohsiung"
+  },
+  "petronas1": {
+   "label": "Petronas Tower 1",
+   "flag": "flags/Malaysia.png",
+   "color": "#f59e0b",
+   "sub": "Kuala Lumpur",
+   "photo": "photos_b/petronas.jpg"
+  },
+  "petronas2": {
+   "label": "Petronas Tower 2",
+   "flag": "flags/Malaysia.png",
+   "color": "#f59e0b",
+   "sub": "Kuala Lumpur",
+   "photo": "photos_b/petronas.jpg"
+  },
+  "jinmao": {
+   "label": "Jin Mao Tower",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Shanghai"
+  },
+  "emirates": {
+   "label": "Emirates Office Tower",
+   "flag": "flags/United_Arab_Emirates.png",
+   "color": "#10b981",
+   "sub": "Dubai"
+  },
+  "ifc2": {
+   "label": "Two IFC",
+   "flag": "flags/Hong_Kong.png",
+   "color": "#f43f5e",
+   "sub": "Hong Kong"
+  },
+  "taipei101": {
+   "label": "Taipei 101",
+   "flag": "flags/Taiwan.png",
+   "color": "#6366f1",
+   "sub": "Taipei",
+   "photo": "photos_b/taipei101.jpg"
+  },
+  "swfc": {
+   "label": "Shanghai World Financial Center",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Shanghai"
+  },
+  "trump_chi": {
+   "label": "Trump Tower Chicago",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago"
+  },
+  "burj": {
+   "label": "Burj Khalifa",
+   "flag": "flags/United_Arab_Emirates.png",
+   "color": "#10b981",
+   "sub": "Dubai",
+   "photo": "photos_b/burj.jpg"
+  },
+  "icc": {
+   "label": "International Commerce Centre",
+   "flag": "flags/Hong_Kong.png",
+   "color": "#f43f5e",
+   "sub": "Hong Kong"
+  },
+  "zifeng": {
+   "label": "Zifeng Tower",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Nanjing"
+  },
+  "gzifc": {
+   "label": "Guangzhou IFC",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Guangzhou"
+  },
+  "kk100": {
+   "label": "KK100",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Shenzhen"
+  },
+  "abraj": {
+   "label": "Makkah Clock Royal Tower",
+   "flag": "flags/Saudi_Arabia.png",
+   "color": "#16a34a",
+   "sub": "Mecca"
+  },
+  "princess": {
+   "label": "Princess Tower",
+   "flag": "flags/United_Arab_Emirates.png",
+   "color": "#10b981",
+   "sub": "Dubai"
+  },
+  "owtc": {
+   "label": "One World Trade Center",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "shanghai": {
+   "label": "Shanghai Tower",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Shanghai"
+  },
+  "ctf_gz": {
+   "label": "Guangzhou CTF Finance Centre",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Guangzhou"
+  },
+  "pingan": {
+   "label": "Ping An Finance Centre",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Shenzhen"
+  },
+  "lotte": {
+   "label": "Lotte World Tower",
+   "flag": "flags/South_Korea.png",
+   "color": "#0ea5e9",
+   "sub": "Seoul"
+  },
+  "citic_bj": {
+   "label": "CITIC Tower",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Beijing"
+  },
+  "landmark81": {
+   "label": "Landmark 81",
+   "flag": "flags/Vietnam.png",
+   "color": "#eab308",
+   "sub": "Ho Chi Minh City"
+  },
+  "ctf_tj": {
+   "label": "Tianjin CTF Finance Centre",
+   "flag": "flags/China.png",
+   "color": "#ef4444",
+   "sub": "Tianjin"
+  },
+  "lakhta": {
+   "label": "Lakhta Center",
+   "flag": "flags/Russia.png",
+   "color": "#a855f7",
+   "sub": "St Petersburg"
+  },
+  "cpt": {
+   "label": "Central Park Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "merdeka": {
+   "label": "Merdeka 118",
+   "flag": "flags/Malaysia.png",
+   "color": "#f59e0b",
+   "sub": "Kuala Lumpur"
+  },
+  "chase_chi": {
+   "label": "Chase Tower",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Chicago"
+  },
+  "transamerica": {
+   "label": "Transamerica Pyramid",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "San Francisco"
+  },
+  "wellsfargo_hou": {
+   "label": "Wells Fargo Plaza",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "Houston"
+  },
+  "wall1": {
+   "label": "1 Wall Street",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6",
+   "sub": "New York"
+  },
+  "palace": {
+   "label": "Palace of Culture",
+   "flag": "flags/Poland.png",
+   "color": "#ec4899",
+   "sub": "Warsaw"
+  }
+ },
+ "events": [
+  {
+   "year": 1931,
+   "text": "Empire State Building takes #1, and holds it 41 years",
+   "entity": "esb"
+  },
+  {
+   "year": 1972,
+   "text": "The World Trade Center finally beats it",
+   "entity": "wtc1"
+  },
+  {
+   "year": 1974,
+   "text": "Chicago's Sears Tower ends New York's reign",
+   "entity": "sears"
+  },
+  {
+   "year": 1998,
+   "text": "Asia takes the top spot for the first time",
+   "entity": "petronas1"
+  },
+  {
+   "year": 2001,
+   "text": "The Twin Towers are lost on 9/11",
+   "entity": "wtc1",
+   "hold": 0.6
+  },
+  {
+   "year": 2004,
+   "text": "Taipei 101 passes 500 m",
+   "entity": "taipei101"
+  },
+  {
+   "year": 2010,
+   "text": "Burj Khalifa: 828 m, 63% taller than #2",
+   "entity": "burj",
+   "hold": 1.2
+  },
+  {
+   "year": 2023,
+   "text": "Merdeka 118 becomes the new #2",
+   "entity": "merdeka"
+  }
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "sec_per_year": 1.5,
+ "start_year": 1930,
+ "hook_sec": 4
+}
