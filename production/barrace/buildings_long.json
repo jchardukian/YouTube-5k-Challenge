@@ -281,7 +281,8 @@
    "label": "Burj Khalifa",
    "flag": "flags/United_Arab_Emirates.png",
    "color": "#10b981",
-   "sub": "Dubai"
+   "sub": "Dubai",
+   "photo": "photos_b/burj.jpg"
   },
   "icc": {
    "label": "International Commerce Centre",
