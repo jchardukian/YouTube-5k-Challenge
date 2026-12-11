@@ -118,7 +118,7 @@ def main(cfg_path, out):
                 im = Image.open(os.path.join(base, f)).convert("RGB")
                 s = max(w / im.width, h / im.height)
                 im = im.resize((int(im.width * s + 1), int(im.height * s + 1)), Image.LANCZOS)
-                im = im.crop(((im.width - w) // 2, (im.height - h) // 2, (im.width - w) // 2 + w, (im.height - h) // 2 + h))
+                im = im.crop((0, (im.height - h) // 2, w, (im.height - h) // 2 + h))  # left-anchored: keeps cantons/emblems
             else:
                 im = Image.new("RGB", (w, h), hexrgb(m.get("color", "#3b82f6")))
                 ImageDraw.Draw(im).text((w // 2, h // 2), m.get("badge", label(e, yr)[:3].upper()), font=font(int(h * 0.42)), fill="white", anchor="mm")
@@ -147,11 +147,11 @@ def main(cfg_path, out):
     bg, stars = starfield(W, H)
     # layout
     if V:
-        hero = (90, 300, W - 90, 860)          # leader panel box
-        bars = (60, 930, W - 60, 1640)
+        hero = (90, 260, W - 90, 800)          # leader panel box
+        bars = (60, 1000, W - 60, 1660)
         year_xy = (W - 70, 1760)
         tline = (90, 1800, W - 90)
-        title_y, sub_y = 120, 190
+        title_y, sub_y = 110, 175
     else:
         hero = (1240, 230, W - 70, 860)
         bars = (70, 230, 1180, 930)
@@ -182,7 +182,10 @@ def main(cfg_path, out):
             al = int(140 + 110 * math.sin(sec * 2 + ph))
             d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=(255, 255, 255, al))
         # title
-        d.text((W // 2, title_y), cfg["title"], font=font(66 if V else 58), fill="white", anchor="mm")
+        tf = font(66 if V else 58)
+        while d.textlength(cfg["title"], font=tf) > W - 100:
+            tf = font(tf.size - 2)
+        d.text((W // 2, title_y), cfg["title"], font=tf, fill="white", anchor="mm")
         d.text((W // 2, sub_y), cfg.get("subtitle", ""), font=font(30 if V else 28, False), fill=(170, 180, 205), anchor="mm")
         # hero: current leader
         leader = shown[0] if shown else None
@@ -245,7 +248,7 @@ def main(cfg_path, out):
                 ga[:, xx, :3] = c
             ga[:, :, 3] = 255
             ga[: max(2, grad.height // 3), :, :3] = np.clip(ga[: max(2, grad.height // 3), :, :3].astype(int) + 35, 0, 255)
-            grad = rounded(Image.fromarray(ga, "RGBA"), int((yb - yt) / 2.6))
+            grad = rounded(Image.fromarray(ga, "RGBA"), max(2, min(int((yb - yt) / 2.6), bw // 2 - 1)))
             img.paste(grad, (int(x0), int(yt)), grad)
             d = ImageDraw.Draw(img, "RGBA")
             name = label(e, yr)
@@ -287,11 +290,11 @@ def main(cfg_path, out):
             pic = None
             if photo and photo in photos:
                 p = photos[photo]
-                ph2 = 150 if V else 120
+                ph2 = 120 if V else 120
                 s = ph2 / p.height
                 pic = rounded(p.resize((int(p.width * s), ph2), Image.LANCZOS), 14)
             elif ev_flag:
-                pic = rounded(flag(ev_flag, yr, 180 if V else 150, 120 if V else 100), 12)
+                pic = rounded(flag(ev_flag, yr, 165 if V else 150, 110 if V else 100), 12)
             nf = font(40 if V else 34)
             text_w = cw - 60 - (pic.width + 24 if pic else 0)
             lines, line = [], ""
@@ -315,7 +318,7 @@ def main(cfg_path, out):
                 cd.text((tx, chh / 2 - (len(lines) - 1) * 26 + li * 52), ln, font=nf, fill=(17, 24, 39), anchor="lm")
             yy = cy0 if V else cy0
             if V:
-                yy = hero[3] - chh - 20
+                yy = hero[3] + 18 + max(0, (170 - chh) // 2)
             img.paste(card, (cx0, int(yy)), card)
         img.save(f"{work}/f{n:05d}.png")
     total = len(tl) / fps
