@@ -211,13 +211,6 @@
   }
  ],
  "music_seed": 32,
- "cold_open": {
-  "from": 2015,
-  "to": 2021,
-  "sec": 2.2,
-  "rewind_sec": 0.7
- },
- "cold_text": "The lead changed hands 3 times. Once by a single satellite.",
  "fast_until": 1966,
  "fast_spy": 1.2
 }

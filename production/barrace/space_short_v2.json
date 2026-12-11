@@ -25,7 +25,7 @@
  "title": "WHO SENT THE MOST TO SPACE?",
  "subtitle": "Satellites, probes & spacecraft launched, by country",
  "source": "Data: UNOOSA via Our World in Data (CC BY 4.0) \u00b7 Photos: NASA, SpaceX (public domain)",
- "hook": "1957: the space race begins. Watch who takes the lead.",
+ "hook": "USA vs USSR. The lead flips twice. Once by a single satellite.",
  "hook_years": 2.5,
  "outro": "One country pulled away. Did you expect this?",
  "outro_sec": 4,
@@ -126,30 +126,6 @@
  },
  "events": [
   {
-   "year": 1957,
-   "text": "Sputnik, the first satellite",
-   "photo": "photos/sputnik.jpg",
-   "hold": 0.6
-  },
-  {
-   "year": 1961,
-   "text": "First human in space",
-   "entity": "Russia",
-   "hold": 0.6
-  },
-  {
-   "year": 1969,
-   "text": "Apollo 11 lands on the Moon",
-   "entity": "United States",
-   "hold": 0.6
-  },
-  {
-   "year": 1970,
-   "text": "China's first satellite",
-   "entity": "China",
-   "hold": 0.6
-  },
-  {
    "year": 1973,
    "text": "The USSR retakes the lead by ONE object",
    "entity": "Russia",
@@ -181,13 +157,6 @@
   }
  ],
  "music_seed": 31,
- "cold_open": {
-  "from": 2015,
-  "to": 2021,
-  "sec": 2.2,
-  "rewind_sec": 0.7
- },
- "cold_text": "The lead changed hands 3 times. Once by a single satellite.",
- "fast_until": 1966,
- "fast_spy": 0.25
+ "start_year": 1968,
+ "hook_sec": 2.6
 }

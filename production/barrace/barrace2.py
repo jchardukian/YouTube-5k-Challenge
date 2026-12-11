@@ -144,13 +144,15 @@ def main(cfg_path, out):
             tl.append((co["to"] - y0) * (1 - ease((k + 1) / R)))
             tags.append("rewind")
     ev_by_year = {ev["year"]: ev for ev in events}
-    for i in range(n_years + 1):
-        if i > 0:
+    sy = cfg.get("start_year", y0)
+    hook_n = int(cfg.get("hook_sec", 0) * fps)
+    for i in range(sy - y0, n_years + 1):
+        if i > sy - y0:
             yy = y0 + i
             per = int((cfg.get("fast_spy", spy) if yy <= cfg.get("fast_until", 0) else spy) * fps)
             for k in range(per):
                 tl.append(i - 1 + (k + 1) / per)
-                tags.append(None)
+                tags.append("hook" if len(tl) <= len(tags) + hook_n and sum(1 for g in tags if g == "hook") < hook_n and not co else None)
         y = y0 + i
         if y in ev_by_year:
             hold = int(ev_by_year[y].get("hold", 0.8) * fps)
@@ -296,7 +298,7 @@ def main(cfg_path, out):
         msg, photo, ev_flag = None, None, None
         if tags[n] in ("cold", "rewind"):
             msg = cfg.get("cold_text")
-        elif not co and t < cfg.get("hook_years", 3):
+        elif tags[n] == "hook" or (not co and not hook_n and t < cfg.get("hook_years", 3)):
             msg = cfg.get("hook")
         elif tags[n] == "outro":
             msg = cfg.get("outro")
