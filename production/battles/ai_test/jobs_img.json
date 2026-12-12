@@ -1,0 +1,6 @@
+{"jobs": [
+ {"name": "cannae_aerial_img", "model": "fal-ai/nano-banana-2", "est_cost": 0.08,
+  "params": {"prompt": "Vertical 9:16 aerial drone view high above a vast dusty plain in southern Italy, 216 BC. A gigantic dense rectangle of tens of thousands of Roman legionaries with red shields and bronze helmets fills the middle of the frame, pressing forward; on both long sides and the front, tens of thousands of Carthaginian soldiers in tan and dark armour form a horseshoe around them, and a line of cavalry closes in behind. Thousands of individually visible 3D soldier figures, like a massive epic battle simulator game render, bright sunlight, long shadows, dust clouds. No blood, no text, no logos.", "num_images": 1, "aspect_ratio": "9:16", "resolution": "1K", "output_format": "png"}},
+ {"name": "cannae_ground_img", "model": "fal-ai/nano-banana-2", "est_cost": 0.08,
+  "params": {"prompt": "Vertical 9:16 low ground-level shot on a dusty plain: a sea of thousands of Roman legionaries in red tunics, bronze helmets and big red rectangular shields charging toward the camera, the crowd stretching to the horizon, dust rising, epic 3D battle simulator game render, detailed individual soldiers, cinematic sunlight. No blood, no text, no logos.", "num_images": 1, "aspect_ratio": "9:16", "resolution": "1K", "output_format": "png"}}
+]}
