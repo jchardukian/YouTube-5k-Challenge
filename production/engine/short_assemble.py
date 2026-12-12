@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble a finished vertical Short from an edit decision list (EDL).
 
-  python3 short_assemble.py EDL.json OUT.mp4 [--no-foley]
+  python3 short_assemble.py EDL.json OUT.mp4 [--no-foley] [--force-foley=K]
 
 EDL.json:
 {
@@ -172,7 +172,8 @@ def main():
                               "params": {"prompt": edl["foley_prompt"], "negative_prompt": "music, speech, voices, singing",
                                          "duration": round(b - a, 2), "num_steps": 25}}]}
             json.dump(jobs, open(f"{W}/fj{k}.json", "w"))
-            subprocess.run([sys.executable, os.path.join(HERE, "fal_gen.py"), "run", f"{W}/fj{k}.json", fdir], check=True)
+            force = ["--force", name] if f"--force-foley={k}" in sys.argv else []  # re-run a chunk whose call dropped (may be billed)
+            subprocess.run([sys.executable, os.path.join(HERE, "fal_gen.py"), "run", f"{W}/fj{k}.json", fdir] + force, check=True)
             fv = os.path.join(fdir, name + ".mp4")
             if not os.path.exists(fv):
                 raise SystemExit(f"foley chunk {k} failed; see {fdir}/ledger.jsonl")
