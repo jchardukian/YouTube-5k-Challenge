@@ -15,3 +15,5 @@ production/barrace/photos_s/*.jpg
 production/barrace/out/S-SPD1.mp4
 production/barrace/out/L-SPD1.mp4
 production/battles/out/
+production/battles/ai_test/*.png
+production/battles/ai_test/*.mp4
