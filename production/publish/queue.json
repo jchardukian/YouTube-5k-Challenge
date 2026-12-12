@@ -758,6 +758,16 @@
    "op": "mariana-to-2026-12-29-noon",
    "slug": "p2-sm-mariana",
    "publish_at": "2026-12-29T18:00:00Z"
+  },
+  {
+   "op": "dancingplague-to-2026-12-13T01",
+   "slug": "x4-m8-dancingplague",
+   "publish_at": "2026-12-13T01:00:00Z"
+  },
+  {
+   "op": "kola-to-2026-12-18T01",
+   "slug": "x4-m10-kola",
+   "publish_at": "2026-12-18T01:00:00Z"
   }
  ],
  "retry_note": "2026-12-10T23:15Z upload-limit retry"
