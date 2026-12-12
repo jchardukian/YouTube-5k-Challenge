@@ -1,0 +1,297 @@
+{
+ "narration": {
+  "audio": "audio/N4_01_fast.wav",
+  "alignment": "audio/N4_01_fast_alignment.json",
+  "start": 0.25
+ },
+ "shots": [
+  {
+   "clip": "clips/N4_0.mp4",
+   "in": 0.0,
+   "dur": 3.438
+  },
+  {
+   "clip": "clips/N4_1.mp4",
+   "in": 0.0,
+   "dur": 4.913
+  },
+  {
+   "clip": "clips/N4_2.mp4",
+   "in": 0.0,
+   "dur": 3.075
+  },
+  {
+   "clip": "clips/N4_3.mp4",
+   "in": 0.0,
+   "dur": 2.278
+  },
+  {
+   "clip": "clips/N4_4.mp4",
+   "in": 0.0,
+   "dur": 1.484
+  },
+  {
+   "clip": "clips/N4_5.mp4",
+   "in": 0.0,
+   "dur": 3.547
+  },
+  {
+   "clip": "clips/N4_6.mp4",
+   "in": 0.0,
+   "dur": 1.376
+  },
+  {
+   "clip": "clips/N4_7.mp4",
+   "in": 0.0,
+   "dur": 2.849
+  },
+  {
+   "clip": "clips/N4_8.mp4",
+   "in": 0.0,
+   "dur": 2.934
+  },
+  {
+   "clip": "clips/N4_9.mp4",
+   "in": 0.0,
+   "dur": 1.462
+  },
+  {
+   "clip": "clips/N4_10.mp4",
+   "in": 0.0,
+   "dur": 1.978
+  },
+  {
+   "clip": "clips/N4_11.mp4",
+   "in": 0.0,
+   "dur": 1.516
+  },
+  {
+   "clip": "clips/N4_12.mp4",
+   "in": 0.0,
+   "dur": 3.902
+  },
+  {
+   "clip": "clips/N4_13.mp4",
+   "in": 0.0,
+   "dur": 2.3
+  },
+  {
+   "clip": "clips/N4_14.mp4",
+   "in": 0.0,
+   "dur": 1.29
+  },
+  {
+   "clip": "clips/N4_15.mp4",
+   "in": 0.0,
+   "dur": 2.462
+  },
+  {
+   "clip": "clips/N4_16.mp4",
+   "in": 0.0,
+   "dur": 3.408
+  },
+  {
+   "clip": "clips/N4_17.mp4",
+   "in": 0.0,
+   "dur": 3.418
+  },
+  {
+   "clip": "clips/N4_18.mp4",
+   "in": 0.0,
+   "dur": 1.796
+  },
+  {
+   "clip": "clips/N4_19.mp4",
+   "in": 0.0,
+   "dur": 7.74,
+   "vf": "setpts=1.551*PTS"
+  },
+  {
+   "clip": "clips/N4_20.mp4",
+   "in": 0.0,
+   "dur": 5.322,
+   "vf": "setpts=1.067*PTS"
+  },
+  {
+   "clip": "clips/N4_h3.mp4",
+   "in": 0.0,
+   "dur": 3.225
+  },
+  {
+   "clip": "clips/N4_21.mp4",
+   "in": 0.0,
+   "dur": 2.063
+  },
+  {
+   "clip": "clips/N4_22.mp4",
+   "in": 0.0,
+   "dur": 1.87
+  },
+  {
+   "clip": "clips/N4_23.mp4",
+   "in": 0.0,
+   "dur": 3.14
+  },
+  {
+   "clip": "clips/N4_24.mp4",
+   "in": 0.0,
+   "dur": 6.104,
+   "vf": "setpts=1.223*PTS"
+  }
+ ],
+ "hits": [
+  {
+   "t": 3.318,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 8.231000000000002,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 11.306000000000001,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 13.584000000000001,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 15.068000000000001,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 18.615,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 19.991,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 22.84,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 25.773999999999997,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 27.236,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 29.214,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 30.73,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 34.632000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 36.932,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 38.222,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 40.684000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 44.092000000000006,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.510000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 49.306000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 57.046,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 62.368,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 65.59299999999999,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 67.65599999999999,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 69.526,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 72.666,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ],
+ "caption_replace": [
+  [
+   "eighty-six thousand",
+   "86,000"
+  ],
+  [
+   "fifty thousand",
+   "50,000"
+  ],
+  [
+   "forty-eight and seventy thousand",
+   "48,000-70,000"
+  ],
+  [
+   "six and eight thousand",
+   "6,000-8,000"
+  ],
+  [
+   "fourteen years",
+   "14 YEARS"
+  ],
+  [
+   "two consuls",
+   "2 CONSULS"
+  ]
+ ],
+ "foley_prompt": "ancient battle: thousands of marching feet, armour clinking, horses galloping, war cries in the distance, wind and dust",
+ "music_seed": 164
+}

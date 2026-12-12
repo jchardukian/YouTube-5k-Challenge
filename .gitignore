@@ -17,3 +17,11 @@ production/barrace/out/L-SPD1.mp4
 production/battles/out/
 production/battles/ai_test/*.png
 production/battles/ai_test/*.mp4
+
+# X6 generated media (kept local; finals go to media branches)
+production/pilots/X6-rules/grids/*.png
+production/pilots/X6-rules/kf/*.png
+production/pilots/X6-rules/clips/*.mp4
+production/pilots/X6-rules/clips/*.log
+production/pilots/X6-rules/audio/*_fast*
+production/pilots/X6-rules/out/

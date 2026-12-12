@@ -1,0 +1,273 @@
+{
+ "narration": {
+  "audio": "audio/N2_01_fast.wav",
+  "alignment": "audio/N2_01_fast_alignment.json",
+  "start": 0.25
+ },
+ "shots": [
+  {
+   "clip": "clips/N2_0.mp4",
+   "in": 0.0,
+   "dur": 4.846
+  },
+  {
+   "clip": "clips/N2_h2.mp4",
+   "in": 0.0,
+   "dur": 2.182
+  },
+  {
+   "clip": "clips/N2_1.mp4",
+   "in": 0.0,
+   "dur": 4.032
+  },
+  {
+   "clip": "clips/N2_2.mp4",
+   "in": 0.0,
+   "dur": 1.666
+  },
+  {
+   "clip": "clips/N2_3.mp4",
+   "in": 0.0,
+   "dur": 5.698,
+   "vf": "setpts=1.142*PTS"
+  },
+  {
+   "clip": "clips/N2_4.mp4",
+   "in": 0.0,
+   "dur": 3.16
+  },
+  {
+   "clip": "clips/N2_5.mp4",
+   "in": 0.0,
+   "dur": 4.978
+  },
+  {
+   "clip": "clips/N2_6.mp4",
+   "in": 0.0,
+   "dur": 1.203
+  },
+  {
+   "clip": "clips/N2_7.mp4",
+   "in": 0.0,
+   "dur": 2.935
+  },
+  {
+   "clip": "clips/N2_8.mp4",
+   "in": 0.0,
+   "dur": 2.43
+  },
+  {
+   "clip": "clips/N2_9.mp4",
+   "in": 0.0,
+   "dur": 3.676
+  },
+  {
+   "clip": "clips/N2_10.mp4",
+   "in": 0.0,
+   "dur": 5.526,
+   "vf": "setpts=1.107*PTS"
+  },
+  {
+   "clip": "clips/N2_14.mp4",
+   "in": 0.0,
+   "dur": 1.806
+  },
+  {
+   "clip": "clips/N2_11.mp4",
+   "in": 0.0,
+   "dur": 5.59,
+   "vf": "setpts=1.120*PTS"
+  },
+  {
+   "clip": "clips/N2_12.mp4",
+   "in": 0.0,
+   "dur": 2.848
+  },
+  {
+   "clip": "clips/N2_13.mp4",
+   "in": 0.0,
+   "dur": 2.699
+  },
+  {
+   "clip": "clips/N2_15.mp4",
+   "in": 0.0,
+   "dur": 2.902
+  },
+  {
+   "clip": "clips/N2_16.mp4",
+   "in": 0.0,
+   "dur": 3.268
+  },
+  {
+   "clip": "clips/N2_17.mp4",
+   "in": 0.0,
+   "dur": 2.355
+  },
+  {
+   "clip": "clips/N2_19.mp4",
+   "in": 0.0,
+   "dur": 2.203
+  },
+  {
+   "clip": "clips/N2_20.mp4",
+   "in": 0.0,
+   "dur": 2.311
+  },
+  {
+   "clip": "clips/N2_21.mp4",
+   "in": 0.0,
+   "dur": 3.576
+  }
+ ],
+ "hits": [
+  {
+   "t": 4.726,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 6.9079999999999995,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 10.940000000000001,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 12.606000000000002,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 18.304,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 21.464,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 26.442,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 27.645,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 30.58,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 33.010000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 36.686,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 42.212,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 44.018,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 49.608000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 52.456,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 55.155,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 58.057,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 61.325,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 63.68,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 65.883,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 68.19399999999999,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ],
+ "caption_replace": [
+  [
+   "one thousand seven hundred and forty-six",
+   "1,746"
+  ],
+  [
+   "august 21st 1986",
+   "AUG 21, 1986"
+  ],
+  [
+   "a hundred meters",
+   "100 METERS"
+  ],
+  [
+   "twenty-five meters",
+   "25 METERS"
+  ],
+  [
+   "three hundred thousand tons",
+   "300,000 TONS"
+  ],
+  [
+   "fifty percent",
+   "50%"
+  ],
+  [
+   "fifty kilometers an hour",
+   "50 KM/H"
+  ],
+  [
+   "fifty meters",
+   "50 METERS"
+  ],
+  [
+   "twenty kilometers",
+   "20 KM"
+  ],
+  [
+   "three and a half thousand",
+   "3,500"
+  ]
+ ],
+ "foley_prompt": "quiet African highland night, insects and crickets, water lapping, then a deep gurgling eruption and rushing water, eerie silence",
+ "music_seed": 162
+}

@@ -58,6 +58,26 @@ def words_from_alignment(al, offset):
     return words
 
 
+def replace_caption_phrases(words, rules):
+    """EDL "caption_replace": [["eight meters", "8 M"], ...] shows spoken numbers as digits in the captions.
+    Each phrase is matched case- and punctuation-insensitively and merged into one caption word."""
+    norm = lambda w: w.lower().strip(".,?!:;\"'")
+    for phrase, repl in rules:
+        toks = phrase.lower().split()
+        out, i = [], 0
+        while i < len(words):
+            if [norm(w["w"]) for w in words[i:i + len(toks)]] == toks:
+                last = words[i + len(toks) - 1]
+                tail = last["w"][len(last["w"].rstrip(".,?!:;")):]
+                out.append({"w": repl + tail, "s": words[i]["s"], "e": last["e"]})
+                i += len(toks)
+            else:
+                out.append(words[i])
+                i += 1
+        words = out
+    return words
+
+
 def main():
     edl_path, out = sys.argv[1], sys.argv[2]
     edl = json.load(open(edl_path))
@@ -95,6 +115,7 @@ def main():
     nar = edl["narration"]
     off = nar.get("start", 0.0)
     words = words_from_alignment(json.load(open(P(nar["alignment"]))), off)
+    words = replace_caption_phrases(words, edl.get("caption_replace", []))
     json.dump(words, open(f"{W}/words.json", "w"))
     subprocess.run([sys.executable, os.path.join(HERE, "captions_ass.py"), f"{W}/words.json", f"{W}/cap.ass"],
                    check=True, capture_output=True)
