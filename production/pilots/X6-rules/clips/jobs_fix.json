@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "name": "N1_17",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_17.png",
+   "params": {
+    "prompt": "The intact silver bomber is buffeted by turbulence: it shudders, tilts and sinks sharply, then the pilot levels it out. The pale wall of air passes over it. No fire, no explosion, no smoke, no damage, the plane stays intact. Camera tracks alongside with a little shake. Photorealistic cinematic documentary reconstruction, keep the exact look and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_14.png",
+   "params": {
+    "prompt": "An empty hut doorway at night: a low pale mist slowly creeps in across the floor and rises to knee height, the lantern inside flickers. No people at all, nobody appears, empty room. Static camera with a very slow push in. Photorealistic cinematic documentary reconstruction, keep the exact look and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

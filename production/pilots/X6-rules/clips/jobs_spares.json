@@ -1,0 +1,26 @@
+{
+ "jobs": [
+  {
+   "name": "N2_h2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_h2.png",
+   "params": {
+    "prompt": "A low pale mist slowly pours from the crater lake down the hillside toward the sleeping village. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_h3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_h3.png",
+   "params": {
+    "prompt": "Slow aerial orbit over the Roman army completely surrounded on all sides, dust drifting. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}
