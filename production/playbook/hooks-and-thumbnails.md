@@ -126,3 +126,12 @@ Rule going forward: prefer less-known angles of known events, curiosity titles t
 ### Hook rule (owner, 2026-12-10)
 - Frame 0 must be the most visceral, curiosity-provoking image in the story: extreme close-up, motion toward camera, something unusual mid-action (e.g. a torrent of sperm racing through a tissue tunnel). Never open on a person at a desk, a lab bench, a building exterior or an establishing shot.
 - Body topics stay internal and clinical: cell- and organ-level views are fine; no external genitals or nudity, even in medical style. Age-restricted Shorts lose logged-out and under-18 reach, which kills distribution.
+
+## Owner rule (2026-12-12): get it right the first time, no paid remakes
+- No re-spending on videos already produced. Lessons apply to new videos only.
+- Pre-spend gate for every new Short (all at $0, before any image/video/voice generation):
+  1. Topic proven (competitor or outlier evidence) and fact sheet sourced.
+  2. Script passes research/2026-12-12-why-shorts-hold.md: frame-0 hook shows the subject + why it matters; chronological escalation with a loop line per act; 3+ on-screen numbers; one mechanism beat; closing punchline/loop + "follow for more"; length set by the story (60-120 s for two-act stories).
+  3. Shot list: a new shot every 2-3 s, no reused shots, key object visually accurate (reference image checked), style matched to tone.
+  4. $0 animatic (stills + temp voice) reviewed against the checklist; only then paid generation.
+- Post-render QC before scheduling: same checklist, plus no frozen tail, captions on frame 0.
