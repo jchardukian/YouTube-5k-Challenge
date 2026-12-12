@@ -10,7 +10,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 AUD = os.path.join(HERE, "audio")
 SPEED = 1.08
-OFF = 0.25   # narration starts almost at once: the hook line plays over frame 0
+OFF = 0.0    # narration and captions start on frame 0 (hook line over the hook shot)
 TAIL = 0.9   # picture keeps moving after the last word (no frozen ending)
 
 # (shot, first words of the phrase it starts on), in screen order
