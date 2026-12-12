@@ -1,0 +1,5 @@
+{"jobs": [
+ {"name": "slot_apollo13_nologo", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/next-story/thumbs/slot_apollo13_1.png"],
+  "params": {"prompt": "Edit this image: remove the round logo patch on the chest and the small patch on the shoulder, replacing them with plain white fabric of the same coverall, matching the folds and lighting. Remove any letters or numbers anywhere in the image. Keep everything else exactly identical: same character, face, expression, pose, cabin, window, Moon, lighting, framing and art style.", "num_images": 1, "aspect_ratio": "16:9", "output_format": "png"}}
+]}

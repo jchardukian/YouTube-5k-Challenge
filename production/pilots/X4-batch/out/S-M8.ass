@@ -1,0 +1,121 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,92,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H64000000&,0,0,0,0,100,100,0,0,1,7,3,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.46,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} WOMAN STEPS
+Dialogue: 0,0:00:00.46,0:00:00.75,Cap,,0,0,0,,A {\c&H0040D6FF&\fscx108\fscy108}WOMAN{\c&H00FFFFFF&\fscx100\fscy100} STEPS
+Dialogue: 0,0:00:00.75,0:00:01.04,Cap,,0,0,0,,A WOMAN {\c&H0040D6FF&\fscx108\fscy108}STEPS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.04,0:00:01.28,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}INTO{\c&H00FFFFFF&\fscx100\fscy100} THE STREET
+Dialogue: 0,0:00:01.28,0:00:01.38,Cap,,0,0,0,,INTO {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} STREET
+Dialogue: 0,0:00:01.38,0:00:01.66,Cap,,0,0,0,,INTO THE {\c&H0040D6FF&\fscx108\fscy108}STREET{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.66,0:00:01.77,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100} STARTS TO
+Dialogue: 0,0:00:01.77,0:00:02.06,Cap,,0,0,0,,AND {\c&H0040D6FF&\fscx108\fscy108}STARTS{\c&H00FFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:02.06,0:00:02.18,Cap,,0,0,0,,AND STARTS {\c&H0040D6FF&\fscx108\fscy108}TO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.18,0:00:02.83,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DANCE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.12,0:00:03.43,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DAYS{\c&H00FFFFFF&\fscx100\fscy100} LATER,
+Dialogue: 0,0:00:03.43,0:00:03.73,Cap,,0,0,0,,DAYS {\c&H0040D6FF&\fscx108\fscy108}LATER,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.73,0:00:03.92,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SHE'S{\c&H00FFFFFF&\fscx100\fscy100} STILL
+Dialogue: 0,0:00:03.92,0:00:04.17,Cap,,0,0,0,,SHE'S {\c&H0040D6FF&\fscx108\fscy108}STILL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.17,0:00:04.84,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DANCING,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.94,0:00:05.17,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100} DOZENS OF
+Dialogue: 0,0:00:05.17,0:00:05.55,Cap,,0,0,0,,AND {\c&H0040D6FF&\fscx108\fscy108}DOZENS{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:05.55,0:00:05.69,Cap,,0,0,0,,AND DOZENS {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.69,0:00:06.05,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}NEIGHBOURS{\c&H00FFFFFF&\fscx100\fscy100} HAVE
+Dialogue: 0,0:00:06.05,0:00:06.20,Cap,,0,0,0,,NEIGHBOURS {\c&H0040D6FF&\fscx108\fscy108}HAVE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.20,0:00:06.48,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}JOINED{\c&H00FFFFFF&\fscx100\fscy100} HER.
+Dialogue: 0,0:00:06.48,0:00:06.86,Cap,,0,0,0,,JOINED {\c&H0040D6FF&\fscx108\fscy108}HER.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.49,0:00:08.24,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}STRASBOURG,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.24,0:00:08.62,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}JULY{\c&H00FFFFFF&\fscx100\fscy100} 1518.
+Dialogue: 0,0:00:08.62,0:00:09.77,Cap,,0,0,0,,JULY {\c&H0040D6FF&\fscx108\fscy108}1518.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.95,0:00:10.13,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HER{\c&H00FFFFFF&\fscx100\fscy100} NAME IS
+Dialogue: 0,0:00:10.13,0:00:10.34,Cap,,0,0,0,,HER {\c&H0040D6FF&\fscx108\fscy108}NAME{\c&H00FFFFFF&\fscx100\fscy100} IS
+Dialogue: 0,0:00:10.34,0:00:10.46,Cap,,0,0,0,,HER NAME {\c&H0040D6FF&\fscx108\fscy108}IS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.46,0:00:10.94,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}RECORDED{\c&H00FFFFFF&\fscx100\fscy100} AS FRAU
+Dialogue: 0,0:00:10.94,0:00:11.10,Cap,,0,0,0,,RECORDED {\c&H0040D6FF&\fscx108\fscy108}AS{\c&H00FFFFFF&\fscx100\fscy100} FRAU
+Dialogue: 0,0:00:11.10,0:00:11.43,Cap,,0,0,0,,RECORDED AS {\c&H0040D6FF&\fscx108\fscy108}FRAU{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.43,0:00:12.21,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}TROFFEA.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.39,0:00:12.71,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WITHIN{\c&H00FFFFFF&\fscx100\fscy100} A MONTH,
+Dialogue: 0,0:00:12.71,0:00:12.80,Cap,,0,0,0,,WITHIN {\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} MONTH,
+Dialogue: 0,0:00:12.80,0:00:13.23,Cap,,0,0,0,,WITHIN A {\c&H0040D6FF&\fscx108\fscy108}MONTH,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.23,0:00:13.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ONE{\c&H00FFFFFF&\fscx100\fscy100} CHRONICLE
+Dialogue: 0,0:00:13.47,0:00:13.94,Cap,,0,0,0,,ONE {\c&H0040D6FF&\fscx108\fscy108}CHRONICLE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.94,0:00:14.44,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SAYS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.48,0:00:14.89,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AROUND{\c&H00FFFFFF&\fscx100\fscy100} FOUR
+Dialogue: 0,0:00:14.89,0:00:15.19,Cap,,0,0,0,,AROUND {\c&H0040D6FF&\fscx108\fscy108}FOUR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.19,0:00:15.46,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HUNDRED{\c&H00FFFFFF&\fscx100\fscy100} PEOPLE
+Dialogue: 0,0:00:15.46,0:00:15.73,Cap,,0,0,0,,HUNDRED {\c&H0040D6FF&\fscx108\fscy108}PEOPLE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.73,0:00:15.84,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ARE{\c&H00FFFFFF&\fscx100\fscy100} DANCING.
+Dialogue: 0,0:00:15.84,0:00:16.45,Cap,,0,0,0,,ARE {\c&H0040D6FF&\fscx108\fscy108}DANCING.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.80,0:00:16.98,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} CITY'S
+Dialogue: 0,0:00:16.98,0:00:17.34,Cap,,0,0,0,,THE {\c&H0040D6FF&\fscx108\fscy108}CITY'S{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.34,0:00:17.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LEADERS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.67,0:00:18.20,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}REPORTEDLY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.20,0:00:18.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DECIDE{\c&H00FFFFFF&\fscx100\fscy100} MORE
+Dialogue: 0,0:00:18.67,0:00:18.90,Cap,,0,0,0,,DECIDE {\c&H0040D6FF&\fscx108\fscy108}MORE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.90,0:00:19.19,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}MUSIC{\c&H00FFFFFF&\fscx100\fscy100} WILL CURE
+Dialogue: 0,0:00:19.19,0:00:19.35,Cap,,0,0,0,,MUSIC {\c&H0040D6FF&\fscx108\fscy108}WILL{\c&H00FFFFFF&\fscx100\fscy100} CURE
+Dialogue: 0,0:00:19.35,0:00:19.57,Cap,,0,0,0,,MUSIC WILL {\c&H0040D6FF&\fscx108\fscy108}CURE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.57,0:00:19.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IT,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.98,0:00:20.17,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100} BUILD A
+Dialogue: 0,0:00:20.17,0:00:20.37,Cap,,0,0,0,,AND {\c&H0040D6FF&\fscx108\fscy108}BUILD{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:20.37,0:00:20.42,Cap,,0,0,0,,AND BUILD {\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.42,0:00:21.06,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}STAGE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.29,0:00:21.48,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} ONLY SPREADS.
+Dialogue: 0,0:00:21.48,0:00:21.72,Cap,,0,0,0,,IT {\c&H0040D6FF&\fscx108\fscy108}ONLY{\c&H00FFFFFF&\fscx100\fscy100} SPREADS.
+Dialogue: 0,0:00:21.72,0:00:22.46,Cap,,0,0,0,,IT ONLY {\c&H0040D6FF&\fscx108\fscy108}SPREADS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.75,0:00:23.06,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LATER{\c&H00FFFFFF&\fscx100\fscy100} ACCOUNTS
+Dialogue: 0,0:00:23.06,0:00:23.45,Cap,,0,0,0,,LATER {\c&H0040D6FF&\fscx108\fscy108}ACCOUNTS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.45,0:00:23.76,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}CLAIM{\c&H00FFFFFF&\fscx100\fscy100} DANCERS
+Dialogue: 0,0:00:23.76,0:00:24.21,Cap,,0,0,0,,CLAIM {\c&H0040D6FF&\fscx108\fscy108}DANCERS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.21,0:00:24.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DIED{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:24.47,0:00:24.55,Cap,,0,0,0,,DIED {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.55,0:00:25.34,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}EXHAUSTION,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.41,0:00:25.62,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BUT{\c&H00FFFFFF&\fscx100\fscy100} RECORDS FROM
+Dialogue: 0,0:00:25.62,0:00:25.99,Cap,,0,0,0,,BUT {\c&H0040D6FF&\fscx108\fscy108}RECORDS{\c&H00FFFFFF&\fscx100\fscy100} FROM
+Dialogue: 0,0:00:25.99,0:00:26.14,Cap,,0,0,0,,BUT RECORDS {\c&H0040D6FF&\fscx108\fscy108}FROM{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.14,0:00:26.25,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} TIME DON'T
+Dialogue: 0,0:00:26.25,0:00:26.56,Cap,,0,0,0,,THE {\c&H0040D6FF&\fscx108\fscy108}TIME{\c&H00FFFFFF&\fscx100\fscy100} DON'T
+Dialogue: 0,0:00:26.56,0:00:26.79,Cap,,0,0,0,,THE TIME {\c&H0040D6FF&\fscx108\fscy108}DON'T{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.79,0:00:27.16,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}CONFIRM{\c&H00FFFFFF&\fscx100\fscy100} IT.
+Dialogue: 0,0:00:27.16,0:00:27.51,Cap,,0,0,0,,CONFIRM {\c&H0040D6FF&\fscx108\fscy108}IT.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.74,0:00:28.21,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}FINALLY,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.21,0:00:28.32,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} DANCERS ARE
+Dialogue: 0,0:00:28.32,0:00:28.71,Cap,,0,0,0,,THE {\c&H0040D6FF&\fscx108\fscy108}DANCERS{\c&H00FFFFFF&\fscx100\fscy100} ARE
+Dialogue: 0,0:00:28.71,0:00:28.84,Cap,,0,0,0,,THE DANCERS {\c&H0040D6FF&\fscx108\fscy108}ARE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.84,0:00:29.13,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}TAKEN{\c&H00FFFFFF&\fscx100\fscy100} TO A
+Dialogue: 0,0:00:29.13,0:00:29.27,Cap,,0,0,0,,TAKEN {\c&H0040D6FF&\fscx108\fscy108}TO{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:29.27,0:00:29.35,Cap,,0,0,0,,TAKEN TO {\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.35,0:00:29.70,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SHRINE{\c&H00FFFFFF&\fscx100\fscy100} OF SAINT
+Dialogue: 0,0:00:29.70,0:00:29.79,Cap,,0,0,0,,SHRINE {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100} SAINT
+Dialogue: 0,0:00:29.79,0:00:29.99,Cap,,0,0,0,,SHRINE OF {\c&H0040D6FF&\fscx108\fscy108}SAINT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.99,0:00:30.64,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}VITUS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.93,0:00:31.16,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WHY{\c&H00FFFFFF&\fscx100\fscy100} DID IT
+Dialogue: 0,0:00:31.16,0:00:31.31,Cap,,0,0,0,,WHY {\c&H0040D6FF&\fscx108\fscy108}DID{\c&H00FFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:31.31,0:00:31.42,Cap,,0,0,0,,WHY DID {\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.42,0:00:32.01,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HAPPEN?{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.37,0:00:32.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}MOST{\c&H00FFFFFF&\fscx100\fscy100} HISTORIANS
+Dialogue: 0,0:00:32.67,0:00:33.13,Cap,,0,0,0,,MOST {\c&H0040D6FF&\fscx108\fscy108}HISTORIANS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.13,0:00:33.58,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SUSPECT{\c&H00FFFFFF&\fscx100\fscy100} MASS
+Dialogue: 0,0:00:33.58,0:00:33.90,Cap,,0,0,0,,SUSPECT {\c&H0040D6FF&\fscx108\fscy108}MASS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.90,0:00:34.30,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}PANIC{\c&H00FFFFFF&\fscx100\fscy100} AFTER
+Dialogue: 0,0:00:34.30,0:00:34.56,Cap,,0,0,0,,PANIC {\c&H0040D6FF&\fscx108\fscy108}AFTER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.56,0:00:34.88,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}FAMINE{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:34.88,0:00:34.99,Cap,,0,0,0,,FAMINE {\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.99,0:00:35.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DISEASE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.96,0:00:36.32,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OTHERS{\c&H00FFFFFF&\fscx100\fscy100} BLAME
+Dialogue: 0,0:00:36.32,0:00:36.59,Cap,,0,0,0,,OTHERS {\c&H0040D6FF&\fscx108\fscy108}BLAME{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.59,0:00:36.94,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}POISONED{\c&H00FFFFFF&\fscx100\fscy100} GRAIN.
+Dialogue: 0,0:00:36.94,0:00:37.52,Cap,,0,0,0,,POISONED {\c&H0040D6FF&\fscx108\fscy108}GRAIN.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.70,0:00:37.92,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WHICH{\c&H00FFFFFF&\fscx100\fscy100} DO YOU
+Dialogue: 0,0:00:37.92,0:00:38.02,Cap,,0,0,0,,WHICH {\c&H0040D6FF&\fscx108\fscy108}DO{\c&H00FFFFFF&\fscx100\fscy100} YOU
+Dialogue: 0,0:00:38.02,0:00:38.12,Cap,,0,0,0,,WHICH DO {\c&H0040D6FF&\fscx108\fscy108}YOU{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.12,0:00:38.82,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BELIEVE?{\c&H00FFFFFF&\fscx100\fscy100}

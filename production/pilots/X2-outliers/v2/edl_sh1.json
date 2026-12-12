@@ -1,0 +1,189 @@
+{
+ "narration": {
+  "audio": "audio/SH1_01_fast.wav",
+  "alignment": "audio/SH1_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/kl_H1.mp4",
+   "in": 0.0,
+   "dur": 2.482
+  },
+  {
+   "clip": "clips/kl_H1.mp4",
+   "in": 2.4,
+   "dur": 1.72
+  },
+  {
+   "clip": "clips/H3.mp4",
+   "in": 0.0,
+   "dur": 2.258
+  },
+  {
+   "clip": "clips/H2b.mp4",
+   "in": 0.0,
+   "dur": 4.128
+  },
+  {
+   "clip": "clips/H2.mp4",
+   "in": 0.0,
+   "dur": 2.043
+  },
+  {
+   "clip": "clips/H2.mp4",
+   "in": 2.3,
+   "dur": 2.225
+  },
+  {
+   "clip": "clips/H3.mp4",
+   "in": 2.3,
+   "dur": 2.881,
+   "vf": "setpts=1.070*PTS"
+  },
+  {
+   "clip": "clips/H4.mp4",
+   "in": 0.0,
+   "dur": 2.311
+  },
+  {
+   "clip": "clips/H4.mp4",
+   "in": 2.5,
+   "dur": 1.311
+  },
+  {
+   "clip": "clips/H5.mp4",
+   "in": 0.0,
+   "dur": 2.387
+  },
+  {
+   "clip": "clips/H5.mp4",
+   "in": 2.4,
+   "dur": 1.473
+  },
+  {
+   "clip": "clips/H6.mp4",
+   "in": 0.0,
+   "dur": 2.0
+  },
+  {
+   "clip": "clips/H7.mp4",
+   "in": 0.0,
+   "dur": 1.762
+  },
+  {
+   "clip": "clips/H7.mp4",
+   "in": 2.5,
+   "dur": 2.43
+  },
+  {
+   "clip": "clips/H8f.mp4",
+   "in": 0.0,
+   "dur": 4.16
+  },
+  {
+   "clip": "clips/H8f.mp4",
+   "in": 2.5,
+   "dur": 1.409
+  },
+  {
+   "clip": "clips/H5.mp4",
+   "in": 1.2,
+   "dur": 2.439
+  },
+  {
+   "clip": "clips/kl_H1.mp4",
+   "in": 1.0,
+   "dur": 2.261
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.362,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 4.082,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 6.34,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 10.468,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 12.511000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 14.736,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 17.616999999999997,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 19.927999999999997,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 21.239,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 23.625999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 25.099,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.099,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 28.861,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 31.291,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 35.451,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 36.86,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 39.299,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "1930s Japanese train station: steam train, footsteps, murmuring crowd, a dog's paws on stone",
+ "music_seed": 92
+}

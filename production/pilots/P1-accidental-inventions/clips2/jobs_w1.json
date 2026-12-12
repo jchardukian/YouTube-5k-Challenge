@@ -1,0 +1,180 @@
+{
+ "jobs": [
+  {
+   "name": "G2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "His fingers press the two clear plastic pieces together; they bond instantly, he tries to slide them apart and they will not move. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "G6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He squeezes one drop of clear liquid from the dropper onto the lower prism, then carefully closes the hinged upper prism onto it. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "G10",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G10_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The two chemists tap and inspect the clear jet canopy section, one runs his hand along its curve, discussing it. Slow camera pan. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X4",
+   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "est_cost": 0.35,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He slowly moves his hand in front of the glowing green screen and the shadow of his hand bones moves with it; he stares in amazement. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X8",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.27,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X8_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The woman stares at the image, her expression turning to quiet unease, her hand rising slowly to her throat. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "6",
+    "resolution": "768P",
+    "prompt_optimizer": false
+   }
+  },
+  {
+   "name": "P1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_P1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The engineer solders a component onto the small circuit board, a thin wisp of smoke rising from the soldering iron. Slow camera push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "P6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_P6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The surgeon turns the small round pacemaker device in his gloved fingers under the bright surgical lights, examining it. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He lifts the petri dish to the window light and slowly turns it, peering closer, curious. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The nurse gives the injection and the pale patient manages a weak smile, nodding slightly. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F10",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F10_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He holds the small flask up to the light, swirls the yellow liquid and frowns, disappointed. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X0",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X0_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "The glowing X-ray hand bones slowly flex their fingers, the ring catching the light, ghostly glow pulsing. Slow push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

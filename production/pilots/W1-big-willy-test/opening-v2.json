@@ -1,0 +1,17 @@
+{
+ "voice": "am_michael",
+ "pitch": 0.92,
+ "speed": 0.97,
+ "set": "throne_0",
+ "beats": [
+  {"line": "Let me save you three minutes.", "pose": "throne", "pre": 0.4, "post": 0.3, "push": 0.12},
+  {"line": "You're not unlucky.", "pose": "base", "pre": 0.1, "post": 0.2, "push": 0.03},
+  {"line": "You're lazy.", "pose": "pose_point", "caption": "YOU'RE LAZY.", "pre": 0.1, "post": 0.7, "push": 0.08},
+  {"line": "And everyone around you is too polite to say it.", "pose": "pose_palms", "pre": 0.1, "post": 0.3, "push": 0.03},
+  {"line": "I'm not polite.", "pose": "pose_glasses", "caption": "I'M NOT POLITE.", "pre": 0.25, "post": 0.6, "push": 0.1},
+  {"line": "You say you don't have time.", "pose": "base", "pre": 0.1, "post": 0.2, "push": 0.03},
+  {"line": "", "pose": "pose_sip", "pre": 0.0, "post": 1.1, "push": 0.02},
+  {"line": "Your phone just told me how much. Six hours a day.", "pose": "pose_lean", "caption": "6 HOURS A DAY.", "pre": 0.1, "post": 0.5, "push": 0.06},
+  {"line": "Bring a better excuse.", "pose": "base", "pre": 0.1, "post": 0.9, "push": 0.04, "smirk_end": true}
+ ]
+}

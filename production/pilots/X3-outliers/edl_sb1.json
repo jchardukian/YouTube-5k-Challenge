@@ -1,0 +1,175 @@
+{
+ "narration": {
+  "audio": "audio/SB1_01_fast.wav",
+  "alignment": "audio/SB1_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/B1.mp4",
+   "in": 0.0,
+   "dur": 3.579
+  },
+  {
+   "clip": "clips/B7.mp4",
+   "in": 0.0,
+   "dur": 2.376,
+   "vf": "crop=iw/1.3:ih/1.3,scale=720:1280"
+  },
+  {
+   "clip": "clips/B2.mp4",
+   "in": 0.0,
+   "dur": 2.268
+  },
+  {
+   "clip": "clips/B2.mp4",
+   "in": 2.3,
+   "dur": 3.44,
+   "vf": "setpts=1.278*PTS"
+  },
+  {
+   "clip": "clips/B3.mp4",
+   "in": 0.0,
+   "dur": 3.204,
+   "vf": "setpts=1.335*PTS"
+  },
+  {
+   "clip": "clips/B4.mp4",
+   "in": 0.0,
+   "dur": 1.612
+  },
+  {
+   "clip": "clips/B4.mp4",
+   "in": 2.2,
+   "dur": 1.795
+  },
+  {
+   "clip": "clips/B1.mp4",
+   "in": 0.0,
+   "dur": 4.677,
+   "vf": "crop=iw/1.25:ih/1.25,scale=720:1280"
+  },
+  {
+   "clip": "clips/B4.mp4",
+   "in": 3.4,
+   "dur": 1.58,
+   "vf": "crop=iw/1.2:ih/1.2,scale=720:1280"
+  },
+  {
+   "clip": "clips/B5.mp4",
+   "in": 0.0,
+   "dur": 1.892
+  },
+  {
+   "clip": "clips/B6.mp4",
+   "in": 0.0,
+   "dur": 1.602
+  },
+  {
+   "clip": "clips/B6.mp4",
+   "in": 2.0,
+   "dur": 1.02
+  },
+  {
+   "clip": "clips/B7.mp4",
+   "in": 1.0,
+   "dur": 3.838
+  },
+  {
+   "clip": "clips/B7.mp4",
+   "in": 3.0,
+   "dur": 1.591,
+   "vf": "crop=iw/1.25:ih/1.25,scale=720:1280"
+  },
+  {
+   "clip": "clips/B8.mp4",
+   "in": 0.0,
+   "dur": 3.978
+  },
+  {
+   "clip": "clips/B2.mp4",
+   "in": 2.8,
+   "dur": 2.278,
+   "vf": "setpts=1.039*PTS,crop=iw/1.2:ih/1.2,scale=720:1280"
+  }
+ ],
+ "hits": [
+  {
+   "t": 3.459,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.835,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 8.103000000000002,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 11.543000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 14.747000000000002,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 16.358999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 18.154,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 22.831,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 24.410999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 26.302999999999997,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.904999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 28.925,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 32.763000000000005,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 34.354,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 38.332,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "frozen mountain stream: rushing water under ice, wind, cracking ice, helicopter rotor, hospital machine beeps",
+ "music_seed": 95
+}

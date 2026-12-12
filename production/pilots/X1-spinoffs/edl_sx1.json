@@ -1,0 +1,74 @@
+{
+ "narration": {
+  "audio": "audio/SX1_mix.wav",
+  "alignment": "audio/SX1_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/HX1a.mp4",
+   "x0": 0.5,
+   "dur": 6.012,
+   "vf": "setpts=1.192*PTS"
+  },
+  {
+   "clip": "clips/HX1b.mp4",
+   "x0": 0.6,
+   "dur": 3.216
+  },
+  {
+   "clip": "clips/HX1a.mp4",
+   "x0": 0.35,
+   "in": 2.0,
+   "dur": 4.017,
+   "vf": "setpts=1.321*PTS"
+  },
+  {
+   "clip": "clips/HX1b.mp4",
+   "x0": 0.45,
+   "in": 2.5,
+   "dur": 1.336
+  },
+  {
+   "clip": "../P3-pompeii/clips/N7.mp4",
+   "x0": 0.42,
+   "dur": 4.26
+  },
+  {
+   "clip": "../P3-pompeii/clips/K3.mp4",
+   "x0": 0.5,
+   "dur": 3.019
+  },
+  {
+   "clip": "clips/HX1c.mp4",
+   "x0": 0.5,
+   "dur": 2.09
+  },
+  {
+   "clip": "../P3-pompeii/clips/M1.mp4",
+   "x0": 0.5,
+   "dur": 3.994
+  },
+  {
+   "clip": "clips/HX1b.mp4",
+   "x0": 0.5,
+   "in": 1.0,
+   "dur": 3.912
+  },
+  {
+   "clip": "clips/HX1a.mp4",
+   "x0": 0.6,
+   "in": 1.0,
+   "dur": 2.604
+  }
+ ],
+ "audio": [
+  {
+   "file": "../P3-pompeii/audio/sfx_surge_roar.mp3",
+   "t": 22.708000000000002,
+   "gain": 0.4
+  }
+ ],
+ "foley_prompt": "a Roman beach at night during an eruption: waves lapping, distant rumble, wind, murmuring people, ash falling",
+ "music_seed": 81
+}

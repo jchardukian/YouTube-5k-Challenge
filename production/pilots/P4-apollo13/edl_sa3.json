@@ -1,0 +1,71 @@
+{
+ "narration": {
+  "audio": "audio/SA3_mix.wav",
+  "alignment": "audio/SA3_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/L1.mp4",
+   "x0": 0.55,
+   "vf": "setpts=1.30*PTS",
+   "dur": 2.285
+  },
+  {
+   "clip": "clips/H2.mp4",
+   "x0": 0.45,
+   "dur": 2.148
+  },
+  {
+   "clip": "clips/L2.mp4",
+   "x0": 0.5,
+   "dur": 3.564
+  },
+  {
+   "clip": "clips/B4.mp4",
+   "x0": 0.35,
+   "dur": 4.052
+  },
+  {
+   "clip": "clips/L2.mp4",
+   "x0": 0.5,
+   "in": 2.0,
+   "dur": 4.992,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "clips/L3.mp4",
+   "x0": 0.5,
+   "dur": 2.856
+  },
+  {
+   "clip": "clips/L4.mp4",
+   "x0": 0.5,
+   "dur": 2.218
+  },
+  {
+   "clip": "clips/L5.mp4",
+   "x0": 0.5,
+   "dur": 3.401
+  },
+  {
+   "clip": "clips/R2.mp4",
+   "x0": 0.6,
+   "dur": 4.459
+  },
+  {
+   "clip": "clips/R5.mp4",
+   "x0": 0.5,
+   "dur": 2.855
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_cabin_hum.mp3",
+   "t": 0.0,
+   "gain": 0.3
+  }
+ ],
+ "foley_prompt": "inside a cramped 1970 spacecraft and out in space: fans humming, switches clicking, radio static, creaking, breathing, Mission Control murmur",
+ "music_seed": 74
+}

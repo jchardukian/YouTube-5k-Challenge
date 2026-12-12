@@ -1,0 +1,176 @@
+{
+ "narration": {
+  "audio": "audio/M3_01_fast.wav",
+  "alignment": "audio/M3_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/M3_1.mp4",
+   "in": 0.0,
+   "dur": 2.632
+  },
+  {
+   "clip": "clips/M3_1.mp4",
+   "in": 2.632,
+   "dur": 2.742,
+   "vf": "setpts=1.162*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_2.mp4",
+   "in": 0.0,
+   "dur": 1.795
+  },
+  {
+   "clip": "clips/M3_2.mp4",
+   "in": 1.795,
+   "dur": 2.505,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_3.mp4",
+   "in": 0.0,
+   "dur": 3.397
+  },
+  {
+   "clip": "clips/M3_3.mp4",
+   "in": 3.397,
+   "dur": 1.913,
+   "vf": "setpts=1.200*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_4.mp4",
+   "in": 0.0,
+   "dur": 2.301
+  },
+  {
+   "clip": "clips/M3_4.mp4",
+   "in": 2.301,
+   "dur": 1.892,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_5.mp4",
+   "in": 0.0,
+   "dur": 2.817
+  },
+  {
+   "clip": "clips/M3_5.mp4",
+   "in": 2.817,
+   "dur": 2.751,
+   "vf": "setpts=1.265*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_6.mp4",
+   "in": 0.0,
+   "dur": 3.011
+  },
+  {
+   "clip": "clips/M3_6.mp4",
+   "in": 3.011,
+   "dur": 2.182,
+   "vf": "setpts=1.102*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_7.mp4",
+   "in": 0.0,
+   "dur": 2.451
+  },
+  {
+   "clip": "clips/M3_7.mp4",
+   "in": 2.451,
+   "dur": 3.482,
+   "vf": "setpts=1.371*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M3_8.mp4",
+   "in": 0.0,
+   "dur": 1.774
+  },
+  {
+   "clip": "clips/M3_8.mp4",
+   "in": 1.774,
+   "dur": 2.395,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.512,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.254,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 7.0489999999999995,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 9.554,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 12.951,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 14.864,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 17.165,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 19.057,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 21.874,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 24.625,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.636,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 29.817999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 32.269000000000005,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 35.751000000000005,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 37.525000000000006,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "a quiet 1970s lab: rats scurrying, cage rattles, water bottle drips, soft room tone",
+ "music_seed": 103
+}

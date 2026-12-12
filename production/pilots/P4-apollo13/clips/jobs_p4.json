@@ -1,0 +1,540 @@
+{
+ "jobs": [
+  {
+   "name": "O1",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P4-apollo13/kf/kf_O1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The panel bursts off and tumbles away, white gas jetting out, the spacecraft shuddering. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "O2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_O2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lights flashing, astronauts floating and grabbing handholds, loose checklist pages drifting. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "O3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_O3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow push toward the tiny Earth, faint reflection in the glass. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Q1",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P4-apollo13/kf/kf_Q1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The rocket rising slowly, flames and exhaust billowing outward. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "Q2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_Q2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Astronauts floating and smiling, a pen drifting past the camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Q3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_Q3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Family eating and chatting, TV flickering. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "Q4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_Q4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Controllers relaxed, one stretching, smoke drifting. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_B1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Hand flipping the switch, then a sudden jolt shakes the cabin. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_B3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Controllers leaning in, talking into headsets. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_B4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The venting cloud streaming away, the spacecraft rotating slightly. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_B5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Needles sinking steadily, warning light pulsing. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_B6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow push-in on the protagonist's face, Moon light shifting. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_L1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow orbit around the docked spacecraft. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_L2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Astronauts gliding through the hatch. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_L3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lights switching off in sequence, cabin darkening. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_L4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Droplets trembling on the walls, breath mist, shivering. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "L5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_L5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow careful sip, a floating droplet. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "A1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_A1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Needle creeping up, astronaut rubbing temples, blinking slowly. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "A2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_A2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Engineers taping cardboard and passing duct tape. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "A3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_A3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Reading slowly, pointing at each line. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "A4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_A4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Astronauts tearing and wrapping duct tape, the box taking shape. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "A5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_A5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Bag inflating, astronaut breathing out in relief. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H1",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P4-apollo13/kf/kf_H1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The spacecraft gliding over the lunar surface, the horizon slowly rolling. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "H2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_H2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Engine plume flaring, the stack accelerating. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_H3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Earth's edge drifting onto the crosshair, hands making tiny corrections. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "R1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_R1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Panel lights flickering on, astronauts watching tensely. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "R2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_R2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lunar module drifting away and rotating gently. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "R3",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P4-apollo13/kf/kf_R3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Plasma flaring and streaming, the capsule shaking. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "R4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_R4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Nobody moving, a slow push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "R5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_R5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Parachutes billowing, capsule swinging gently. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "R6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_R6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Capsule bobbing, helicopter approaching, waves. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "R7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_R7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Astronauts waving, sailors clapping. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "C1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P4-apollo13/kf/kf_C1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Wind in the hair, slow push-in toward the Moon. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

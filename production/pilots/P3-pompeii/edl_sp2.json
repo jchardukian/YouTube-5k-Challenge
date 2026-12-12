@@ -1,0 +1,69 @@
+{
+ "narration": {
+  "audio": "audio/SP2_mix.wav",
+  "alignment": "audio/SP2_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/H2a.mp4",
+   "x0": 0.5,
+   "dur": 6.604,
+   "vf": "setpts=1.310*PTS"
+  },
+  {
+   "clip": "clips/H2a.mp4",
+   "x0": 0.5,
+   "static": true,
+   "in": 2.0,
+   "dur": 1.66
+  },
+  {
+   "clip": "clips/A4.mp4",
+   "x0": 0.4,
+   "dur": 6.816,
+   "vf": "setpts=1.352*PTS"
+  },
+  {
+   "clip": "clips/M3.mp4",
+   "x0": 0.5,
+   "dur": 3.692
+  },
+  {
+   "clip": "clips/A2.mp4",
+   "x0": 0.45,
+   "dur": 4.389
+  },
+  {
+   "clip": "clips/A3.mp4",
+   "x0": 0.35,
+   "dur": 3.366
+  },
+  {
+   "clip": "clips/H2b.mp4",
+   "x0": 0.42,
+   "dur": 4.192
+  },
+  {
+   "clip": "clips/A4.mp4",
+   "x0": 0.6,
+   "in": 2.0,
+   "dur": 2.624
+  },
+  {
+   "clip": "clips/H2a.mp4",
+   "x0": 0.5,
+   "in": 0.5,
+   "dur": 5.886,
+   "vf": "setpts=1.296*PTS"
+  },
+  {
+   "clip": "clips/A6.mp4",
+   "x0": 0.5,
+   "dur": 2.521
+  }
+ ],
+ "audio": [],
+ "foley_prompt": "quiet museum hall and an old excavation site: soft room tone, faint footsteps, trowel scraping ash, liquid pouring",
+ "music_seed": 63
+}

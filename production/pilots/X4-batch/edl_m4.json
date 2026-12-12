@@ -1,0 +1,176 @@
+{
+ "narration": {
+  "audio": "audio/M4_02_fast.wav",
+  "alignment": "audio/M4_02_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/M4_1.mp4",
+   "in": 0.0,
+   "dur": 2.493
+  },
+  {
+   "clip": "clips/M4_1.mp4",
+   "in": 2.493,
+   "dur": 3.117,
+   "vf": "setpts=1.247*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_2.mp4",
+   "in": 0.0,
+   "dur": 2.021
+  },
+  {
+   "clip": "clips/M4_2.mp4",
+   "in": 2.021,
+   "dur": 2.785,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_3.mp4",
+   "in": 0.0,
+   "dur": 2.687
+  },
+  {
+   "clip": "clips/M4_3.mp4",
+   "in": 2.687,
+   "dur": 2.301,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_4.mp4",
+   "in": 0.0,
+   "dur": 2.805
+  },
+  {
+   "clip": "clips/M4_4.mp4",
+   "in": 2.805,
+   "dur": 2.58,
+   "vf": "setpts=1.180*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_5.mp4",
+   "in": 0.0,
+   "dur": 2.612
+  },
+  {
+   "clip": "clips/M4_5.mp4",
+   "in": 2.612,
+   "dur": 2.43,
+   "vf": "setpts=1.021*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_6.mp4",
+   "in": 0.0,
+   "dur": 2.87
+  },
+  {
+   "clip": "clips/M4_6.mp4",
+   "in": 2.87,
+   "dur": 2.569,
+   "vf": "setpts=1.211*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_7.mp4",
+   "in": 0.0,
+   "dur": 2.365
+  },
+  {
+   "clip": "clips/M4_7.mp4",
+   "in": 2.365,
+   "dur": 2.602,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M4_8.mp4",
+   "in": 0.0,
+   "dur": 2.569
+  },
+  {
+   "clip": "clips/M4_8.mp4",
+   "in": 2.569,
+   "dur": 2.694,
+   "vf": "setpts=1.112*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.3729999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.49,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 7.511,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 10.296000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 12.983,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 15.284,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 18.089,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 20.669,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 23.281,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 25.711,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 28.581,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 31.15,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 33.515,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 36.117000000000004,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 38.686,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "Siberian forest: wind in pines, a huge distant boom, cracking trees, horses, quiet",
+ "music_seed": 104
+}

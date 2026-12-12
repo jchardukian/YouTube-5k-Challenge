@@ -1,0 +1,76 @@
+{
+ "jobs": [
+  {
+   "name": "kf_O1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 dramatic shot in deep space: a white 1970 Apollo command and service module docked nose-to-nose with a spidery gold lunar module; a rectangular panel on the side of the long white CYLINDRICAL SERVICE MODULE at the back (the section with the engine bell) bursts outward and a bright white cloud of gas and debris sprays into the black void; the cone-shaped crew capsule at the front and the lunar module stay completely intact and closed, no people visible; the Moon in the distance. Harsh contrast, black space, amber alarm light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_O3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close shot over the protagonist's shoulder (as in the character references), the only person in frame, looking out of a small square spacecraft window at a tiny blue-and-white Earth far away in black space. No other people. Harsh contrast, black space, amber alarm light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_mocr_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a windowless 1970 Mission Control room on Earth: three flight controllers lean in toward their small green console screens, headsets on, faces tense and concentrated, one pointing at a reading; behind them only a wall projection screen showing a world map. No windows, no view of space. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: the docked Apollo spacecraft drifts, a long glittering white cloud of venting oxygen trailing from a torn-open rectangular bay on the side of the rear cylindrical service module; the cone-shaped crew capsule at the front is intact with closed windows, no people visible; the Moon large ahead. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: the docked stack seen from below: the gold lunar module's own small engine on its underside, between its landing legs, fires a soft bright plume; the big engine bell on the white service module at the other end is NOT firing; Earth visible far away. Stark sunlight on grey moon and black space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

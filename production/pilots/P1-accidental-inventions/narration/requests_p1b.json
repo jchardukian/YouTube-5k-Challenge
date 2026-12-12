@@ -1,0 +1,38 @@
+[
+ {
+  "name": "v2_01_cold",
+  "text": "A melted candy bar. A ruined lab instrument. A screen glowing in a dark room. A circuit that started beating like a heart. And a dish of bacteria someone forgot to clean up. Five accidents, and every one of them changed your life. But most of the stories you've heard about them aren't quite what happened."
+ },
+ {
+  "name": "v2_02_microwave",
+  "text": "Nineteen forty-five. Percy Spencer left school at twelve, yet he's one of the top radar engineers in America. While testing a magnetron, the tube that powers radar, he notices the candy bar in his pocket has melted. So he sends out for popcorn. It pops. Then an egg. It explodes, right in a colleague's face. Radio waves were cooking food. Raytheon patented the idea that same year, and the first microwave oven stood nearly six feet tall. As for the famous chocolate bar? His grandson says it was probably a peanut cluster."
+ },
+ {
+  "name": "v2_03_glue",
+  "text": "A melted snack was harmless. The next accident ruined a very expensive machine. Nineteen forty-two. At Eastman Kodak, chemist Harry Coover is trying to make clear plastic gun sights for the war. One family of chemicals, cyanoacrylates, is a disaster. It sticks to everything it touches. So he throws it out. Nine years later, his team is searching for a tough plastic for jet canopies. His colleague Fred Joyner spreads a cyanoacrylate between the two glass prisms of a refractometer, and the prisms won't come apart. The instrument is ruined. But this time, Coover sees it: a glue that grabs in seconds, with no heat and no clamps. In nineteen fifty-eight it went on sale. Today we call it super glue."
+ },
+ {
+  "name": "v2_04_xray",
+  "text": "Coover found a use for a mistake. In eighteen ninety-five, a physicist saw something that shouldn't have been possible. November, eighteen ninety-five. In W\u00fcrzburg, Wilhelm R\u00f6ntgen is experimenting with a cathode ray tube, wrapped in black cardboard so no light can escape. Yet across the darkened room, a chemically coated screen begins to glow. Something invisible is passing straight through the cardboard. He calls it X, for unknown. Weeks later, he asks his wife, Anna Bertha, to hold her hand on a photographic plate. The image shows her bones, and her wedding ring, floating in shadow. Legend says she told him, \"I have seen my death.\" R\u00f6ntgen won the first Nobel Prize in Physics, and he refused to patent his discovery."
+ },
+ {
+  "name": "v2_05_pacemaker",
+  "text": "R\u00f6ntgen let us see inside the body. Sixty years later, a wrong part helped keep it alive. Nineteen fifty-six. In Buffalo, New York, engineer Wilson Greatbatch is building a circuit to record the sound of a heartbeat. He reaches for a resistor, and grabs the wrong one. One million ohms, instead of ten thousand. The circuit doesn't record anything. It starts to pulse. On, off. On, off. Exactly like a human heart. Greatbatch realizes he has built something that could keep a heart beating. In nineteen sixty, surgeon William Chardack implanted their device in a patient. Sweden had implanted a pacemaker two years earlier, but Greatbatch's design was the first practical, long-lasting one."
+ },
+ {
+  "name": "v2_06_penicillin",
+  "text": "But the most important accident of all began with something far less dramatic: a messy lab bench. September, nineteen twenty-eight. Alexander Fleming returns to his London lab from a holiday. One of his dishes of bacteria has been contaminated by a mould, and all around it, the bacteria have died. The famous story says the spore blew in through an open window. More likely, it drifted up from a mould lab on the floor below. Fleming named the substance penicillin, but he couldn't make enough of it to treat anyone. It took more than a decade, and a team at Oxford, to turn mould juice into medicine. In nineteen forty-one, their first patient, a policeman named Albert Alexander, began to recover, until the supply ran out. It proved the drug worked. Within a few years, penicillin was being mass-produced. It has since saved millions of lives."
+ },
+ {
+  "name": "v2_07_outro",
+  "text": "A melted snack. A ruined instrument. A glowing screen. A wrong resistor. And a dirty dish. None of them were the plan. Which accident changed your life the most?"
+ },
+ {
+  "name": "v3_xray_short",
+  "text": "In eighteen ninety-five, a man took a picture of his wife's skeleton. Wilhelm R\u00f6ntgen noticed something impossible: a screen across his dark lab was glowing, even though his tube was sealed inside black cardboard. Some invisible ray was passing straight through it. He called it X, for unknown. Then he asked his wife, Anna Bertha, to hold her hand perfectly still on a photographic plate. The result? Her bones, and her wedding ring, floating in shadow. Legend says she whispered, \"I have seen my death.\" He refused to patent it. He wanted everyone to be able to use it."
+ },
+ {
+  "name": "v4_glue_short",
+  "text": "This glue was thrown out for being too sticky. Nineteen forty-two: chemist Harry Coover is trying to make clear plastic gun sights. One chemical sticks to everything it touches. Useless. Rejected. Nine years later, his colleague Fred Joyner tests the same kind of chemical between the glass prisms of an expensive lab instrument. They won't come apart. The instrument is ruined, and Coover finally realizes what they've got: a glue that grabs in seconds. No heat. No clamps. In nineteen fifty-eight it went on sale. You know it as super glue."
+ }
+]

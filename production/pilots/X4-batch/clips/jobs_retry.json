@@ -1,0 +1,59 @@
+{
+ "jobs": [
+  {
+   "name": "M3_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_1.png",
+   "params": {
+    "prompt": "A lab rat alone in a small wire cage sips from a hanging water bottle again and again, while in the background rats in a large colourful enclosure play together. Realistic 3D CGI animation, cinematic, smooth natural motion, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_1.png",
+   "params": {
+    "prompt": "Street level, 1814: a brick wall bulges and bursts; a brown wave of porter rolls toward the camera, foam spraying, cobbles disappearing. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_6.png",
+   "params": {
+    "prompt": "Aerial view over St Giles rooftops: brown liquid flows down narrow alleys between leaning houses. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_8.png",
+   "params": {
+    "prompt": "Back to the desert airfield of shot 1, at dawn, smoke drifting over a scorched tank . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_4.png",
+   "params": {
+    "prompt": "Council chamber: men in robes argue around a table, one sweeping his arm toward the window. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

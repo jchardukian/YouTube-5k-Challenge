@@ -1,0 +1,172 @@
+{
+ "jobs": [
+  {
+   "name": "D2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D2.png",
+   "params": {
+    "prompt": "slow aerial drift over the wooden buildings, the jeep driving along the dirt road kicking up dust. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D3.png",
+   "params": {
+    "prompt": "the physicist gestures while explaining, colleagues lean in and exchange glances. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D4.png",
+   "params": {
+    "prompt": "his left hand slowly lowers the metal shell while the screwdriver holds the narrow gap steady, his eyes focused. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D5.png",
+   "params": {
+    "prompt": "blue flash, the physicist flicks the metal shell off the sphere and it tumbles off the table, colleagues recoil and shield their faces. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D6.png",
+   "params": {
+    "prompt": "the scientists hurry out of the door into the sunlight, looking back over their shoulders. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D7.png",
+   "params": {
+    "prompt": "the nurse gently tucks the blanket, the man breathes slowly with eyes half open, curtain moving in the breeze. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D8.png",
+   "params": {
+    "prompt": "he reaches with a grey brick, it slips from his fingers and falls toward the stack around the sphere. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H2.png",
+   "params": {
+    "prompt": "the Akita jumps up happily, the professor laughs and pats his head. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H3.png",
+   "params": {
+    "prompt": "the man slowly closes the briefcase and lowers his head, rain running down the window. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H4.png",
+   "params": {
+    "prompt": "passengers walk past without stopping, the Akita keeps watching, ears lowering slightly. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H5.png",
+   "params": {
+    "prompt": "snow falling, the dog's breath steaming, the train passing behind. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H6.png",
+   "params": {
+    "prompt": "the worker waves the broom, the dog backs away a few steps and sits again. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H7.png",
+   "params": {
+    "prompt": "the woman pets the dog, people smile, the dog's tail slowly wags. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H8.png",
+   "params": {
+    "prompt": "the crowd applauds, cherry petals drift down, the dog looks around. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

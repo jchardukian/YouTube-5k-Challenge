@@ -1,0 +1,173 @@
+{
+ "narration": {
+  "audio": "audio/SL1_02_fast.wav",
+  "alignment": "audio/SL1_02_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/L1.mp4",
+   "in": 0.0,
+   "dur": 4.632
+  },
+  {
+   "clip": "clips/L2.mp4",
+   "in": 0.0,
+   "dur": 2.752
+  },
+  {
+   "clip": "clips/L2.mp4",
+   "in": 1.5,
+   "dur": 4.666,
+   "vf": "setpts=1.336*PTS"
+  },
+  {
+   "clip": "clips/L3.mp4",
+   "in": 0.0,
+   "dur": 2.085
+  },
+  {
+   "clip": "clips/L3.mp4",
+   "in": 2.2,
+   "dur": 1.376
+  },
+  {
+   "clip": "clips/L1.mp4",
+   "in": 2.0,
+   "dur": 2.935,
+   "vf": "crop=iw/1.25:ih/1.25,scale=720:1280"
+  },
+  {
+   "clip": "clips/L5.mp4",
+   "in": 0.0,
+   "dur": 1.881
+  },
+  {
+   "clip": "clips/L5.mp4",
+   "in": 2.2,
+   "dur": 2.172
+  },
+  {
+   "clip": "clips/L4.mp4",
+   "in": 0.0,
+   "dur": 1.731
+  },
+  {
+   "clip": "clips/L3.mp4",
+   "in": 0.0,
+   "dur": 0.967,
+   "vf": "crop=iw/1.25:ih/1.25,scale=720:1280"
+  },
+  {
+   "clip": "clips/L6.mp4",
+   "in": 0.0,
+   "dur": 2.172
+  },
+  {
+   "clip": "clips/L6.mp4",
+   "in": 2.4,
+   "dur": 2.138
+  },
+  {
+   "clip": "clips/L7.mp4",
+   "in": 0.0,
+   "dur": 2.549
+  },
+  {
+   "clip": "clips/L7.mp4",
+   "in": 2.3,
+   "dur": 2.881,
+   "vf": "setpts=1.070*PTS"
+  },
+  {
+   "clip": "clips/L8.mp4",
+   "in": 0.0,
+   "dur": 3.257
+  },
+  {
+   "clip": "clips/L8.mp4",
+   "in": 2.5,
+   "dur": 2.536,
+   "vf": "setpts=1.018*PTS"
+  }
+ ],
+ "hits": [
+  {
+   "t": 4.512,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 7.264,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 11.930000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 14.015,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 15.391,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 18.326,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 20.207,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 22.378999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 24.11,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 25.076999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.249,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 29.387,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 31.935999999999996,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 34.817,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 38.074000000000005,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "a lake disaster: roaring whirlpool, rushing water, groaning metal, a waterfall, shouting workers",
+ "music_seed": 96
+}

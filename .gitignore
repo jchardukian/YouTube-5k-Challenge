@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+production/renders/*_work/
+production/renders/*.plan.txt
+*-MASTER.mp4
+*-MASTER-ec.mp4
+out_animatic_*.mp4
+
+# bar race scratch: raw Wikipedia dumps, unlicensed-credit photos, drafts
+production/barrace/src_buildings/*.json
+production/barrace/src_buildings/ib/
+production/barrace/src_buildings/cand.csv
+production/barrace/photos_b/
+production/barrace/photos_s/*.jpg
+production/barrace/out/S-SPD1.mp4
+production/barrace/out/L-SPD1.mp4

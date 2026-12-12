@@ -1,0 +1,72 @@
+{
+ "jobs": [
+  {
+   "name": "M4",
+   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "est_cost": 0.35,
+   "image": "production/pilots/P1-accidental-inventions/kf/kf_M4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He lifts the soft candy bar out of his pocket; it bends and sags in his fingers, melted chocolate drips off it; his eyebrows rise in surprise. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M6",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P1-accidental-inventions/kf/kf_M6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The popcorn kernels in the paper tray start popping one after another; fluffy popcorn bursts and flies up into the air in front of the glowing horn; the man jerks back, startled and delighted. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker"
+   }
+  },
+  {
+   "name": "M7",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.6,
+   "image": "production/pilots/P1-accidental-inventions/kf/kf_M7b_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The egg in the kettle trembles, then suddenly bursts, splattering bits of egg onto the young assistant's face; he recoils in shock while the older man flinches back. One continuous shot, no cuts. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "6s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker"
+   }
+  },
+  {
+   "name": "M8",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.27,
+   "image": "production/pilots/P1-accidental-inventions/kf/kf_M8_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The man breaks into a delighted grin, takes off his glasses and wipes a splash of egg off one lens with his tie, laughing. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "6",
+    "resolution": "768P",
+    "prompt_optimizer": false
+   }
+  }
+ ]
+}

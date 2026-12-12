@@ -1,0 +1,10 @@
+{
+ "tts": [
+  {"name": "SD1_01", "voice": "nPczCjzI2devNBz1zQrb", "text": "One slip of this screwdriver, and the room fills with blue light. The ball underneath is plutonium. It has already killed one man, and it's about to take another. Los Alamos, 1946. Physicist Louis Slotin is showing seven colleagues a risky test. He lowers a metal shell over the core, and the only thing keeping the two apart is a screwdriver. Then it slips. The shell drops, and the core goes critical. Slotin knocks the shell away with his hand, stopping the reaction. The seven others survived. Slotin died nine days later. Nine months earlier, the same core had killed his colleague, Harry Daghlian. After that, it became known as the Demon Core. Would you have stood in that room?"},
+  {"name": "SH1_01", "voice": "nPczCjzI2devNBz1zQrb", "text": "Every evening, this dog waited at the station for his owner to come home. One day, his owner never came back. Tokyo, 1925. Hachiko, a young Akita, met Professor Hidesaburo Ueno at Shibuya Station almost every day. Then, in May, Ueno died suddenly at work. The next evening, Hachiko was back at the station. And the next. For almost ten years, he kept coming back, watching every train. At first, people chased him away. Then a newspaper told his story, and he became famous across Japan. In 1934, a bronze statue of Hachiko was unveiled at the station, and he was there to see it. He died the next year, in 1935. Would you have waited that long?"}
+ ],
+ "sfx": [
+  {"name": "sfx_lab_hum", "seconds": 8.0, "text": "quiet 1940s laboratory room tone, low electrical hum, faint ticking Geiger counter clicks, a metal tool scraping"},
+  {"name": "sfx_station_1930", "seconds": 8.0, "text": "1930s Japanese train station in the evening, steam train arriving and braking, footsteps of commuters, distant murmur"}
+ ]
+}
