@@ -475,6 +475,284 @@
    "requires": [
     "x3-sk1-laika"
    ]
+  },
+  {
+   "op": "seo-refresh-2026-12-12-bld1-long",
+   "slug": "bld1-long",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-bld1-short",
+   "slug": "bld1-short",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-br1-space-long",
+   "slug": "br1-space-long",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-br1-space-short",
+   "slug": "br1-space-short",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p1-v1-microwave",
+   "slug": "p1-v1-microwave",
+   "refresh_snippet": true,
+   "vars": {
+    "V2_URL": "@p1-v2-longform"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p1-v2-longform",
+   "slug": "p1-v2-longform",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p1-v3-xray",
+   "slug": "p1-v3-xray",
+   "refresh_snippet": true,
+   "vars": {
+    "V2_URL": "@p1-v2-longform"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p1-v4-glue",
+   "slug": "p1-v4-glue",
+   "refresh_snippet": true,
+   "vars": {
+    "V2_URL": "@p1-v2-longform"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p2-l1-titanic-v2",
+   "slug": "p2-l1-titanic-v2",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p2-sa-turn",
+   "slug": "p2-sa-turn",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p2-sb-flood-v2",
+   "slug": "p2-sb-flood-v2",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p2-sl-lifeboats",
+   "slug": "p2-sl-lifeboats",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p2-sm-mariana",
+   "slug": "p2-sm-mariana",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p2-sr-rescue",
+   "slug": "p2-sr-rescue",
+   "refresh_snippet": true,
+   "vars": {
+    "L1_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p3-l1-pompeii",
+   "slug": "p3-l1-pompeii",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p3-sp1-18hours-v2",
+   "slug": "p3-sp1-18hours-v2",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p3-sp2-dna",
+   "slug": "p3-sp2-dna",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p3-sp3-admiral",
+   "slug": "p3-sp3-admiral",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p4-l1-apollo13",
+   "slug": "p4-l1-apollo13",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p4-sa1-quote",
+   "slug": "p4-sa1-quote",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p4-sa2-ducttape",
+   "slug": "p4-sa2-ducttape",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p4-sa3-lifeboat",
+   "slug": "p4-sa3-lifeboat",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-p4-sa4-turnaround",
+   "slug": "p4-sa4-turnaround",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-spd1-long",
+   "slug": "spd1-long",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-spd1-short",
+   "slug": "spd1-short",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x1-sx1-herculaneum",
+   "slug": "x1-sx1-herculaneum",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x1-sx2-violin",
+   "slug": "x1-sx2-violin",
+   "refresh_snippet": true,
+   "vars": {
+    "L_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x1-sx3-marianalife",
+   "slug": "x1-sx3-marianalife",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x2-sd1-demoncore",
+   "slug": "x2-sd1-demoncore",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x2-sh1-hachiko",
+   "slug": "x2-sh1-hachiko",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x3-sb1-bagenholm",
+   "slug": "x3-sb1-bagenholm",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x3-sk1-laika",
+   "slug": "x3-sk1-laika",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x3-sl1-peigneur",
+   "slug": "x3-sl1-peigneur",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x3-sw1-wojtek",
+   "slug": "x3-sw1-wojtek",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x3-sy1-yamaguchi",
+   "slug": "x3-sy1-yamaguchi",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m10-kola",
+   "slug": "x4-m10-kola",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m2-ham",
+   "slug": "x4-m2-ham",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m3-ratpark",
+   "slug": "x4-m3-ratpark",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m4-tunguska",
+   "slug": "x4-m4-tunguska",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m5-pitchdrop",
+   "slug": "x4-m5-pitchdrop",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m6-beerflood",
+   "slug": "x4-m6-beerflood",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m7-batbombs",
+   "slug": "x4-m7-batbombs",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m8-dancingplague",
+   "slug": "x4-m8-dancingplague",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x4-m9-balloonfest",
+   "slug": "x4-m9-balloonfest",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x5-b1-onecell",
+   "slug": "x5-b1-onecell",
+   "refresh_snippet": true
+  },
+  {
+   "op": "seo-refresh-2026-12-12-x5-b2-ivf",
+   "slug": "x5-b2-ivf",
+   "refresh_snippet": true
   }
  ],
  "retry_note": "2026-12-10T23:15Z upload-limit retry"
