@@ -242,3 +242,8 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
 - TikTok (Buffer) posts scheduled for all three bar race Shorts, pointing at the final files on media-p8.
 - All bar races now end with an animated follow button (2.4 s hold on Shorts).
 - Pending: owner to connect Son of a Story to vidIQ for retention data (only "The Bible Lived" is connected; 20 credits left, 150 renew Jan 6). Next race candidates: astronauts by time in space, nuclear warheads, largest cities.
+
+## 2026-12-12 SEO pass (Claude)
+- Owner flagged the latest Short (Titanic Lifeboats) getting almost no impressions; the inventions Shorts are doing best so far (qualitative only; numbers stay private).
+- Snippet-only refresh applied to 46 uploaded videos (all OK): 12-20 tags each incl. vidIQ-checked terms, hashtags on every description, keyword-first titles for Lifeboats and two bar race Shorts, fixed "#1" being parsed as a hashtag in the buildings descriptions.
+- Not changed: schedules, videos, thumbnails.
