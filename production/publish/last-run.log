@@ -1,4 +1,4 @@
-2026-12-11T23:31:56.775Z
+2026-12-12T17:04:15.232Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -41,20 +41,13 @@ skip x4-m8-dancingplague: already uploaded (xg3xilRnqxE)
 skip x4-m6-beerflood: already uploaded (NuCBzfzlMYA)
 skip x4-m5-pitchdrop: already uploaded (bEIzRjxqk3Y)
 skip x4-m9-balloonfest: already uploaded (-e-evQHVBR8)
-ok x4-m10-kola: https://youtu.be/vB69UVU3c8c publishes 2027-01-06T18:00:00Z
-
-ok br1-space-short: https://youtu.be/fmV9z_nuOSM publishes 2026-12-24T01:00:00Z
-
-ok br1-space-long: https://youtu.be/IXVlEu4XDfs publishes 2027-01-05T23:00:00Z
-thumbnail set
-ok bld1-short: https://youtu.be/yOZpjK0_AmM publishes 2026-12-26T18:00:00Z
-
-ok bld1-long: https://youtu.be/ao93MPmY-z0 publishes 2027-01-12T23:00:00Z
-thumbnail set
-ok spd1-short: https://youtu.be/c3C4n3tarwg publishes 2026-12-30T18:00:00Z
-
-ok spd1-long: https://youtu.be/08YauPn84fc publishes 2027-01-19T23:00:00Z
-thumbnail set
+skip x4-m10-kola: already uploaded (vB69UVU3c8c)
+skip br1-space-short: already uploaded (fmV9z_nuOSM)
+skip br1-space-long: already uploaded (IXVlEu4XDfs)
+skip bld1-short: already uploaded (yOZpjK0_AmM)
+skip bld1-long: already uploaded (ao93MPmY-z0)
+skip spd1-short: already uploaded (c3C4n3tarwg)
+skip spd1-long: already uploaded (08YauPn84fc)
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
@@ -83,3 +76,49 @@ skip op p3-sp3-admiral-to-2026-12-29: done
 skip op x1-sx1-herculaneum-to-2026-12-30: done
 skip op x1-sx2-violin-to-2027-01-01: done
 skip op x1-sx3-marianalife-to-2026-12-31: done
+ok op seo-refresh-2026-12-12-bld1-long: updated snippet https://youtu.be/ao93MPmY-z0
+ok op seo-refresh-2026-12-12-bld1-short: updated snippet https://youtu.be/yOZpjK0_AmM
+ok op seo-refresh-2026-12-12-br1-space-long: updated snippet https://youtu.be/IXVlEu4XDfs
+ok op seo-refresh-2026-12-12-br1-space-short: updated snippet https://youtu.be/fmV9z_nuOSM
+ok op seo-refresh-2026-12-12-p1-v1-microwave: updated snippet https://youtu.be/iI1CGaNDnaE
+ok op seo-refresh-2026-12-12-p1-v2-longform: updated snippet https://youtu.be/jbn5yGEktFg
+ok op seo-refresh-2026-12-12-p1-v3-xray: updated snippet https://youtu.be/bgz6M7t8EcQ
+ok op seo-refresh-2026-12-12-p1-v4-glue: updated snippet https://youtu.be/1-bCfaOcP-s
+ok op seo-refresh-2026-12-12-p2-l1-titanic-v2: updated snippet https://youtu.be/MrAufa3BzWg
+ok op seo-refresh-2026-12-12-p2-sa-turn: updated snippet https://youtu.be/2opEcTwxALg
+ok op seo-refresh-2026-12-12-p2-sb-flood-v2: updated snippet https://youtu.be/LTSxPaC7SWw
+ok op seo-refresh-2026-12-12-p2-sl-lifeboats: updated snippet https://youtu.be/00c-NzcEWGQ
+ok op seo-refresh-2026-12-12-p2-sm-mariana: updated snippet https://youtu.be/ZV72jk0drvs
+ok op seo-refresh-2026-12-12-p2-sr-rescue: updated snippet https://youtu.be/ulmRjEznvq0
+ok op seo-refresh-2026-12-12-p3-l1-pompeii: updated snippet https://youtu.be/P4oon4osXHw
+ok op seo-refresh-2026-12-12-p3-sp1-18hours-v2: updated snippet https://youtu.be/s_NDcAf2MbE
+ok op seo-refresh-2026-12-12-p3-sp2-dna: updated snippet https://youtu.be/OOQaHguDvLg
+ok op seo-refresh-2026-12-12-p3-sp3-admiral: updated snippet https://youtu.be/yE9mCoK2Dvg
+ok op seo-refresh-2026-12-12-p4-l1-apollo13: updated snippet https://youtu.be/IyMNbsMrQM8
+ok op seo-refresh-2026-12-12-p4-sa1-quote: updated snippet https://youtu.be/-Mo7QwhMNMg
+ok op seo-refresh-2026-12-12-p4-sa2-ducttape: updated snippet https://youtu.be/I8SQeIMuupU
+ok op seo-refresh-2026-12-12-p4-sa3-lifeboat: updated snippet https://youtu.be/7Ow_Z9Yi_Iw
+ok op seo-refresh-2026-12-12-p4-sa4-turnaround: updated snippet https://youtu.be/g-6vNa_NEQ8
+ok op seo-refresh-2026-12-12-spd1-long: updated snippet https://youtu.be/08YauPn84fc
+ok op seo-refresh-2026-12-12-spd1-short: updated snippet https://youtu.be/c3C4n3tarwg
+ok op seo-refresh-2026-12-12-x1-sx1-herculaneum: updated snippet https://youtu.be/3p8CP2rhrEE
+ok op seo-refresh-2026-12-12-x1-sx2-violin: updated snippet https://youtu.be/C4MhUqHZ34s
+ok op seo-refresh-2026-12-12-x1-sx3-marianalife: updated snippet https://youtu.be/0LJADT5OzAs
+ok op seo-refresh-2026-12-12-x2-sd1-demoncore: updated snippet https://youtu.be/pnY0rzczCLk
+ok op seo-refresh-2026-12-12-x2-sh1-hachiko: updated snippet https://youtu.be/mMp-tsTUHdI
+ok op seo-refresh-2026-12-12-x3-sb1-bagenholm: updated snippet https://youtu.be/_tWmjIu0TOI
+ok op seo-refresh-2026-12-12-x3-sk1-laika: updated snippet https://youtu.be/v0g7MAIYG6w
+ok op seo-refresh-2026-12-12-x3-sl1-peigneur: updated snippet https://youtu.be/99ujUi1NAoo
+ok op seo-refresh-2026-12-12-x3-sw1-wojtek: updated snippet https://youtu.be/64X2XYQVdy8
+ok op seo-refresh-2026-12-12-x3-sy1-yamaguchi: updated snippet https://youtu.be/sQtSCTAEUXk
+ok op seo-refresh-2026-12-12-x4-m10-kola: updated snippet https://youtu.be/vB69UVU3c8c
+ok op seo-refresh-2026-12-12-x4-m2-ham: updated snippet https://youtu.be/Cdj8YJgcYPs
+ok op seo-refresh-2026-12-12-x4-m3-ratpark: updated snippet https://youtu.be/qeMsv1EfKRY
+ok op seo-refresh-2026-12-12-x4-m4-tunguska: updated snippet https://youtu.be/EuLOADQOkw0
+ok op seo-refresh-2026-12-12-x4-m5-pitchdrop: updated snippet https://youtu.be/bEIzRjxqk3Y
+ok op seo-refresh-2026-12-12-x4-m6-beerflood: updated snippet https://youtu.be/NuCBzfzlMYA
+ok op seo-refresh-2026-12-12-x4-m7-batbombs: updated snippet https://youtu.be/pjdVqBRQ8Ko
+ok op seo-refresh-2026-12-12-x4-m8-dancingplague: updated snippet https://youtu.be/xg3xilRnqxE
+ok op seo-refresh-2026-12-12-x4-m9-balloonfest: updated snippet https://youtu.be/-e-evQHVBR8
+ok op seo-refresh-2026-12-12-x5-b1-onecell: updated snippet https://youtu.be/UiozeusuWmU
+ok op seo-refresh-2026-12-12-x5-b2-ivf: updated snippet https://youtu.be/cBLfF3L3-_8
