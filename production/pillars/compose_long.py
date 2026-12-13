@@ -129,6 +129,20 @@ for k, e in enumerate(ents):
     p = f"{work}/inset{k:02d}.png"
     card.save(p)
     ov.append((p, t0, t0 + 4.5, "slide"))
+# optional finale caption (music-only videos): a lower-third line over the final pull-back
+fc_ = cfg.get("finale_caption")
+if fc_:
+    moves_ = [s_ for s_ in tl["segments"] if s_[0] == "move"]
+    a_ = moves_[-1][1] / FPS + 0.6
+    im = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f1_, f2_ = font("Black", 64), font("Bold", 40)
+    w_ = max(d.textlength(fc_[0], font=f1_), d.textlength(fc_[1], font=f2_))
+    d.rounded_rectangle((W_ / 2 - w_ / 2 - 50, 820, W_ / 2 + w_ / 2 + 50, 990), 24, fill=NAVY + (230,), outline=GOLD + (255,), width=4)
+    d.text((W_ / 2, 870), fc_[0], font=f1_, fill=GOLD, anchor="mm")
+    d.text((W_ / 2, 945), fc_[1], font=f2_, fill=(240, 242, 250), anchor="mm")
+    im.save(f"{work}/finale.png")
+    ov.append((f"{work}/finale.png", a_, dur - 6.4, "fade"))
 # subscribe button (PNG sequence, last 6 s)
 sub_t0 = dur - 6.2
 seq = f"{work}/sub"

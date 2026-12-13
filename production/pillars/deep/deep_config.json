@@ -16,7 +16,7 @@
    "label": "Arsenalna station, Kyiv",
    "value": 105.5,
    "value_text": "105 m",
-   "sub": "One of the deepest metro stations",
+   "sub": "Deep metro station",
    "photo": "photos/arsenalna.jpg",
    "hold": 7.0,
    "move": 1.46
@@ -52,7 +52,7 @@
    "label": "Emperor penguin",
    "value": 564,
    "value_text": "564 m",
-   "sub": "Animal dive record",
+   "sub": "Animal record",
    "photo": "photos/penguin.jpg",
    "hold": 7.0,
    "move": 1.42
@@ -88,7 +88,7 @@
    "label": "Veryovkina Cave",
    "value": 2209,
    "value_text": "2,209 m",
-   "sub": "One of two caves over 2 km",
+   "sub": "Abkhazia",
    "photo": "photos/veryovkina.jpg",
    "hold": 7.0,
    "move": 2.04
@@ -97,7 +97,7 @@
    "label": "Sperm whale",
    "value": 2250,
    "value_text": "2,250 m",
-   "sub": "Animal dive record",
+   "sub": "Animal record",
    "photo": "photos/spermwhale.jpg",
    "hold": 7.0,
    "move": 1.42
@@ -106,7 +106,7 @@
    "label": "Cuvier's beaked whale",
    "value": 2992,
    "value_text": "2,992 m",
-   "sub": "Deepest mammal dive · 2014",
+   "sub": "Animal · 2014",
    "photo": "photos/cuvier.jpg",
    "hold": 7.0,
    "move": 1.8
@@ -124,7 +124,7 @@
    "label": "Mponeng gold mine",
    "value": 4000,
    "value_text": "4,000 m+",
-   "sub": "Deepest mine · South Africa",
+   "sub": "South Africa",
    "photo": "photos/mponeng.jpg",
    "hold": 7.0,
    "move": 1.51
@@ -142,7 +142,7 @@
    "label": "USS Samuel B. Roberts",
    "value": 6865,
    "value_text": "6,865 m",
-   "sub": "Deepest shipwreck found · 2022",
+   "sub": "Deepest wreck · 2022",
    "photo": "photos/roberts.jpg",
    "hold": 7.0,
    "move": 1.61
@@ -187,18 +187,21 @@
    "label": "Kola Superdeep Borehole",
    "value": 12262,
    "value_text": "12,262 m",
-   "sub": "Russia · 1989 · just 23 cm wide",
+   "sub": "Russia · 1989",
    "photo": "photos/kola.jpg",
    "hold": 7.0,
    "move": 2.12
   }
  ],
  "final": {
-  "tilt": 2.8,
-  "look": 6.0,
-  "wide": 3.2,
-  "outro": 8.0
+  "look": 7.0,
+  "wide": 4.0,
+  "outro": 9.0
  },
  "narration": [],
- "music_seed": 57
+ "music_seed": 57,
+ "finale_caption": [
+  "12,262 m: deeper than the ocean",
+  "The deepest point of the ocean is about 10,935 m"
+ ]
 }

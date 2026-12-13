@@ -173,9 +173,25 @@ if DOWN:
         nt.nodes.remove(nd)
     o_ = nt.nodes.new("ShaderNodeOutputMaterial")
     em_ = nt.nodes.new("ShaderNodeEmission")
-    em_.inputs["Color"].default_value = (0.30, 0.62, 0.80, 1)
+    noise = nt.nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 0.35
+    noise.inputs["Detail"].default_value = 6
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].color = (0.10, 0.32, 0.45, 1)
+    ramp.color_ramp.elements[1].color = (0.45, 0.78, 0.92, 1)
+    nt.links.new(noise.outputs["Fac"], ramp.inputs["Fac"])
+    nt.links.new(ramp.outputs["Color"], em_.inputs["Color"])
     em_.inputs["Strength"].default_value = 0.9
-    nt.links.new(em_.outputs[0], o_.inputs["Surface"])
+    camd = nt.nodes.new("ShaderNodeCameraData")
+    fade = nt.nodes.new("ShaderNodeMapRange")
+    fade.inputs["From Min"].default_value, fade.inputs["From Max"].default_value = 12, 70
+    tr_ = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx_ = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(camd.outputs["View Distance"], fade.inputs["Value"])
+    nt.links.new(fade.outputs["Result"], mx_.inputs["Fac"])          # far away -> transparent (fades into the deep)
+    nt.links.new(em_.outputs[0], mx_.inputs[1])
+    nt.links.new(tr_.outputs[0], mx_.inputs[2])
+    nt.links.new(mx_.outputs[0], o_.inputs["Surface"])
     bpy.ops.mesh.primitive_plane_add(size=3000, location=(row_len / 2, 0, 0.0))
     so = bpy.context.object
     so.data.materials.append(surf)
@@ -236,7 +252,7 @@ else:
             x += w + rnd.uniform(0.5, 4) * hs
 
 # ---------- pillars ----------
-pillar_m = (hazed("pillar", tuple(cfg.get("pillar", (0.05, 0.11, 0.16, 1))), tuple(cfg.get("water", (0.004, 0.016, 0.035, 1))), 14, 70, rough=0.4)
+pillar_m = (hazed("pillar", tuple(cfg.get("pillar", (0.05, 0.11, 0.16, 1))), tuple(cfg.get("water", (0.004, 0.016, 0.035, 1))), 30, 260, rough=0.4)
             if DOWN else principled("pillar", (0.004, 0.010, 0.060, 1), rough=0.42, metal=0.0))
 gold_m = principled("gold", (1.0, 0.68, 0.16, 1), rough=0.22, metal=1.0)
 plinth_m = principled("plinth", (0.05, 0.055, 0.07, 1), rough=0.5)
@@ -317,7 +333,8 @@ DRIFT = 0.35                                     # metres of slow drift while ho
 
 def view(i, h, along=0.0, rise=0.0):
     x = i * GAP + along
-    return (x - DX, DY, h * 0.86 + 0.35 + rise), (x + 0.7, 0, h - 0.15 + rise * 0.4)
+    zc = h - min(0.14 * h - 0.35, 1.0)          # == h*0.86+0.35 for short pillars; capped for very tall ones
+    return (x - DX, DY, zc + rise), (x + 0.7, 0, h - 0.15 + rise * 0.4)
 
 
 keys = []
@@ -332,26 +349,47 @@ for i, e in enumerate(E[:-1]):
 fin = cfg.get("final", {})
 xl = (n - 1) * GAP
 h_prev, h_last = E[-2]["value"] * U, E[-1]["value"] * U
-keys.append((t, (xl - DX * 0.35, DY * 0.82, h_prev * 0.62), (xl + 0.3, 0, h_prev * 0.70)))          # arrive low, top hidden
-t += fin.get("tilt", 2.2)
-keys.append((t, (xl - DX * 0.4, DY * 0.92, h_prev * 0.70), (xl + 0.2, 0, h_last - 0.5)))         # tilt up to the top
-t += fin.get("look", E[-1].get("hold", 4.0))
-keys.append((t, (xl - DX * 0.5, DY * 1.0, h_prev * 0.76), (xl + 0.2, 0, h_last - 0.45)))         # read it, drifting
-t += fin.get("wide", 3.0)
-top = max(h_last, cfg["ghost"]["value"] * U) if G else h_last
-if G:
-    rise_a, rise_b = round((t - fin.get("wide", 3.0)) * FPS) + 1, round((t + 1.5) * FPS) + 1
-    rig.location = (0, 0, -(top + 1.0))
-    rig.keyframe_insert("location", frame=rise_a)
-    rig.location = (0, 0, 0)
-    rig.keyframe_insert("location", frame=rise_b)
-keys.append((t, (xl - GAP * 3.2, DY * 1.55, top * 0.42), (xl + GAP * 0.3, 0, top * 0.55)))                           # pull back down the row
-t += fin.get("outro", 5.0)
-keys.append((t, (xl - GAP * 4.0, DY * 1.75, top * 0.46), (xl + GAP * 0.2, 0, top * 0.56)))                         # slow drift (no freeze)
+if DOWN:
+    dr = max(DRIFT, min(1.3, 0.055 * fin.get("look", 6.0)))
+    keys.append((t, *view(n - 1, h_last, -dr / 2, -dr * 0.15)))
+    t += fin.get("look", 6.0)
+    keys.append((t, *view(n - 1, h_last, dr / 2, dr * 0.15)))
+    t += fin.get("wide", 3.5)
+    h_mid = E[-2]["value"] * U
+    zm = (h_mid + h_last) / 2 - 0.5
+    keys.append((t, (xl - GAP * 1.6, DY * 3.5, zm), (xl - GAP * 1.6, 0, zm + 0.4)))      # pull back: deepest dives vs Kola
+    t += fin.get("outro", 8.0)
+    keys.append((t, (xl - GAP * 1.4, DY * 3.8, zm - 0.6), (xl - GAP * 1.5, 0, zm + 0.2)))
+    top = h_last
+else:
+    keys.append((t, (xl - DX * 0.35, DY * 0.82, h_prev * 0.62), (xl + 0.3, 0, h_prev * 0.70)))          # arrive low, top hidden
+    t += fin.get("tilt", 2.2)
+    keys.append((t, (xl - DX * 0.4, DY * 0.92, h_prev * 0.70), (xl + 0.2, 0, h_last - 0.5)))         # tilt up to the top
+    t += fin.get("look", E[-1].get("hold", 4.0))
+    keys.append((t, (xl - DX * 0.5, DY * 1.0, h_prev * 0.76), (xl + 0.2, 0, h_last - 0.45)))         # read it, drifting
+    t += fin.get("wide", 3.0)
+    top = max(h_last, cfg["ghost"]["value"] * U) if G else h_last
+    if G:
+        rise_a, rise_b = round((t - fin.get("wide", 3.0)) * FPS) + 1, round((t + 1.5) * FPS) + 1
+        rig.location = (0, 0, -(top + 1.0))
+        rig.keyframe_insert("location", frame=rise_a)
+        rig.location = (0, 0, 0)
+        rig.keyframe_insert("location", frame=rise_b)
+    keys.append((t, (xl - GAP * 3.2, DY * 1.55, top * 0.42), (xl + GAP * 0.3, 0, top * 0.55)))                           # pull back down the row
+    t += fin.get("outro", 5.0)
+    keys.append((t, (xl - GAP * 4.0, DY * 1.75, top * 0.46), (xl + GAP * 0.2, 0, top * 0.56)))                         # slow drift (no freeze)
 h0 = E[0]["value"] * U
 pre = cfg.get("intro_sec", 0.0) + 1.0
 c0, t0 = view(0, h0, -DRIFT / 2 - GAP * 0.6)
 keys.insert(0, (cfg.get("intro_sec", 0.0) - pre, c0, t0))   # already moving at frame 1
+if DOWN:
+    bgc = sc.world.node_tree.nodes["Background"].inputs["Color"]
+    deep_v = max(e["value"] for e in E) * U
+    for tt, cl, tl in keys:
+        fr = min(1.0, max(0.0, cl[2] / deep_v)) ** 0.5
+        a_, b_ = (0.05, 0.20, 0.30), (0.002, 0.008, 0.02)
+        bgc.default_value = tuple(a_[k] + (b_[k] - a_[k]) * fr for k in range(3)) + (1,)
+        bgc.keyframe_insert("default_value", frame=round(tt * FPS) + 1)
 keys = [(tt, (cl[0], cl[1], SGN * cl[2]), (tl[0], tl[1], SGN * tl[2])) for tt, cl, tl in keys]
 for tt, cl, tl in keys:
     f = round(tt * FPS) + 1
