@@ -97,6 +97,7 @@ for (const [h, kind] of storeys) {
     curG.add(im); arches(n, rr * 0.97, y, h - 0.95, marble);
     if (kind === 'bell') { const roof = new THREE.Mesh(new THREE.CylinderGeometry(rr * 0.9, rr * 1.02, 0.6, 48), marbleDark); roof.position.y = y + h + 0.3; curG.add(roof); }
   }
+  { const cap = new THREE.Mesh(new THREE.CircleGeometry((kind === 'bell' ? R0 * 0.62 : R0 * 0.98) * 0.99, 64), marbleDark); cap.rotation.x = -Math.PI / 2; cap.position.y = y + h + 0.01; cap.receiveShadow = true; curG.add(cap); }
   y += h;
 }
 const TOWER_H = y;
@@ -126,7 +127,7 @@ const strata = [ // [top, bottom, colour, label]  (depths below ground, m; simpl
 const soilMats = [];
 for (const [a, b, col] of strata) {
   const m = new THREE.MeshStandardMaterial({ color: col, roughness: 1, transparent: true, opacity: 1 });
-  const box = new THREE.Mesh(new THREE.BoxGeometry(90, b - a, 120), m); box.position.set(-45, -(a + b) / 2 - 0.02, 0); box.receiveShadow = true; soil.add(box); soilMats.push(m);
+  const box = new THREE.Mesh(new THREE.BoxGeometry(90, b - a, 120), m); box.position.set(-45, -(a + b) / 2 - 0.02, 0); box.receiveShadow = false; soil.add(box); soilMats.push(m);
 }
 soil.visible = false;
 const halfLawn = new THREE.Mesh(new THREE.PlaneGeometry(90, 120), grass); halfLawn.rotation.x = -Math.PI / 2; halfLawn.position.set(-45, 0.01, 0); halfLawn.receiveShadow = true; soil.add(halfLawn);
@@ -212,7 +213,7 @@ function keyAt(k, t) { if (t <= k[0][0]) return k[0][1]; for (let i = 0; i < k.l
 window.renderAt = (t) => {
   const nb = S.build ? keyAt(S.build, t) : 8;
   storeyGroups.forEach((g, i) => { const f = clamp(nb - i); g.visible = f > 0.001; g.scale.y = Math.max(f, 0.001); g.position.y = g.userData.y0 * (1 - g.scale.y); });
-  if (S.year) { const yv = keyAt(S.year.keys, t); yearEl.style.opacity = win(t, S.year.t0, S.year.t1, 0.25); yearEl.style.transform = `translate(540px,${S.year.y || 330}px) translate(-50%,-50%)`; document.getElementById('yr').textContent = Math.round(yv); }
+  if (S.year) { const yv = keyAt(S.year.keys, t); yearEl.style.opacity = Math.max(win(t, S.year.t0, S.year.t1, 0.25), S.year.hook ? win(t, S.year.hook[0], S.year.hook[1], 0.05) : 0); yearEl.style.transform = `translate(${t < (S.year.hook ? S.year.hook[1] : -1) ? 260 : 540}px,${S.year.y || 330}px) translate(-50%,-50%)`; document.getElementById('yr').textContent = Math.round(yv); }
   // tilt
   const deg = tiltAt(t) + (S.wobble ? S.wobble.a * win(t, S.wobble.t0, S.wobble.t1, 0.5) * Math.sin((t - S.wobble.t0) * 2.2) : 0); tower.rotation.x = -deg * Math.PI / 180; // lean toward -z (south)
   // settle: tower sinks a little as it tilts

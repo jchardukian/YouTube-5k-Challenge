@@ -3,7 +3,7 @@
 usage: compose_short.py FRAMES_DIR NARRATION.mp3 WORDS.json CUES.json OUT.mp4 [--fps 30] [--music-seed 3] [--duration S]
 CUES.json: [{"file": "...mp3", "t": 3.2, "gain": -6, "fade": 0.3, "len": 4.0}, ...]"""
 import argparse, json, os, subprocess, sys, tempfile
-ENG = "/home/user/exp-engine/production/engine"
+ENG = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'production', 'engine')
 ap = argparse.ArgumentParser()
 ap.add_argument("frames"); ap.add_argument("narr"); ap.add_argument("words"); ap.add_argument("cues"); ap.add_argument("out")
 ap.add_argument("--fps", type=int, default=30); ap.add_argument("--music-seed", type=int, default=3); ap.add_argument("--duration", type=float)
@@ -42,9 +42,9 @@ fc.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=longest,a
 run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[mixed]", "-ar", "48000", f"{tmp}/mix.wav"])
 sys.path.insert(0, ENG)
 from mastering import master
-master(f"{tmp}/mix.wav", f"{tmp}/master.wav")
+print("master", master(f"{tmp}/mix.wav", f"{tmp}/master.m4a"))
 # 5) mux + burn captions
-run(["ffmpeg", "-y", "-i", f"{tmp}/pic.mp4", "-i", f"{tmp}/master.wav", "-vf", f"ass={ass}:fontsdir=/usr/share/fonts/opentype/inter",
+run(["ffmpeg", "-y", "-i", f"{tmp}/pic.mp4", "-i", f"{tmp}/master.m4a", "-vf", f"ass={ass}:fontsdir=/usr/share/fonts/opentype/inter",
      "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p",
      "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{dur:.3f}", a.out])
 print("wrote", a.out, f"{dur:.2f}s")

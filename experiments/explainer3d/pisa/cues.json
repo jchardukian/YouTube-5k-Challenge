@@ -1,0 +1,98 @@
+[
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_stone_creak.mp3",
+  "t": 0.0,
+  "gain": -4,
+  "len": 5.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_wind_plaza.mp3",
+  "t": 0,
+  "gain": -20,
+  "len": 10.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_wind_plaza.mp3",
+  "t": 10,
+  "gain": -20,
+  "len": 10.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_wind_plaza.mp3",
+  "t": 20,
+  "gain": -20,
+  "len": 10.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_wind_plaza.mp3",
+  "t": 30,
+  "gain": -20,
+  "len": 10.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_wind_plaza.mp3",
+  "t": 40,
+  "gain": -20,
+  "len": 10.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_wind_plaza.mp3",
+  "t": 50,
+  "gain": -20,
+  "len": 10.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_stone_creak.mp3",
+  "t": 10.67,
+  "gain": -10,
+  "len": 3.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_stone_creak.mp3",
+  "t": 26.43,
+  "gain": -8,
+  "len": 4.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_stone_creak.mp3",
+  "t": 35.68,
+  "gain": -9,
+  "len": 4.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_lead_thud.mp3",
+  "t": 38.94,
+  "gain": -8,
+  "len": 3.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_lead_thud.mp3",
+  "t": 40.54,
+  "gain": -10,
+  "len": 2.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_drill.mp3",
+  "t": 42.69,
+  "gain": -9,
+  "len": 5.5,
+  "fade": 1.0
+ },
+ {
+  "file": "../../explainer3d/pisa/audio/sfx_stone_creak.mp3",
+  "t": 45.32,
+  "gain": -12,
+  "len": 3.0,
+  "fade": 1.0
+ }
+]

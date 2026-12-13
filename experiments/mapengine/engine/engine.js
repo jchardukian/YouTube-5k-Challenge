@@ -201,9 +201,13 @@ function makeJet() {
     glow.rotation.x = -Math.PI / 2; glow.position.set(s * 0.16, -0.06, 0.39); g.add(glow); engines.push(glow);
   }
   const rat = new THREE.Group();
-  const strut = new THREE.Mesh(new THREE.BoxGeometry(0.005, 0.05, 0.005), metal); strut.position.y = -0.025; rat.add(strut);
-  const prop = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.003, 0.007), dark); prop.position.y = -0.05; rat.add(prop);
-  rat.position.set(0.035, -0.045, -0.02); rat.visible = false; g.add(rat);
+  const strut = new THREE.Mesh(new THREE.BoxGeometry(0.004, 0.022, 0.006), metal); strut.position.y = -0.011; rat.add(strut);
+  const hub = new THREE.Mesh(new THREE.SphereGeometry(0.004, 12, 8), dark); hub.position.set(0, -0.024, -0.004); rat.add(hub);
+  const prop = new THREE.Group(); prop.position.set(0, -0.024, -0.006);
+  const disk = new THREE.Mesh(new THREE.CircleGeometry(0.016, 32), new THREE.MeshBasicMaterial({ color: '#2a323c', transparent: true, opacity: 0.35, side: THREE.DoubleSide, depthWrite: false })); prop.add(disk);
+  for (const r of [0, Math.PI]) { const bl = new THREE.Mesh(new THREE.BoxGeometry(0.003, 0.016, 0.001), dark); bl.position.y = 0.008; const p2 = new THREE.Group(); p2.rotation.z = r; p2.add(bl); prop.add(p2); }
+  rat.add(prop);
+  rat.position.set(0.05, -0.05, -0.06); rat.scale.setScalar(2.6); rat.visible = false; g.add(rat);
   g.userData = { engines, rat, prop };
   return g;
 }
@@ -220,13 +224,19 @@ if (jet) {
   jetShadow = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false, fog: false }));
   jetShadow.renderOrder = 20; scene.add(jetShadow);
 }
+// sparks (nose scraping the runway)
+const NSP = 220; const spGeo = new THREE.BufferGeometry(); spGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NSP * 3), 3));
+const sparks = new THREE.Points(spGeo, new THREE.PointsMaterial({ color: '#ffb347', size: 6, sizeAttenuation: false, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+sparks.renderOrder = 90; sparks.frustumCulled = false; scene.add(sparks);
+const spSeed = Array.from({ length: NSP }, (_, i) => [Math.random(), Math.random(), Math.random(), Math.random()]);
 // contrail particles (static trail points re-sampled each frame)
 const trail = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .55, depthWrite: false, side: THREE.DoubleSide, fog: false }));
 trail.renderOrder = 55; trail.frustumCulled = false; scene.add(trail);
 
 // ---------- keyframe interpolation ----------
 function interpKeys(keys, t) {
-  if (t <= keys[0].t) return keys[0];
+  const fin = k => Object.assign({}, k, { followW: k.follow ? 1 : 0 });
+  if (t <= keys[0].t) return fin(keys[0]);
   for (let i = 0; i < keys.length - 1; i++) {
     const a = keys[i], b = keys[i + 1];
     if (t <= b.t) {
@@ -238,7 +248,7 @@ function interpKeys(keys, t) {
       return o;
     }
   }
-  return keys[keys.length - 1];
+  return fin(keys[keys.length - 1]);
 }
 function planeAt(t) {
   const k = S.plane.path; // [t, lon, lat, altKm]
@@ -274,14 +284,20 @@ window.renderAt = (t) => {
     const dir = p2.clone().sub(p); if (dir.lengthSq() > 1e-10) jet.lookAt(p.clone().sub(dir)); // model nose is -z
     const bank = (S.plane.bank ? interpKeys(S.plane.bank, t).v : 0);
     jet.rotateZ(bank * Math.PI / 180);
+    if (S.plane.pitch) jet.rotateX(-interpKeys(S.plane.pitch, t).v * Math.PI / 180);
     const sz = Math.max(S.plane.minScale || 0.0485, c.dist * (S.plane.screenScale || 0.012));
     jet.scale.setScalar(sz);
     const eng = interpKeys(S.plane.engines, t).v; // 1 on, 0 off
     jet.userData.engines.forEach((e, i) => { e.material.opacity = 0.12 * clamp(eng * 2 - i); });
-    const rat = interpKeys(S.plane.rat || [{ t: 0, v: 0 }], t).v; jet.userData.rat.visible = rat > 0.5; jet.userData.prop.rotation.y = t * 40;
+    const rat = interpKeys(S.plane.rat || [{ t: 0, v: 0 }], t).v; jet.userData.rat.visible = rat > 0.5; jet.userData.prop.rotation.z = t * 37;
     jetShadow.position.set(p.x + 0.25 * pl[2], 0.03, p.z - 0.12 * pl[2]); jetShadow.scale.setScalar(sz * 1.2 * (1 + pl[2] * 0.15));
     jetShadow.material.opacity = clamp(1 - pl[2] / 14) * 0.9;
     if (c.followW) tgt.lerp(p, c.followW);
+    jet.updateMatrixWorld(true);
+    const spk = S.plane.sparks ? win(t, S.plane.sparks[0], S.plane.sparks[1], 0.2) : 0; sparks.visible = spk > 0.01;
+    if (sparks.visible) { const nose = new THREE.Vector3(0, -0.05, -0.55).applyMatrix4(jet.matrixWorld); const back = new THREE.Vector3(0, 0, 1).transformDirection(jet.matrixWorld);
+      const arr = spGeo.attributes.position.array; spSeed.forEach((q, i) => { const age = ((t * 2.2 + q[0]) % 1); const v = back.clone().multiplyScalar(age * sz * (0.6 + q[1])); arr[i * 3] = nose.x + v.x + (q[2] - .5) * sz * 0.3 * age; arr[i * 3 + 1] = nose.y + Math.abs(q[3]) * sz * 0.15 * age * (1 - age) * 4; arr[i * 3 + 2] = nose.z + v.z + (q[3] - .5) * sz * 0.3 * age; });
+      spGeo.attributes.position.needsUpdate = true; sparks.material.opacity = spk; }
     // trail
     const tr = S.plane.trail; if (tr) {
       const pts = []; const n = 60; const tt0 = Math.max(S.plane.path[0][0], t - tr.len);

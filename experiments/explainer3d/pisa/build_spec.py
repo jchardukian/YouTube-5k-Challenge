@@ -30,7 +30,7 @@ def C(t, pos, look, fov=30, section=False, cut=False):
     if cut: k["cut"] = True
     cam.append(k)
 # HOOK: low, close, dramatic — tower creeping over toward camera, plumb line nearing the edge
-C(0.0, [92, 3, -40], [0, 27, -4], 32); C(T["work"] - 0.05, [70, 2, -22], [0, 29, -4], 32)
+C(0.0, [60, 2, 40], [0, 26, -2], 34); C(2.6, [86, 4, -20], [0, 27, -4], 32); C(T["work"] - 0.05, [70, 2, -30], [0, 29, -4], 32)
 # construction (aerial orbit while storeys rise)
 C(T["work"], [55, 40, 70], [0, 10, 0], 30, cut=True); C(T["within"] + 0.5, [75, 30, 30], [0, 8, 0], 30)
 # soft ground gives way: cross-section
@@ -51,14 +51,14 @@ C(T["top"], [95, 26, -10], [0, 26, -3], 32, cut=True); C(T["reopen"] - 0.05, [88
 C(T["reopen"], [40, 8, -70], [0, 26, 0], 32, cut=True); C(DUR, [70, 14, -40], [0, 28, 0], 32)
 spec = {
     "size": [1080, 1920], "fps": 30, "duration": DUR,
-    "beats": {"cog": [T["danger"] + 0.2, T["lead"]], "cog0": [0, T["work"]], "squeeze": [T["pause"], T["bell"]], "lead": [T["lead"], T["drew"], T["drew"] + 0.01],
-              "drill": [T["drew"], T["top"]], "angle": [0, T["work"]], "strata": [T["ground"], T["bell"]]},
+    "beats": {"cog": [T["danger"] + 0.2, T["lead"]], "cog0": [-1, T["work"]], "squeeze": [T["pause"], T["bell"]], "lead": [T["lead"], T["drew"], T["drew"] + 0.01],
+              "drill": [T["drew"], T["top"]], "angle": [-1, T["work"]], "strata": [T["ground"], T["bell"]]},
     # degrees; hook shows the 1990-era lean creeping; story then rewinds to construction
-    "tilt": [[0, 4.6], [T["work"] - 0.1, 5.5], [T["work"], 0], [T["ground"], 0], [T["war"], 0.25], [T["bell"], 0.4], [T["kept"] + 0.4, 1.6],
+    "tilt": [[0, 1.6], [2.6, 5.5], [T["work"] - 0.1, 5.5], [T["work"], 0], [T["ground"], 0], [T["war"], 0.25], [T["bell"], 0.4], [T["kept"] + 0.4, 1.6],
              [T["1990"] + 0.6, 5.5], [T["lead"], 5.5], [T["drew"] + 0.6, 5.5], [T["top"] + 1.0, 5.0], [DUR, 5.0]],
     "build": [[0, 8], [T["work"] - 0.01, 8], [T["work"], 0], [T["within"] + 1.2, 3, "lin"], [T["bell"], 3], [T["bell"] + 2.2, 8, "lin"], [DUR, 8]],
-    "year": {"t0": T["work"], "t1": T["1990"] + 0.2, "y": 250,
-             "keys": [[T["work"], 1173], [T["within"] + 1.2, 1178, "lin"], [T["war"], 1178], [T["bell"] - 0.3, 1272, "lin"], [T["bell"] + 2.0, 1372, "lin"], [T["1990"], 1990, "lin"]]},
+    "year": {"t0": T["work"], "t1": T["1990"] + 0.2, "y": 250, "hook": [-1, 2.9],
+             "keys": [[0, 1372], [2.6, 1990], [T["work"] - 0.01, 1990], [T["work"], 1173], [T["within"] + 1.2, 1178, "lin"], [T["war"], 1178], [T["bell"] - 0.3, 1272, "lin"], [T["bell"] + 2.0, 1372, "lin"], [T["1990"], 1990, "lin"]]},
     "angleXY": [820, 250],
     "wobble": {"t0": T["past"], "t1": T["lead"], "a": 0.35},
     "camera": cam,

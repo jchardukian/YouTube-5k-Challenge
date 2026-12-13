@@ -1,0 +1,58 @@
+[
+ {
+  "file": "../../mapengine/gimli/audio/sfx_wind.mp3",
+  "t": 0.0,
+  "gain": -7,
+  "len": 5.9,
+  "fade": 0.5
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_alarm.mp3",
+  "t": 0.15,
+  "gain": -13,
+  "len": 4.0,
+  "fade": 0.6
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_spooldown.mp3",
+  "t": 25.46,
+  "gain": -6,
+  "len": 3.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_spooldown.mp3",
+  "t": 26.82,
+  "gain": -5,
+  "len": 4.5,
+  "fade": 1.5
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_alarm.mp3",
+  "t": 27.42,
+  "gain": -14,
+  "len": 3.0,
+  "fade": 0.8
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_wind.mp3",
+  "t": 27.95,
+  "gain": -12,
+  "len": 10.0,
+  "fade": 1.5
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_wind.mp3",
+  "t": 41.28,
+  "gain": -11,
+  "len": 7.0,
+  "fade": 1.0
+ },
+ {
+  "file": "../../mapengine/gimli/audio/sfx_touchdown.mp3",
+  "t": 48.16,
+  "gain": -4,
+  "len": 6.0,
+  "fade": 1.5
+ }
+]
