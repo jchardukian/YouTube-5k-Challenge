@@ -1,0 +1,12 @@
+{
+ "tts": [
+  {"name": "PZ_01", "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The Leaning Tower of Pisa came close to toppling over, and engineers saved it by digging. Work began in eleven seventy-three. Within about five years, a few storeys up, the soft ground on one side began to give way. Then war halted construction for almost a century. That pause helped: the clay beneath had time to squeeze out water and grow stronger. When the bell chamber was finished, around thirteen seventy-two, the tower leaned, and it kept leaning. By nineteen ninety, the tilt was about five and a half degrees, and the tower was closed. The danger was not weak soil, but soft soil: past a critical tilt, it would keep rotating. So engineers placed nearly nine hundred tonnes of lead on the north side, then slowly drew soil from beneath it. The top moved back about forty centimetres. In December two thousand and one, it reopened."}
+ ],
+ "sfx": [
+  {"name": "sfx_stone_creak", "seconds": 5.0, "prompt": "deep groaning creak of a huge stone tower settling, low rumble, grinding masonry, no voices"},
+  {"name": "sfx_drill", "seconds": 6.0, "prompt": "slow heavy auger drill boring into wet clay underground, muffled mechanical rumble"},
+  {"name": "sfx_lead_thud", "seconds": 3.0, "prompt": "heavy lead ingots being stacked, deep metallic thuds, one after another"},
+  {"name": "sfx_wind_plaza", "seconds": 10.0, "prompt": "gentle outdoor wind ambience in an open stone piazza, distant birds, no voices, no music"}
+ ]
+}
