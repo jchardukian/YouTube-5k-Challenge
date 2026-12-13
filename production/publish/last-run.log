@@ -1,4 +1,4 @@
-2026-12-13T00:20:15.796Z
+2026-12-13T01:41:21.822Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -48,13 +48,21 @@ skip bld1-short: already uploaded (yOZpjK0_AmM)
 skip bld1-long: already uploaded (ao93MPmY-z0)
 skip spd1-short: already uploaded (c3C4n3tarwg)
 skip spd1-long: already uploaded (08YauPn84fc)
-ok x6-n1-tsarbomba: https://youtu.be/U6hyHrCJqEA publishes 2026-12-15T18:00:00Z
+skip x6-n1-tsarbomba: already uploaded (U6hyHrCJqEA)
+skip x6-n4-cannae: already uploaded (U5lDj3EYuE0)
+skip x6-n2-lakenyos: already uploaded (t_7DucJQJEE)
+skip x6-n3-radiumgirls: already uploaded (6bXX3v7jfLg)
+ok p3-sp2-dna-h: https://youtu.be/8fkZX2BayWk publishes 2026-12-17T18:00:00Z
 
-ok x6-n4-cannae: https://youtu.be/U5lDj3EYuE0 publishes 2026-12-19T01:00:00Z
+ok p4-sa1-quote-h: https://youtu.be/d0fI0F3l6LA publishes 2026-12-19T18:00:00Z
 
-ok x6-n2-lakenyos: https://youtu.be/t_7DucJQJEE publishes 2027-01-02T18:00:00Z
+ok p2-sm-mariana-h: https://youtu.be/V06uoJHTbwU publishes 2026-12-29T18:00:00Z
 
-ok x6-n3-radiumgirls: https://youtu.be/6bXX3v7jfLg publishes 2027-01-06T18:00:00Z
+ok x1-sx3-marianalife-h: https://youtu.be/zoCj3nqQ8tM publishes 2026-12-31T16:00:00Z
+
+ok x1-sx2-violin-h: https://youtu.be/-2yDr6gkL6Y publishes 2027-01-01T18:00:00Z
+
+ok p4-sa3-lifeboat-h: https://youtu.be/whRoL67zvTk publishes 2026-12-22T13:00:00Z
 
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
@@ -133,3 +141,9 @@ skip op seo-refresh-2026-12-12-x5-b2-ivf: done
 skip op mariana-to-2026-12-29-noon: done
 skip op dancingplague-to-2026-12-13T01: done
 skip op kola-to-2026-12-18T01: done
+ok op p3-sp2-dna-hookgate-unschedule: updated https://youtu.be/OOQaHguDvLg -> private (no scheduled publish)
+ok op p4-sa1-quote-hookgate-unschedule: updated https://youtu.be/-Mo7QwhMNMg -> private (no scheduled publish)
+ok op p2-sm-mariana-hookgate-unschedule: updated https://youtu.be/ZV72jk0drvs -> private (no scheduled publish)
+ok op x1-sx3-marianalife-hookgate-unschedule: updated https://youtu.be/0LJADT5OzAs -> private (no scheduled publish)
+ok op x1-sx2-violin-hookgate-unschedule: updated https://youtu.be/C4MhUqHZ34s -> private (no scheduled publish)
+ok op p4-sa3-lifeboat-hookgate-unschedule: updated https://youtu.be/7Ow_Z9Yi_Iw -> private (no scheduled publish)
