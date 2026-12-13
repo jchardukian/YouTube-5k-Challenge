@@ -1,0 +1,36 @@
+{
+ "jobs": [
+  {
+   "name": "gQ1_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: July 1983, Canada: a white twin-engine widebody airliner (Boeing 767-like) with a plain white and grey livery, no logos, no airline name, no lettering; 1980s flight crew in white shirts with epaulettes; green Ontario and Manitoba forest and lakes; a disused air force base in flat farmland where a car race is being held. Panel 1 (top-left): widebody airliner skidding along an old concrete runway on its nose, sparks spraying, nose gear collapsed. Panel 2 (top-right): 1983 airport at dusk, a white twin-engine widebody jet at the gate, passengers boarding by stairs. Panel 3 (bottom-left): ground crew refuelling the jet from a fuel truck, a man with a clipboard doing sums. Panel 4 (bottom-right): close-up of a hand writing figures with a pencil on a fuel slip. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ2_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Pisa, Italy: the white marble Leaning Tower of Pisa (8 levels of arched colonnades, round bell chamber) in its grassy square; medieval building site scenes (1170s-1370s) and modern engineering scenes (1990-2001) with engineers in hard hats, a concrete ring, lead ingots and drilling rigs. Underground cutaways show grey clay layers. Panel 1 (top-left): low angle on the white marble leaning tower against a stormy sky, the tower visibly tipping further as clouds race past. Panel 2 (top-right): 1173, medieval masons laying the first ring of white marble on a muddy building site. Panel 3 (bottom-left): masons raising columns on the third level, timber scaffolding, the structure slightly tilted. Panel 4 (bottom-right): underground cutaway, soft grey clay compressing under one side of the foundation. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}
