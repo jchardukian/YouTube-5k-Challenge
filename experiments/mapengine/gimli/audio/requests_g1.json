@@ -1,0 +1,12 @@
+{
+ "tts": [
+  {"name": "G1_01", "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "This airliner ran out of fuel at forty-one thousand feet, and all sixty-nine people aboard survived. July twenty-third, nineteen eighty-three. Air Canada Flight one forty-three leaves Montreal for Edmonton, via Ottawa. The trip needs twenty-two thousand three hundred kilograms of fuel. But a unit conversion error mixes up pounds and kilograms. The jet takes off with less than half. Near Red Lake, Ontario, one engine stops. Then the other. A small wind turbine drops out of the belly to power the controls. Winnipeg is too far. But First Officer Maurice Quintal remembers an old air force base at Gimli. Captain Bob Pearson, a glider pilot, glides the jet for about seventeen minutes, then slips it sideways to lose height. On the old runway, a car race is under way. The nose gear collapses. No one is seriously hurt."}
+ ],
+ "sfx": [
+  {"name": "sfx_spooldown", "seconds": 6.0, "prompt": "large jet engine spooling down and dying at high altitude, turbine whine falling in pitch, then only rushing wind"},
+  {"name": "sfx_wind", "seconds": 10.0, "prompt": "steady eerie wind rush over an airliner fuselage in a silent glide, no engines, no music"},
+  {"name": "sfx_touchdown", "seconds": 6.0, "prompt": "airliner tires hitting runway hard, metal scraping and grinding as nose gear collapses, sparks, skidding to a stop"},
+  {"name": "sfx_alarm", "seconds": 4.0, "prompt": "airliner cockpit warning chime repeating, single bong tones, no voices"}
+ ]
+}
