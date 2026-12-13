@@ -30,3 +30,4 @@ production/pillars/test*/
 production/pillars/frames*/
 production/pillars/tex/
 production/pillars/out/
+production/pillars/*.log
