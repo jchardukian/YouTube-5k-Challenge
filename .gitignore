@@ -25,3 +25,4 @@ production/pilots/X6-rules/clips/*.mp4
 production/pilots/X6-rules/clips/*.log
 production/pilots/X6-rules/audio/*_fast*
 production/pilots/X6-rules/out/
+production/pilots/*/out/*.log
