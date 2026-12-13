@@ -26,3 +26,7 @@ production/pilots/X6-rules/clips/*.log
 production/pilots/X6-rules/audio/*_fast*
 production/pilots/X6-rules/out/
 production/pilots/*/out/*.log
+production/pillars/test*/
+production/pillars/frames*/
+production/pillars/tex/
+production/pillars/out/
