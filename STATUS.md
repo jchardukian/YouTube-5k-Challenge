@@ -254,3 +254,9 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
 - Lake Nyos re-cut at $0 to open on the eruption; owner made the hook gate a standing rule (decisions/0012).
 - Spend ≈ $13.3 (BUDGET.md). Media on media-p8 (S-N1..S-N4).
 - Next: watch first-48 h results of these four vs the older style; trend watch runs every 2 days.
+
+## 2026-12-13: hook-gate audit of all scheduled Shorts
+- Checked the first 2 s of all 33 unposted Shorts against the new hook gate. 6 failed and were re-cut from their own clips
+  (Pompeii casts, Apollo 13 quote, LM lifeboat, Mariana, Mariana life, Titanic violin). Replacements uploaded at the same
+  times (slugs *-h); old versions set private; TikTok posts re-pointed. Duct-tape recut rejected (smiling faces under
+  "being poisoned"), original kept. Cost ≈ $0.25 foley. Script: production/hookfix/recut_hooks.py.

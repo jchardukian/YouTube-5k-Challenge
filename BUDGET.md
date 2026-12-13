@@ -126,3 +126,4 @@ checked at the time of purchase.
 | 2026-12-10 | X5 body tests (owner approved ≈ $2.40): 7 frames/grids ≈ $0.84; 17 Seedance clips ≈ $1.70; foley ≈ $0.03 | ≈ $2.57 |
 | 2026-12-10 | fal balance exhausted again (shared account) while adding foley to Balloonfest and Kola (≈ $0.08 left to do) | — |
 | 2026-12-12 | X6 (Tsar Bomba, Lake Nyos, Radium Girls, Cannae; owner approved ≈ $12–13): 24 keyframe grids + 1 fix grid + 1 Cannae frame $3.12; 98 Seedance clips $9.80 (incl. 2 spare-shot clips, 1 replacement for the Cannae test clip whose banners showed an emblem, 2 QC re-takes: bomber shown exploding, stray figure); foley ≈ $0.36 (+ $0.03 dropped call possibly billed) | **≈ $13.3** (≈ $0.3 over the estimate, all QC fixes) |
+| 2026-12-13 | Hook-gate recuts of 6 scheduled Shorts: foley regenerated for 7 renders (1 recut rejected) | ≈ $0.25 |
