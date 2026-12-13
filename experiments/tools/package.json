@@ -1,0 +1,12 @@
+{
+  "name": "son-of-a-story-render-engines",
+  "private": true,
+  "description": "Dependencies for the experimental map engine and 3D explainer (render with headless Chromium via Playwright).",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "three": "0.170.0",
+    "cannon-es": "0.20.0",
+    "@fontsource/playfair-display": "5.1.0",
+    "@fontsource/inter": "5.1.0"
+  }
+}

@@ -42,3 +42,9 @@ production/pillars/deep/photos/
 production/pillars/deep/tex/
 production/pillars/deep/frames/
 production/pillars/deep/prev/
+
+# experimental engines (media + deps stay out of git)
+experiments/**/node_modules/
+experiments/**/frames/
+experiments/**/tiles/
+experiments/**/out/
