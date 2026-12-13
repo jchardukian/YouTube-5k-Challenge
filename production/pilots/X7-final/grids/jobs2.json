@@ -125,6 +125,60 @@
     "resolution": "2K",
     "output_format": "png"
    }
+  },
+  {
+   "name": "gQ3_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_1.png",
+    "production/pilots/X7-final/kf/Q3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): the iron lung closed, the boy's head outside on a pillow, a small tilted mirror above his face. Panel 2 (top-right): cutaway of an iron lung, the bellows at the end moving and the chest inside rising, clinical diagram style. Panel 3 (bottom-left): a kind 1950s woman therapist kneeling beside the iron lung, talking to the boy, smiling. Panel 4 (bottom-right): the boy sitting outside the machine in a wheelchair, concentrating, gulping air, a wall clock behind him. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ3_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_1.png",
+    "production/pilots/X7-final/kf/Q3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): the boy laughing as a small puppy is placed on his lap. Panel 2 (top-right): a teenage boy in a wheelchair studying a stack of books at home. Panel 3 (bottom-left): 1970s university campus, a young man in an upright wheelchair being wheeled past students. Panel 4 (bottom-right): graduation day, a young man in a cap and gown in his wheelchair, family cheering. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ3_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_1.png",
+    "production/pilots/X7-final/kf/Q3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): a lawyer in a suit in an upright wheelchair in a courtroom, papers in front of him. Panel 2 (top-right): an older man lying in an iron lung at home typing on a keyboard mounted above him using a stick held in his mouth. Panel 3 (bottom-left): a printed memoir book lying on a table beside the iron lung, warm lamplight. Panel 4 (bottom-right): an old green iron lung in a quiet sunlit room, an empty pillow, warm light. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
   }
  ]
 }
