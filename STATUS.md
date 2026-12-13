@@ -247,3 +247,10 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
 - Owner flagged the latest Short (Titanic Lifeboats) getting almost no impressions; the inventions Shorts are doing best so far (qualitative only; numbers stay private).
 - Snippet-only refresh applied to 46 uploaded videos (all OK): 12-20 tags each incl. vidIQ-checked terms, hashtags on every description, keyword-first titles for Lifeboats and two bar race Shorts, fixed "#1" being parsed as a hashtag in the buildings descriptions.
 - Not changed: schedules, videos, thumbnails.
+
+## 2026-12-13: X6 batch scheduled (new production rules)
+- Four Shorts made under the new rules (unique shot every 1-5 s, phrase-synced cuts, digit captions, spoken follow line), QC'd frame by frame, owner-approved:
+  Tsar Bomba (Dec 15 12:00 CT), Cannae (Dec 18 19:00 CT), Lake Nyos (Jan 2 12:00 CT), Radium Girls (Jan 6 12:00 CT). YouTube and TikTok at the same times.
+- Lake Nyos re-cut at $0 to open on the eruption; owner made the hook gate a standing rule (decisions/0012).
+- Spend ≈ $13.3 (BUDGET.md). Media on media-p8 (S-N1..S-N4).
+- Next: watch first-48 h results of these four vs the older style; trend watch runs every 2 days.

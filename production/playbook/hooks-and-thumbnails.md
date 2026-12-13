@@ -146,3 +146,6 @@ Rule going forward: prefer less-known angles of known events, curiosity titles t
 - Fixing a failed hook: first re-cut with clips already made (move the strongest shot to frame 0, move the calm shot to where the narration describes calm). This costs $0 and is not a "paid remake". Only if no existing shot passes, plan one new hook shot, priced and logged.
 - Shot lists must name a frame-0 shot that already passes this gate, so the problem is caught before paid generation.
 - Example: Lake Nyos (X6 N2) first opened on a calm misty lake. Re-cut to open on the 100 m water eruption over "This lake killed 1,746 people in a single night", then mist pouring into the village on "Not with water. With air." Owner: a huge upgrade for swipe rate.
+
+## Owner rule (2026-12-13): same date on every platform
+- Every video posts on the same date and time on YouTube and TikTok (TikTok gets Shorts only). No need to ask per video.
