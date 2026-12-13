@@ -6,7 +6,7 @@
  },
  "shots": [
   {
-   "clip": "clips/N2_0.mp4",
+   "clip": "clips/N2_7.mp4",
    "in": 0.0,
    "dur": 4.596
   },
@@ -16,12 +16,12 @@
    "dur": 2.182
   },
   {
-   "clip": "clips/N2_1.mp4",
+   "clip": "clips/N2_2.mp4",
    "in": 0.0,
    "dur": 4.032
   },
   {
-   "clip": "clips/N2_2.mp4",
+   "clip": "clips/N2_0.mp4",
    "in": 0.0,
    "dur": 1.666
   },
@@ -44,12 +44,7 @@
   {
    "clip": "clips/N2_6.mp4",
    "in": 0.0,
-   "dur": 1.203
-  },
-  {
-   "clip": "clips/N2_7.mp4",
-   "in": 0.0,
-   "dur": 2.935
+   "dur": 4.138
   },
   {
    "clip": "clips/N2_8.mp4",
@@ -152,11 +147,6 @@
   },
   {
    "t": 26.192,
-   "kind": "whoosh",
-   "gain": 0.5
-  },
-  {
-   "t": 27.395,
    "kind": "whoosh",
    "gain": 0.5
   },
