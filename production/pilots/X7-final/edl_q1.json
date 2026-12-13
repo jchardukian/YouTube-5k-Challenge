@@ -92,10 +92,15 @@
    "dur": 1.495
   },
   {
-   "clip": "clips/Q1_15.mp4",
+   "clip": "clips/Q1_cabin.mp4",
    "in": 0.0,
-   "dur": 6.996,
-   "vf": "setpts=1.402*PTS"
+   "dur": 1.763
+  },
+  {
+   "clip": "clips/Q1_h5.mp4",
+   "in": 0.0,
+   "dur": 5.233,
+   "vf": "setpts=1.048*PTS"
   }
  ],
  "hits": [
@@ -181,6 +186,11 @@
   },
   {
    "t": 45.854,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.617000000000004,
    "kind": "whoosh",
    "gain": 0.5
   }

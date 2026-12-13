@@ -21,7 +21,7 @@ ANCHORS = {
            ("h3", "on the old"), (14, "a car race"), ("cabin", "the nose gear"), ("h5", "no one is")],
     "Q2": [(0, "the leaning tower"), (1, "work began in"), (2, "within about five"), (3, "the soft ground"), (4, "then war halted"),
            (5, "that pause helped:"), (6, "when the bell"), (7, "and it kept"), (9, "by nineteen ninety,"), (8, "and the tower"),
-           (10, "the danger was"), (11, "so engineers placed"), (12, "then slowly drew"), (13, "from beneath it."), (14, "the top moved"), (15, "in december two")],
+           ("10b", "the danger was"), (11, "so engineers placed"), (12, "then slowly drew"), (13, "from beneath it."), (14, "the top moved"), (15, "in december two")],
     "Q3": [(0, "this man spent"), (1, "dallas, nineteen fifty-two."), (2, "america's worst recorded"), (3, "six-year-old paul alexander"), (4, "doctors place him"),
            (5, "a steel chamber"), (6, "then a therapist"), (7, "he learns frog"), (8, "and wins the"), (9, "over time,"), (10, "he earns a"),
            (11, "passes the bar,"), (12, "and practices law."), (13, "he writes a"), (14, "in twenty twenty-three,"), (15, "he died in")],

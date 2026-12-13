@@ -57,7 +57,7 @@
    "dur": 1.569
   },
   {
-   "clip": "clips/Q2_10.mp4",
+   "clip": "clips/Q2_10b.mp4",
    "in": 0.0,
    "dur": 6.063,
    "vf": "setpts=1.215*PTS"
