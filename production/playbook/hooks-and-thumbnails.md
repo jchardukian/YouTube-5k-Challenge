@@ -135,3 +135,14 @@ Rule going forward: prefer less-known angles of known events, curiosity titles t
   3. Shot list: a new shot every 2-3 s, no reused shots, key object visually accurate (reference image checked), style matched to tone.
   4. $0 animatic (stills + temp voice) reviewed against the checklist; only then paid generation.
 - Post-render QC before scheduling: same checklist, plus no frozen tail, captions on frame 0.
+
+## Owner rule (2026-12-13): hook gate before posting (blocking)
+- The first 1-2 seconds must pass the hook gate, or the video is re-edited before it is scheduled. No exceptions for "the audio carries it".
+- Gate, checked on the finished render (frames at 0, 0.5, 1, 1.5, 2 s, with captions):
+  1. Frame 0 shows the most dramatic thing in the story in motion (eruption, flash, encirclement, glowing paint on lips), not a calm or establishing shot of the subject.
+  2. Picture and the first spoken line hit together: the line states the outcome, the picture shows it happening.
+  3. Captions are up from the first frames; no dead air.
+  4. Would a stranger scrolling with the sound off stop? If not, fail.
+- Fixing a failed hook: first re-cut with clips already made (move the strongest shot to frame 0, move the calm shot to where the narration describes calm). This costs $0 and is not a "paid remake". Only if no existing shot passes, plan one new hook shot, priced and logged.
+- Shot lists must name a frame-0 shot that already passes this gate, so the problem is caught before paid generation.
+- Example: Lake Nyos (X6 N2) first opened on a calm misty lake. Re-cut to open on the 100 m water eruption over "This lake killed 1,746 people in a single night", then mist pouring into the village on "Not with water. With air." Owner: a huge upgrade for swipe rate.
