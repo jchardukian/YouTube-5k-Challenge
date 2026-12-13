@@ -42,3 +42,9 @@ production/pillars/deep/photos/
 production/pillars/deep/tex/
 production/pillars/deep/frames/
 production/pillars/deep/prev/
+production/pilots/X7-final/grids/*.png
+production/pilots/X7-final/kf/*.png
+production/pilots/X7-final/clips/*.mp4
+production/pilots/X7-final/foley/
+production/pilots/X7-final/out/
+production/pilots/X7-final/audio/*_fast*
