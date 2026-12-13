@@ -76,7 +76,7 @@ spec = {
     "flash": [T["closed"]],
 }
 json.dump(spec, open(out_spec, "w"), indent=1)
-REPL = [("eleven seventy-three.", "1173."), ("thirteen seventy-two,", "1372,"), ("nineteen ninety,", "1990,"), ("five and a half degrees,", "5.5 degrees,"),
+REPL = [("storeys", "stories"), ("storeys,", "stories,"), ("storeys.", "stories."), ("eleven seventy-three.", "1173."), ("thirteen seventy-two,", "1372,"), ("nineteen ninety,", "1990,"), ("five and a half degrees,", "5.5 degrees,"),
         ("nine hundred", "900"), ("forty", "40"), ("two thousand and one,", "2001,"), ("two thousand and one.", "2001.")]
 out, i = [], 0
 while i < len(words):
