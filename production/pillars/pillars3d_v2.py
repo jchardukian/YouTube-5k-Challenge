@@ -28,6 +28,8 @@ U = cfg["unit_per_value"]
 FPS = cfg.get("fps", 30)
 LAND = cfg.get("aspect", "16:9") == "16:9"
 GAP = cfg.get("gap", 3.0)
+DOWN = cfg.get("direction", "up") == "down"   # pillars hang from a water surface; camera dives
+SGN = -1.0 if DOWN else 1.0
 W = D = cfg.get("width", 1.4)
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -153,41 +155,89 @@ def plane(loc, rot, w, h, material):
 
 # ---------- world: warm late-afternoon sky ----------
 HAZE = tuple(cfg.get("haze", (0.52, 0.58, 0.68, 1.0)))
-world = bpy.data.worlds.new("w")
-sc.world = world
-world.use_nodes = True
-sky = world.node_tree.nodes.new("ShaderNodeTexSky")
-for k, v in (("sky_type", "MULTIPLE_SCATTERING"), ("sun_elevation", math.radians(cfg.get("sun_elev", 18))),
-             ("sun_rotation", math.radians(205)), ("air_density", 1.3), ("dust_density", 2.5)):
-    if hasattr(sky, k):
-        setattr(sky, k, v)
-bg = world.node_tree.nodes["Background"]
-bg.inputs["Strength"].default_value = cfg.get("sky_strength", 0.13)
-world.node_tree.links.new(sky.outputs["Color"], bg.inputs["Color"])
-bpy.ops.object.light_add(type="SUN", rotation=(math.radians(58), 0, math.radians(-38)))
-sun = bpy.context.object.data
-sun.energy, sun.color, sun.angle = 3.4, (1.0, 0.85, 0.66), math.radians(2.5)
+if DOWN:
+    world = bpy.data.worlds.new("w")
+    sc.world = world
+    world.use_nodes = True
+    world.node_tree.nodes["Background"].inputs["Color"].default_value = tuple(cfg.get("water", (0.004, 0.016, 0.035, 1)))
+    world.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
+    bpy.ops.object.light_add(type="SUN", rotation=(math.radians(20), 0, math.radians(-30)))
+    sun = bpy.context.object.data
+    sun.energy, sun.color = 2.6, (0.75, 0.9, 1.0)
+    n = len(E)
+    row_len = (n - 1) * GAP
+    surf = bpy.data.materials.new("surface")
+    surf.use_nodes = True
+    nt = surf.node_tree
+    for nd in list(nt.nodes):
+        nt.nodes.remove(nd)
+    o_ = nt.nodes.new("ShaderNodeOutputMaterial")
+    em_ = nt.nodes.new("ShaderNodeEmission")
+    em_.inputs["Color"].default_value = (0.30, 0.62, 0.80, 1)
+    em_.inputs["Strength"].default_value = 0.9
+    nt.links.new(em_.outputs[0], o_.inputs["Surface"])
+    bpy.ops.mesh.primitive_plane_add(size=3000, location=(row_len / 2, 0, 0.0))
+    so = bpy.context.object
+    so.data.materials.append(surf)
+    so.visible_shadow = False
+    # marine snow: small glowing specks along the dive path
+    snow = bpy.data.materials.new("snow")
+    snow.use_nodes = True
+    nt = snow.node_tree
+    for nd in list(nt.nodes):
+        nt.nodes.remove(nd)
+    o_ = nt.nodes.new("ShaderNodeOutputMaterial")
+    em_ = nt.nodes.new("ShaderNodeEmission")
+    em_.inputs["Color"].default_value = (0.7, 0.85, 1.0, 1)
+    em_.inputs["Strength"].default_value = 1.4
+    nt.links.new(em_.outputs[0], o_.inputs["Surface"])
+    deepest = max(e["value"] for e in E) * U
+    rs = random.Random(5)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.012, location=(0, 0, -1))
+    speck = bpy.context.object
+    speck.data.materials.append(snow)
+    speck.visible_shadow = False
+    for _ in range(int(cfg.get("snow", 2500))):
+        c_ = speck.copy()
+        c_.location = (rs.uniform(-12, row_len + 6), rs.uniform(-14, 6), -rs.uniform(0.3, deepest + 4))
+        sc.collection.objects.link(c_)
+else:
+    world = bpy.data.worlds.new("w")
+    sc.world = world
+    world.use_nodes = True
+    sky = world.node_tree.nodes.new("ShaderNodeTexSky")
+    for k, v in (("sky_type", "MULTIPLE_SCATTERING"), ("sun_elevation", math.radians(cfg.get("sun_elev", 18))),
+                 ("sun_rotation", math.radians(205)), ("air_density", 1.3), ("dust_density", 2.5)):
+        if hasattr(sky, k):
+            setattr(sky, k, v)
+    bg = world.node_tree.nodes["Background"]
+    bg.inputs["Strength"].default_value = cfg.get("sky_strength", 0.13)
+    world.node_tree.links.new(sky.outputs["Color"], bg.inputs["Color"])
+    bpy.ops.object.light_add(type="SUN", rotation=(math.radians(58), 0, math.radians(-38)))
+    sun = bpy.context.object.data
+    sun.energy, sun.color, sun.angle = 3.4, (1.0, 0.85, 0.66), math.radians(2.5)
 
-n = len(E)
-row_len = (n - 1) * GAP
-# ---------- ground: dark plaza that fades to haze ----------
-g = hazed("ground", (0.03, 0.033, 0.045, 1), HAZE, 60, 1400, rough=0.3)
-bpy.ops.mesh.primitive_plane_add(size=5000, location=(row_len / 2, 0, 0))
-bpy.context.object.data.materials.append(g)
-# ---------- distant skyline (procedural blocks, hazed) ----------
-rnd = random.Random(11)
-city = silhouette("city", (0.16, 0.20, 0.29, 1), (0.42, 0.50, 0.63, 1), 300, 900)
-for layer, (dmin, dmax, hs) in enumerate(((330, 420, 1.0), (450, 600, 1.4), (650, 850, 1.9))):
-    x = -500.0
-    while x < row_len + 600:
-        w = rnd.uniform(6, 18) * hs
-        cluster = math.exp(-((x - row_len * 0.7) / 260.0) ** 2)            # a downtown cluster behind the row
-        h = (rnd.uniform(5, 16) + cluster * rnd.uniform(10, 45)) * hs
-        box((x, rnd.uniform(dmin, dmax), h / 2), (w, rnd.uniform(6, 16), h), city)
-        x += w + rnd.uniform(0.5, 4) * hs
+    n = len(E)
+    row_len = (n - 1) * GAP
+    # ---------- ground: dark plaza that fades to haze ----------
+    g = hazed("ground", (0.03, 0.033, 0.045, 1), HAZE, 60, 1400, rough=0.3)
+    bpy.ops.mesh.primitive_plane_add(size=5000, location=(row_len / 2, 0, 0))
+    bpy.context.object.data.materials.append(g)
+    # ---------- distant skyline (procedural blocks, hazed) ----------
+    rnd = random.Random(11)
+    city = silhouette("city", (0.16, 0.20, 0.29, 1), (0.42, 0.50, 0.63, 1), 300, 900)
+    for layer, (dmin, dmax, hs) in enumerate(((330, 420, 1.0), (450, 600, 1.4), (650, 850, 1.9))):
+        x = -500.0
+        while x < row_len + 600:
+            w = rnd.uniform(6, 18) * hs
+            cluster = math.exp(-((x - row_len * 0.7) / 260.0) ** 2)            # a downtown cluster behind the row
+            h = (rnd.uniform(5, 16) + cluster * rnd.uniform(10, 45)) * hs
+            box((x, rnd.uniform(dmin, dmax), h / 2), (w, rnd.uniform(6, 16), h), city)
+            x += w + rnd.uniform(0.5, 4) * hs
 
 # ---------- pillars ----------
-pillar_m = principled("pillar", (0.004, 0.010, 0.060, 1), rough=0.42, metal=0.0)
+pillar_m = (hazed("pillar", tuple(cfg.get("pillar", (0.05, 0.11, 0.16, 1))), tuple(cfg.get("water", (0.004, 0.016, 0.035, 1))), 14, 70, rough=0.4)
+            if DOWN else principled("pillar", (0.004, 0.010, 0.060, 1), rough=0.42, metal=0.0))
 gold_m = principled("gold", (1.0, 0.68, 0.16, 1), rough=0.22, metal=1.0)
 plinth_m = principled("plinth", (0.05, 0.055, 0.07, 1), rough=0.5)
 cam_obj = bpy.data.objects.new("cam", bpy.data.cameras.new("cam"))
@@ -197,14 +247,14 @@ cam_obj.data.lens = cfg.get("lens", 35 if LAND else 32)
 for i, e in enumerate(E):
     h = e["value"] * U
     x = i * GAP
-    box((x, 0, 0.06), (W + 0.5, D + 0.5, 0.12), plinth_m, bevel=0.02)
-    box((x, 0, h / 2), (W, D, h), pillar_m, bevel=0.025)
+    box((x, 0, SGN * 0.06), (W + 0.5, D + 0.5, 0.12), plinth_m, bevel=0.02)
+    box((x, 0, SGN * h / 2), (W, D, h), pillar_m, bevel=0.025)
     for sx in (-1, 1):  # gold corner trims on the front edges
-        box((x + sx * (W / 2 - 0.012), -D / 2 + 0.012, h / 2), (0.035, 0.035, h), gold_m)
-    box((x, 0, h + 0.04), (W + 0.08, D + 0.08, 0.08), gold_m, bevel=0.01)
+        box((x + sx * (W / 2 - 0.012), -D / 2 + 0.012, SGN * h / 2), (0.035, 0.035, h), gold_m)
+    box((x, 0, SGN * (h + 0.04)), (W + 0.08, D + 0.08, 0.08), gold_m, bevel=0.01)
     pw = W * 0.94
     ph = pw * 520 / 640
-    plane((x, -D / 2 - 0.006, h - ph / 2 - 0.16), (math.radians(90), 0, 0), pw, ph,
+    plane((x, -D / 2 - 0.006, SGN * (h - ph / 2 - 0.16)), (math.radians(90), 0, 0), pw, ph,
           emis(f"pm{i}", os.path.join(base, "tex", f"panel_{i}.png"), alpha=True))
     cp = os.path.join(base, "tex", f"card_{i}.jpg")
     if os.path.exists(cp):
@@ -212,7 +262,7 @@ for i, e in enumerate(E):
         chh = cw * 880 / 640
         holder = bpy.data.objects.new(f"ch{i}", None)
         sc.collection.objects.link(holder)
-        holder.location = (x, 0, h + 0.09 + chh / 2)
+        holder.location = (x, 0, SGN * (h + 0.09 + chh / 2))
         c = holder.constraints.new("LOCKED_TRACK")  # card turns to face the camera, stays upright
         c.target, c.track_axis, c.lock_axis = cam_obj, "TRACK_NEGATIVE_Y", "LOCK_Z"
         card = plane((0, 0, 0), (math.radians(90), 0, math.radians(180)), cw, chh,
@@ -278,7 +328,7 @@ for i, e in enumerate(E[:-1]):
     dr = max(DRIFT, min(1.3, 0.055 * hold))      # longer holds drift further, so the shot keeps moving
     keys.append((t, *view(i, h, -dr / 2, -dr * 0.15)))
     keys.append((t + hold, *view(i, h, dr / 2, dr * 0.15)))
-    t += hold + MOVE
+    t += hold + E[i + 1].get("move", MOVE)
 fin = cfg.get("final", {})
 xl = (n - 1) * GAP
 h_prev, h_last = E[-2]["value"] * U, E[-1]["value"] * U
@@ -302,6 +352,7 @@ h0 = E[0]["value"] * U
 pre = cfg.get("intro_sec", 0.0) + 1.0
 c0, t0 = view(0, h0, -DRIFT / 2 - GAP * 0.6)
 keys.insert(0, (cfg.get("intro_sec", 0.0) - pre, c0, t0))   # already moving at frame 1
+keys = [(tt, (cl[0], cl[1], SGN * cl[2]), (tl[0], tl[1], SGN * tl[2])) for tt, cl, tl in keys]
 for tt, cl, tl in keys:
     f = round(tt * FPS) + 1
     cam_obj.location = cl

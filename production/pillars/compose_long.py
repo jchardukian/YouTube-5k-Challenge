@@ -200,7 +200,8 @@ for seg in cfg["narration"]:
         last = e
     if cur:
         words.append({"w": cur, "s": s0 + seg["start"], "e": last + seg["start"]})
-open(os.path.splitext(out)[0] + ".srt", "w").write(to_srt(words))
+if words:
+    open(os.path.splitext(out)[0] + ".srt", "w").write(to_srt(words))
 run([sys.executable, os.path.join(ENGINE, "score.py"), f"{work}/score.wav", str(int(dur) + 2), "--seed", str(cfg.get("music_seed", 41))])
 mus, sr0 = sf.read(f"{work}/score.wav", dtype="float32")
 if mus.ndim > 1:
@@ -226,9 +227,10 @@ i = int(reveal * SR)
 fx[i:i + len(hit)] += hit[:max(0, N - i)]
 rum_t = np.arange(int(3.0 * SR)) / SR
 rumble = (np.convolve(rng.standard_normal(len(rum_t)), np.ones(400) / 400, mode="same") * np.sin(np.pi * rum_t / 3.0) * 2.2).astype(np.float32)
-i = int(moves[-1][1] / FPS * SR)
-fx[i:i + len(rumble)] += rumble[:max(0, N - i)]
-mix = voice * 1.0 + mus * 0.42 * duck + fx * 0.8
+if cfg.get("ghost"):
+    i = int(moves[-1][1] / FPS * SR)
+    fx[i:i + len(rumble)] += rumble[:max(0, N - i)]
+mix = voice * 1.0 + mus * (0.42 if cfg.get("narration") else 0.75) * duck + fx * 0.8
 sf.write(f"{work}/mix.wav", mix, SR)
 run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/picture.mp4", "-i", f"{work}/mix.wav",
      "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
