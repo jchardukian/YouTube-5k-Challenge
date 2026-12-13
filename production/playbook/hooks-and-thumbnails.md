@@ -149,3 +149,6 @@ Rule going forward: prefer less-known angles of known events, curiosity titles t
 
 ## Owner rule (2026-12-13): same date on every platform
 - Every video posts on the same date and time on YouTube and TikTok (TikTok gets Shorts only). No need to ask per video.
+
+## Proven-demand gate for new topics (2026-12-13)
+Before an idea reaches the owner, it must carry topic-level evidence. That means at least two Shorts on the same topic or angle with 1M+ public views on other channels, preferably at least one an outlier against its channel's median, with URLs. Check recent saturation too: many copies under 2K in the last month means pick a different angle or skip it. "Fits a proven category" alone is not enough.

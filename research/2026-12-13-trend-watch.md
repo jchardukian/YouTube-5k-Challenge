@@ -244,3 +244,31 @@ Each idea uses our own script and visuals in a format or strand the evidence sup
 - Still frames: `https://i.ytimg.com/vi/<id>/frame0.jpg`, `hq1.jpg`, `hq2.jpg` and `hq3.jpg` for 9AXOjHwur_w, QqebjGHRw7U, BoHBOOExqds, oN_zrczffsY, Fs6FFZwOcZE, p257VLcepTI and qxI7d3qYTBw.
 - Pupfish news peg: NPS release (linked above); [Review-Journal](https://www.reviewjournal.com/news/science-and-technology/population-of-devils-hole-pupfish-surges-in-latest-count).
 - Idea sources are listed under each idea.
+
+## Addendum: proven-demand check on the proposed topics (2026-12-13)
+
+The owner asked whether these ideas had proven viral demand on other channels. They had been chosen by strand, not by topic-level evidence, so I checked each one. Method: a YouTube Shorts-filtered search and public Shorts pages, with views observed today. TikTok was not checked. There is survivorship bias.
+
+| Idea | Verdict | Evidence (public views) |
+|---|---|---|
+| B Pisa | **STRONG**, but only for the "why hasn't it fallen?" framing | CurioRave 19.7M (about 180x the channel median), /shorts/0p-ZHi-ZqhI; Zack D. Films 18.2M, /shorts/Dwi5pAwECOE; Daily Wisdom 5.0M (about 160x), /shorts/PJJF2V4DC4A; AumSum 4.1M, /shorts/-4DxLWTJa0U. The exact "engineers dug soil out" angle peaks at about 30K and has 25+ copies in the last month. **Reframe:** the hook asks why it hasn't fallen, and soil extraction is the payoff. |
+| A Vasa | MODERATE; **saturated** | Voggle 2.57M (about normal for that channel), /shorts/cTLMa6wxSKY; History by Mae 1.02M (normal for that channel). About 50 "sank in 20 minutes" copies in the last 3 weeks, mostly under 2K. **Dropped for now.** |
+| C 1816 / Tambora | MODERATE | Cleo Abram 6.5M (a 9M-subscriber channel), /shorts/3B3LG5N0w9w; a 350K small-channel outlier, /shorts/WV_xcW5sZw8. Each angle has 12+ fresh copies under 2K. **Parked.** |
+| D Winter the dolphin | **WEAK** | No on-topic Short above about 67K. **Dropped.** |
+
+**Replacements with several 1M+ Shorts on other channels:**
+- **Gimli Glider (1983)**:
+  - NPaviationYT 3.8M (about 95x the channel median), /shorts/NgbNp_XHWAg
+  - AirCrashDaily 3.1M, /shorts/J4bdfFOMJAI
+  - 3.0M, /shorts/EMcGoLzk74k
+  - 2.3M, /shorts/9lNwzcE2UyU
+- **Paul Alexander, 70+ years in an iron lung**:
+  - DoctorNOS 7.7M, /shorts/tbK6OW7AHqE
+  - MillyVerse100 3.8M (about 35x the channel median), /shorts/VNsxxxe61L0
+  - Nas Daily 2.7M, /shorts/HG8MXWr-97g
+- **Cher Ami, the WWI pigeon**: Hoodie Guy 9.6M and @moreparz 8.4M. Both are big channels, so this is weaker evidence.
+- **Alternates:**
+  - Centralia, with a real outlier: 1.78M on a channel whose median is about 140K, /shorts/iUCSL5Q-U3E
+  - Krakatoa, "the loudest sound in history": 33M and 5.8M
+
+**Rule adopted:** every proposed topic must carry topic-level evidence: at least two Shorts on that exact topic or angle with 1M+ views on other channels, preferably at least one an outlier for its channel. A recent-saturation check comes with it.
