@@ -1,4 +1,4 @@
-2026-12-12T19:09:29.646Z
+2026-12-13T00:20:15.796Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -48,6 +48,14 @@ skip bld1-short: already uploaded (yOZpjK0_AmM)
 skip bld1-long: already uploaded (ao93MPmY-z0)
 skip spd1-short: already uploaded (c3C4n3tarwg)
 skip spd1-long: already uploaded (08YauPn84fc)
+ok x6-n1-tsarbomba: https://youtu.be/U6hyHrCJqEA publishes 2026-12-15T18:00:00Z
+
+ok x6-n4-cannae: https://youtu.be/U5lDj3EYuE0 publishes 2026-12-19T01:00:00Z
+
+ok x6-n2-lakenyos: https://youtu.be/t_7DucJQJEE publishes 2027-01-02T18:00:00Z
+
+ok x6-n3-radiumgirls: https://youtu.be/6bXX3v7jfLg publishes 2027-01-06T18:00:00Z
+
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
@@ -123,5 +131,5 @@ skip op seo-refresh-2026-12-12-x4-m9-balloonfest: done
 skip op seo-refresh-2026-12-12-x5-b1-onecell: done
 skip op seo-refresh-2026-12-12-x5-b2-ivf: done
 skip op mariana-to-2026-12-29-noon: done
-ok op dancingplague-to-2026-12-13T01: updated https://youtu.be/xg3xilRnqxE -> private publishes 2026-12-13T01:00:00Z
-ok op kola-to-2026-12-18T01: updated https://youtu.be/vB69UVU3c8c -> private publishes 2026-12-18T01:00:00Z
+skip op dancingplague-to-2026-12-13T01: done
+skip op kola-to-2026-12-18T01: done
