@@ -265,6 +265,42 @@
   {
    "slug": "x6-n3-radiumgirls",
    "publish_at": "2027-01-06T18:00:00Z"
+  },
+  {
+   "slug": "p3-sp2-dna-h",
+   "publish_at": "2026-12-17T18:00:00Z",
+   "vars": {
+    "L_URL": "@p3-l1-pompeii"
+   }
+  },
+  {
+   "slug": "p4-sa1-quote-h",
+   "publish_at": "2026-12-19T18:00:00Z",
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
+  },
+  {
+   "slug": "p2-sm-mariana-h",
+   "publish_at": "2026-12-29T18:00:00Z"
+  },
+  {
+   "slug": "x1-sx3-marianalife-h",
+   "publish_at": "2026-12-31T16:00:00Z"
+  },
+  {
+   "slug": "x1-sx2-violin-h",
+   "publish_at": "2027-01-01T18:00:00Z",
+   "vars": {
+    "L_URL": "@p2-l1-titanic-v2"
+   }
+  },
+  {
+   "slug": "p4-sa3-lifeboat-h",
+   "publish_at": "2026-12-22T13:00:00Z",
+   "vars": {
+    "L_URL": "@p4-l1-apollo13"
+   }
   }
  ],
  "updates": [
@@ -784,6 +820,60 @@
    "op": "kola-to-2026-12-18T01",
    "slug": "x4-m10-kola",
    "publish_at": "2026-12-18T01:00:00Z"
+  },
+  {
+   "op": "p3-sp2-dna-hookgate-unschedule",
+   "slug": "p3-sp2-dna",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p3-sp2-dna-h"
+   ]
+  },
+  {
+   "op": "p4-sa1-quote-hookgate-unschedule",
+   "slug": "p4-sa1-quote",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p4-sa1-quote-h"
+   ]
+  },
+  {
+   "op": "p2-sm-mariana-hookgate-unschedule",
+   "slug": "p2-sm-mariana",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p2-sm-mariana-h"
+   ]
+  },
+  {
+   "op": "x1-sx3-marianalife-hookgate-unschedule",
+   "slug": "x1-sx3-marianalife",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x1-sx3-marianalife-h"
+   ]
+  },
+  {
+   "op": "x1-sx2-violin-hookgate-unschedule",
+   "slug": "x1-sx2-violin",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x1-sx2-violin-h"
+   ]
+  },
+  {
+   "op": "p4-sa3-lifeboat-hookgate-unschedule",
+   "slug": "p4-sa3-lifeboat",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "p4-sa3-lifeboat-h"
+   ]
   }
  ],
  "retry_note": "2026-12-10T23:15Z upload-limit retry"
