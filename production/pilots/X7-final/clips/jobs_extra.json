@@ -1,0 +1,37 @@
+{
+ "jobs": [
+  {
+   "name": "Q1_h1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_h1.png",
+   "params": {
+    "prompt": "Two pilots in a 1980s cockpit gripping the controls, tense, the airliner gliding silently, slight turbulence. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_h3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_h3.png",
+   "params": {
+    "prompt": "The white airliner glides down toward a long concrete runway over farmland, camera following from behind. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_12.png",
+   "params": {
+    "prompt": "aerial of a disused air force base, a car race on one runway, spectators and campers. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

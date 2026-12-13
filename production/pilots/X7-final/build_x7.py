@@ -18,7 +18,7 @@ ANCHORS = {
     "Q1": [(0, "this airliner ran"), (1, "july twenty-third,"), (5, "air canada flight"), (2, "the trip needs"), (3, "but a unit"),
            (4, "the jet takes"), (6, "near red lake,"), (7, "one engine stops."), (8, "then the other."), (9, "a small wind"),
            (10, "winnipeg is too"), (11, "but first officer"), (12, "remembers an old"), ("h1", "captain bob pearson,"), (13, "then slips it"),
-           ("h3", "on the old"), (14, "a car race"), (15, "the nose gear")],
+           ("h3", "on the old"), (14, "a car race"), ("cabin", "the nose gear"), ("h5", "no one is")],
     "Q2": [(0, "the leaning tower"), (1, "work began in"), (2, "within about five"), (3, "the soft ground"), (4, "then war halted"),
            (5, "that pause helped:"), (6, "when the bell"), (7, "and it kept"), (9, "by nineteen ninety,"), (8, "and the tower"),
            (10, "the danger was"), (11, "so engineers placed"), (12, "then slowly drew"), (13, "from beneath it."), (14, "the top moved"), (15, "in december two")],
