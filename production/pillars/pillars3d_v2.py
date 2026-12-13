@@ -1,0 +1,278 @@
+#!/usr/bin/env python3
+"""3D pillar comparison renderer, v2 (long-form, readable pacing). Blender via the bpy module, Cycles on CPU.
+
+Each entity is a navy-and-gold pillar whose height is proportional to its value, with a label panel on its front and a
+framed photo card on top that always turns to face the camera. A hazy city skyline sits far behind the row.
+The camera eases into a slow drift at each pillar for `hold` seconds (labels sharp and readable), glides to the next in
+`move` seconds, and for the final entity arrives low, tilts up to the top, then pulls back down the whole row.
+
+Config (JSON): entities[{label,value,value_text,sub,flag,photo, hold?}], unit_per_value, fps, aspect ("16:9"|"9:16"),
+hold (default seconds per pillar), move, intro_sec, final {tilt, look, wide, outro}.
+  python3 pillars3d_v2.py CONFIG.json OUTDIR [--frames A-B] [--scale 1] [--samples 10] [--step N]
+--step N renders every Nth frame (for previews). Writes OUTDIR/f_####.png. Run make_labels.py first."""
+import json
+import math
+import os
+import random
+import sys
+
+import bpy
+
+args = sys.argv[1:]
+cfg_path, outdir = args[0], args[1]
+opt = {args[i][2:]: args[i + 1] for i in range(2, len(args) - 1, 2)}
+cfg = json.load(open(cfg_path))
+base = os.path.dirname(os.path.abspath(cfg_path))
+E = cfg["entities"]
+U = cfg["unit_per_value"]
+FPS = cfg.get("fps", 30)
+LAND = cfg.get("aspect", "16:9") == "16:9"
+GAP = cfg.get("gap", 3.0)
+W = D = cfg.get("width", 1.4)
+
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+sc.render.engine = "CYCLES"
+sc.cycles.device = "CPU"
+sc.cycles.samples = int(opt.get("samples", 10))
+sc.cycles.use_denoising = True
+sc.cycles.max_bounces = 4
+sc.cycles.diffuse_bounces = 2
+sc.cycles.glossy_bounces = 2
+sc.cycles.transmission_bounces = 0
+sc.cycles.transparent_max_bounces = 4
+sc.render.resolution_x, sc.render.resolution_y = (1920, 1080) if LAND else (1080, 1920)
+sc.render.resolution_percentage = int(float(opt.get("scale", 1)) * 100)
+sc.render.fps = FPS
+sc.view_settings.view_transform = "Standard"
+sc.view_settings.exposure = cfg.get("exposure", -0.15)
+sc.render.image_settings.file_format = "PNG"
+sc.frame_step = int(opt.get("step", 1))
+
+
+def principled(name, color, rough=0.5, metal=0.0):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = color
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metal
+    return m
+
+
+def hazed(name, color, haze, near, far, rough=0.6):
+    """Diffuse material that fades into the haze colour with camera distance (cheap aerial perspective)."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    cam = nt.nodes.new("ShaderNodeCameraData")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value, mr.inputs["From Max"].default_value = near, far
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.inputs["A"].default_value = color
+    mix.inputs["B"].default_value = haze
+    nt.links.new(cam.outputs["View Distance"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mix.inputs["Factor"])
+    nt.links.new(mix.outputs["Result"], b.inputs["Base Color"])
+    nt.links.new(mix.outputs["Result"], b.inputs["Emission Color"])
+    ms = nt.nodes.new("ShaderNodeMath")
+    ms.operation, ms.inputs[1].default_value = "MULTIPLY", 0.55
+    nt.links.new(mr.outputs["Result"], ms.inputs[0])
+    nt.links.new(ms.outputs[0], b.inputs["Emission Strength"])
+    return m
+
+
+def silhouette(name, near_col, far_col, near, far):
+    """Unlit city silhouette that fades from near_col to far_col with distance (atmospheric depth)."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for nd in list(nt.nodes):
+        nt.nodes.remove(nd)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    cam = nt.nodes.new("ShaderNodeCameraData")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value, mr.inputs["From Max"].default_value = near, far
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.inputs["A"].default_value, mix.inputs["B"].default_value = near_col, far_col
+    em = nt.nodes.new("ShaderNodeEmission")
+    nt.links.new(cam.outputs["View Distance"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mix.inputs["Factor"])
+    nt.links.new(mix.outputs["Result"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def emis(name, img, alpha=False, strength=1.0):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for nd in list(nt.nodes):
+        nt.nodes.remove(nd)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tex = nt.nodes.new("ShaderNodeTexImage")
+    tex.image = bpy.data.images.load(img)
+    tex.extension = "CLIP"
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(tex.outputs["Color"], em.inputs["Color"])
+    if alpha:
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        mix = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(tex.outputs["Alpha"], mix.inputs["Fac"])
+        nt.links.new(tr.outputs[0], mix.inputs[1])
+        nt.links.new(em.outputs[0], mix.inputs[2])
+        nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    else:
+        nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def box(loc, scale, material, bevel=0.0):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc)
+    o = bpy.context.object
+    o.scale = scale
+    o.data.materials.append(material)
+    if bevel:
+        b = o.modifiers.new("b", "BEVEL")
+        b.width, b.segments = bevel, 2
+    return o
+
+
+def plane(loc, rot, w, h, material):
+    bpy.ops.mesh.primitive_plane_add(size=1, location=loc, rotation=rot)
+    o = bpy.context.object
+    o.scale = (w, h, 1)
+    o.data.materials.append(material)
+    return o
+
+
+# ---------- world: warm late-afternoon sky ----------
+HAZE = tuple(cfg.get("haze", (0.52, 0.58, 0.68, 1.0)))
+world = bpy.data.worlds.new("w")
+sc.world = world
+world.use_nodes = True
+sky = world.node_tree.nodes.new("ShaderNodeTexSky")
+for k, v in (("sky_type", "MULTIPLE_SCATTERING"), ("sun_elevation", math.radians(cfg.get("sun_elev", 18))),
+             ("sun_rotation", math.radians(205)), ("air_density", 1.3), ("dust_density", 2.5)):
+    if hasattr(sky, k):
+        setattr(sky, k, v)
+bg = world.node_tree.nodes["Background"]
+bg.inputs["Strength"].default_value = cfg.get("sky_strength", 0.13)
+world.node_tree.links.new(sky.outputs["Color"], bg.inputs["Color"])
+bpy.ops.object.light_add(type="SUN", rotation=(math.radians(58), 0, math.radians(-38)))
+sun = bpy.context.object.data
+sun.energy, sun.color, sun.angle = 3.4, (1.0, 0.85, 0.66), math.radians(2.5)
+
+n = len(E)
+row_len = (n - 1) * GAP
+# ---------- ground: dark plaza that fades to haze ----------
+g = hazed("ground", (0.03, 0.033, 0.045, 1), HAZE, 60, 1400, rough=0.3)
+bpy.ops.mesh.primitive_plane_add(size=5000, location=(row_len / 2, 0, 0))
+bpy.context.object.data.materials.append(g)
+# ---------- distant skyline (procedural blocks, hazed) ----------
+rnd = random.Random(11)
+city = silhouette("city", (0.16, 0.20, 0.29, 1), (0.42, 0.50, 0.63, 1), 300, 900)
+for layer, (dmin, dmax, hs) in enumerate(((330, 420, 1.0), (450, 600, 1.4), (650, 850, 1.9))):
+    x = -500.0
+    while x < row_len + 600:
+        w = rnd.uniform(6, 18) * hs
+        cluster = math.exp(-((x - row_len * 0.7) / 260.0) ** 2)            # a downtown cluster behind the row
+        h = (rnd.uniform(8, 30) + cluster * rnd.uniform(20, 90)) * hs
+        box((x, rnd.uniform(dmin, dmax), h / 2), (w, rnd.uniform(6, 16), h), city)
+        x += w + rnd.uniform(0.5, 4) * hs
+
+# ---------- pillars ----------
+pillar_m = principled("pillar", (0.004, 0.010, 0.060, 1), rough=0.42, metal=0.0)
+gold_m = principled("gold", (1.0, 0.68, 0.16, 1), rough=0.22, metal=1.0)
+plinth_m = principled("plinth", (0.05, 0.055, 0.07, 1), rough=0.5)
+cam_obj = bpy.data.objects.new("cam", bpy.data.cameras.new("cam"))
+sc.collection.objects.link(cam_obj)
+sc.camera = cam_obj
+cam_obj.data.lens = cfg.get("lens", 35 if LAND else 32)
+for i, e in enumerate(E):
+    h = e["value"] * U
+    x = i * GAP
+    box((x, 0, 0.06), (W + 0.5, D + 0.5, 0.12), plinth_m, bevel=0.02)
+    box((x, 0, h / 2), (W, D, h), pillar_m, bevel=0.025)
+    for sx in (-1, 1):  # gold corner trims on the front edges
+        box((x + sx * (W / 2 - 0.012), -D / 2 + 0.012, h / 2), (0.035, 0.035, h), gold_m)
+    box((x, 0, h + 0.04), (W + 0.08, D + 0.08, 0.08), gold_m, bevel=0.01)
+    pw = W * 0.94
+    ph = pw * 520 / 640
+    plane((x, -D / 2 - 0.006, h - ph / 2 - 0.16), (math.radians(90), 0, 0), pw, ph,
+          emis(f"pm{i}", os.path.join(base, "tex", f"panel_{i}.png"), alpha=True))
+    cp = os.path.join(base, "tex", f"card_{i}.jpg")
+    if os.path.exists(cp):
+        cw = W * 0.82
+        chh = cw * 880 / 640
+        holder = bpy.data.objects.new(f"ch{i}", None)
+        sc.collection.objects.link(holder)
+        holder.location = (x, 0, h + 0.09 + chh / 2)
+        c = holder.constraints.new("LOCKED_TRACK")  # card turns to face the camera, stays upright
+        c.target, c.track_axis, c.lock_axis = cam_obj, "TRACK_NEGATIVE_Y", "LOCK_Z"
+        card = plane((0, 0, 0), (math.radians(90), 0, math.radians(180)), cw, chh,
+                     emis(f"cm{i}", cp))
+        card.parent = holder
+        frame = box((0, 0.004, 0), (cw + 0.06, 0.006, chh + 0.06), gold_m)
+        frame.parent = holder
+
+# ---------- camera path ----------
+tgt = bpy.data.objects.new("tgt", None)
+sc.collection.objects.link(tgt)
+c = cam_obj.constraints.new("TRACK_TO")
+c.target, c.track_axis, c.up_axis = tgt, "TRACK_NEGATIVE_Z", "UP_Y"
+HOLD, MOVE = cfg.get("hold", 4.0), cfg.get("move", 1.4)
+DX, DY = (2.8, -8.2) if LAND else (2.0, -5.6)   # camera offset from the pillar it is presenting
+DRIFT = 0.35                                     # metres of slow drift while holding
+
+
+def view(i, h, along=0.0):
+    x = i * GAP + along
+    return (x - DX, DY, h * 0.86 + 0.35), (x + 0.7, 0, h - 0.15)
+
+
+keys = []
+t = cfg.get("intro_sec", 0.0)
+for i, e in enumerate(E[:-1]):
+    h = e["value"] * U
+    hold = e.get("hold", HOLD)
+    keys.append((t, *view(i, h, -DRIFT / 2)))
+    keys.append((t + hold, *view(i, h, DRIFT / 2)))
+    t += hold + MOVE
+fin = cfg.get("final", {})
+xl = (n - 1) * GAP
+h_prev, h_last = E[-2]["value"] * U, E[-1]["value"] * U
+keys.append((t, (xl - DX * 0.35, DY * 0.82, h_prev * 0.62), (xl + 0.3, 0, h_prev * 0.70)))          # arrive low, top hidden
+t += fin.get("tilt", 2.2)
+keys.append((t, (xl - DX * 0.4, DY * 0.92, h_prev * 0.70), (xl + 0.2, 0, h_last - 0.5)))         # tilt up to the top
+t += fin.get("look", E[-1].get("hold", 4.0))
+keys.append((t, (xl - DX * 0.5, DY * 1.0, h_prev * 0.76), (xl + 0.2, 0, h_last - 0.45)))         # read it, drifting
+t += fin.get("wide", 3.0)
+keys.append((t, (-7.0, DY * 0.7, 3.0), (xl * 0.82, 0.4, h_last * 0.5)))                           # pull back down the row
+t += fin.get("outro", 5.0)
+keys.append((t, (-8.6, DY * 0.76, 3.4), (xl * 0.82, 0.4, h_last * 0.52)))                         # slow drift (no freeze)
+h0 = E[0]["value"] * U
+pre = cfg.get("intro_sec", 0.0) + 1.0
+c0, t0 = view(0, h0, -DRIFT / 2 - GAP * 0.6)
+keys.insert(0, (cfg.get("intro_sec", 0.0) - pre, c0, t0))   # already moving at frame 1
+for tt, cl, tl in keys:
+    f = round(tt * FPS) + 1
+    cam_obj.location = cl
+    cam_obj.keyframe_insert("location", frame=f)
+    tgt.location = tl
+    tgt.keyframe_insert("location", frame=f)
+end_f = round(t * FPS)
+sc.frame_start, sc.frame_end = 1, end_f
+if "frames" in opt:
+    a, b = opt["frames"].split("-")
+    sc.frame_start, sc.frame_end = int(a), int(b)
+json.dump({"end_frame": end_f, "keys": [(round(k[0], 2)) for k in keys]}, open(os.path.join(base, "timeline.json"), "w"))
+os.makedirs(outdir, exist_ok=True)
+sc.render.filepath = os.path.join(os.path.abspath(outdir), "f_")
+print("frames", sc.frame_start, sc.frame_end, "seconds", round(t, 1))
+bpy.ops.render.render(animation=True)
