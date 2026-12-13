@@ -1,0 +1,189 @@
+{
+ "title": [
+  "EVERY WORLD'S TALLEST BUILDING",
+  "1894 to today, to scale"
+ ],
+ "unit_per_value": 0.01,
+ "fps": 30,
+ "aspect": "16:9",
+ "move": 1.6,
+ "intro_sec": 1.2,
+ "sparse": 6,
+ "entities": [
+  {
+   "label": "Philadelphia City Hall",
+   "value": 167,
+   "value_text": "167 m",
+   "sub": "Philadelphia · 1894",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/cityhall.jpg",
+   "hold": 28.019
+  },
+  {
+   "label": "Singer Building",
+   "value": 187,
+   "value_text": "187 m",
+   "sub": "New York · 1908",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/singer.jpg",
+   "hold": 21.285
+  },
+  {
+   "label": "Metropolitan Life Tower",
+   "value": 213,
+   "value_text": "213 m",
+   "sub": "New York · 1909",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/metlife.jpg",
+   "hold": 16.739
+  },
+  {
+   "label": "Woolworth Building",
+   "value": 241,
+   "value_text": "241 m",
+   "sub": "New York · 1913",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/woolworth.jpg",
+   "hold": 17.784
+  },
+  {
+   "label": "40 Wall Street",
+   "value": 283,
+   "value_text": "283 m",
+   "sub": "New York · 1930",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/wall40.jpg",
+   "hold": 15.146
+  },
+  {
+   "label": "Chrysler Building",
+   "value": 319,
+   "value_text": "319 m",
+   "sub": "New York · 1930",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/chrysler.jpg",
+   "hold": 22.591
+  },
+  {
+   "label": "Empire State Building",
+   "value": 381,
+   "value_text": "381 m",
+   "sub": "New York · 1931",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/esb.jpg",
+   "hold": 23.139
+  },
+  {
+   "label": "World Trade Center",
+   "value": 417,
+   "value_text": "417 m",
+   "sub": "New York · 1972",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/wtc.jpg",
+   "hold": 14.963
+  },
+  {
+   "label": "Sears Tower",
+   "value": 442,
+   "value_text": "442 m",
+   "sub": "Chicago · 1974",
+   "flag": "../../barrace/flags/United_States.png",
+   "photo": "../../barrace/photos_b/sears.jpg",
+   "hold": 15.93
+  },
+  {
+   "label": "Petronas Towers",
+   "value": 452,
+   "value_text": "452 m",
+   "sub": "Kuala Lumpur · 1998",
+   "flag": "../../barrace/flags/Malaysia.png",
+   "photo": "../../barrace/photos_b/petronas.jpg",
+   "hold": 24.472
+  },
+  {
+   "label": "Taipei 101",
+   "value": 508,
+   "value_text": "508 m",
+   "sub": "Taipei · 2004",
+   "flag": "../../barrace/flags/Taiwan.png",
+   "photo": "../../barrace/photos_b/taipei101.jpg",
+   "hold": 20.449
+  },
+  {
+   "label": "Burj Khalifa",
+   "value": 828,
+   "value_text": "828 m",
+   "sub": "Dubai · 2010",
+   "flag": "../../barrace/flags/United_Arab_Emirates.png",
+   "photo": "../../barrace/photos_b/burj_a.jpg"
+  }
+ ],
+ "ghost": {
+  "label": "Jeddah Tower",
+  "value": 1000,
+  "value_text": "1,000 m+",
+  "sub": "Under construction",
+  "flag": "../../barrace/flags/Saudi_Arabia.png"
+ },
+ "final": {
+  "tilt": 2.4,
+  "look": 18.362,
+  "wide": 3.2,
+  "outro": 25.364
+ },
+ "narration": [
+  {
+   "file": "audio/S01.mp3",
+   "start": 0.3
+  },
+  {
+   "file": "audio/S02.mp3",
+   "start": 29.219
+  },
+  {
+   "file": "audio/S03.mp3",
+   "start": 52.104
+  },
+  {
+   "file": "audio/S04.mp3",
+   "start": 70.443
+  },
+  {
+   "file": "audio/S05.mp3",
+   "start": 89.827
+  },
+  {
+   "file": "audio/S06.mp3",
+   "start": 106.573
+  },
+  {
+   "file": "audio/S07.mp3",
+   "start": 130.764
+  },
+  {
+   "file": "audio/S08.mp3",
+   "start": 155.503
+  },
+  {
+   "file": "audio/S09.mp3",
+   "start": 172.067
+  },
+  {
+   "file": "audio/S10.mp3",
+   "start": 189.596
+  },
+  {
+   "file": "audio/S11.mp3",
+   "start": 215.668
+  },
+  {
+   "file": "audio/S12.mp3",
+   "start": 237.717
+  },
+  {
+   "file": "audio/S13.mp3",
+   "start": 260.079
+  }
+ ],
+ "music_seed": 41
+}

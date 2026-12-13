@@ -182,7 +182,7 @@ for layer, (dmin, dmax, hs) in enumerate(((330, 420, 1.0), (450, 600, 1.4), (650
     while x < row_len + 600:
         w = rnd.uniform(6, 18) * hs
         cluster = math.exp(-((x - row_len * 0.7) / 260.0) ** 2)            # a downtown cluster behind the row
-        h = (rnd.uniform(8, 30) + cluster * rnd.uniform(20, 90)) * hs
+        h = (rnd.uniform(5, 16) + cluster * rnd.uniform(10, 45)) * hs
         box((x, rnd.uniform(dmin, dmax), h / 2), (w, rnd.uniform(6, 16), h), city)
         x += w + rnd.uniform(0.5, 4) * hs
 
@@ -221,6 +221,40 @@ for i, e in enumerate(E):
         frame = box((0, 0.004, 0), (cw + 0.06, 0.006, chh + 0.06), gold_m)
         frame.parent = holder
 
+# ---------- ghost pillar (e.g. under construction): translucent glass with gold edges ----------
+G = cfg.get("ghost")
+if G:
+    gm = bpy.data.materials.new("ghost")
+    gm.use_nodes = True
+    nt = gm.node_tree
+    for nd in list(nt.nodes):
+        nt.nodes.remove(nd)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (0.55, 0.75, 1.0, 1)
+    em.inputs["Strength"].default_value = 0.6
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    mix.inputs["Fac"].default_value = 0.22
+    nt.links.new(tr.outputs[0], mix.inputs[1])
+    nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    gh = G["value"] * U
+    gx = n * GAP + G.get("extra_gap", 0.6)
+    rig = bpy.data.objects.new("ghost_rig", None)
+    sc.collection.objects.link(rig)
+    parts = [box((gx, 0, gh / 2), (W, D, gh), gm)]
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            parts.append(box((gx + sx * W / 2, sy * D / 2, gh / 2), (0.03, 0.03, gh), gold_m))
+    parts.append(box((gx, 0, gh), (W + 0.04, D + 0.04, 0.03), gold_m))
+    pw = W * 0.94
+    ph = pw * 520 / 640
+    parts.append(plane((gx, -D / 2 - 0.006, gh - ph / 2 - 0.16), (math.radians(90), 0, 0), pw, ph,
+                       emis("pmg", os.path.join(base, "tex", "panel_ghost.png"), alpha=True)))
+    for o in parts:
+        o.parent = rig
+
 # ---------- camera path ----------
 tgt = bpy.data.objects.new("tgt", None)
 sc.collection.objects.link(tgt)
@@ -231,9 +265,9 @@ DX, DY = (2.8, -8.2) if LAND else (2.0, -5.6)   # camera offset from the pillar 
 DRIFT = 0.35                                     # metres of slow drift while holding
 
 
-def view(i, h, along=0.0):
+def view(i, h, along=0.0, rise=0.0):
     x = i * GAP + along
-    return (x - DX, DY, h * 0.86 + 0.35), (x + 0.7, 0, h - 0.15)
+    return (x - DX, DY, h * 0.86 + 0.35 + rise), (x + 0.7, 0, h - 0.15 + rise * 0.4)
 
 
 keys = []
@@ -241,8 +275,9 @@ t = cfg.get("intro_sec", 0.0)
 for i, e in enumerate(E[:-1]):
     h = e["value"] * U
     hold = e.get("hold", HOLD)
-    keys.append((t, *view(i, h, -DRIFT / 2)))
-    keys.append((t + hold, *view(i, h, DRIFT / 2)))
+    dr = max(DRIFT, min(1.3, 0.055 * hold))      # longer holds drift further, so the shot keeps moving
+    keys.append((t, *view(i, h, -dr / 2, -dr * 0.15)))
+    keys.append((t + hold, *view(i, h, dr / 2, dr * 0.15)))
     t += hold + MOVE
 fin = cfg.get("final", {})
 xl = (n - 1) * GAP
@@ -253,9 +288,16 @@ keys.append((t, (xl - DX * 0.4, DY * 0.92, h_prev * 0.70), (xl + 0.2, 0, h_last 
 t += fin.get("look", E[-1].get("hold", 4.0))
 keys.append((t, (xl - DX * 0.5, DY * 1.0, h_prev * 0.76), (xl + 0.2, 0, h_last - 0.45)))         # read it, drifting
 t += fin.get("wide", 3.0)
-keys.append((t, (-7.0, DY * 0.7, 3.0), (xl * 0.82, 0.4, h_last * 0.5)))                           # pull back down the row
+top = max(h_last, cfg["ghost"]["value"] * U) if G else h_last
+if G:
+    rise_a, rise_b = round((t - fin.get("wide", 3.0)) * FPS) + 1, round((t + 1.5) * FPS) + 1
+    rig.location = (0, 0, -(top + 1.0))
+    rig.keyframe_insert("location", frame=rise_a)
+    rig.location = (0, 0, 0)
+    rig.keyframe_insert("location", frame=rise_b)
+keys.append((t, (xl - GAP * 3.2, DY * 1.55, top * 0.42), (xl + GAP * 0.3, 0, top * 0.55)))                           # pull back down the row
 t += fin.get("outro", 5.0)
-keys.append((t, (-8.6, DY * 0.76, 3.4), (xl * 0.82, 0.4, h_last * 0.52)))                         # slow drift (no freeze)
+keys.append((t, (xl - GAP * 4.0, DY * 1.75, top * 0.46), (xl + GAP * 0.2, 0, top * 0.56)))                         # slow drift (no freeze)
 h0 = E[0]["value"] * U
 pre = cfg.get("intro_sec", 0.0) + 1.0
 c0, t0 = view(0, h0, -DRIFT / 2 - GAP * 0.6)
@@ -271,8 +313,42 @@ sc.frame_start, sc.frame_end = 1, end_f
 if "frames" in opt:
     a, b = opt["frames"].split("-")
     sc.frame_start, sc.frame_end = int(a), int(b)
-json.dump({"end_frame": end_f, "keys": [(round(k[0], 2)) for k in keys]}, open(os.path.join(base, "timeline.json"), "w"))
+# segments: "hold" = slow drift (rendered sparsely, every SPARSE-th frame, then motion-interpolated); "move" = full rate
+SPARSE = int(cfg.get("sparse", 6))
+kf = [round(k[0] * FPS) + 1 for k in keys]
+hold_pairs = set()
+for j in range(1, len(keys) - 1, 2):
+    if j + 1 < len(keys) - 4:   # pillar arrive/leave pairs (the finale is all full rate except its two drifts)
+        hold_pairs.add((kf[j], kf[j + 1]))
+hold_pairs.add((kf[-4], kf[-3]))   # reading the last pillar
+hold_pairs.add((kf[-2], kf[-1]))   # final drift
+segs, f = [], 1
+for a, b in sorted(hold_pairs):
+    a, b = max(a, 1), min(b, end_f)
+    if a > f:
+        segs.append(["move", f, a - 1])
+    segs.append(["hold", a, b])
+    f = b + 1
+if f <= end_f:
+    segs.append(["move", f, end_f])
+json.dump({"end_frame": end_f, "fps": FPS, "sparse": SPARSE, "segments": segs}, open(os.path.join(base, "timeline.json"), "w"), indent=0)
+want = []
+for kind, a, b in segs:
+    if kind == "move":
+        want += list(range(a, b + 1))
+    else:
+        want += list(range(a, b + 1, SPARSE)) + [b]
+want = sorted(set(x for x in want if sc.frame_start <= x <= sc.frame_end))
+if "full" in opt:
+    want = list(range(sc.frame_start, sc.frame_end + 1))
 os.makedirs(outdir, exist_ok=True)
-sc.render.filepath = os.path.join(os.path.abspath(outdir), "f_")
-print("frames", sc.frame_start, sc.frame_end, "seconds", round(t, 1))
-bpy.ops.render.render(animation=True)
+print("frames", sc.frame_start, sc.frame_end, "seconds", round(t, 1), "to render", len(want))
+if "plan" in opt:
+    sys.exit(0)
+for fr in want:
+    path = os.path.join(os.path.abspath(outdir), f"f_{fr:04d}.png")
+    if os.path.exists(path):
+        continue                       # resumable
+    sc.frame_set(fr)
+    sc.render.filepath = path
+    bpy.ops.render.render(write_still=True)

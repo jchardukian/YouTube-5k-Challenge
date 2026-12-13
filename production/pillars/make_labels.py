@@ -71,4 +71,9 @@ if __name__ == "__main__":
         panel(e, os.path.join(base, "tex", f"panel_{i}.png"))
         if e.get("photo"):
             card(P(e["photo"]), os.path.join(base, "tex", f"card_{i}.jpg"))
+    g = cfg.get("ghost")
+    if g:
+        if g.get("flag"):
+            g["flag"] = os.path.normpath(os.path.join(base, g["flag"]))
+        panel(g, os.path.join(base, "tex", "panel_ghost.png"))
     print(len(cfg["entities"]), "labels")

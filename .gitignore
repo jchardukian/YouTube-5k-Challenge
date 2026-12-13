@@ -31,3 +31,10 @@ production/pillars/frames*/
 production/pillars/tex/
 production/pillars/out/
 production/pillars/*.log
+production/pillars/sky/frames/
+production/pillars/sky/prev/
+production/pillars/sky/tex/
+production/pillars/sky/out/
+production/pillars/ht*/
+production/pillars/tl/
+production/pillars/*.mp4
