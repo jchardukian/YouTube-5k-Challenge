@@ -1,4 +1,4 @@
-2026-12-14T00:09:27.738Z
+2026-12-14T02:11:28.166Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -58,12 +58,12 @@ skip p2-sm-mariana-h: already uploaded (V06uoJHTbwU)
 skip x1-sx3-marianalife-h: already uploaded (zoCj3nqQ8tM)
 skip x1-sx2-violin-h: already uploaded (-2yDr6gkL6Y)
 skip p4-sa3-lifeboat-h: already uploaded (whRoL67zvTk)
-ok x7-q1-gimli: https://youtu.be/rJNFRKq72BA publishes 2026-12-16T23:00:00Z
-
-ok x7-q2-pisa: https://youtu.be/vQrjFgEKOGw publishes 2026-12-21T23:00:00Z
-
-ok x7-q3-ironlung: https://youtu.be/NjhSIm0LsBI publishes 2026-12-23T23:00:00Z
-
+skip x7-q1-gimli: already uploaded (rJNFRKq72BA)
+skip x7-q2-pisa: already uploaded (vQrjFgEKOGw)
+skip x7-q3-ironlung: already uploaded (NjhSIm0LsBI)
+ok sky1-long: https://youtu.be/XhhwnGpUwtM publishes 2027-01-12T23:00:00Z
+thumbnail set
+captions added
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
@@ -147,3 +147,4 @@ skip op p2-sm-mariana-hookgate-unschedule: done
 skip op x1-sx3-marianalife-hookgate-unschedule: done
 skip op x1-sx2-violin-hookgate-unschedule: done
 skip op p4-sa3-lifeboat-hookgate-unschedule: done
+ok op bld1-long-replaced-by-sky1: updated https://youtu.be/ao93MPmY-z0 -> private (no scheduled publish)
