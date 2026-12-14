@@ -211,7 +211,8 @@ for j, (p, a, b, kind) in enumerate(ov):
 k = len(ov)
 inputs += ["-framerate", str(FPS), "-i", f"{seq}/s_%04d.png"]
 fc += f"[{k + 1}:v]format=rgba,setpts=PTS+{sub_t0:.3f}/TB[sb];[v{k}][sb]overlay=0:0:eof_action=pass,format=yuv420p[vout]"
-run(["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", fc, "-map", "[vout]", "-t", f"{dur:.3f}",
+if not (opt.get("reuse-picture") == "1" and os.path.exists(f"{work}/picture.mp4")):
+  run(["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", fc, "-map", "[vout]", "-t", f"{dur:.3f}",
                                                        "-c:v", "libx264", "-crf", "16", "-preset", "slow", f"{work}/picture.mp4"])
 
 # ---------------- sound ----------------
