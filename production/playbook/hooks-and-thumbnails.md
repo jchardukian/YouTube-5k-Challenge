@@ -152,3 +152,10 @@ Rule going forward: prefer less-known angles of known events, curiosity titles t
 
 ## Proven-demand gate for new topics (2026-12-13)
 Before an idea reaches the owner, it must carry topic-level evidence. That means at least two Shorts on the same topic or angle with 1M+ public views on other channels, preferably at least one an outlier against its channel's median, with URLs. Check recent saturation too: many copies under 2K in the last month means pick a different angle or skip it. "Fits a proven category" alone is not enough.
+
+### Additions from the 2026-12-14 weekly review
+- **Freshness check (extends the proven-demand gate):** a topic must have been proven earlier and must not have been flooded recently. A hit from this week or last is excluded: its copies within 2 days nearly all stay under 30K. Count copies in the last 14 days, and if there are more than about 10, skip the topic or take a different angle.
+- **Preferred strand:** "How [a historical trick or mechanism] worked". It is proven on 3 channels and fits our accuracy brand.
+- **"You" openers are a preference, not a rule.** A third-person action on frame 0 ("He sawed…") works as well. What matters is narration plus a caption on frame 0, mid-action.
+- **Judge Shorts at 72 h and 7 d, never at 24 h.** Shorts often break out on day 3-5.
+- **3D comparisons:** generic ocean or depth comparisons are saturated. Build each one around a story ("Every famous shipwreck, explained") rather than a bare scale.
