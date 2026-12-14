@@ -159,3 +159,4 @@ Before an idea reaches the owner, it must carry topic-level evidence. That means
 - **"You" openers are a preference, not a rule.** A third-person action on frame 0 ("He sawed…") works as well. What matters is narration plus a caption on frame 0, mid-action.
 - **Judge Shorts at 72 h and 7 d, never at 24 h.** Shorts often break out on day 3-5.
 - **3D comparisons:** generic ocean or depth comparisons are saturated. Build each one around a story ("Every famous shipwreck, explained") rather than a bare scale.
+- **First frame = the payoff image (from the 2026-12-14 Studio data).** Shorts that open on a strange, instantly readable image of the payoff, such as the X-ray hand, held far better than ones that open on a reaction face or an unidentifiable object; the Titanic lookout face was the worst. A face only works if what it is reacting to is visible in the same frame. Caption on screen by 0.5 s at the latest.
