@@ -294,7 +294,13 @@ if co:
             w_["e"] += c1 - c0
         open(os.path.splitext(out)[0] + ".srt", "w").write(to_srt(words))
 sf.write(f"{work}/mix.wav", mix, SR)
+# two-pass loudnorm: one-pass dynamic mode landed 1.5-2.7 dB under -14 on SKY1/DEEP1
+_m = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{work}/mix.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json",
+                     "-f", "null", "-"], capture_output=True, text=True).stderr
+_j = json.loads(_m[_m.rindex("{"):_m.rindex("}") + 1])
+LN = ("loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={input_i}:measured_TP={input_tp}:measured_LRA={input_lra}"
+      ":measured_thresh={input_thresh}:offset={target_offset}:linear=true").format(**_j)
 run(["ffmpeg", "-y", "-loglevel", "error", "-i", pic, "-i", f"{work}/mix.wav",
-     "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
+     "-af", LN, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
      "-movflags", "+faststart", out])
 print(out, f"{dur:.1f}s")
