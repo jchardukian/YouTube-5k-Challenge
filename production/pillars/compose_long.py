@@ -123,9 +123,32 @@ for k, e in enumerate(ents):
     card.paste(src, (x0, y0))
     dd.rectangle((x0, y0 + ph, x0 + pw - 1, y0 + ph + 60), fill=NAVY + (255,))
     cr = credits.get(os.path.splitext(os.path.basename(e["photo"]))[0], "")
-    dd.text((x0 + 16, y0 + ph + 30), e["label"], font=font("Bold", 30), fill=(240, 242, 250), anchor="lm")
+    # name on top, credit on its own line(s) below so they never collide; long credits wrap to a second line
+    lf = font("Bold", 30)
+    while dd.textlength(e["label"], font=lf) > pw - 32 and lf.size > 18:
+        lf = font("Bold", lf.size - 1)
+    lines = []
     if cr:
-        dd.text((x0 + pw - 14, y0 + ph + 30), cr.split(",")[0][:34], font=font("Medium", 18), fill=(170, 176, 200), anchor="rm")
+        parts = [x.strip() for x in cr.split(",")]
+        if len(parts) > 2 and parts[0].lower().startswith(e["label"].lower()[:8]):
+            parts = parts[1:]                      # drop a leading title that repeats the building name
+        parts = [x.replace("(Library of Congress)", "/ LoC") for x in parts]
+        cf = font("Medium", 17)
+        cur = "Photo:"
+        for w_ in ", ".join(parts).split(" "):
+            if dd.textlength(cur + " " + w_, font=cf) <= pw - 28:
+                cur += " " + w_
+            else:
+                lines.append(cur)
+                cur = w_
+        lines.append(cur)
+        lines = lines[:3]
+    foot = 58 + 24 * len(lines)
+    dd.rectangle((x0 - 10, y0 + ph + 50, x0 + pw + 9, y0 + ph + foot + 10), fill=GOLD + (255,))
+    dd.rectangle((x0, y0 + ph, x0 + pw - 1, y0 + ph + foot), fill=NAVY + (255,))
+    dd.text((x0 + 14, y0 + ph + 28), e["label"], font=lf, fill=(240, 242, 250), anchor="lm")
+    for li, ln in enumerate(lines):
+        dd.text((x0 + 14, y0 + ph + 64 + 24 * li), ln, font=cf, fill=(180, 186, 208), anchor="lm")
     p = f"{work}/inset{k:02d}.png"
     card.save(p)
     ov.append((p, t0, t0 + 4.5, "slide"))
@@ -245,8 +268,32 @@ if cfg.get("ghost"):
     i = int(moves[-1][1] / FPS * SR)
     fx[i:i + len(rumble)] += rumble[:max(0, N - i)]
 mix = voice * 1.0 + mus * (0.42 if cfg.get("narration") else 0.75) * duck + fx * 0.8
+pic = f"{work}/picture.mp4"
+co = cfg.get("cold_open")      # [t0, t1] seconds of the finished picture, shown first (hook gate)
+if co:
+    c0, c1 = co
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(c0), "-i", pic, "-t", f"{c1 - c0:.3f}",
+         "-vf", f"fade=out:st={c1 - c0 - 0.12:.3f}:d=0.12:color=white", "-c:v", "libx264", "-crf", "16", "-preset", "slow",
+         "-r", str(FPS), "-pix_fmt", "yuv420p", f"{work}/cold.mp4"])
+    with open(f"{work}/colist.txt", "w") as fh:
+        fh.write(f"file '{work}/cold.mp4'\nfile '{pic}'\n")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{work}/colist.txt", "-c", "copy",
+         f"{work}/picture_co.mp4"])
+    pic = f"{work}/picture_co.mp4"
+    nco = int((c1 - c0) * SR)
+    cold_a = np.zeros(nco, np.float32)
+    lead = int(0.25 * SR)                       # the hit lands right away, the tilt carries the rest
+    cold_a[lead:lead + len(hit)] += hit[:max(0, nco - lead)] * 0.8
+    cold_a[:len(whoosh)] += whoosh[:nco] * 0.6
+    cold_a[-int(0.3 * SR):] *= np.linspace(1, 0, int(0.3 * SR))
+    mix = np.concatenate([cold_a, mix])
+    if words:
+        for w_ in words:
+            w_["s"] += c1 - c0
+            w_["e"] += c1 - c0
+        open(os.path.splitext(out)[0] + ".srt", "w").write(to_srt(words))
 sf.write(f"{work}/mix.wav", mix, SR)
-run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/picture.mp4", "-i", f"{work}/mix.wav",
+run(["ffmpeg", "-y", "-loglevel", "error", "-i", pic, "-i", f"{work}/mix.wav",
      "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
      "-movflags", "+faststart", out])
 print(out, f"{dur:.1f}s")

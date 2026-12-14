@@ -185,5 +185,9 @@
    "start": 260.079
   }
  ],
- "music_seed": 41
+ "music_seed": 41,
+ "cold_open": [
+  239.6,
+  242.4
+ ]
 }
