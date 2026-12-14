@@ -301,6 +301,18 @@
    "vars": {
     "L_URL": "@p4-l1-apollo13"
    }
+  },
+  {
+   "slug": "x7-q1-gimli",
+   "publish_at": "2026-12-16T23:00:00Z"
+  },
+  {
+   "slug": "x7-q2-pisa",
+   "publish_at": "2026-12-21T23:00:00Z"
+  },
+  {
+   "slug": "x7-q3-ironlung",
+   "publish_at": "2026-12-23T23:00:00Z"
   }
  ],
  "updates": [
