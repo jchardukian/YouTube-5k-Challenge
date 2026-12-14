@@ -36,7 +36,7 @@ for lab, m, vt, sub, ph in rows:
     E.append(e)
 cfg = dict(title=["HOW DEEP HUMANS HAVE GONE", "Every record, to scale"], unit_per_value=U, fps=30, aspect="16:9",
            direction="down", gap=3.0, move=BASE_MOVE, intro_sec=1.2, sparse=6, entities=E,
-           final=dict(look=7.0, wide=4.0, outro=9.0), narration=[], music_seed=57,
+           final=dict(look=7.0, wide=4.0, outro=9.0), narration=[], music_seed=57, cold_open=[166.75, 168.95],
            finale_caption=["12,262 m: deeper than the ocean", "The deepest point of the ocean is about 10,935 m"])
 json.dump(cfg, open(f"{H}/deep_config.json", "w"), indent=1, ensure_ascii=False)
 t = 1.2 + sum(e["hold"] for e in E[:-1]) + sum(e["move"] for e in E[1:]) + 2.8 + 6 + 3.2 + 8
