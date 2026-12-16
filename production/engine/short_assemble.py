@@ -141,7 +141,15 @@ def main():
         c, _ = sf.read(f"{W}/ev.wav", dtype="float32")
         a = int(ev["t"] * SR)
         fx[a:a + len(c)] += c[:max(0, len(fx) - a)] * ev.get("gain", 1.0)
-    for hit in edl.get("hits", []):
+    # Owner 2026-12-16: a whoosh on every cut is annoying. Keep at most 2 per Short (the first cut after the hook
+    # and the cut nearest the payoff at ~2/3), quieter; every other whoosh is dropped. Other accents are untouched.
+    hits = edl.get("hits", [])
+    wh = [h for h in hits if h["kind"] == "whoosh"]
+    if len(wh) > 2:
+        keep = {id(wh[0]), id(min(wh[1:], key=lambda h: abs(h["t"] - 0.66 * total)))}
+        wh = [h for h in wh if id(h) in keep]
+    hits = [h for h in hits if h["kind"] != "whoosh"] + [dict(h, gain=min(h.get("gain", 1.0), 0.4)) for h in wh]
+    for hit in hits:
         c = kinds[hit["kind"]] * hit.get("gain", 1.0)
         a = int(hit["t"] * SR)
         fx[a:a + len(c)] += c[:max(0, len(fx) - a)]
@@ -173,8 +181,10 @@ def main():
                                          "duration": round(b - a, 2), "num_steps": 25}}]}
             json.dump(jobs, open(f"{W}/fj{k}.json", "w"))
             force = ["--force", name] if f"--force-foley={k}" in sys.argv else []  # re-run a chunk whose call dropped (may be billed)
-            subprocess.run([sys.executable, os.path.join(HERE, "fal_gen.py"), "run", f"{W}/fj{k}.json", fdir] + force, check=True)
             fv = os.path.join(fdir, name + ".mp4")
+            if not os.path.exists(fv) or force:  # a chunk already made for this Short is reused: rebuilds cost $0
+                subprocess.run([sys.executable, os.path.join(HERE, "fal_gen.py"), "run", f"{W}/fj{k}.json", fdir] + force,
+                               check=True)
             if not os.path.exists(fv):
                 raise SystemExit(f"foley chunk {k} failed; see {fdir}/ledger.jsonl")
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", fv, "-vn", "-ac", "1", "-ar", str(SR), f"{W}/f{k}.wav"])
