@@ -87,7 +87,17 @@
   "x1-sx3-marianalife-hookgate-unschedule": "2026-12-13T01:41:18.273Z",
   "x1-sx2-violin-hookgate-unschedule": "2026-12-13T01:41:20.262Z",
   "p4-sa3-lifeboat-hookgate-unschedule": "2026-12-13T01:41:21.822Z",
-  "bld1-long-replaced-by-sky1": "2026-12-14T02:11:28.165Z"
+  "bld1-long-replaced-by-sky1": "2026-12-14T02:11:28.165Z",
+  "x3-sy1-yamaguchi-whoosh-replaced": "2026-12-17T01:21:34.009Z",
+  "x6-n4-cannae-whoosh-replaced": "2026-12-17T01:21:35.733Z",
+  "x5-b2-ivf-whoosh-replaced": "2026-12-17T01:21:37.636Z",
+  "x3-sb1-bagenholm-whoosh-replaced": "2026-12-17T01:21:38.895Z",
+  "x4-m7-batbombs-whoosh-replaced": "2026-12-17T01:21:40.734Z",
+  "x7-q2-pisa-whoosh-replaced": "2026-12-17T01:21:41.962Z",
+  "x3-sl1-peigneur-whoosh-replaced": "2026-12-17T01:21:43.258Z",
+  "x7-q3-ironlung-whoosh-replaced": "2026-12-17T01:21:45.600Z",
+  "x3-sk1-laika-whoosh-replaced": "2026-12-17T01:21:47.204Z",
+  "x4-m2-ham-whoosh-replaced": "2026-12-17T01:21:49.239Z"
  },
  "p2-l1-titanic": "NnBdbmlJMFc",
  "p2-sa-turn": "2opEcTwxALg",
@@ -148,5 +158,15 @@
  "x7-q2-pisa": "vQrjFgEKOGw",
  "x7-q3-ironlung": "NjhSIm0LsBI",
  "sky1-long": "XhhwnGpUwtM",
- "deep1-long": "lM2ukhGiKbA"
+ "deep1-long": "lM2ukhGiKbA",
+ "x3-sy1-yamaguchi-nw": "Hugxm3XHHWg",
+ "x6-n4-cannae-nw": "JhpI-7ESze4",
+ "x5-b2-ivf-nw": "PZH2E3IxVtg",
+ "x3-sb1-bagenholm-nw": "mqrsntw1FYs",
+ "x4-m7-batbombs-nw": "6GwVItIRqtU",
+ "x7-q2-pisa-nw": "6DZgj1ac6Jg",
+ "x3-sl1-peigneur-nw": "ZEsZFN_zOQc",
+ "x7-q3-ironlung-nw": "qu87b6b4Fmw",
+ "x3-sk1-laika-nw": "cANjgq0Utvo",
+ "x4-m2-ham-nw": "w874h_AE4a8"
 }
