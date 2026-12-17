@@ -1,4 +1,4 @@
-2026-12-17T01:21:49.240Z
+2026-12-17T16:02:35.033Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -63,26 +63,16 @@ skip x7-q2-pisa: already uploaded (vQrjFgEKOGw)
 skip x7-q3-ironlung: already uploaded (NjhSIm0LsBI)
 skip sky1-long: already uploaded (XhhwnGpUwtM)
 skip deep1-long: already uploaded (lM2ukhGiKbA)
-ok x3-sy1-yamaguchi-nw: https://youtu.be/Hugxm3XHHWg publishes 2026-12-18T14:00:00Z
-
-ok x6-n4-cannae-nw: https://youtu.be/JhpI-7ESze4 publishes 2026-12-19T01:00:00Z
-
-ok x5-b2-ivf-nw: https://youtu.be/PZH2E3IxVtg publishes 2026-12-20T01:00:00Z
-
-ok x3-sb1-bagenholm-nw: https://youtu.be/mqrsntw1FYs publishes 2026-12-20T16:00:00Z
-
-ok x4-m7-batbombs-nw: https://youtu.be/6GwVItIRqtU publishes 2026-12-21T16:00:00Z
-
-ok x7-q2-pisa-nw: https://youtu.be/6DZgj1ac6Jg publishes 2026-12-21T23:00:00Z
-
-ok x3-sl1-peigneur-nw: https://youtu.be/ZEsZFN_zOQc publishes 2026-12-23T18:00:00Z
-
-ok x7-q3-ironlung-nw: https://youtu.be/qu87b6b4Fmw publishes 2026-12-23T23:00:00Z
-
-ok x3-sk1-laika-nw: https://youtu.be/cANjgq0Utvo publishes 2026-12-25T16:00:00Z
-
-ok x4-m2-ham-nw: https://youtu.be/w874h_AE4a8 publishes 2026-12-27T01:00:00Z
-
+skip x3-sy1-yamaguchi-nw: already uploaded (Hugxm3XHHWg)
+skip x6-n4-cannae-nw: already uploaded (JhpI-7ESze4)
+skip x5-b2-ivf-nw: already uploaded (PZH2E3IxVtg)
+skip x3-sb1-bagenholm-nw: already uploaded (mqrsntw1FYs)
+skip x4-m7-batbombs-nw: already uploaded (6GwVItIRqtU)
+skip x7-q2-pisa-nw: already uploaded (6DZgj1ac6Jg)
+skip x3-sl1-peigneur-nw: already uploaded (ZEsZFN_zOQc)
+skip x7-q3-ironlung-nw: already uploaded (qu87b6b4Fmw)
+skip x3-sk1-laika-nw: already uploaded (cANjgq0Utvo)
+skip x4-m2-ham-nw: already uploaded (w874h_AE4a8)
 FAIL x4-m3-ratpark-nw: Upload start failed (400): {
   "error": {
     "code": 400,
@@ -182,16 +172,16 @@ skip op x1-sx3-marianalife-hookgate-unschedule: done
 skip op x1-sx2-violin-hookgate-unschedule: done
 skip op p4-sa3-lifeboat-hookgate-unschedule: done
 skip op bld1-long-replaced-by-sky1: done
-ok op x3-sy1-yamaguchi-whoosh-replaced: updated https://youtu.be/sQtSCTAEUXk -> private (no scheduled publish)
-ok op x6-n4-cannae-whoosh-replaced: updated https://youtu.be/U5lDj3EYuE0 -> private (no scheduled publish)
-ok op x5-b2-ivf-whoosh-replaced: updated https://youtu.be/cBLfF3L3-_8 -> private (no scheduled publish)
-ok op x3-sb1-bagenholm-whoosh-replaced: updated https://youtu.be/_tWmjIu0TOI -> private (no scheduled publish)
-ok op x4-m7-batbombs-whoosh-replaced: updated https://youtu.be/pjdVqBRQ8Ko -> private (no scheduled publish)
-ok op x7-q2-pisa-whoosh-replaced: updated https://youtu.be/vQrjFgEKOGw -> private (no scheduled publish)
-ok op x3-sl1-peigneur-whoosh-replaced: updated https://youtu.be/99ujUi1NAoo -> private (no scheduled publish)
-ok op x7-q3-ironlung-whoosh-replaced: updated https://youtu.be/NjhSIm0LsBI -> private (no scheduled publish)
-ok op x3-sk1-laika-whoosh-replaced: updated https://youtu.be/v0g7MAIYG6w -> private (no scheduled publish)
-ok op x4-m2-ham-whoosh-replaced: updated https://youtu.be/Cdj8YJgcYPs -> private (no scheduled publish)
+skip op x3-sy1-yamaguchi-whoosh-replaced: done
+skip op x6-n4-cannae-whoosh-replaced: done
+skip op x5-b2-ivf-whoosh-replaced: done
+skip op x3-sb1-bagenholm-whoosh-replaced: done
+skip op x4-m7-batbombs-whoosh-replaced: done
+skip op x7-q2-pisa-whoosh-replaced: done
+skip op x3-sl1-peigneur-whoosh-replaced: done
+skip op x7-q3-ironlung-whoosh-replaced: done
+skip op x3-sk1-laika-whoosh-replaced: done
+skip op x4-m2-ham-whoosh-replaced: done
 wait op x4-m3-ratpark-whoosh-replaced: needs x4-m3-ratpark-nw uploaded first
 wait op x4-m8-dancingplague-whoosh-replaced: needs x4-m8-dancingplague-nw uploaded first
 wait op x6-n2-lakenyos-whoosh-replaced: needs x6-n2-lakenyos-nw uploaded first
