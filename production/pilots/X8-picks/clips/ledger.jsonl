@@ -1,0 +1,1 @@
+{"event": "completed", "name": "Q4_0", "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video", "hash": "792f8ab201a0aac9", "est_cost": 0.1, "secs": 29, "outputs": ["production/pilots/X8-picks/clips/Q4_0.mp4"], "seed": 1385108693, "ts": "2026-12-17T15:34:51Z"}
