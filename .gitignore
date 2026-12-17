@@ -54,3 +54,8 @@ production/pilots/X7-final/out/
 production/pilots/X7-final/review/
 production/pillars/*/review/
 production/pillars/deep/out/
+production/pilots/X8-picks/grids/*.png
+production/pilots/X8-picks/kf/*.png
+production/pilots/X8-picks/clips/*.mp4
+production/pilots/X8-picks/out/
+production/pilots/X8-picks/foley/*.mp4
