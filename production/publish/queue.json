@@ -321,6 +321,78 @@
   {
    "slug": "deep1-long",
    "publish_at": "2026-12-29T23:00:00Z"
+  },
+  {
+   "slug": "x3-sy1-yamaguchi-nw",
+   "publish_at": "2026-12-18T14:00:00Z"
+  },
+  {
+   "slug": "x6-n4-cannae-nw",
+   "publish_at": "2026-12-19T01:00:00Z"
+  },
+  {
+   "slug": "x5-b2-ivf-nw",
+   "publish_at": "2026-12-20T01:00:00Z"
+  },
+  {
+   "slug": "x3-sb1-bagenholm-nw",
+   "publish_at": "2026-12-20T16:00:00Z"
+  },
+  {
+   "slug": "x4-m7-batbombs-nw",
+   "publish_at": "2026-12-21T16:00:00Z"
+  },
+  {
+   "slug": "x7-q2-pisa-nw",
+   "publish_at": "2026-12-21T23:00:00Z"
+  },
+  {
+   "slug": "x3-sl1-peigneur-nw",
+   "publish_at": "2026-12-23T18:00:00Z"
+  },
+  {
+   "slug": "x7-q3-ironlung-nw",
+   "publish_at": "2026-12-23T23:00:00Z"
+  },
+  {
+   "slug": "x3-sk1-laika-nw",
+   "publish_at": "2026-12-25T16:00:00Z"
+  },
+  {
+   "slug": "x4-m2-ham-nw",
+   "publish_at": "2026-12-27T01:00:00Z"
+  },
+  {
+   "slug": "x4-m3-ratpark-nw",
+   "publish_at": "2026-12-29T01:00:00Z"
+  },
+  {
+   "slug": "x4-m8-dancingplague-nw",
+   "publish_at": "2027-01-02T18:00:00Z"
+  },
+  {
+   "slug": "x6-n2-lakenyos-nw",
+   "publish_at": "2027-01-02T18:00:00Z"
+  },
+  {
+   "slug": "x4-m6-beerflood-nw",
+   "publish_at": "2027-01-03T18:00:00Z"
+  },
+  {
+   "slug": "x4-m5-pitchdrop-nw",
+   "publish_at": "2027-01-04T18:00:00Z"
+  },
+  {
+   "slug": "x4-m9-balloonfest-nw",
+   "publish_at": "2027-01-05T18:00:00Z"
+  },
+  {
+   "slug": "x4-m10-kola-nw",
+   "publish_at": "2027-01-06T18:00:00Z"
+  },
+  {
+   "slug": "x6-n3-radiumgirls-nw",
+   "publish_at": "2027-01-06T18:00:00Z"
   }
  ],
  "updates": [
@@ -902,6 +974,168 @@
    "clear_schedule": true,
    "requires": [
     "sky1-long"
+   ]
+  },
+  {
+   "op": "x3-sy1-yamaguchi-whoosh-replaced",
+   "slug": "x3-sy1-yamaguchi",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x3-sy1-yamaguchi-nw"
+   ]
+  },
+  {
+   "op": "x6-n4-cannae-whoosh-replaced",
+   "slug": "x6-n4-cannae",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x6-n4-cannae-nw"
+   ]
+  },
+  {
+   "op": "x5-b2-ivf-whoosh-replaced",
+   "slug": "x5-b2-ivf",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x5-b2-ivf-nw"
+   ]
+  },
+  {
+   "op": "x3-sb1-bagenholm-whoosh-replaced",
+   "slug": "x3-sb1-bagenholm",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x3-sb1-bagenholm-nw"
+   ]
+  },
+  {
+   "op": "x4-m7-batbombs-whoosh-replaced",
+   "slug": "x4-m7-batbombs",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m7-batbombs-nw"
+   ]
+  },
+  {
+   "op": "x7-q2-pisa-whoosh-replaced",
+   "slug": "x7-q2-pisa",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x7-q2-pisa-nw"
+   ]
+  },
+  {
+   "op": "x3-sl1-peigneur-whoosh-replaced",
+   "slug": "x3-sl1-peigneur",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x3-sl1-peigneur-nw"
+   ]
+  },
+  {
+   "op": "x7-q3-ironlung-whoosh-replaced",
+   "slug": "x7-q3-ironlung",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x7-q3-ironlung-nw"
+   ]
+  },
+  {
+   "op": "x3-sk1-laika-whoosh-replaced",
+   "slug": "x3-sk1-laika",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x3-sk1-laika-nw"
+   ]
+  },
+  {
+   "op": "x4-m2-ham-whoosh-replaced",
+   "slug": "x4-m2-ham",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m2-ham-nw"
+   ]
+  },
+  {
+   "op": "x4-m3-ratpark-whoosh-replaced",
+   "slug": "x4-m3-ratpark",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m3-ratpark-nw"
+   ]
+  },
+  {
+   "op": "x4-m8-dancingplague-whoosh-replaced",
+   "slug": "x4-m8-dancingplague",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m8-dancingplague-nw"
+   ]
+  },
+  {
+   "op": "x6-n2-lakenyos-whoosh-replaced",
+   "slug": "x6-n2-lakenyos",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x6-n2-lakenyos-nw"
+   ]
+  },
+  {
+   "op": "x4-m6-beerflood-whoosh-replaced",
+   "slug": "x4-m6-beerflood",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m6-beerflood-nw"
+   ]
+  },
+  {
+   "op": "x4-m5-pitchdrop-whoosh-replaced",
+   "slug": "x4-m5-pitchdrop",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m5-pitchdrop-nw"
+   ]
+  },
+  {
+   "op": "x4-m9-balloonfest-whoosh-replaced",
+   "slug": "x4-m9-balloonfest",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m9-balloonfest-nw"
+   ]
+  },
+  {
+   "op": "x4-m10-kola-whoosh-replaced",
+   "slug": "x4-m10-kola",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x4-m10-kola-nw"
+   ]
+  },
+  {
+   "op": "x6-n3-radiumgirls-whoosh-replaced",
+   "slug": "x6-n3-radiumgirls",
+   "privacy": "private",
+   "clear_schedule": true,
+   "requires": [
+    "x6-n3-radiumgirls-nw"
    ]
   }
  ],
