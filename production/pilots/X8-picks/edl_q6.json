@@ -1,0 +1,105 @@
+{
+ "narration": {
+  "audio": "audio/Q6_01_fast.wav",
+  "alignment": "audio/Q6_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/Q6_0.mp4",
+   "in": 0.0,
+   "dur": 3.737
+  },
+  {
+   "clip": "clips/Q6_1.mp4",
+   "in": 0.0,
+   "dur": 3.289
+  },
+  {
+   "clip": "clips/Q6_2.mp4",
+   "in": 0.0,
+   "dur": 3.784
+  },
+  {
+   "clip": "clips/Q6_3.mp4",
+   "in": 0.0,
+   "dur": 2.579
+  },
+  {
+   "clip": "clips/Q6_4.mp4",
+   "in": 0.0,
+   "dur": 1.162
+  },
+  {
+   "clip": "clips/Q6_5.mp4",
+   "in": 0.0,
+   "dur": 7.45,
+   "vf": "setpts=1.493*PTS"
+  },
+  {
+   "clip": "clips/Q6_6.mp4",
+   "in": 0.0,
+   "dur": 2.849
+  },
+  {
+   "clip": "clips/Q6_7.mp4",
+   "in": 0.0,
+   "dur": 2.236
+  },
+  {
+   "clip": "clips/Q6_8.mp4",
+   "in": 0.0,
+   "dur": 2.031
+  },
+  {
+   "clip": "clips/Q6_9.mp4",
+   "in": 0.0,
+   "dur": 3.279
+  },
+  {
+   "clip": "clips/Q6_12.mp4",
+   "in": 0.0,
+   "dur": 2.418
+  },
+  {
+   "clip": "clips/Q6_11.mp4",
+   "in": 0.0,
+   "dur": 6.751,
+   "vf": "setpts=1.353*PTS"
+  },
+  {
+   "clip": "clips/Q6_10.mp4",
+   "in": 0.0,
+   "dur": 1.979
+  },
+  {
+   "clip": "clips/Q6_14.mp4",
+   "in": 0.0,
+   "dur": 4.289
+  },
+  {
+   "clip": "clips/Q6_15.mp4",
+   "in": 0.0,
+   "dur": 3.507
+  }
+ ],
+ "hits": [
+  {
+   "t": 3.617,
+   "kind": "whoosh",
+   "gain": 0.4
+  }
+ ],
+ "caption_replace": [
+  [
+   "nineteen eleven",
+   "1911"
+  ],
+  [
+   "a million years",
+   "1,000,000 YEARS"
+  ]
+ ],
+ "foley_prompt": "Antarctic glacier: howling cold wind, cracking ice, trickling meltwater, boots crunching snow, a quiet lab hum",
+ "music_seed": 183
+}
