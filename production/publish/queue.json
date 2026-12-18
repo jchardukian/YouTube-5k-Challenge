@@ -1147,5 +1147,5 @@
    ]
   }
  ],
- "retry_note": "2026-12-10T23:15Z upload-limit retry"
+ "retry_note": "2026-12-18T02:30Z retry after daily upload limit (X8 + 8 whoosh-fix replacements)"
 }
