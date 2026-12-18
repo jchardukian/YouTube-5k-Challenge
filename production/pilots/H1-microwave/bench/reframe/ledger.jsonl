@@ -1,0 +1,2 @@
+{"event": "completed", "name": "wide_kf2", "model": "fal-ai/nano-banana-2/edit", "hash": "85761c10991723e1", "est_cost": 0.08, "secs": 16, "outputs": ["production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"], "seed": null, "ts": "2026-12-01T13:27:05Z"}
+{"event": "completed", "name": "wide_c2", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "hash": "6695768ab1574a47", "est_cost": 0.21, "secs": 94, "outputs": ["production/pilots/H1-microwave/bench/reframe/wide_c2.mp4"], "seed": null, "ts": "2026-12-01T13:28:44Z"}

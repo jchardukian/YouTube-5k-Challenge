@@ -1,0 +1,19 @@
+{
+ "jobs": [
+  {
+   "name": "kf_C1b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_ocean_iceberg_1.png",
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 low wide shot at sea level on a moonless night: the brightly lit four-funnel ocean liner glides across flat black glassy water in the left half of the frame, and a huge pale jagged iceberg rises out of the water in the right half, very close and directly in its path. ONLY the ship, the iceberg, the water and the stars: absolutely no small boats, no lifeboats, no people, no deck in the foreground. Faint mist on the horizon. Stylised 3D animated-film still in exactly the art style of the references (soft rounded sculpted forms, painterly textures, cinematic lighting, gentle depth of field). Cold blue night grade. No text, no labels, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

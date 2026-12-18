@@ -1,0 +1,184 @@
+{
+ "jobs": [
+  {
+   "name": "gQ1_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_0.png",
+    "production/pilots/X7-final/kf/Q1_1.png",
+    "production/pilots/X7-final/kf/Q1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: July 1983, Canada: a white twin-engine widebody airliner (Boeing 767-like) with a plain white and grey livery, no logos, no airline name, no lettering; 1980s flight crew in white shirts with epaulettes; green Ontario and Manitoba forest and lakes; a disused air force base in flat farmland where a car race is being held. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): 1980s cockpit, the fuel gauge displays blank and dark. Panel 2 (top-right): the jet climbing above green forest and countless lakes. Panel 3 (bottom-left): cockpit, an amber warning light flashing, two pilots turning to look. Panel 4 (bottom-right): under the wing, the big engine fan slowing to a stop, no exhaust. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ1_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_0.png",
+    "production/pilots/X7-final/kf/Q1_1.png",
+    "production/pilots/X7-final/kf/Q1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: July 1983, Canada: a white twin-engine widebody airliner (Boeing 767-like) with a plain white and grey livery, no logos, no airline name, no lettering; 1980s flight crew in white shirts with epaulettes; green Ontario and Manitoba forest and lakes; a disused air force base in flat farmland where a car race is being held. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): cockpit instrument screens going dark, pilots tense. Panel 2 (top-right): a small two-bladed propeller turbine swinging down out of the jet's belly into the airstream. Panel 3 (bottom-left): high aerial, the jet a small white shape gliding silently over lake country. Panel 4 (bottom-right): first officer pointing at an open paper map, captain nodding. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ1_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_0.png",
+    "production/pilots/X7-final/kf/Q1_1.png",
+    "production/pilots/X7-final/kf/Q1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: July 1983, Canada: a white twin-engine widebody airliner (Boeing 767-like) with a plain white and grey livery, no logos, no airline name, no lettering; 1980s flight crew in white shirts with epaulettes; green Ontario and Manitoba forest and lakes; a disused air force base in flat farmland where a car race is being held. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): aerial of a disused air force base, a car race on one runway, spectators and campers. Panel 2 (top-right): the jet coming in steeply sideways, one wing low, over farm fields. Panel 3 (bottom-left): race spectators on the runway looking up and running clear. Panel 4 (bottom-right): passengers sliding down emergency slides beside the stopped jet, crews running in, everyone walking away. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ1_2d",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_0.png",
+    "production/pilots/X7-final/kf/Q1_1.png",
+    "production/pilots/X7-final/kf/Q1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: July 1983, Canada: a white twin-engine widebody airliner (Boeing 767-like) with a plain white and grey livery, no logos, no airline name, no lettering; 1980s flight crew in white shirts with epaulettes; green Ontario and Manitoba forest and lakes; a disused air force base in flat farmland where a car race is being held. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Close-up of a hand with a pencil over a paper fuel slip and a desk calculator, the paper and figures blurred out of focus, shallow depth of field. Panel 2 (top-right): Alternative frame 0: inside a 1980s cockpit, every screen dark, two pilots gripping the controls, a silent airliner gliding. Panel 3 (bottom-left): Alternative frame 0: inside a 1980s cockpit, every screen dark, two pilots gripping the controls, a silent airliner gliding. Panel 4 (bottom-right): Alternative frame 0: inside a 1980s cockpit, every screen dark, two pilots gripping the controls, a silent airliner gliding. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ2_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q2_0.png",
+    "production/pilots/X7-final/kf/Q2_1.png",
+    "production/pilots/X7-final/kf/Q2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Pisa, Italy: the white marble Leaning Tower of Pisa (8 levels of arched colonnades, round bell chamber) in its grassy square; medieval building site scenes (1170s-1370s) and modern engineering scenes (1990-2001) with engineers in hard hats, a concrete ring, lead ingots and drilling rigs. Underground cutaways show grey clay layers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): medieval soldiers with banners marching past the abandoned half-built tower. Panel 2 (top-right): underground cutaway, water droplets slowly seeping upward out of the clay layers. Panel 3 (bottom-left): masons finishing the round bell chamber at the top, a bronze bell being hoisted. Panel 4 (bottom-right): centuries passing, the leaning tower with 1800s visitors in top hats in the square. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ2_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q2_0.png",
+    "production/pilots/X7-final/kf/Q2_1.png",
+    "production/pilots/X7-final/kf/Q2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Pisa, Italy: the white marble Leaning Tower of Pisa (8 levels of arched colonnades, round bell chamber) in its grassy square; medieval building site scenes (1170s-1370s) and modern engineering scenes (1990-2001) with engineers in hard hats, a concrete ring, lead ingots and drilling rigs. Underground cutaways show grey clay layers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): 1990, police closing iron gates at the base, tourists turned away. Panel 2 (top-right): engineer in a hard hat watching a plumb line hanging inside the tower. Panel 3 (bottom-left): underground cutaway, the whole tower and foundation rotating slightly into the soft ground. Panel 4 (bottom-right): a crane lowering stacked grey lead ingots onto a concrete ring at the base. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ2_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q2_0.png",
+    "production/pilots/X7-final/kf/Q2_1.png",
+    "production/pilots/X7-final/kf/Q2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Pisa, Italy: the white marble Leaning Tower of Pisa (8 levels of arched colonnades, round bell chamber) in its grassy square; medieval building site scenes (1170s-1370s) and modern engineering scenes (1990-2001) with engineers in hard hats, a concrete ring, lead ingots and drilling rigs. Underground cutaways show grey clay layers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): an angled drilling rig boring under the north side, small amounts of soil coming out. Panel 2 (top-right): underground cutaway, soil drawn out under the north side, the tower easing back. Panel 3 (bottom-left): engineers in hard hats looking up at the tower, satisfied. Panel 4 (bottom-right): sunny piazza, tourists climbing the reopened tower, camera rising. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ3_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_1.png",
+    "production/pilots/X7-final/kf/Q3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): the iron lung closed, the boy's head outside on a pillow, a small tilted mirror above his face. Panel 2 (top-right): cutaway of an iron lung, the bellows at the end moving and the chest inside rising, clinical diagram style. Panel 3 (bottom-left): a kind 1950s woman therapist kneeling beside the iron lung, talking to the boy, smiling. Panel 4 (bottom-right): the boy sitting outside the machine in a wheelchair, concentrating, gulping air, a wall clock behind him. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ3_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_1.png",
+    "production/pilots/X7-final/kf/Q3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): the boy laughing as a small puppy is placed on his lap. Panel 2 (top-right): a teenage boy in a wheelchair studying a stack of books at home. Panel 3 (bottom-left): 1970s university campus, a young man in an upright wheelchair being wheeled past students. Panel 4 (bottom-right): graduation day, a young man in a cap and gown in his wheelchair, family cheering. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ3_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_1.png",
+    "production/pilots/X7-final/kf/Q3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): a lawyer in a suit in an upright wheelchair in a courtroom, papers in front of him. Panel 2 (top-right): an older man lying in an iron lung at home typing on a keyboard mounted above him using a stick held in his mouth. Panel 3 (bottom-left): a printed memoir book lying on a table beside the iron lung, warm lamplight. Panel 4 (bottom-right): an old green iron lung in a quiet sunlit room, an empty pillow, warm light. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

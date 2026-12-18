@@ -1,0 +1,70 @@
+{
+ "jobs": [
+  {
+   "name": "gN1_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Panel 1 (top-left): fireball erupting over arctic sea, camera low. Panel 2 (top-right): bomber on snowy runway, huge bomb under belly. Panel 3 (bottom-left): crew climbing in, breath visible. Panel 4 (bottom-right): Close-up of the enormous bomb under the bomber, ground crew standing next to it look tiny for scale. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN2_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: August 1986, Cameroon: Lake Nyos, a deep crater lake in green volcanic highlands, small villages of mud-brick and tin-roof huts, cattle herders. Calm, eerie, at night or dawn. Respectful depiction of Cameroonian villagers. Panel 1 (top-left): calm blue crater lake, ominous low fog creeping. Panel 2 (top-right): High aerial of green Cameroon highlands with a deep round crater lake among the hills. Panel 3 (bottom-left): villagers evening, cooking fires. Panel 4 (bottom-right): Underwater cross-section of a deep dark lake: countless tiny gas bubbles trapped in the deep cold water. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN3_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1917-1928, Orange, New Jersey: a radium watch-dial factory studio; young American women in 1910s-1920s blouses painting watch dials with glowing green-white radium paint; company chemists; 1920s law offices and a courthouse. Muted period colours, glowing paint the only bright colour. Panel 1 (top-left): young woman's lips touching a glowing green brush tip, dark room. Panel 2 (top-right): factory exterior Orange NJ 1917. Panel 3 (bottom-left): long tables of women painting dials. Panel 4 (bottom-right): Macro of a watch dial, the numerals glowing green in the dark. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN4_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png",
+    "production/battles/ai_test/cannae_aerial_img_1.png",
+    "production/battles/ai_test/cannae_ground_img_1.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 216 BC, Cannae, southern Italy: a vast dusty plain. Romans: red tunics, bronze helmets, large plain red rectangular shields with no symbols. Carthaginian army: tan and dark armour, mixed oval shields, African veterans with long spears, cavalry. Hannibal: dark-bearded general in bronze cuirass on horseback. Epic battle with thousands of individually visible soldiers, like the style references. Panel 1 (top-left): aerial: red Roman block surrounded on all sides. Panel 2 (top-right): Dawn over a vast dusty plain, two enormous armies far apart on either side. Panel 3 (bottom-left): Roman legions marching out, endless columns. Panel 4 (bottom-right): Wide: two vast armies facing each other across the plain, the Roman one much larger. Main subject of each frame centred. Epic photorealistic 3D battle render like the style references (a high-end battle simulator cinematic): thousands of detailed individual soldiers, cinematic sunlight, long shadows, dust clouds. Serious tone. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

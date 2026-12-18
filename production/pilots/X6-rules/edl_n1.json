@@ -1,0 +1,318 @@
+{
+ "narration": {
+  "audio": "audio/N1_01_fast.wav",
+  "alignment": "audio/N1_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/N1_0.mp4",
+   "in": 0.0,
+   "dur": 2.919
+  },
+  {
+   "clip": "clips/N1_1.mp4",
+   "in": 0.0,
+   "dur": 3.903
+  },
+  {
+   "clip": "clips/N1_2.mp4",
+   "in": 0.0,
+   "dur": 2.29
+  },
+  {
+   "clip": "clips/N1_3.mp4",
+   "in": 0.0,
+   "dur": 2.966
+  },
+  {
+   "clip": "clips/N1_4.mp4",
+   "in": 0.0,
+   "dur": 3.516
+  },
+  {
+   "clip": "clips/N1_5.mp4",
+   "in": 0.0,
+   "dur": 3.064
+  },
+  {
+   "clip": "clips/N1_6.mp4",
+   "in": 0.0,
+   "dur": 5.546,
+   "vf": "setpts=1.111*PTS"
+  },
+  {
+   "clip": "clips/N1_7.mp4",
+   "in": 0.0,
+   "dur": 3.871
+  },
+  {
+   "clip": "clips/N1_8.mp4",
+   "in": 0.0,
+   "dur": 2.644
+  },
+  {
+   "clip": "clips/N1_9.mp4",
+   "in": 0.0,
+   "dur": 1.355
+  },
+  {
+   "clip": "clips/N1_10.mp4",
+   "in": 0.0,
+   "dur": 2.139
+  },
+  {
+   "clip": "clips/N1_11.mp4",
+   "in": 0.0,
+   "dur": 1.763
+  },
+  {
+   "clip": "clips/N1_13.mp4",
+   "in": 0.0,
+   "dur": 1.203
+  },
+  {
+   "clip": "clips/N1_16.mp4",
+   "in": 0.0,
+   "dur": 1.849
+  },
+  {
+   "clip": "clips/N1_14.mp4",
+   "in": 0.0,
+   "dur": 2.537
+  },
+  {
+   "clip": "clips/N1_15.mp4",
+   "in": 0.0,
+   "dur": 2.269
+  },
+  {
+   "clip": "clips/N1_17.mp4",
+   "in": 0.0,
+   "dur": 1.72
+  },
+  {
+   "clip": "clips/N1_18.mp4",
+   "in": 0.0,
+   "dur": 2.053
+  },
+  {
+   "clip": "clips/N1_12.mp4",
+   "in": 0.0,
+   "dur": 1.763
+  },
+  {
+   "clip": "clips/N1_19.mp4",
+   "in": 0.0,
+   "dur": 5.192,
+   "vf": "setpts=1.040*PTS"
+  },
+  {
+   "clip": "clips/N1_20.mp4",
+   "in": 0.0,
+   "dur": 3.15
+  },
+  {
+   "clip": "clips/N1_21.mp4",
+   "in": 0.0,
+   "dur": 3.3
+  },
+  {
+   "clip": "clips/N1_22.mp4",
+   "in": 0.0,
+   "dur": 5.267,
+   "vf": "setpts=1.055*PTS"
+  },
+  {
+   "clip": "clips/N1_23.mp4",
+   "in": 0.0,
+   "dur": 6.341,
+   "vf": "setpts=1.270*PTS"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.799,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 6.702,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 8.992,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 11.958,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 15.474,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 18.538,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 24.084,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 27.955,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 30.599,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 31.953999999999997,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 34.093,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 35.856,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 37.059000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 38.908,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 41.445,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 43.714000000000006,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 45.434000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.487,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 49.25,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 54.442,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 57.592000000000006,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 60.892,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 66.15899999999999,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ],
+ "caption_replace": [
+  [
+   "october 30th 1961",
+   "OCT 30, 1961"
+  ],
+  [
+   "eight meters",
+   "8 METERS"
+  ],
+  [
+   "twenty-seven tonnes",
+   "27 TONNES"
+  ],
+  [
+   "fifty-fifty",
+   "50/50"
+  ],
+  [
+   "one hundred megatons",
+   "100 MEGATONS"
+  ],
+  [
+   "six tennis courts",
+   "6 TENNIS COURTS"
+  ],
+  [
+   "thirty-nine kilometers",
+   "39 KM"
+  ],
+  [
+   "a thousand kilometers",
+   "1,000 KM"
+  ],
+  [
+   "eight kilometers",
+   "8 KM"
+  ],
+  [
+   "eight hundred meters",
+   "800 METERS"
+  ],
+  [
+   "sixty-seven kilometers",
+   "67 KM"
+  ],
+  [
+   "seven times",
+   "7 TIMES"
+  ],
+  [
+   "seven hundred and eighty kilometers",
+   "780 KM"
+  ],
+  [
+   "three times",
+   "3 TIMES"
+  ],
+  [
+   "fifty megatons",
+   "50 MEGATONS"
+  ],
+  [
+   "fifteen hundred times",
+   "1,500 TIMES"
+  ]
+ ],
+ "foley_prompt": "cold Arctic wind, heavy turboprop bomber engines droning, then a deep distant explosion rumble and roaring shock wave",
+ "music_seed": 161
+}

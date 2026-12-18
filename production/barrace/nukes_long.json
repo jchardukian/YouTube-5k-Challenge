@@ -1,0 +1,111 @@
+{
+ "csv": "data_nukes.csv",
+ "value_col": "delta",
+ "start": 1945,
+ "end": 2025,
+ "fps": 30,
+ "top": 8,
+ "title": "NUCLEAR WARHEADS BY COUNTRY",
+ "subtitle": "Estimated stockpiles, 1945 to 2025",
+ "source": "Data: Federation of American Scientists via Our World in Data (CC BY 4.0) \u00b7 estimates",
+ "hook": "The world once had 70,000 nuclear warheads. Watch where they went.",
+ "outro": "Five lead changes. Who should have the fewest?",
+ "outro_sec": 4,
+ "music_seed": 61,
+ "entities": {
+  "United States": {
+   "label": "USA",
+   "flag": "flags/United_States.png",
+   "color": "#3b82f6"
+  },
+  "United Kingdom": {
+   "label": "UK",
+   "flag": "flags/United_Kingdom.png",
+   "color": "#6366f1"
+  },
+  "France": {
+   "label": "France",
+   "flag": "flags/France.png",
+   "color": "#0ea5e9"
+  },
+  "China": {
+   "label": "China",
+   "flag": "flags/China.png",
+   "color": "#f59e0b"
+  },
+  "India": {
+   "label": "India",
+   "flag": "flags/India.png",
+   "color": "#f97316"
+  },
+  "Pakistan": {
+   "label": "Pakistan",
+   "flag": "flags/Pakistan.png",
+   "color": "#16a34a"
+  },
+  "Israel": {
+   "label": "Israel",
+   "flag": "flags/Israel.png",
+   "color": "#60a5fa"
+  },
+  "North Korea": {
+   "label": "North Korea",
+   "flag": "flags/North_Korea.png",
+   "color": "#a855f7"
+  },
+  "South Africa": {
+   "label": "South Africa",
+   "flag": "flags/South_Africa.png",
+   "color": "#10b981"
+  },
+  "Russia": {
+   "label": "USSR",
+   "label_after": "Russia",
+   "flag": "flags/USSR.png",
+   "flag_after": "flags/Russia.png",
+   "switch_year": 1992,
+   "color": "#ef4444"
+  }
+ },
+ "events": [
+  {
+   "year": 1949,
+   "text": "The USSR tests its first bomb"
+  },
+  {
+   "year": 1967,
+   "text": "US arsenal peaks: 31,255 warheads"
+  },
+  {
+   "year": 1978,
+   "text": "The USSR takes the lead"
+  },
+  {
+   "year": 1986,
+   "text": "World peak: 70,374 warheads",
+   "hold": 1.2
+  },
+  {
+   "year": 1991,
+   "text": "The Cold War ends. Cuts begin"
+  },
+  {
+   "year": 2025,
+   "text": "Down to about 12,000 worldwide"
+  }
+ ],
+ "year_label": "ceil",
+ "size": [
+  1920,
+  1080
+ ],
+ "sec_per_year": 1.4,
+ "start_year": 1945,
+ "hook_sec": 4,
+ "bars_box": [
+  70,
+  290,
+  1180,
+  960
+ ]
+}

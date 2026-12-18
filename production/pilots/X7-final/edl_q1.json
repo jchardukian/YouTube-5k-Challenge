@@ -1,0 +1,226 @@
+{
+ "narration": {
+  "audio": "audio/Q1_01_fast.wav",
+  "alignment": "audio/Q1_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/Q1_0.mp4",
+   "in": 0.0,
+   "dur": 5.736,
+   "vf": "setpts=1.149*PTS"
+  },
+  {
+   "clip": "clips/Q1_1.mp4",
+   "in": 0.0,
+   "dur": 2.73
+  },
+  {
+   "clip": "clips/Q1_5.mp4",
+   "in": 0.0,
+   "dur": 4.913
+  },
+  {
+   "clip": "clips/Q1_2.mp4",
+   "in": 0.0,
+   "dur": 3.838
+  },
+  {
+   "clip": "clips/Q1_3.mp4",
+   "in": 0.0,
+   "dur": 3.461
+  },
+  {
+   "clip": "clips/Q1_4.mp4",
+   "in": 0.0,
+   "dur": 2.409
+  },
+  {
+   "clip": "clips/Q1_6.mp4",
+   "in": 0.0,
+   "dur": 1.665
+  },
+  {
+   "clip": "clips/Q1_7.mp4",
+   "in": 0.0,
+   "dur": 1.355
+  },
+  {
+   "clip": "clips/Q1_8.mp4",
+   "in": 0.0,
+   "dur": 0.979
+  },
+  {
+   "clip": "clips/Q1_9.mp4",
+   "in": 0.0,
+   "dur": 3.526
+  },
+  {
+   "clip": "clips/Q1_10.mp4",
+   "in": 0.0,
+   "dur": 1.473
+  },
+  {
+   "clip": "clips/Q1_11.mp4",
+   "in": 0.0,
+   "dur": 2.171
+  },
+  {
+   "clip": "clips/Q1_12.mp4",
+   "in": 0.0,
+   "dur": 2.333
+  },
+  {
+   "clip": "clips/Q1_h1.mp4",
+   "in": 0.0,
+   "dur": 4.687
+  },
+  {
+   "clip": "clips/Q1_13.mp4",
+   "in": 0.0,
+   "dur": 2.311
+  },
+  {
+   "clip": "clips/Q1_h3.mp4",
+   "in": 0.0,
+   "dur": 0.892
+  },
+  {
+   "clip": "clips/Q1_14.mp4",
+   "in": 0.0,
+   "dur": 1.495
+  },
+  {
+   "clip": "clips/Q1_cabin.mp4",
+   "in": 0.0,
+   "dur": 1.763
+  },
+  {
+   "clip": "clips/Q1_h5.mp4",
+   "in": 0.0,
+   "dur": 5.233,
+   "vf": "setpts=1.048*PTS"
+  }
+ ],
+ "hits": [
+  {
+   "t": 5.616,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 8.346,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 13.259,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 17.096999999999998,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 20.558,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 22.967,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 24.631999999999998,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 25.987,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 26.965999999999998,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 30.491999999999997,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 31.965,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 34.136,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 36.469,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 41.156000000000006,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 43.467000000000006,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 44.359,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 45.854,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.617000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ],
+ "caption_replace": [
+  [
+   "forty-one thousand feet",
+   "41,000 FEET"
+  ],
+  [
+   "sixty-nine",
+   "69"
+  ],
+  [
+   "july twenty-third nineteen eighty-three",
+   "JULY 23, 1983"
+  ],
+  [
+   "one forty-three",
+   "143"
+  ],
+  [
+   "twenty-two thousand three hundred kilograms",
+   "22,300 KG"
+  ],
+  [
+   "seventeen minutes",
+   "17 MINUTES"
+  ]
+ ],
+ "foley_prompt": "airliner cabin and cockpit: engine hum fading to rushing wind, warning chimes, then tyres screeching and metal scraping on concrete, distant crowd",
+ "music_seed": 171
+}

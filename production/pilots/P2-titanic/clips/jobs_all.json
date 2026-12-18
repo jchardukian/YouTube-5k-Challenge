@@ -1,0 +1,650 @@
+{
+ "jobs": [
+  {
+   "name": "C1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_C1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow push-in toward the ship, gentle water ripples, ship lights glinting, the ship moving steadily forward. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "C2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_C2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lookout shouting into the phone, breath mist, slight camera shake, bell swaying. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "C3",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P2-titanic/kf/kf_C3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Ice scraping along the steel hull, chunks breaking off and splashing into the water, the hull sliding past. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "C4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_C4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Eyes open wide, head lifts slightly from the pillow, the water in the glass ripples. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "C5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_C5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist leans toward the porthole, breath fogs the glass, calm sea outside. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "C6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_C6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow aerial pull-back and rise, revealing more and more empty black ocean around the ship. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "C7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_C7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist pulls on the coat and wraps the scarf, then strides forward down the corridor. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "I1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_I1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lookouts lean forward, squinting into the dark, slight sway of the mast. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "I2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_I2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow push forward toward the iceberg as it grows larger in frame. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "I3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_I3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lookout pulls the bell rope sharply three times, the bell swinging. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "I4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_I4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Ship moving fast toward camera-right, bow wave foaming, camera tracking alongside. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "I5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_I5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Officer shouts and points, the quartermaster spins the wheel hard, the officer grabs the engine telegraph lever. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F1",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P2-titanic/kf/kf_F1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Water bursting in through the hull plates, spraying and spreading across the floor, stokers stepping back. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "F2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_F2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Stokers run and climb the ladder, the watertight door slides down, water swirling. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_F3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Mail sacks bob and float, water rising, clerks drag sacks up the stairs. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_F4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Shipbuilder traces the plans with a finger, then looks up gravely and speaks. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_F5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist grabs the handrail, a bottle rolls slowly down the tilted corridor. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_B1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Operator taps the Morse key rapidly, sparks flicker in the equipment. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_B2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist steps out, flinches at the roaring steam, steam billowing from the funnels. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_B3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Crewmen pull off a canvas cover and swing a lifeboat out on its davits. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_B4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lifeboat jerks downward on its ropes along the hull, passengers clutching the sides. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_B5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Officer gestures toward the boat, passengers shake their heads and step back. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "B6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_B6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist climbs into the lifeboat with the crewman's help and sits down. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "E1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_E1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Deck tilting further, people sliding and grabbing the rail, water creeping up the deck. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "E2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_E2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Musicians keep playing, bows moving, the deck tilting slightly. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "E3",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/P2-titanic/kf/kf_E3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Stern rises higher, the ship's lights flicker and go out. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects"
+   }
+  },
+  {
+   "name": "E4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_E4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist stares, breath fogging, the boat rocking slightly. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_D1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Lifeboats drift slowly, gentle ripples. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_D2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Ship lights growing on the horizon, survivors waving. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_D3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist climbs the ladder, crew pull them aboard. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_D4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow pan across the empty sea and ice. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_D5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Protagonist pulls the blanket tighter and looks back, slight breeze. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "HA",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_HA_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "Eyes widen, breath fogs, slight push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "HB",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_HB_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "Water surges forward through the doorway toward camera, spray and foam. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_M1_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "Camera tilts down and sinks, the tiny light falling deeper into the black. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_M2_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "Waves wash over the float, the vessel rocks gently. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_M3_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "The men glance at the dials and the porthole, a small light flickers. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_M4_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "The vessel sinks slowly downward, marine snow drifting upward past the lights. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_M5_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "Sediment cloud billows up and slowly spreads. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P2-titanic/kf/kf_M6_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "Amphipods scuttle across the sediment, marine snow drifting down. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

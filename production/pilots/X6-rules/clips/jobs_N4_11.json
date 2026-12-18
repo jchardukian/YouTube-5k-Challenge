@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "name": "N4_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_11.png",
+   "params": {
+    "prompt": "The Roman legions charge toward the camera at a run, shields up, dust rising. Camera: slow push back, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

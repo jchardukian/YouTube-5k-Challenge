@@ -1,0 +1,364 @@
+{
+ "jobs": [
+  {
+   "name": "gN1_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N1_0.png",
+    "production/pilots/X6-rules/kf/N1_1.png",
+    "production/pilots/X6-rules/kf/N1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): open bomb bay with no doors. Panel 2 (top-right): pilot's face, gauges. Panel 3 (bottom-left): Soviet scientists in a 1950s office gathered over a large technical drawing of a bomb, one pointing at it. Panel 4 (bottom-right): Workers in a factory lowering heavy grey lead blocks into the open casing of a huge bomb. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN1_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N1_0.png",
+    "production/pilots/X6-rules/kf/N1_1.png",
+    "production/pilots/X6-rules/kf/N1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): aerial: white Arctic island. Panel 2 (top-right): bomb falling under giant parachute. Panel 3 (bottom-left): Looking up from below at a gigantic parachute canopy against the white sky, a huge bomb hanging beneath. Panel 4 (bottom-right): bomber banking away fast. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN1_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N1_0.png",
+    "production/pilots/X6-rules/kf/N1_1.png",
+    "production/pilots/X6-rules/kf/N1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Very high aerial: the bomber is a tiny speck racing away over the white Arctic island. Panel 2 (top-right): white-out flash. Panel 3 (bottom-left): Silhouettes of distant observers on a snowy ridge shielding their eyes from a brilliant flash on the horizon. Panel 4 (bottom-right): fireball growing, 8 km scale. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN1_2d",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N1_0.png",
+    "production/pilots/X6-rules/kf/N1_1.png",
+    "production/pilots/X6-rules/kf/N1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): shock wave ring racing over ice. Panel 2 (top-right): bomber shaken, drops. Panel 3 (bottom-left): cockpit shaking, crew holding. Panel 4 (bottom-right): A colossal mushroom cloud towering far above the clouds; a mountain range looks tiny below it. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN1_2e",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N1_0.png",
+    "production/pilots/X6-rules/kf/N1_1.png",
+    "production/pilots/X6-rules/kf/N1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): window shattering in a far village. Panel 2 (top-right): Earth seen from space, a faint glowing pressure ring spreading across the planet from the Arctic. Panel 3 (bottom-left): A colossal mushroom cloud beside a much smaller distant mushroom cloud for scale, grey sky. Panel 4 (bottom-right): cloud at dusk, slow push. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN2_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N2_0.png",
+    "production/pilots/X6-rules/kf/N2_1.png",
+    "production/pilots/X6-rules/kf/N2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: August 1986, Cameroon: Lake Nyos, a deep crater lake in green volcanic highlands, small villages of mud-brick and tin-roof huts, cattle herders. Calm, eerie, at night or dawn. Respectful depiction of Cameroonian villagers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): shaken soda bottle, cap on. Panel 2 (top-right): rockslide into lake at night. Panel 3 (bottom-left): lake surface boiling. Panel 4 (bottom-right): 100 m column of water and foam. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN2_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N2_0.png",
+    "production/pilots/X6-rules/kf/N2_1.png",
+    "production/pilots/X6-rules/kf/N2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: August 1986, Cameroon: Lake Nyos, a deep crater lake in green volcanic highlands, small villages of mud-brick and tin-roof huts, cattle herders. Calm, eerie, at night or dawn. Respectful depiction of Cameroonian villagers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): wave surging over shore trees. Panel 2 (top-right): A faint white haze rising from the lake surface at night, almost invisible. Panel 3 (bottom-left): A heavy pale mist sinking and spreading low across the ground like poured liquid, close to the grass. Panel 4 (bottom-right): haze pouring down valley like liquid. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN2_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N2_0.png",
+    "production/pilots/X6-rules/kf/N2_1.png",
+    "production/pilots/X6-rules/kf/N2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: August 1986, Cameroon: Lake Nyos, a deep crater lake in green volcanic highlands, small villages of mud-brick and tin-roof huts, cattle herders. Calm, eerie, at night or dawn. Respectful depiction of Cameroonian villagers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): haze entering village street at night. Panel 2 (top-right): lantern flame dimming out. Panel 3 (bottom-left): hut doorway, haze at knee height rising. Panel 4 (bottom-right): Dawn: silhouettes of cattle lying still far away in a misty field, distant and respectful. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN2_2d",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N2_0.png",
+    "production/pilots/X6-rules/kf/N2_1.png",
+    "production/pilots/X6-rules/kf/N2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: August 1986, Cameroon: Lake Nyos, a deep crater lake in green volcanic highlands, small villages of mud-brick and tin-roof huts, cattle herders. Calm, eerie, at night or dawn. Respectful depiction of Cameroonian villagers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): survivor waking on floor, gasping. Panel 2 (top-right): morning: lake rust-red from above. Panel 3 (bottom-left): Morning: aid workers in 1980s clothes walking into a silent, empty village. Panel 4 (bottom-right): scientists on raft installing pipe. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN2_2e",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N2_0.png",
+    "production/pilots/X6-rules/kf/N2_1.png",
+    "production/pilots/X6-rules/kf/N2_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: August 1986, Cameroon: Lake Nyos, a deep crater lake in green volcanic highlands, small villages of mud-brick and tin-roof huts, cattle herders. Calm, eerie, at night or dawn. Respectful depiction of Cameroonian villagers. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): degassing fountain from pipe. Panel 2 (top-right): lake at sunset, fountain. Panel 3 (bottom-left): Alternative frame 0: a calm crater lake at dusk, a low pale mist creeping from it down into a sleeping village. Panel 4 (bottom-right): Alternative frame 0: a calm crater lake at dusk, a low pale mist creeping from it down into a sleeping village. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN3_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N3_0.png",
+    "production/pilots/X6-rules/kf/N3_1.png",
+    "production/pilots/X6-rules/kf/N3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1917-1928, Orange, New Jersey: a radium watch-dial factory studio; young American women in 1910s-1920s blouses painting watch dials with glowing green-white radium paint; company chemists; 1920s law offices and a courthouse. Muted period colours, glowing paint the only bright colour. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): brush tip spreading. Panel 2 (top-right): Close-up of a young woman shaping a fine brush between her lips, then dipping it in a tiny pot of glowing paint. Panel 3 (bottom-left): A few coins dropped into a worker's open palm at a pay window. Panel 4 (bottom-right): A smiling 1910s supervisor in a suit reassuring the young painters at their tables. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN3_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N3_0.png",
+    "production/pilots/X6-rules/kf/N3_1.png",
+    "production/pilots/X6-rules/kf/N3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1917-1928, Orange, New Jersey: a radium watch-dial factory studio; young American women in 1910s-1920s blouses painting watch dials with glowing green-white radium paint; company chemists; 1920s law offices and a courthouse. Muted period colours, glowing paint the only bright colour. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): chemist behind lead screen with tongs and mask. Panel 2 (top-right): contrast split: bare-lipped painter vs masked chemist. Panel 3 (bottom-left): woman touching her jaw at a mirror. Panel 4 (bottom-right): dentist examining, worried. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN3_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N3_0.png",
+    "production/pilots/X6-rules/kf/N3_1.png",
+    "production/pilots/X6-rules/kf/N3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1917-1928, Orange, New Jersey: a radium watch-dial factory studio; young American women in 1910s-1920s blouses painting watch dials with glowing green-white radium paint; company chemists; 1920s law offices and a courthouse. Muted period colours, glowing paint the only bright colour. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Clinical X-ray of a human jaw with patchy damage, on a doctor's light box. Panel 2 (top-right): empty chairs at the tables. Panel 3 (bottom-left): The factory exterior at night in heavy rain, lights on in the windows. Panel 4 (bottom-right): executive at desk, papers. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN3_2d",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N3_0.png",
+    "production/pilots/X6-rules/kf/N3_1.png",
+    "production/pilots/X6-rules/kf/N3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1917-1928, Orange, New Jersey: a radium watch-dial factory studio; young American women in 1910s-1920s blouses painting watch dials with glowing green-white radium paint; company chemists; 1920s law offices and a courthouse. Muted period colours, glowing paint the only bright colour. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Official report pages on a desk, lines crossed out with ink, unreadable. Panel 2 (top-right): A young woman in a 1920s coat standing at a law office door being turned away. Panel 3 (bottom-left): Wall calendar pages flying off one after another in a dim office. Panel 4 (bottom-right): five women walking into courthouse 1928. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN3_2e",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N3_0.png",
+    "production/pilots/X6-rules/kf/N3_1.png",
+    "production/pilots/X6-rules/kf/N3_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1917-1928, Orange, New Jersey: a radium watch-dial factory studio; young American women in 1910s-1920s blouses painting watch dials with glowing green-white radium paint; company chemists; 1920s law offices and a courthouse. Muted period colours, glowing paint the only bright colour. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): A 1920s newspaper printing press rolling fast, pages flying, no readable text. Panel 2 (top-right): A settlement document and fountain pen on a courtroom table, five women's hands nearby. Panel 3 (bottom-left): modern worker with safety gear. Panel 4 (bottom-right): glowing watch dial fading to dark. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN4_2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N4_0.png",
+    "production/pilots/X6-rules/kf/N4_1.png",
+    "production/pilots/X6-rules/kf/N4_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 216 BC, Cannae, southern Italy: a vast dusty plain. Romans: red tunics, bronze helmets, large plain red rectangular shields with no symbols. Carthaginian army: tan and dark armour, mixed oval shields, African veterans with long spears, cavalry. Hannibal: dark-bearded general in bronze cuirass on horseback. Epic battle with thousands of individually visible soldiers, like the style references. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Roman officers pointing at Hannibal's line. Panel 2 (top-right): legions stacked deep from above. Panel 3 (bottom-left): Hannibal on horseback studying the field. Panel 4 (bottom-right): his crescent line bulging forward (aerial). Main subject of each frame centred. Epic photorealistic 3D battle render like the style references (a high-end battle simulator cinematic): thousands of detailed individual soldiers, cinematic sunlight, long shadows, dust clouds. Serious tone. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN4_2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N4_0.png",
+    "production/pilots/X6-rules/kf/N4_1.png",
+    "production/pilots/X6-rules/kf/N4_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 216 BC, Cannae, southern Italy: a vast dusty plain. Romans: red tunics, bronze helmets, large plain red rectangular shields with no symbols. Carthaginian army: tan and dark armour, mixed oval shields, African veterans with long spears, cavalry. Hannibal: dark-bearded general in bronze cuirass on horseback. Epic battle with thousands of individually visible soldiers, like the style references. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): African veterans waiting on the flank, spears up. Panel 2 (top-right): cavalry charge across the plain. Panel 3 (bottom-left): Roman horsemen scattering. Panel 4 (bottom-right): Carthaginian centre stepping back, shields locked. Main subject of each frame centred. Epic photorealistic 3D battle render like the style references (a high-end battle simulator cinematic): thousands of detailed individual soldiers, cinematic sunlight, long shadows, dust clouds. Serious tone. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN4_2c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N4_0.png",
+    "production/pilots/X6-rules/kf/N4_1.png",
+    "production/pilots/X6-rules/kf/N4_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 216 BC, Cannae, southern Italy: a vast dusty plain. Romans: red tunics, bronze helmets, large plain red rectangular shields with no symbols. Carthaginian army: tan and dark armour, mixed oval shields, African veterans with long spears, cavalry. Hannibal: dark-bearded general in bronze cuirass on horseback. Epic battle with thousands of individually visible soldiers, like the style references. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Roman ranks pouring forward, cheering. Panel 2 (top-right): aerial: the line bending inward like a bag. Panel 3 (bottom-left): African veterans turning inward from both sides. Panel 4 (bottom-right): cavalry thundering back toward the Roman rear. Main subject of each frame centred. Epic photorealistic 3D battle render like the style references (a high-end battle simulator cinematic): thousands of detailed individual soldiers, cinematic sunlight, long shadows, dust clouds. Serious tone. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN4_2d",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N4_0.png",
+    "production/pilots/X6-rules/kf/N4_1.png",
+    "production/pilots/X6-rules/kf/N4_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 216 BC, Cannae, southern Italy: a vast dusty plain. Romans: red tunics, bronze helmets, large plain red rectangular shields with no symbols. Carthaginian army: tan and dark armour, mixed oval shields, African veterans with long spears, cavalry. Hannibal: dark-bearded general in bronze cuirass on horseback. Epic battle with thousands of individually visible soldiers, like the style references. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): inside the ring: packed Roman soldiers, helmets, dust, no blood. Panel 2 (top-right): Sunset over the silent dusty field, dropped plain red shields and spears lying in the dust, no people. Panel 3 (bottom-left): Aerial at dusk over the empty battlefield, long shadows, dust settling. Panel 4 (bottom-right): Roman senators in white togas standing defiantly in a stone senate hall. Main subject of each frame centred. Epic photorealistic 3D battle render like the style references (a high-end battle simulator cinematic): thousands of detailed individual soldiers, cinematic sunlight, long shadows, dust clouds. Serious tone. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gN4_2e",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N4_0.png",
+    "production/pilots/X6-rules/kf/N4_1.png",
+    "production/pilots/X6-rules/kf/N4_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 216 BC, Cannae, southern Italy: a vast dusty plain. Romans: red tunics, bronze helmets, large plain red rectangular shields with no symbols. Carthaginian army: tan and dark armour, mixed oval shields, African veterans with long spears, cavalry. Hannibal: dark-bearded general in bronze cuirass on horseback. Epic battle with thousands of individually visible soldiers, like the style references. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Hannibal looking toward distant Rome, turning away. Panel 2 (top-right): Zama, 202 BC: war elephants charging toward Roman lines on a dry plain. Panel 3 (bottom-left): Hannibal alone on horseback at dusk, silhouetted, looking down. Panel 4 (bottom-right): Alternative frame 0: aerial view of a huge red Roman army completely surrounded on all sides by the Carthaginian army. Main subject of each frame centred. Epic photorealistic 3D battle render like the style references (a high-end battle simulator cinematic): thousands of detailed individual soldiers, cinematic sunlight, long shadows, dust clouds. Serious tone. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

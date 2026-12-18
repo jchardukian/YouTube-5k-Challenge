@@ -1,0 +1,176 @@
+{
+ "narration": {
+  "audio": "audio/M6_01_fast.wav",
+  "alignment": "audio/M6_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/M6_1.mp4",
+   "in": 0.0,
+   "dur": 2.719
+  },
+  {
+   "clip": "clips/M6_1.mp4",
+   "in": 2.719,
+   "dur": 2.687,
+   "vf": "setpts=1.182*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_2.mp4",
+   "in": 0.0,
+   "dur": 2.655
+  },
+  {
+   "clip": "clips/M6_2.mp4",
+   "in": 2.655,
+   "dur": 2.258,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_3.mp4",
+   "in": 0.0,
+   "dur": 3.257
+  },
+  {
+   "clip": "clips/M6_3.mp4",
+   "in": 3.257,
+   "dur": 1.709,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_4.mp4",
+   "in": 0.0,
+   "dur": 3.215
+  },
+  {
+   "clip": "clips/M6_4.mp4",
+   "in": 3.215,
+   "dur": 2.074,
+   "vf": "setpts=1.167*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_5.mp4",
+   "in": 0.0,
+   "dur": 2.107
+  },
+  {
+   "clip": "clips/M6_5.mp4",
+   "in": 2.107,
+   "dur": 3.398,
+   "vf": "setpts=1.178*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_6.mp4",
+   "in": 0.0,
+   "dur": 2.096
+  },
+  {
+   "clip": "clips/M6_6.mp4",
+   "in": 2.096,
+   "dur": 3.686,
+   "vf": "setpts=1.273*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_7.mp4",
+   "in": 0.0,
+   "dur": 1.322
+  },
+  {
+   "clip": "clips/M6_7.mp4",
+   "in": 1.322,
+   "dur": 3.817,
+   "vf": "setpts=1.040*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M6_8.mp4",
+   "in": 0.0,
+   "dur": 1.752
+  },
+  {
+   "clip": "clips/M6_8.mp4",
+   "in": 1.752,
+   "dur": 2.968,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.5989999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.286,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 7.941,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 10.199000000000002,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 13.456000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 15.165000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 18.38,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 20.454,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 22.561,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 25.959,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 28.055,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 31.741,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 33.063,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 36.88,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 38.632000000000005,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "1814 London street: creaking wood, a burst and rushing liquid, shouting, rain",
+ "music_seed": 106
+}

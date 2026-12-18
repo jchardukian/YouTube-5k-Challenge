@@ -1,0 +1,60 @@
+{
+ "jobs": [
+  {
+   "name": "ref_slotin",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_slotin_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet of the same man as in the reference (1946 physicist, mid-thirties, short dark wavy hair, light short-sleeved shirt, dark trousers), front / three-quarter / side, full body, plain grey background, re-rendered in a realistic style. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_observers",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_observers_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet of the same seven 1946 scientists as in the reference, standing in a row, full body, plain grey background, re-rendered in a realistic style. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_hachiko",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet of the same cream-white Akita dog as in the reference, front / sitting / side, plain grey background, re-rendered as a realistic Akita. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_ueno",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_ueno_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet of the same 1925 Japanese professor as in the reference (early fifties, round glasses, greying hair, dark three-piece suit, bowler hat, briefcase), front / three-quarter / side, full body, plain grey background, re-rendered in a realistic style. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

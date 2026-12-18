@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "name": "gM1_1b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1945, a farm in Fruita, Colorado; Mike is a brown Wyandotte rooster with NO HEAD: his neck ends in a smooth rounded tuft of feathers, like a feather duster, with no head, no beak, no comb and no wound anywhere; he is always shown from the side or behind; farmer Lloyd Olsen in 1940s work clothes. Never draw a head or beak on Mike. Panel 1 (top-left): Farmyard at dusk: a headless rooster (neck shown only as a feathered silhouette, no wound) stands up and strides across the dirt, feathers ruffling. Panel 2 (top-right): Next morning, dew on the coop: the same rooster pecks at the ground beside other hens; camera slowly circles. Panel 3 (bottom-left): The farmer kneels in the yard, staring in disbelief at the headless rooster walking past him, hat pushed back. Panel 4 (bottom-right): Kitchen table, 1940s Colorado farmhouse: a farmer's hand squeezes an eyedropper; water drips; the rooster shifts on a towel. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM4_1b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1908 and 1927, the Siberian taiga near the Tunguska River; dense pine forest, log-cabin trading post, people in early 20th-century Russian clothing. Panel 1 (top-left): Siberian taiga at dawn: a blinding fireball streaks across the sky and explodes high above the forest, a shockwave rippling outward. Panel 2 (top-right): The shockwave flattens a pine forest, trees toppling outward in a wave, dust and needles flying. Panel 3 (bottom-left): A small 1908 trading post of log cabins: a bearded man on the porch is knocked off his bench, shielding his face from a flash. Panel 4 (bottom-right): The hot wind tears at his shirt; windows of the log cabin shatter; horses rear in a corral. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM10_1b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1970s-1980s, the Kola Peninsula in Arctic Russia; a tall Soviet drilling rig building in snowy tundra; engineers in Soviet work clothes. Deep underground the rock is dark grey granite, hot but solid, never lava or molten rock. Panel 1 (top-left): Deep underground: a spinning drill bit grinds into dark grey granite deep in a narrow borehole, steam and heat shimmer rising, the bit glowing faintly hot and slowing as the rock squeezes in. Panel 2 (top-right): Surface, today: a small rusted metal cap bolted to a concrete slab; snow blows across it; a boot steps beside it for scale. Panel 3 (bottom-left): Kola Peninsula, 1970: a tall drilling tower rises over the tundra; workers in fur hats guide a pipe section as it swings. Panel 4 (bottom-right): Time passes: the derrick's lights through Arctic winters and summers, the sun circling low on the horizon. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

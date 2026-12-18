@@ -1,0 +1,73 @@
+{
+ "tts": [
+  {
+   "name": "P3_01_cold",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "It's around one in the afternoon. Above your town, a cloud is rising from the mountain, shaped like a giant pine tree. In less than a day, Pompeii will be buried. Can you survive?"
+  },
+  {
+   "name": "P3_02_town",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Pompeii is a busy town of around eleven thousand people on the Bay of Naples, with bakeries, bathhouses, taverns, and fountains on every corner. Its walls are covered in graffiti: election slogans, ads, and complaints about the local innkeeper. Some things never change.",
+   "previous_text": "It's around one in the afternoon. Above your town, a cloud is rising from the mountain, shaped like a giant pine tree. In less than a day, Pompeii will be buried. Can you survive?"
+  },
+  {
+   "name": "P3_03_quake",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Seventeen years ago, an earthquake wrecked parts of the town, and builders are still repairing the damage. For days now, the ground has trembled again. But tremors are common here, so nobody is too worried. And hardly anyone realizes the green, vineyard-covered mountain above them is a volcano.",
+   "previous_text": "Pompeii is a busy town of around eleven thousand people on the Bay of Naples, with bakeries, bathhouses, taverns, and fountains on every corner. Its walls are covered in graffiti: election slogans, ads, and complaints about the local innkeeper. Some things never change."
+  },
+  {
+   "name": "P3_04_cloud",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Now that mountain has split open. The column of ash and stone climbs miles into the sky. Within the hour, the sky over Pompeii turns dark, and it starts to rain stones. Not lava. Pumice: light, frothy rock the size of pebbles, falling nonstop. This is your first choice, and the most important one. Some people grab what they can carry and leave right away. Others shut the doors and wait for it to stop. It won't stop.",
+   "previous_text": "Seventeen years ago, an earthquake wrecked parts of the town, and builders are still repairing the damage. For days now, the ground has trembled again. But tremors are common here, so nobody is too worried. And hardly anyone realizes the green, vineyard-covered mountain above them is a volcano."
+  },
+  {
+   "name": "P3_05_night",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Hour after hour, the pumice piles up in the streets. Knee-deep. Then waist-deep. Roofs groan under the weight, and some cave in. People still outside tie pillows to their heads to protect themselves from the falling stones. Across the bay, the commander of the Roman fleet, the famous writer Pliny the Elder, sees the cloud and launches warships. Not to run, but to rescue people along the coast. He steers straight toward the danger. His nephew, watching from across the bay, will later write down everything he saw. That letter is why we know so much about this day. Here's your best chance: get out now, while you can still walk on top of the stones.",
+   "previous_text": "Now that mountain has split open. The column of ash and stone climbs miles into the sky. Within the hour, the sky over Pompeii turns dark, and it starts to rain stones. Not lava. Pumice: light, frothy rock the size of pebbles, falling nonstop. This is your first choice, and the most important one. Some people grab what they can carry and leave right away. Others shut the doors and wait for it to stop. It won't stop."
+  },
+  {
+   "name": "P3_06_morning",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "At dawn, the giant column can no longer hold itself up. It collapses, and an avalanche of scorching gas and ash races down the mountain, faster than anyone can run. Shortly after seven in the morning, it reaches Pompeii. For anyone still inside the walls, it's over in minutes.",
+   "previous_text": "Hour after hour, the pumice piles up in the streets. Knee-deep. Then waist-deep. Roofs groan under the weight, and some cave in. People still outside tie pillows to their heads to protect themselves from the falling stones. Across the bay, the commander of the Roman fleet, the famous writer Pliny the Elder, sees the cloud and launches warships. Not to run, but to rescue people along the coast. He steers straight toward the danger. His nephew, watching from across the bay, will later write down everything he saw. That letter is why we know so much about this day. Here's your best chance: get out now, while you can still walk on top of the stones."
+  },
+  {
+   "name": "P3_07_after",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Pompeii disappears under the ash and is almost forgotten for more than sixteen hundred years. When excavators finally dig it out, they find hollow spaces in the hardened ash. The shapes of people. In 1863, archaeologist Giuseppe Fiorelli fills them with plaster, and the people of Pompeii appear again, frozen in their final moments. Archaeologists have found the remains of over a thousand people here. But thousands more probably got away, and some of their family names later turn up in nearby towns like Naples. Historians still argue over whether this was August or October. But they agree on what made the difference: leaving early.",
+   "previous_text": "At dawn, the giant column can no longer hold itself up. It collapses, and an avalanche of scorching gas and ash races down the mountain, faster than anyone can run. Shortly after seven in the morning, it reaches Pompeii. For anyone still inside the walls, it's over in minutes."
+  },
+  {
+   "name": "P3_08_close",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Would you have left when the cloud appeared, or waited it out? Tell us in the comments.",
+   "previous_text": "Pompeii disappears under the ash and is almost forgotten for more than sixteen hundred years. When excavators finally dig it out, they find hollow spaces in the hardened ash. The shapes of people. In 1863, archaeologist Giuseppe Fiorelli fills them with plaster, and the people of Pompeii appear again, frozen in their final moments. Archaeologists have found the remains of over a thousand people here. But thousands more probably got away, and some of their family names later turn up in nearby towns like Naples. Historians still argue over whether this was August or October. But they agree on what made the difference: leaving early."
+  }
+ ],
+ "sfx": [
+  {
+   "name": "sfx_eruption_boom",
+   "seconds": 5.0,
+   "text": "a colossal distant volcanic explosion, deep boom then a long rolling rumble that shakes the ground"
+  },
+  {
+   "name": "sfx_pumice_rain",
+   "seconds": 8.0,
+   "text": "light porous stones raining down steadily on terracotta roof tiles and stone streets, pattering and clattering, wind"
+  },
+  {
+   "name": "sfx_surge_roar",
+   "seconds": 6.0,
+   "text": "a huge roaring wind of hot ash rushing closer and louder, then sudden muffled silence"
+  },
+  {
+   "name": "sfx_roman_street",
+   "seconds": 8.0,
+   "text": "busy ancient town street ambience: distant chatter, cart wheels on stone, a fountain splashing, birds, no music"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "name": "H2a",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P3-pompeii/kf/kf_H2a_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "A slow soft light sweep across the plaster cast, dust motes drifting, very slow push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural motion.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H2b",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P3-pompeii/kf/kf_H2b_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Plaster pouring steadily into the dark opening, slow push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural motion.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H3a",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P3-pompeii/kf/kf_H3a_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Pumice raining and bouncing on the deck, the helmsman pleading, the commander pointing firmly ahead. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural motion.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

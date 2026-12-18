@@ -1,0 +1,161 @@
+{
+ "jobs": [
+  {
+   "name": "kf_M1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png",
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "Wide 16:9 shot: Percy stands at a long workbench operating a large magnetron radar test rig, hands on the dials, vacuum tubes glowing, cables everywhere. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 insert close-up: a copper magnetron tube on the test rig glowing orange-red, analogue meters and needles beside it, faint heat shimmer. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: Percy standing beside the humming rig pauses and looks down at his shirt pocket with a puzzled frown; the top of a lumpy chocolate-covered peanut cluster candy bar in a plain brown paper wrapper (no brand) sticks out of the pocket. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up insert: Percy's hand holding a lumpy chocolate-covered peanut cluster candy bar in a plain brown paper wrapper (no brand) pulled from his shirt pocket; the bar is soft and sagging, melted chocolate dripping, peanuts visible; his puzzled face soft-focus behind. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png",
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot: Percy turns and calls out, pointing; a young lab assistant in a white lab coat with short dark hair and freckles hurries in through a doorway holding a paper bag of popcorn kernels. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close shot: a small paper tray of popcorn kernels placed on the bench right in front of the glowing magnetron horn; Percy leans in watching closely in the background. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the same young lab assistant (white lab coat, short dark hair, freckles) leans in close over a raw egg in a small kettle placed in front of the magnetron, curious; Percy watches from one side. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M8",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: Percy grinning with wide delighted eyes, a little egg yolk splashed on one lens of his glasses, glowing rig behind him. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M9",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png",
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot: Percy standing beside an enormous 1947 microwave oven cabinet, a refrigerator-sized steel cabinet almost six feet tall with a small door and dials, he looks up at it; clean 1940s factory showroom. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M10",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: Percy holding a lumpy chocolate-covered peanut cluster candy bar in a plain brown paper wrapper (no brand) unwrapped, about to take a bite, an amused shrug, glowing lab behind him. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_M0",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png"
+   ],
+   "params": {
+    "prompt": "Vertical 9:16 extreme macro close-up: a lumpy chocolate-covered peanut cluster candy bar in a plain brown paper wrapper (no brand) sagging out of a mustard knit sweater-vest shirt pocket, melting, thick chocolate oozing over the pocket edge, warm glow from the side. Same 3D animated-film look. Stylised 3D animated-film still: sculpted characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin, warm cinematic practical lighting, soft global illumination, gentle depth of field. 1945 radar laboratory. Keep the man EXACTLY as in the reference images (Percy: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie). Keep the main action and faces inside the CENTRAL THIRD of the frame. No text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,92,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H64000000&,0,0,0,0,100,100,0,0,1,7,3,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.49,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} WAVE OF
+Dialogue: 0,0:00:00.49,0:00:00.81,Cap,,0,0,0,,A {\c&H0040D6FF&\fscx108\fscy108}WAVE{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:00.81,0:00:00.96,Cap,,0,0,0,,A WAVE {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.96,0:00:01.48,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BEER,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.56,0:00:02.18,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}REPORTEDLY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.18,0:00:02.72,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}FIFTEEN{\c&H00FFFFFF&\fscx100\fscy100} FEET
+Dialogue: 0,0:00:02.72,0:00:02.98,Cap,,0,0,0,,FIFTEEN {\c&H0040D6FF&\fscx108\fscy108}FEET{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.98,0:00:03.54,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HIGH,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.64,0:00:04.06,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BURSTS{\c&H00FFFFFF&\fscx100\fscy100} THROUGH A
+Dialogue: 0,0:00:04.06,0:00:04.43,Cap,,0,0,0,,BURSTS {\c&H0040D6FF&\fscx108\fscy108}THROUGH{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:04.43,0:00:04.52,Cap,,0,0,0,,BURSTS THROUGH {\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.52,0:00:05.00,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BREWERY{\c&H00FFFFFF&\fscx100\fscy100} WALL AND
+Dialogue: 0,0:00:05.00,0:00:05.41,Cap,,0,0,0,,BREWERY {\c&H0040D6FF&\fscx108\fscy108}WALL{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:05.41,0:00:05.60,Cap,,0,0,0,,BREWERY WALL {\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.60,0:00:05.81,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}INTO{\c&H00FFFFFF&\fscx100\fscy100} THE STREET.
+Dialogue: 0,0:00:05.81,0:00:05.92,Cap,,0,0,0,,INTO {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} STREET.
+Dialogue: 0,0:00:05.92,0:00:06.47,Cap,,0,0,0,,INTO THE {\c&H0040D6FF&\fscx108\fscy108}STREET.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.65,0:00:06.82,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IF{\c&H00FFFFFF&\fscx100\fscy100} YOU LIVED
+Dialogue: 0,0:00:06.82,0:00:06.98,Cap,,0,0,0,,IF {\c&H0040D6FF&\fscx108\fscy108}YOU{\c&H00FFFFFF&\fscx100\fscy100} LIVED
+Dialogue: 0,0:00:06.98,0:00:07.19,Cap,,0,0,0,,IF YOU {\c&H0040D6FF&\fscx108\fscy108}LIVED{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.19,0:00:07.40,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}NEXT{\c&H00FFFFFF&\fscx100\fscy100} DOOR,
+Dialogue: 0,0:00:07.40,0:00:07.99,Cap,,0,0,0,,NEXT {\c&H0040D6FF&\fscx108\fscy108}DOOR,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.06,0:00:08.21,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}YOU{\c&H00FFFFFF&\fscx100\fscy100} HAD SECONDS.
+Dialogue: 0,0:00:08.21,0:00:08.39,Cap,,0,0,0,,YOU {\c&H0040D6FF&\fscx108\fscy108}HAD{\c&H00FFFFFF&\fscx100\fscy100} SECONDS.
+Dialogue: 0,0:00:08.39,0:00:09.14,Cap,,0,0,0,,YOU HAD {\c&H0040D6FF&\fscx108\fscy108}SECONDS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.77,0:00:10.32,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LONDON,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.32,0:00:10.82,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OCTOBER{\c&H00FFFFFF&\fscx100\fscy100} 17TH,
+Dialogue: 0,0:00:10.82,0:00:11.54,Cap,,0,0,0,,OCTOBER {\c&H0040D6FF&\fscx108\fscy108}17TH,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.54,0:00:12.81,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}1814.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.58,0:00:13.77,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AT{\c&H00FFFFFF&\fscx100\fscy100} THE HORSE
+Dialogue: 0,0:00:13.77,0:00:13.90,Cap,,0,0,0,,AT {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} HORSE
+Dialogue: 0,0:00:13.90,0:00:14.18,Cap,,0,0,0,,AT THE {\c&H0040D6FF&\fscx108\fscy108}HORSE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.18,0:00:14.43,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SHOE{\c&H00FFFFFF&\fscx100\fscy100} BREWERY,
+Dialogue: 0,0:00:14.43,0:00:15.15,Cap,,0,0,0,,SHOE {\c&H0040D6FF&\fscx108\fscy108}BREWERY,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.29,0:00:15.48,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} GIANT WOODEN
+Dialogue: 0,0:00:15.48,0:00:15.90,Cap,,0,0,0,,A {\c&H0040D6FF&\fscx108\fscy108}GIANT{\c&H00FFFFFF&\fscx100\fscy100} WOODEN
+Dialogue: 0,0:00:15.90,0:00:16.20,Cap,,0,0,0,,A GIANT {\c&H0040D6FF&\fscx108\fscy108}WOODEN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.20,0:00:16.44,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}VAT{\c&H00FFFFFF&\fscx100\fscy100} OF PORTER,
+Dialogue: 0,0:00:16.44,0:00:16.54,Cap,,0,0,0,,VAT {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100} PORTER,
+Dialogue: 0,0:00:16.54,0:00:17.08,Cap,,0,0,0,,VAT OF {\c&H0040D6FF&\fscx108\fscy108}PORTER,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.08,0:00:17.36,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OVER{\c&H00FFFFFF&\fscx100\fscy100} TWENTY FEET
+Dialogue: 0,0:00:17.36,0:00:17.69,Cap,,0,0,0,,OVER {\c&H0040D6FF&\fscx108\fscy108}TWENTY{\c&H00FFFFFF&\fscx100\fscy100} FEET
+Dialogue: 0,0:00:17.69,0:00:17.90,Cap,,0,0,0,,OVER TWENTY {\c&H0040D6FF&\fscx108\fscy108}FEET{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.90,0:00:18.46,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}TALL,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.50,0:00:18.69,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HAD{\c&H00FFFFFF&\fscx100\fscy100} LOST ONE
+Dialogue: 0,0:00:18.69,0:00:19.00,Cap,,0,0,0,,HAD {\c&H0040D6FF&\fscx108\fscy108}LOST{\c&H00FFFFFF&\fscx100\fscy100} ONE
+Dialogue: 0,0:00:19.00,0:00:19.14,Cap,,0,0,0,,HAD LOST {\c&H0040D6FF&\fscx108\fscy108}ONE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.14,0:00:19.23,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100} ITS IRON
+Dialogue: 0,0:00:19.23,0:00:19.38,Cap,,0,0,0,,OF {\c&H0040D6FF&\fscx108\fscy108}ITS{\c&H00FFFFFF&\fscx100\fscy100} IRON
+Dialogue: 0,0:00:19.38,0:00:19.69,Cap,,0,0,0,,OF ITS {\c&H0040D6FF&\fscx108\fscy108}IRON{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.69,0:00:20.29,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HOOPS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.57,0:00:20.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ABOUT{\c&H00FFFFFF&\fscx100\fscy100} AN HOUR
+Dialogue: 0,0:00:20.91,0:00:21.01,Cap,,0,0,0,,ABOUT {\c&H0040D6FF&\fscx108\fscy108}AN{\c&H00FFFFFF&\fscx100\fscy100} HOUR
+Dialogue: 0,0:00:21.01,0:00:21.27,Cap,,0,0,0,,ABOUT AN {\c&H0040D6FF&\fscx108\fscy108}HOUR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.27,0:00:21.61,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LATER,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.61,0:00:21.70,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} RUPTURES.
+Dialogue: 0,0:00:21.70,0:00:22.39,Cap,,0,0,0,,IT {\c&H0040D6FF&\fscx108\fscy108}RUPTURES.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.68,0:00:22.86,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} SURGE
+Dialogue: 0,0:00:22.86,0:00:23.28,Cap,,0,0,0,,THE {\c&H0040D6FF&\fscx108\fscy108}SURGE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.28,0:00:23.81,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SMASHES{\c&H00FFFFFF&\fscx100\fscy100} OPEN
+Dialogue: 0,0:00:23.81,0:00:24.05,Cap,,0,0,0,,SMASHES {\c&H0040D6FF&\fscx108\fscy108}OPEN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.05,0:00:24.25,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OTHER{\c&H00FFFFFF&\fscx100\fscy100} VATS.
+Dialogue: 0,0:00:24.25,0:00:24.81,Cap,,0,0,0,,OTHER {\c&H0040D6FF&\fscx108\fscy108}VATS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.99,0:00:25.45,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HUNDREDS{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:25.45,0:00:25.58,Cap,,0,0,0,,HUNDREDS {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.58,0:00:26.08,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THOUSANDS{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:26.08,0:00:26.19,Cap,,0,0,0,,THOUSANDS {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.19,0:00:26.62,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}GALLONS{\c&H00FFFFFF&\fscx100\fscy100} POUR
+Dialogue: 0,0:00:26.62,0:00:26.85,Cap,,0,0,0,,GALLONS {\c&H0040D6FF&\fscx108\fscy108}POUR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.85,0:00:27.04,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}INTO{\c&H00FFFFFF&\fscx100\fscy100} ST GILES,
+Dialogue: 0,0:00:27.04,0:00:27.27,Cap,,0,0,0,,INTO {\c&H0040D6FF&\fscx108\fscy108}ST{\c&H00FFFFFF&\fscx100\fscy100} GILES,
+Dialogue: 0,0:00:27.27,0:00:27.94,Cap,,0,0,0,,INTO ST {\c&H0040D6FF&\fscx108\fscy108}GILES,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.18,0:00:28.35,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ONE{\c&H00FFFFFF&\fscx100\fscy100} OF LONDON'S
+Dialogue: 0,0:00:28.35,0:00:28.45,Cap,,0,0,0,,ONE {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100} LONDON'S
+Dialogue: 0,0:00:28.45,0:00:28.83,Cap,,0,0,0,,ONE OF {\c&H0040D6FF&\fscx108\fscy108}LONDON'S{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.83,0:00:29.26,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}POOREST{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.26,0:00:30.04,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}NEIGHBOURHOODS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.39,0:00:30.84,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HOMES{\c&H00FFFFFF&\fscx100\fscy100} COLLAPSE.
+Dialogue: 0,0:00:30.84,0:00:31.57,Cap,,0,0,0,,HOMES {\c&H0040D6FF&\fscx108\fscy108}COLLAPSE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.86,0:00:32.14,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}EIGHT{\c&H00FFFFFF&\fscx100\fscy100} PEOPLE
+Dialogue: 0,0:00:32.14,0:00:32.47,Cap,,0,0,0,,EIGHT {\c&H0040D6FF&\fscx108\fscy108}PEOPLE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.47,0:00:33.11,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DIE,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.18,0:00:33.45,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ALL{\c&H00FFFFFF&\fscx100\fscy100} OF THEM
+Dialogue: 0,0:00:33.45,0:00:33.55,Cap,,0,0,0,,ALL {\c&H0040D6FF&\fscx108\fscy108}OF{\c&H00FFFFFF&\fscx100\fscy100} THEM
+Dialogue: 0,0:00:33.55,0:00:33.75,Cap,,0,0,0,,ALL OF {\c&H0040D6FF&\fscx108\fscy108}THEM{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.75,0:00:34.06,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WOMEN{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:34.06,0:00:34.18,Cap,,0,0,0,,WOMEN {\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.18,0:00:34.77,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}CHILDREN.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.00,0:00:35.19,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} INQUEST
+Dialogue: 0,0:00:35.19,0:00:35.63,Cap,,0,0,0,,THE {\c&H0040D6FF&\fscx108\fscy108}INQUEST{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.63,0:00:35.92,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}RULES{\c&H00FFFFFF&\fscx100\fscy100} IT AN
+Dialogue: 0,0:00:35.92,0:00:36.02,Cap,,0,0,0,,RULES {\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} AN
+Dialogue: 0,0:00:36.02,0:00:36.13,Cap,,0,0,0,,RULES IT {\c&H0040D6FF&\fscx108\fscy108}AN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.13,0:00:36.77,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ACCIDENT.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.00,0:00:37.40,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}NOBODY{\c&H00FFFFFF&\fscx100\fscy100} IS HELD
+Dialogue: 0,0:00:37.40,0:00:37.52,Cap,,0,0,0,,NOBODY {\c&H0040D6FF&\fscx108\fscy108}IS{\c&H00FFFFFF&\fscx100\fscy100} HELD
+Dialogue: 0,0:00:37.52,0:00:37.72,Cap,,0,0,0,,NOBODY IS {\c&H0040D6FF&\fscx108\fscy108}HELD{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.72,0:00:38.52,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}RESPONSIBLE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.75,0:00:39.01,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SHOULD{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:39.01,0:00:39.11,Cap,,0,0,0,,SHOULD {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.11,0:00:39.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BREWERY{\c&H00FFFFFF&\fscx100\fscy100} HAVE
+Dialogue: 0,0:00:39.47,0:00:39.61,Cap,,0,0,0,,BREWERY {\c&H0040D6FF&\fscx108\fscy108}HAVE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.61,0:00:39.86,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}PAID{\c&H00FFFFFF&\fscx100\fscy100} FOR WHAT
+Dialogue: 0,0:00:39.86,0:00:39.98,Cap,,0,0,0,,PAID {\c&H0040D6FF&\fscx108\fscy108}FOR{\c&H00FFFFFF&\fscx100\fscy100} WHAT
+Dialogue: 0,0:00:39.98,0:00:40.15,Cap,,0,0,0,,PAID FOR {\c&H0040D6FF&\fscx108\fscy108}WHAT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:40.15,0:00:40.84,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HAPPENED?{\c&H00FFFFFF&\fscx100\fscy100}

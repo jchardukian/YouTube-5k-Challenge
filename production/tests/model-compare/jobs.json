@@ -1,0 +1,72 @@
+{
+ "jobs": [
+  {
+   "name": "seedance_W3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.11,
+   "image": "production/pilots/X3-outliers/kf/W3.png",
+   "params": {
+    "prompt": "the bear and the soldier wrestle and roll playfully, soldiers laugh and cheer. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "wan5b_W3",
+   "model": "fal-ai/wan/v2.2-5b/image-to-video",
+   "est_cost": 0.15,
+   "image": "production/pilots/X3-outliers/kf/W3.png",
+   "params": {
+    "prompt": "the bear and the soldier wrestle and roll playfully, soldiers laugh and cheer. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker"
+   }
+  },
+  {
+   "name": "hailuo512_W3",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X3-outliers/kf/W3.png",
+   "params": {
+    "prompt": "the bear and the soldier wrestle and roll playfully, soldiers laugh and cheer. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "6",
+    "resolution": "512P"
+   }
+  },
+  {
+   "name": "seedance_K2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.11,
+   "image": "production/pilots/X3-outliers/kf/K2.png",
+   "params": {
+    "prompt": "the man gently lifts the stray dog from the snow and holds her close, snow falling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "wan5b_K2",
+   "model": "fal-ai/wan/v2.2-5b/image-to-video",
+   "est_cost": 0.15,
+   "image": "production/pilots/X3-outliers/kf/K2.png",
+   "params": {
+    "prompt": "the man gently lifts the stray dog from the snow and holds her close, snow falling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "negative_prompt": "blur, distortion, extra fingers, extra limbs, morphing face, text, watermark, flicker"
+   }
+  },
+  {
+   "name": "hailuo512_K2",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X3-outliers/kf/K2.png",
+   "params": {
+    "prompt": "the man gently lifts the stray dog from the snow and holds her close, snow falling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and lighting.",
+    "duration": "6",
+    "resolution": "512P"
+   }
+  }
+ ]
+}
