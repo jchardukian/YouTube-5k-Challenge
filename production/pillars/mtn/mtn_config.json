@@ -67,8 +67,9 @@
   }
  ],
  "final": {
-  "tilt": 2.2,
-  "look": 3.527,
+  "mode": "present",
+  "tilt": 0.0,
+  "look": 5.727,
   "wide": 2.8,
   "outro": 9.941
  },
@@ -109,9 +110,9 @@
  "hook": {
   "file": "audio/S01f.mp3"
  },
- "music_seed": 61,
  "cold_open": [
-  38.4,
-  42.2
- ]
+  37.0,
+  40.8
+ ],
+ "music_seed": 61
 }

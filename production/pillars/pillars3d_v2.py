@@ -361,6 +361,17 @@ if DOWN:
     t += fin.get("outro", 8.0)
     keys.append((t, (xl - GAP * 1.4, DY * 3.8, zm - 0.6), (xl - GAP * 1.5, 0, zm + 0.2)))
     top = h_last
+elif fin.get("mode") == "present":   # very tall last pillar: frame its label like the others, then pull back to the whole row
+    top = h_last
+    dr = max(DRIFT, min(1.3, 0.055 * fin.get("look", 4.0)))
+    keys.append((t, *view(n - 1, h_last, -dr / 2, -dr * 0.15)))
+    t += fin.get("look", 4.0)
+    keys.append((t, *view(n - 1, h_last, dr / 2, dr * 0.15)))
+    t += fin.get("wide", 3.0)
+    xm = xl / 2
+    keys.append((t, (xm, -top * 1.05, top * 0.52), (xm, 0, top * 0.50)))
+    t += fin.get("outro", 5.0)
+    keys.append((t, (xm - 0.4, -top * 1.15, top * 0.55), (xm - 0.2, 0, top * 0.52)))
 else:
     keys.append((t, (xl - DX * 0.35, DY * 0.82, h_prev * 0.62), (xl + 0.3, 0, h_prev * 0.70)))          # arrive low, top hidden
     t += fin.get("tilt", 2.2)

@@ -3,7 +3,7 @@
 Holds and finale timings come from the narration lengths (defaults used if audio is missing, for previews)."""
 import json, os, subprocess
 H = os.path.dirname(os.path.abspath(__file__))
-GAP, MOVE, T0, INTRO, TILT, WIDE, TAIL = 0.5, 1.8, 0.3, 1.0, 2.2, 2.8, 2.0
+GAP, MOVE, T0, INTRO, TILT, WIDE, TAIL = 0.5, 1.8, 0.3, 1.0, 0.0, 2.8, 2.0
 ents = [("Burj Khalifa", 828, "828 m", "Tallest building · Dubai", "burj"),
         ("Kilimanjaro", 5895, "5,895 m", "Above sea level · Africa", "kilimanjaro"),
         ("Mount Everest", 8849, "8,849 m", "Above sea level · Earth", "everest"),
@@ -31,8 +31,8 @@ look = T[7] - (T[6] + MOVE + TILT)
 outro = D[7] + TAIL
 cfg = dict(title=["TALLEST MOUNTAINS IN THE SOLAR SYSTEM", "To scale"], unit_per_value=0.002, fps=30, aspect="9:16",
            move=MOVE, intro_sec=INTRO, sparse=6, entities=E,
-           final=dict(tilt=TILT, look=round(look, 3), wide=WIDE, outro=round(outro, 3)),
+           final=dict(mode="present", tilt=TILT, look=round(look, 3), wide=WIDE, outro=round(outro, 3)),
            narration=[dict(file=f"audio/S{k + 2:02d}f.mp3", start=round(T[k], 3)) for k in range(8)],
-           hook=dict(file="audio/S01f.mp3"), cold_open=[38.4, 42.2], music_seed=61)
+           hook=dict(file="audio/S01f.mp3"), cold_open=[37.0, 40.8], music_seed=61)
 json.dump(cfg, open(f"{H}/mtn_config.json", "w"), indent=1, ensure_ascii=False)
 print("total", round(T[6] + MOVE + TILT + look + WIDE + outro, 1), "s; holds", [e.get("hold") for e in E])
