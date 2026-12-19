@@ -109,5 +109,9 @@
  "hook": {
   "file": "audio/S01f.mp3"
  },
- "music_seed": 61
+ "music_seed": 61,
+ "cold_open": [
+  38.4,
+  42.2
+ ]
 }
