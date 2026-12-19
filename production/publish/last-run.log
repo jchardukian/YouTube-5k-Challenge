@@ -1,4 +1,4 @@
-2026-12-18T02:33:21.145Z
+2026-12-19T20:05:16.348Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -73,25 +73,17 @@ skip x3-sl1-peigneur-nw: already uploaded (ZEsZFN_zOQc)
 skip x7-q3-ironlung-nw: already uploaded (qu87b6b4Fmw)
 skip x3-sk1-laika-nw: already uploaded (cANjgq0Utvo)
 skip x4-m2-ham-nw: already uploaded (w874h_AE4a8)
-ok x4-m3-ratpark-nw: https://youtu.be/lX8kDvghKwc publishes 2026-12-29T01:00:00Z
-
-ok x4-m8-dancingplague-nw: https://youtu.be/ir55-PSml8g publishes 2027-01-02T18:00:00Z
-
-ok x6-n2-lakenyos-nw: https://youtu.be/Ts7rCDxAuco publishes 2027-01-02T18:00:00Z
-
-ok x4-m6-beerflood-nw: https://youtu.be/3WzkwgDlT3E publishes 2027-01-03T18:00:00Z
-
-ok x4-m5-pitchdrop-nw: https://youtu.be/tYszhRPMLrk publishes 2027-01-04T18:00:00Z
-
-ok x4-m9-balloonfest-nw: https://youtu.be/9TeF3mw-MOw publishes 2027-01-05T18:00:00Z
-
-ok x4-m10-kola-nw: https://youtu.be/J8NHWhMku_Q publishes 2027-01-06T18:00:00Z
-
-ok x6-n3-radiumgirls-nw: https://youtu.be/Vct8GqMXjG8 publishes 2027-01-06T18:00:00Z
-
-ok x8-q4-zeer: https://youtu.be/aFwTzRtxlOk publishes 2026-12-18T23:00:00Z
-
-ok x8-q5-socotra: https://youtu.be/WOI1frB6HM4 publishes 2026-12-20T23:00:00Z
+skip x4-m3-ratpark-nw: already uploaded (lX8kDvghKwc)
+skip x4-m8-dancingplague-nw: already uploaded (ir55-PSml8g)
+skip x6-n2-lakenyos-nw: already uploaded (Ts7rCDxAuco)
+skip x4-m6-beerflood-nw: already uploaded (3WzkwgDlT3E)
+skip x4-m5-pitchdrop-nw: already uploaded (tYszhRPMLrk)
+skip x4-m9-balloonfest-nw: already uploaded (9TeF3mw-MOw)
+skip x4-m10-kola-nw: already uploaded (J8NHWhMku_Q)
+skip x6-n3-radiumgirls-nw: already uploaded (Vct8GqMXjG8)
+skip x8-q4-zeer: already uploaded (aFwTzRtxlOk)
+skip x8-q5-socotra: already uploaded (WOI1frB6HM4)
+ok mtn1-short: https://youtu.be/hY2iXR5K9Gs publishes 2026-12-21T20:00:00Z
 
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
@@ -187,11 +179,11 @@ skip op x3-sl1-peigneur-whoosh-replaced: done
 skip op x7-q3-ironlung-whoosh-replaced: done
 skip op x3-sk1-laika-whoosh-replaced: done
 skip op x4-m2-ham-whoosh-replaced: done
-ok op x4-m3-ratpark-whoosh-replaced: updated https://youtu.be/qeMsv1EfKRY -> private (no scheduled publish)
-ok op x4-m8-dancingplague-whoosh-replaced: updated https://youtu.be/xg3xilRnqxE -> private (no scheduled publish)
-ok op x6-n2-lakenyos-whoosh-replaced: updated https://youtu.be/t_7DucJQJEE -> private (no scheduled publish)
-ok op x4-m6-beerflood-whoosh-replaced: updated https://youtu.be/NuCBzfzlMYA -> private (no scheduled publish)
-ok op x4-m5-pitchdrop-whoosh-replaced: updated https://youtu.be/bEIzRjxqk3Y -> private (no scheduled publish)
-ok op x4-m9-balloonfest-whoosh-replaced: updated https://youtu.be/-e-evQHVBR8 -> private (no scheduled publish)
-ok op x4-m10-kola-whoosh-replaced: updated https://youtu.be/vB69UVU3c8c -> private (no scheduled publish)
-ok op x6-n3-radiumgirls-whoosh-replaced: updated https://youtu.be/6bXX3v7jfLg -> private (no scheduled publish)
+skip op x4-m3-ratpark-whoosh-replaced: done
+skip op x4-m8-dancingplague-whoosh-replaced: done
+skip op x6-n2-lakenyos-whoosh-replaced: done
+skip op x4-m6-beerflood-whoosh-replaced: done
+skip op x4-m5-pitchdrop-whoosh-replaced: done
+skip op x4-m9-balloonfest-whoosh-replaced: done
+skip op x4-m10-kola-whoosh-replaced: done
+skip op x6-n3-radiumgirls-whoosh-replaced: done
