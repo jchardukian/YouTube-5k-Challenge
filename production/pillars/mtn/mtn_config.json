@@ -46,7 +46,7 @@
    "label": "Maxwell Montes",
    "value": 11000,
    "value_text": "~11 km",
-   "sub": "Above Venus' average surface",
+   "sub": "Venus · above mean level",
    "photo": "photos/maxwell.jpg",
    "hold": 4.029
   },
@@ -54,7 +54,7 @@
    "label": "Boösaule Montes",
    "value": 17500,
    "value_text": "~17.5 km",
-   "sub": "Io (Jupiter's moon) · from its foot",
+   "sub": "Io · from its foot",
    "photo": "photos/io.jpg",
    "hold": 4.029
   },
@@ -62,7 +62,7 @@
    "label": "Olympus Mons",
    "value": 21900,
    "value_text": "~21.9 km",
-   "sub": "Mars · above datum (26 km above plains)",
+   "sub": "Mars · above datum",
    "photo": "photos/olympus.jpg"
   }
  ],

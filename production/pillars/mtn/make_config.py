@@ -8,9 +8,9 @@ ents = [("Burj Khalifa", 828, "828 m", "Tallest building · Dubai", "burj"),
         ("Kilimanjaro", 5895, "5,895 m", "Above sea level · Africa", "kilimanjaro"),
         ("Mount Everest", 8849, "8,849 m", "Above sea level · Earth", "everest"),
         ("Mauna Kea", 10200, "10,200 m+", "From its ocean-floor base", "maunakea"),
-        ("Maxwell Montes", 11000, "~11 km", "Above Venus' average surface", "maxwell"),
-        ("Boösaule Montes", 17500, "~17.5 km", "Io (Jupiter's moon) · from its foot", "io"),
-        ("Olympus Mons", 21900, "~21.9 km", "Mars · above datum (26 km above plains)", "olympus")]
+        ("Maxwell Montes", 11000, "~11 km", "Venus · above mean level", "maxwell"),
+        ("Boösaule Montes", 17500, "~17.5 km", "Io · from its foot", "io"),
+        ("Olympus Mons", 21900, "~21.9 km", "Mars · above datum", "olympus")]
 def dur(k):
     p = f"{H}/audio/S{k:02d}f.mp3"
     if not os.path.exists(p):
