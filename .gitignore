@@ -59,3 +59,10 @@ production/pilots/X8-picks/kf/*.png
 production/pilots/X8-picks/clips/*.mp4
 production/pilots/X8-picks/out/
 production/pilots/X8-picks/foley/*.mp4
+production/pillars/mtn/frames/
+production/pillars/mtn/prev/
+production/pillars/mtn/photos/
+production/pillars/mtn/tex/
+production/pillars/mtn/out/
+production/pillars/mtn/review/
+production/pillars/mtn_*.log
