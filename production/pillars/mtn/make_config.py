@@ -33,6 +33,6 @@ cfg = dict(title=["TALLEST MOUNTAINS IN THE SOLAR SYSTEM", "To scale"], unit_per
            move=MOVE, intro_sec=INTRO, sparse=6, entities=E,
            final=dict(mode="present", tilt=TILT, look=round(look, 3), wide=WIDE, outro=round(outro, 3)),
            narration=[dict(file=f"audio/S{k + 2:02d}f.mp3", start=round(T[k], 3)) for k in range(8)],
-           hook=dict(file="audio/S01f.mp3"), cold_open=[37.0, 40.8], music_seed=61)
+           hook=dict(file="audio/S01f.mp3"), cold_open=[37.4, 40.8], music_seed=61)
 json.dump(cfg, open(f"{H}/mtn_config.json", "w"), indent=1, ensure_ascii=False)
 print("total", round(T[6] + MOVE + TILT + look + WIDE + outro, 1), "s; holds", [e.get("hold") for e in E])
