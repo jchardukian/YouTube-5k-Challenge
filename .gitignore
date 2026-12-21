@@ -66,3 +66,8 @@ production/pillars/mtn/tex/
 production/pillars/mtn/out/
 production/pillars/mtn/review/
 production/pillars/mtn_*.log
+production/pillars/bdy/frames/
+production/pillars/bdy/prev/
+production/pillars/bdy/tex/
+production/pillars/bdy/out/
+production/pillars/bdy_*.log
