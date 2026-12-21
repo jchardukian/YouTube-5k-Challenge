@@ -99,3 +99,15 @@ Observed 2026-12-14, about 19:40 UTC. This is read-only: logged-out public YouTu
 - **No videos watched:** hook observations come from single `frame0.jpg` stills (11 viewed today). Structure and pacing were not observed.
 - **Clone counts** come from one Shorts-filtered search per topic. They are lower bounds, and TikTok was not checked.
 - **New-channel search** relied on YouTube search and web search. Other fast-growing channels may have been missed.
+
+## 2026-12-21 (weekly review summary; details in the linked files)
+Sources: [research/2026-12-21-trend-watch.md](2026-12-21-trend-watch.md) (watchlist since Dec 19, outliers, and three proposed topics) and [production/pillars/gates-2026-12-21/gate.md](../production/pillars/gates-2026-12-21/gate.md) (freshness checks on about 15 "to scale" topics). No new scraping for this entry.
+- **Outliers:**
+  - The Hidden Comet, "You Are Smaller Than You Think" ([e-0g7hTP89Q](https://youtube.com/shorts/e-0g7hTP89Q), 1.2M at 3 days). It is a 3D scale comparison close to our engine. The title and frame-0 caption make an open loop about the viewer ("wait until you see your size"); same-style siblings with object-first titles got under 100K.
+  - Zack, "Push A Long Pencil" ([mCQOfy300tw](https://youtube.com/shorts/mCQOfy300tw), 3.8M at ~1 day). A physics thought experiment.
+  - Hoodie Guy, shrike Christmas tree ([hUmmK8X7cR0](https://youtube.com/shorts/hUmmK8X7cR0), 7.9M at 2 days). A seasonal frame on an animal fact.
+  - Cutaway Craft, "What Your Body Does to a Splinter" ([Sgyv2rm5MLQ](https://youtube.com/shorts/Sgyv2rm5MLQ), 2.5M on a ~2.7K-subscriber channel).
+  - Deep Cut, "Why Is This Mussel Fishing for Bass?" ([8IUAodgH5fo](https://youtube.com/shorts/8IUAodgH5fo), 0.3M at 1 day). A paradox-question title.
+- **Saturation:** the plain "X to scale" Short is now mass-produced. Ocean dives, structures, canyons, ships, tsunamis and lakes each had about 12–25 copies in 14 days. "Hottest things" went from about 5 copies on Dec 19 to 15+ on Dec 21. What separates hits from copies in that lane is the angle (a viewer-centered open loop, a physical test, a paradox), not the topic.
+- **Rising strands:** "your body does X" mechanisms; "what happens if" physics; ranked comparisons with one physical test ("which bite can crush a car?", which fails our freshness check); seasonal tie-ins in the week before a holiday.
+- **Caveats:** single-run lower-bound counts, logged-out search, survivorship bias (we only see the winners), and inference from frame 0 rather than full viewing.

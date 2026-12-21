@@ -163,3 +163,10 @@ Before an idea reaches the owner, it must carry topic-level evidence. That means
 
 ## Owner rule (2026-12-16): no whoosh on every cut
 The repeated transition whoosh is annoying. At most 2 whooshes per Short (the first cut after the hook and one near the payoff), kept quiet. `engine/short_assemble.py` enforces this whatever the EDL asks. Builders must not add a sound to every cut.
+
+## Additions from the 2026-12-21 weekly review
+- **Benchmark at preview (blocking):** before any narration, put a low-res preview side by side with 2–3 of the topic's 1M+ references at 0 s, 25%, 50% and 75%. If ours is weaker on hook, visuals or scale contrast and can't be fixed at $0, don't make it. (On Dec 21 this stopped the body-parts Short, whose references show real people.)
+- **Explain the payoff before any set-up:** the "why/how" of the frame-0 payoff starts by about 5 s. No geography or background detour first. Both X8 Shorts lost most TikTok viewers in the first quarter, right where they cut to set-up (the zeer pot's build steps, Socotra's island maps).
+- **The 3D engine needs an angle, not just a topic:** plain "X to scale" lists are saturated. Use a viewer-centered open loop ("wait until you see where you are"), a physical test, or a paradox question on frame 0.
+- **Keep pull-back finales short:** at most about 6 s on a static wide shot. Use the remaining time for a moving reveal or the loop line.
+- **Seasonal tie-in:** in the week before a holiday, a holiday frame on a science fact is a $0 option (Hoodie Guy, Dec 19).
