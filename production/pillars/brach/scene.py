@@ -119,7 +119,16 @@ sc.render.engine = "CYCLES"
 sc.cycles.device = "CPU"
 sc.cycles.samples = int(opt.get("samples", 16))
 sc.cycles.use_denoising = True
-sc.cycles.max_bounces = 4
+sc.cycles.max_bounces = 3
+sc.cycles.diffuse_bounces = 1
+sc.cycles.glossy_bounces = 2
+sc.cycles.transmission_bounces = 2
+sc.cycles.transparent_max_bounces = 4
+sc.cycles.use_adaptive_sampling = True
+sc.cycles.adaptive_threshold = 0.03
+sc.cycles.caustics_reflective = False
+sc.cycles.caustics_refractive = False
+sc.render.use_persistent_data = True
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
 sc.render.resolution_percentage = int(SC * 100)
 sc.render.film_transparent = False
@@ -260,7 +269,7 @@ def area(loc, rot, size, energy, color=(1, 1, 1)):
 
 
 area((0, -20, 40), (math.radians(30), 0, 0), 40, 60000, (0.85, 0.9, 1.0))
-area((-40, 40, 45), (math.radians(50), 0, math.radians(-140)), 20, 20000, (0.6, 0.7, 1.0))
+area((45, 45, 50), (math.radians(45), 0, math.radians(135)), 20, 20000, (0.6, 0.7, 1.0))
 
 cam_d = bpy.data.cameras.new("cam")
 cam = link(bpy.data.objects.new("cam", cam_d))
@@ -286,8 +295,8 @@ CAMS = {
     "orbit_a":  ((-30.0, -55.0, 22.0), (0.0, 0.0, -2.0), 30),
     "orbit_b":  ((30.0, -55.0, 14.0), (0.0, 0.0, -2.0), 30),
     "wheel":    ((0.0, -80.0, 0.0), (0.0, 0.0, -1.0), 30),
-    "taut":     ((-13.0, -78.0, 20.0), (-12.0, 0.0, -1.0), 30),
-    "taut_in":  ((-8.0, -66.0, 14.0), (-7.0, 0.0, -3.0), 30),
+    "taut":     ((-15.0, -94.0, 22.0), (-14.0, 0.0, 0.0), 30),
+    "taut_in":  ((-5.0, -62.0, 12.0), (-4.0, 0.0, -4.0), 30),
 }
 
 
@@ -306,23 +315,16 @@ def show(objs, on):
 
 
 trail_objs = []
+TRAILS = {}
+TRAIL_N = 24
+_tmats = {}
 
 
-def make_trail(name, pts, color):
-    if len(pts) < 2:
-        return
-    cu = bpy.data.curves.new(name, "CURVE")
-    cu.dimensions = "3D"
-    cu.bevel_depth = RB * 0.45
-    cu.bevel_resolution = 3
-    sp = cu.splines.new("POLY")
-    sp.points.add(len(pts) - 1)
-    n = len(pts)
-    for i, (p, q) in enumerate(zip(sp.points, pts)):
-        p.co = (*q, 1)
-        p.radius = (i + 1) / n                  # tapers toward the tail
-    o = link(bpy.data.objects.new(name, cu))
-    m = bpy.data.materials.new(name)
+def _trail_mat(color):
+    key = tuple(round(c, 3) for c in color)
+    if key in _tmats:
+        return _tmats[key]
+    m = bpy.data.materials.new("trail")
     m.use_nodes = True
     nt = m.node_tree
     for nd in list(nt.nodes):
@@ -337,15 +339,38 @@ def make_trail(name, pts, color):
     nt.links.new(tr.outputs[0], mix.inputs[1])
     nt.links.new(em.outputs[0], mix.inputs[2])
     nt.links.new(mix.outputs[0], out.inputs[0])
-    o.data.materials.append(m)
+    _tmats[key] = m
+    return m
+
+
+def make_trail(name, pts, color, n=TRAIL_N, taper=True):
+    """Reuses one curve object per name; resamples pts to a fixed count so geometry updates in place."""
+    if len(pts) < 2:
+        return
+    P_ = np.array(pts, dtype=float)
+    idx = np.linspace(0, len(P_) - 1, n)
+    P_ = np.array([np.interp(idx, np.arange(len(P_)), P_[:, c]) for c in range(3)]).T
+    if name not in TRAILS:
+        cu = bpy.data.curves.new(name, "CURVE")
+        cu.dimensions = "3D"
+        cu.bevel_depth = RB * 0.45
+        cu.bevel_resolution = 3
+        sp = cu.splines.new("POLY")
+        sp.points.add(n - 1)
+        o = link(bpy.data.objects.new(name, cu))
+        o.data.materials.append(_trail_mat(color))
+        TRAILS[name] = o
+    o = TRAILS[name]
+    o.hide_render = False
+    for i, (p, q) in enumerate(zip(o.data.splines[0].points, P_)):
+        p.co = (*q, 1)
+        p.radius = (i + 1) / n if taper else 0.5
     trail_objs.append(o)
 
 
 def clear_trails():
-    for o in trail_objs:
-        d = o.data
-        bpy.data.objects.remove(o, do_unlink=True)
-        bpy.data.curves.remove(d)
+    for o in TRAILS.values():
+        o.hide_render = True
     trail_objs.clear()
 
 
@@ -407,10 +432,7 @@ for fi, sh, u in frames:
         pen.location = (px, 3.0, py)
         tt = np.linspace(0, th, max(2, int(th * 60)))
         pts = [(X0 + R * (a - math.sin(a)), 3.0, Z0 - R * (1 - math.cos(a))) for a in tt]
-        make_trail("pen", pts, COL["cyc"])
-        if trail_objs:
-            for p in trail_objs[-1].data.splines[0].points:
-                p.radius = 0.5
+        make_trail("pen", pts, COL["cyc"], n=160, taper=False)
     sc.render.filepath = out
     bpy.ops.render.render(write_still=True)
 

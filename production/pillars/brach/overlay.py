@@ -86,6 +86,8 @@ for fr in ov["frames"]:
         timers_race(d, fr["t"])
     elif sh.get("timers") == "taut":
         timers_taut(d, fr["t"])
+    if sh.get("timers"):
+        d.text((540, 588), "frictionless simulation · real physics", font=F("Medium", 30), fill=(170, 180, 200), anchor="mm")
     if sh.get("title") and ts <= sh.get("title_until", 99):
         lines = sh["title"].split("|")
         for i, ln in enumerate(lines):
