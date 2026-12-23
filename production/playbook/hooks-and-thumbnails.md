@@ -155,6 +155,7 @@ Before an idea reaches the owner, it must carry topic-level evidence. That means
 
 ### Additions from the 2026-12-14 weekly review
 - **Freshness check (extends the proven-demand gate):** a topic must have been proven earlier and must not have been flooded recently. A hit from this week or last is excluded: its copies within 2 days nearly all stay under 30K. Count copies in the last 14 days, and if there are more than about 10, skip the topic or take a different angle.
+  - **Changed 2026-12-23 (owner agreed): count only copies with traction.** Shorts are now flooded with mass-produced copies that sit at 0–5K views, so the raw count failed every proven topic (Dec 23 run: 9–46 copies on all 20 topics checked). New rule: count only same-topic Shorts from the last 14 days with more than ~100K views. Skip the topic if there are more than ~3 of those, or if any reached 1M+ in the last 2 weeks. Copies with almost no views don't count.
 - **Preferred strand:** "How [a historical trick or mechanism] worked". It is proven on 3 channels and fits our accuracy brand.
 - **"You" openers are a preference, not a rule.** A third-person action on frame 0 ("He sawed…") works as well. What matters is narration plus a caption on frame 0, mid-action.
 - **Judge Shorts at 72 h and 7 d, never at 24 h.** Shorts often break out on day 3-5.

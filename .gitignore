@@ -71,3 +71,7 @@ production/pillars/bdy/prev/
 production/pillars/bdy/tex/
 production/pillars/bdy/out/
 production/pillars/bdy_*.log
+production/pillars/brach/frames/
+production/pillars/brach/out/
+production/pillars/brach/prev/
+production/pillars/brach_*.log
