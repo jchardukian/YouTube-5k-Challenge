@@ -10,3 +10,17 @@
   - The two references reuse one workshop clip plus a flat 2D diagram. Ours is clearer and more polished: three glowing tracks, live timers, a real slow-motion finish and the tautochrone twist.
   - Against the 9.9M sim, ours is level: a big readable question or outcome, a large subject and a live number.
   - Remaining risk: real footage feels more authentic. Ours is a simulation, and says so.
+
+## Final (2026-12-24)
+- **QC:**
+  - 52.6 s, 1080x1920, −15.2 LUFS, no freezes.
+  - Frame 0 is the payoff, with its title, at 0 s.
+  - Narration starts at 0.15 s.
+  - 2 quiet whooshes (at the race release and the tautochrone release).
+  - The loop runs seamlessly: the race clock ends at 3.05 s and the hook begins at 3.06 s.
+  - The tautochrone balls arrive together on "same time".
+- **Benchmark of the final picture:** level with or better than the references, as at preview stage.
+- **Published:**
+  - YouTube https://youtu.be/LYtbcJrHmWc, 2026-12-27 20:00Z.
+  - TikTok Buffer post 6b2c953dcf4001168b510d31, same time.
+  - Media on media-p15.
