@@ -1,0 +1,24 @@
+{
+ "video": "S-BRACH1.mp4",
+ "thumbnail": null,
+ "captions": null,
+ "title": "The Fastest Path Isn't a Straight Line (Brachistochrone)",
+ "description": "Three balls, same start, same finish. The straight track is the shortest, but the curved one wins by more than half a second. Why? The curve drops steeply first, gets fast early, and carries that speed the rest of the way.\n\nIn 1696 Johann Bernoulli challenged the best mathematicians of Europe to find this fastest track, the brachistochrone. Isaac Newton came home tired from the Royal Mint and, by his niece's account, didn't rest until he'd solved it, by four in the morning. The answer is a cycloid, the curve traced by a point on a rolling wheel. It's also a tautochrone: balls released from anywhere on it reach the bottom at the same time (Huygens).\n\nFrictionless simulation with real physics: times computed from energy conservation for a 20 m drop over a 31.4 m run (curve 3.17 s, deep dip 3.31 s, straight 3.76 s). Real rolling balls are a little slower on every track, but the order stays the same.\nSources: MacTutor History of Mathematics (Brachistochrone; Cycloid); Huygens, Horologium Oscillatorium (1673).\n3D animation made with Blender. Narration: AI voice. Music: original score.\n#shorts #physics #science #math",
+ "tags": [
+  "brachistochrone",
+  "brachistochrone curve",
+  "fastest path",
+  "cycloid",
+  "tautochrone",
+  "physics",
+  "physics simulation",
+  "newton",
+  "bernoulli",
+  "math",
+  "science",
+  "shorts"
+ ],
+ "release": "media-p15",
+ "categoryId": "27",
+ "contains_synthetic_media": true
+}
