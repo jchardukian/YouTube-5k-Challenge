@@ -30,3 +30,8 @@ Logged-out YouTube search with the Shorts filter, 3–5 queries per topic, run 2
 
 ## Benchmark
 Not run: no topic passed the freshness check. Ship reference frames were pulled for context only (scratchpad `bench/ship/`).
+
+## 72 h check (2026-12-24)
+- Mountains (3D to scale) is among our weakest recent science Shorts on YouTube and below Socotra on TikTok. Average watch time on TikTok is under a quarter of the video, about the same as Socotra.
+- Socotra (a strange-nature story) is one of our best recent Shorts, with high engagement.
+- Decision: no more plain 3D "to scale" Shorts. Use the 3D engine only for a question with a twist or a race (BRACH1, out Dec 27, is that test). Judge BRACH1 at 72 h before making another 3D Short.
