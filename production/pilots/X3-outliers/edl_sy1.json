@@ -1,0 +1,163 @@
+{
+ "narration": {
+  "audio": "audio/SY1_01_fast.wav",
+  "alignment": "audio/SY1_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/Y3.mp4",
+   "in": 0.0,
+   "dur": 3.009
+  },
+  {
+   "clip": "clips/Y6.mp4",
+   "in": 0.0,
+   "dur": 2.386
+  },
+  {
+   "clip": "clips/Y2.mp4",
+   "in": 0.0,
+   "dur": 3.247
+  },
+  {
+   "clip": "clips/Y2.mp4",
+   "in": 2.4,
+   "dur": 2.989,
+   "vf": "setpts=1.153*PTS"
+  },
+  {
+   "clip": "clips/Y3.mp4",
+   "in": 2.6,
+   "dur": 2.268
+  },
+  {
+   "clip": "clips/Y4.mp4",
+   "in": 0.0,
+   "dur": 3.365
+  },
+  {
+   "clip": "clips/Y4.mp4",
+   "in": 3.1,
+   "dur": 2.031,
+   "vf": "setpts=1.074*PTS"
+  },
+  {
+   "clip": "clips/Y5.mp4",
+   "in": 0.0,
+   "dur": 3.097
+  },
+  {
+   "clip": "clips/Y5.mp4",
+   "in": 2.5,
+   "dur": 2.956,
+   "vf": "setpts=1.186*PTS"
+  },
+  {
+   "clip": "clips/Y1.mp4",
+   "in": 0.0,
+   "dur": 1.817
+  },
+  {
+   "clip": "clips/Y6.mp4",
+   "in": 2.4,
+   "dur": 3.192,
+   "vf": "setpts=1.232*PTS"
+  },
+  {
+   "clip": "clips/Y1.mp4",
+   "in": 2.6,
+   "dur": 1.677
+  },
+  {
+   "clip": "clips/Y7.mp4",
+   "in": 0.0,
+   "dur": 2.097
+  },
+  {
+   "clip": "clips/Y7.mp4",
+   "in": 2.4,
+   "dur": 2.106
+  },
+  {
+   "clip": "clips/Y4.mp4",
+   "in": 1.0,
+   "dur": 2.383,
+   "vf": "crop=iw/1.3:ih/1.3,scale=720:1280"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.889,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.2749999999999995,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 8.522,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 11.511000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 13.779,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 17.144,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 19.175,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 22.272,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 25.227999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 27.044999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 30.237,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 31.913999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 34.011,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 36.117000000000004,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "1945 Japan: city street ambience, tram bell, distant deep rumble, office room tone, train rattling",
+ "music_seed": 94
+}

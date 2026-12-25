@@ -1,0 +1,348 @@
+{
+ "segments": [
+  {
+   "narration": "audio/P3_01_cold.mp3",
+   "alignment": "audio/P3_01_cold_alignment.json",
+   "lead": 0.6,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 5.2,
+     "dur": 3.6,
+     "line1": "79 AD",
+     "line2": "Pompeii, Roman Empire"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/O1.mp4",
+     "dur": 4.521,
+     "in": 0.0,
+     "vf": "setpts=1.130*PTS"
+    },
+    {
+     "clip": "clips/O2.mp4",
+     "dur": 3.478,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/O3.mp4",
+     "dur": 3.478,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_02_town.mp3",
+   "alignment": "audio/P3_02_town_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 0.5,
+     "dur": 3.5,
+     "line1": "Dramatised: you are a fictional resident.",
+     "line2": "The events are real."
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/T1.mp4",
+     "dur": 5.613,
+     "in": 0.0,
+     "vf": "setpts=1.113*PTS"
+    },
+    {
+     "clip": "clips/T2.mp4",
+     "dur": 5.103,
+     "in": 0.0,
+     "vf": "setpts=1.012*PTS"
+    },
+    {
+     "clip": "clips/T3.mp4",
+     "dur": 1.9,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/T4.mp4",
+     "dur": 6.124,
+     "in": 0.0,
+     "vf": "setpts=1.215*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_03_quake.mp3",
+   "alignment": "audio/P3_03_quake_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/Q1.mp4",
+     "dur": 6.045,
+     "in": 0.0,
+     "vf": "setpts=1.199*PTS"
+    },
+    {
+     "clip": "clips/Q2.mp4",
+     "dur": 6.045,
+     "in": 0.0,
+     "vf": "setpts=1.199*PTS"
+    },
+    {
+     "clip": "clips/Q3.mp4",
+     "dur": 6.65,
+     "in": 0.0,
+     "vf": "setpts=1.319*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_04_cloud.mp3",
+   "alignment": "audio/P3_04_cloud_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/O1.mp4",
+     "dur": 2.8,
+     "in": 2.0,
+     "vf": "setpts=1.400*PTS"
+    },
+    {
+     "clip": "clips/K2.mp4",
+     "dur": 4.151,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/K3.mp4",
+     "dur": 3.321,
+     "in": 0.0
+    },
+    {
+     "clip": "prog/pumice-v1.mp4",
+     "dur": 6.642,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/K4.mp4",
+     "dur": 4.151,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/K5.mp4",
+     "dur": 4.151,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/K6.mp4",
+     "dur": 3.736,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_05_night.mp3",
+   "alignment": "audio/P3_05_night_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 17.0,
+     "dur": 2.8,
+     "line1": "Pliny the Elder",
+     "line2": "Commander of the Roman fleet"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/N1.mp4",
+     "dur": 6.823,
+     "in": 0.0,
+     "vf": "setpts=1.353*PTS"
+    },
+    {
+     "clip": "clips/N2.mp4",
+     "dur": 2.0,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/N3.mp4",
+     "dur": 3.4,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/N4.mp4",
+     "dur": 5.6,
+     "in": 0.0,
+     "vf": "setpts=1.400*PTS"
+    },
+    {
+     "clip": "clips/N7.mp4",
+     "dur": 6.823,
+     "in": 0.0,
+     "vf": "setpts=1.353*PTS"
+    },
+    {
+     "clip": "clips/N8.mp4",
+     "dur": 3.0,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/N5.mp4",
+     "dur": 6.141,
+     "in": 0.0,
+     "vf": "setpts=1.218*PTS"
+    },
+    {
+     "clip": "clips/N6.mp4",
+     "dur": 7.0,
+     "in": 0.0,
+     "vf": "setpts=1.388*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_06_morning.mp3",
+   "alignment": "audio/P3_06_morning_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 9.0,
+     "dur": 2.6,
+     "line1": "Shortly after 7:00 a.m.",
+     "line2": "Day two"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/M1.mp4",
+     "dur": 5.6,
+     "in": 0.0,
+     "vf": "setpts=1.400*PTS"
+    },
+    {
+     "clip": "clips/M2.mp4",
+     "dur": 1.6,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/M1.mp4",
+     "dur": 2.8,
+     "in": 2.0,
+     "vf": "setpts=1.400*PTS"
+    },
+    {
+     "clip": "clips/M3.mp4",
+     "dur": 7.0,
+     "in": 0.0,
+     "vf": "setpts=1.388*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_07_after.mp3",
+   "alignment": "audio/P3_07_after_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 13.0,
+     "dur": 2.6,
+     "line1": "1863",
+     "line2": "Giuseppe Fiorelli"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/A1.mp4",
+     "dur": 6.575,
+     "in": 0.0,
+     "vf": "setpts=1.304*PTS"
+    },
+    {
+     "clip": "clips/A2.mp4",
+     "dur": 6.575,
+     "in": 0.0,
+     "vf": "setpts=1.304*PTS"
+    },
+    {
+     "clip": "clips/A3.mp4",
+     "dur": 6.575,
+     "in": 0.0,
+     "vf": "setpts=1.304*PTS"
+    },
+    {
+     "clip": "clips/A4.mp4",
+     "dur": 6.575,
+     "in": 0.0,
+     "vf": "setpts=1.304*PTS"
+    },
+    {
+     "clip": "clips/A5.mp4",
+     "dur": 7.0,
+     "in": 0.0,
+     "vf": "setpts=1.388*PTS"
+    },
+    {
+     "clip": "clips/A6.mp4",
+     "dur": 6.575,
+     "in": 0.0,
+     "vf": "setpts=1.304*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P3_08_close.mp3",
+   "alignment": "audio/P3_08_close_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/A7.mp4",
+     "dur": 5.183,
+     "in": 0.0,
+     "vf": "setpts=1.028*PTS"
+    }
+   ],
+   "text": [
+    {
+     "t": 0.2,
+     "dur": 4.782652999999999,
+     "line1": "Leave, or wait it out?",
+     "line2": "Tell us in the comments"
+    }
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_eruption_boom.mp3",
+   "t": 0.0,
+   "gain": 0.8
+  },
+  {
+   "file": "audio/sfx_roman_street.mp3",
+   "t": 11.477347,
+   "gain": 0.35
+  },
+  {
+   "file": "audio/sfx_pumice_rain.mp3",
+   "t": 54.957755000000006,
+   "gain": 0.4
+  },
+  {
+   "file": "audio/sfx_pumice_rain.mp3",
+   "t": 77.911837,
+   "gain": 0.3
+  },
+  {
+   "file": "audio/sfx_surge_roar.mp3",
+   "t": 122.699388,
+   "gain": 0.55
+  }
+ ],
+ "music_seed": 61,
+ "foley_prompt": "an ancient Roman town during a volcanic eruption: distant rumbling, wind, stones pattering on roof tiles and paving, footsteps, cloth, sandals on stone, distant crowd murmuring, natural movement sounds"
+}

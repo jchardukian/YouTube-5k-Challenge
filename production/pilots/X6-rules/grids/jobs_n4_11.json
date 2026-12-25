@@ -1,0 +1,21 @@
+{
+ "jobs": [
+  {
+   "name": "N4_11_kf",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N4_2.png",
+    "production/pilots/X6-rules/kf/N4_13.png",
+    "production/pilots/X6-rules/kf/N4_18.png"
+   ],
+   "params": {
+    "prompt": "A single vertical 9:16 cinematic frame, same film, same soldiers and look as the references: low ground-level shot on a dusty plain, a sea of Roman legionaries in red tunics, bronze helmets and large plain red rectangular shields charging straight toward the camera, the crowd stretching to the horizon, dust rising, cinematic sunlight. No flags, no banners, no standards. Plain red shields with no emblems or symbols. No text, no logos, no blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

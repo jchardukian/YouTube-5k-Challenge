@@ -1,0 +1,36 @@
+{
+ "jobs": [
+  {
+   "name": "G8k",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G8_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The dark-haired chemist's face lights up with sudden realisation and he points at the instrument excitedly, while the sandy-haired chemist scratches his head, puzzled. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "P5k",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_P5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The engineer leans toward the green oscilloscope, his eyes widening behind his glasses in astonished realisation, then a slow amazed smile. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

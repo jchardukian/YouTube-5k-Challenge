@@ -1,0 +1,176 @@
+{
+ "narration": {
+  "audio": "audio/M9_01_fast.wav",
+  "alignment": "audio/M9_01_fast_alignment.json",
+  "start": 0.3
+ },
+ "shots": [
+  {
+   "clip": "clips/M9_1.mp4",
+   "in": 0.0,
+   "dur": 2.418
+  },
+  {
+   "clip": "clips/M9_1.mp4",
+   "in": 2.418,
+   "dur": 1.924,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_2.mp4",
+   "in": 0.0,
+   "dur": 2.655
+  },
+  {
+   "clip": "clips/M9_2.mp4",
+   "in": 2.655,
+   "dur": 2.935,
+   "vf": "setpts=1.256*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_3.mp4",
+   "in": 0.0,
+   "dur": 2.15
+  },
+  {
+   "clip": "clips/M9_3.mp4",
+   "in": 2.15,
+   "dur": 3.193,
+   "vf": "setpts=1.124*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_4.mp4",
+   "in": 0.0,
+   "dur": 1.709
+  },
+  {
+   "clip": "clips/M9_4.mp4",
+   "in": 1.709,
+   "dur": 1.71,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_5.mp4",
+   "in": 0.0,
+   "dur": 2.364
+  },
+  {
+   "clip": "clips/M9_5.mp4",
+   "in": 2.364,
+   "dur": 3.333,
+   "vf": "setpts=1.268*PTS,crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_6.mp4",
+   "in": 0.0,
+   "dur": 2.644
+  },
+  {
+   "clip": "clips/M9_6.mp4",
+   "in": 2.644,
+   "dur": 2.075,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_7.mp4",
+   "in": 0.0,
+   "dur": 1.57
+  },
+  {
+   "clip": "clips/M9_7.mp4",
+   "in": 1.57,
+   "dur": 3.225,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  },
+  {
+   "clip": "clips/M9_8.mp4",
+   "in": 0.0,
+   "dur": 2.117
+  },
+  {
+   "clip": "clips/M9_8.mp4",
+   "in": 2.117,
+   "dur": 2.558,
+   "vf": "crop=iw/1.3:ih/1.3,scale=iw*1.3:ih*1.3"
+  }
+ ],
+ "hits": [
+  {
+   "t": 2.298,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 4.2219999999999995,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 6.877,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 9.812000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 11.962000000000002,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 15.155000000000001,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 16.864,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 18.573999999999998,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 20.938,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 24.270999999999997,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 26.915,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 28.99,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 30.56,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 33.785000000000004,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 35.902,
+   "kind": "whoosh",
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "1980s city: crowd cheering, balloons rustling, rain and thunder, waves, a helicopter",
+ "music_seed": 109
+}

@@ -1,0 +1,54 @@
+{
+ "tts": [
+  {
+   "name": "S01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The straight line loses. By more than half a second."
+  },
+  {
+   "name": "S02",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Three tracks. Same start, same finish line. Only the shape changes."
+  },
+  {
+   "name": "S03",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The straight track is the shortest, but it's shallow, so its ball picks up speed slowly. The curve drops almost straight down, gets fast early, and carries that speed the rest of the way."
+  },
+  {
+   "name": "S04",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Even the deep dip, which sinks below the finish line, still beats the straight track."
+  },
+  {
+   "name": "S05",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "In 1696, Johann Bernoulli dared Europe's best mathematicians to find the fastest track."
+  },
+  {
+   "name": "S06",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Isaac Newton came home tired from the Royal Mint, and refused to sleep until he'd solved it. He was done by four in the morning."
+  },
+  {
+   "name": "S07",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The answer is a cycloid: the path traced by a point on a rolling wheel."
+  },
+  {
+   "name": "S08",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "And it hides one more trick. Release balls from anywhere on it,"
+  },
+  {
+   "name": "S09",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "and they all reach the bottom at exactly the same time."
+  },
+  {
+   "name": "S10",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Which is why, every single time,"
+  }
+ ]
+}

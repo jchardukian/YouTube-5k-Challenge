@@ -1,0 +1,6 @@
+{"jobs": [
+ {"name": "cannae_aerial_vid", "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video", "est_cost": 0.10, "image": "cannae_aerial_img_1.png",
+  "params": {"prompt": "Slow aerial drone push-in and slight descent. The surrounding army tightens the ring inward around the red Roman block, soldiers marching and shoving, cavalry riding along the back, dust drifting. Keep the composition, realistic 3D battle simulator style, no text.", "resolution": "720p", "duration": "5"}},
+ {"name": "cannae_ground_vid", "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video", "est_cost": 0.10, "image": "cannae_ground_img_1.png",
+  "params": {"prompt": "The Roman legionaries charge toward the camera, shields raised, running, dust kicking up, the camera tracks backwards low to the ground, banners waving, thousands behind them. Realistic 3D battle simulator style, no blood, no text.", "resolution": "720p", "duration": "5"}}
+]}

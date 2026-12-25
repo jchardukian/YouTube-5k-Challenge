@@ -1,0 +1,180 @@
+{
+ "jobs": [
+  {
+   "name": "G1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G1b_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The chemist lifts the small vial toward the window light and tilts it, watching the clear liquid move, then sets it down. Slow camera push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "G5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The sandy-haired chemist adjusts the brass refractometer while the chemist with glasses leans in to watch. Slow camera push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "G9",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G9_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Very slow camera push-in toward the small glue bottle on the shelf, warm light flickering softly. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The physicist slowly walks toward the green-glowing screen across the dark room, staring, lamp light and green light on his face. Camera follows. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X7",
+   "model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "est_cost": 0.35,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He slowly lifts the glass plate from the developing tray and the eerie image of hand bones with a ring is revealed, dripping. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X11",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X11_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The induction coil crackles with tiny bright sparks and violet light pulses faintly from inside the black cardboard around the tube. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "P5",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.27,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_P5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The engineer leans toward the green oscilloscope, his eyes widening behind his glasses in astonished realisation, then a slow amazed smile. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "6",
+    "resolution": "768P",
+    "prompt_optimizer": false
+   }
+  },
+  {
+   "name": "F1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The scientist walks into the lab, sets down his suitcase and hangs up his hat, looking around the cluttered bench. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The three scientists work busily: one pours yellow broth between flasks, another adjusts tubing, the third checks a sample. Slow camera pan. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F9",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F9_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The window swings open in a gust and the curtain billows inward, dust swirling across the glass dishes on the sill. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "G0",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G0_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "The hand drops the vial into the wastebasket with a clatter, then pulls away. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

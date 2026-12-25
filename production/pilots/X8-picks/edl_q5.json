@@ -1,0 +1,99 @@
+{
+ "narration": {
+  "audio": "audio/Q5_01_fast.wav",
+  "alignment": "audio/Q5_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/Q5_0.mp4",
+   "in": 0.0,
+   "dur": 4.295
+  },
+  {
+   "clip": "clips/Q5_1.mp4",
+   "in": 0.0,
+   "dur": 4.279
+  },
+  {
+   "clip": "clips/Q5_2.mp4",
+   "in": 0.0,
+   "dur": 2.891
+  },
+  {
+   "clip": "clips/Q5_3.mp4",
+   "in": 0.0,
+   "dur": 2.183
+  },
+  {
+   "clip": "clips/Q5_4.mp4",
+   "in": 0.0,
+   "dur": 2.87
+  },
+  {
+   "clip": "clips/Q5_5.mp4",
+   "in": 0.0,
+   "dur": 2.633
+  },
+  {
+   "clip": "clips/Q5_6.mp4",
+   "in": 0.0,
+   "dur": 2.656
+  },
+  {
+   "clip": "clips/Q5_7.mp4",
+   "in": 0.0,
+   "dur": 1.644
+  },
+  {
+   "clip": "clips/Q5_8.mp4",
+   "in": 0.0,
+   "dur": 1.979
+  },
+  {
+   "clip": "clips/Q5_9.mp4",
+   "in": 0.0,
+   "dur": 0.892
+  },
+  {
+   "clip": "clips/Q5_10.mp4",
+   "in": 0.0,
+   "dur": 2.268
+  },
+  {
+   "clip": "clips/Q5_11.mp4",
+   "in": 0.0,
+   "dur": 1.441
+  },
+  {
+   "clip": "clips/Q5_12.mp4",
+   "in": 0.0,
+   "dur": 0.914
+  },
+  {
+   "clip": "clips/Q5_13.mp4",
+   "in": 0.0,
+   "dur": 1.01
+  },
+  {
+   "clip": "clips/Q5_14.mp4",
+   "in": 0.0,
+   "dur": 4.44
+  },
+  {
+   "clip": "clips/Q5_15.mp4",
+   "in": 0.0,
+   "dur": 3.895
+  }
+ ],
+ "hits": [
+  {
+   "t": 4.175,
+   "kind": "whoosh",
+   "gain": 0.4
+  }
+ ],
+ "caption_replace": [],
+ "foley_prompt": "remote windswept island plateau: strong wind, rustling stiff leaves, distant sea surf, birdsong, knife scraping bark",
+ "music_seed": 182
+}

@@ -1,0 +1,339 @@
+1
+00:00:00,433 --> 00:00:02,560
+Fifty-six hours into your flight to the
+
+2
+00:00:02,395 --> 00:00:04,070
+Moon, there's a bang.
+
+3
+00:00:04,380 --> 00:00:05,521
+Warning lights.
+
+4
+00:00:05,762 --> 00:00:07,541
+Something is venting into space.
+
+5
+00:00:07,724 --> 00:00:09,724
+You're about two hundred thousand miles
+
+6
+00:00:09,558 --> 00:00:10,327
+from home.
+
+7
+00:00:10,452 --> 00:00:11,779
+Can you survive?
+
+8
+00:00:11,973 --> 00:00:14,309
+An hour earlier, this was the quiet
+
+9
+00:00:14,156 --> 00:00:14,808
+mission.
+
+10
+00:00:15,212 --> 00:00:19,534
+Apollo 13, April 1970, the third attempt
+
+11
+00:00:19,369 --> 00:00:20,579
+to land on the Moon.
+
+12
+00:00:20,982 --> 00:00:23,539
+It felt so routine that the TV networks
+
+13
+00:00:23,374 --> 00:00:25,884
+didn't even air the crew's broadcast live.
+
+14
+00:00:26,125 --> 00:00:29,228
+Mission thirteen had lifted off at 13:13,
+
+15
+00:00:29,086 --> 00:00:30,087
+Houston time.
+
+16
+00:00:30,328 --> 00:00:32,409
+Nobody on board was superstitious.
+
+17
+00:00:32,488 --> 00:00:33,210
+Yet.
+
+18
+00:00:33,392 --> 00:00:35,345
+Minutes after that broadcast, Mission
+
+19
+00:00:35,192 --> 00:00:37,458
+Control asked Jack Swigert to stir the
+
+20
+00:00:37,316 --> 00:00:39,780
+oxygen tanks, a routine chore.
+
+21
+00:00:39,789 --> 00:00:41,162
+Then came the bang.
+
+22
+00:00:41,513 --> 00:00:42,874
+Okay, Houston...
+
+23
+00:00:43,371 --> 00:00:44,778
+we've had a problem here.
+
+24
+00:00:45,148 --> 00:00:47,915
+Not "we have a problem." That's the movie.
+
+25
+00:00:48,226 --> 00:00:50,886
+One oxygen tank was gone, and the other
+
+26
+00:00:50,732 --> 00:00:51,700
+was leaking.
+
+27
+00:00:51,882 --> 00:00:54,800
+Without oxygen the fuel cells die, and
+
+28
+00:00:54,658 --> 00:00:57,074
+without fuel cells there's no power and no
+
+29
+00:00:56,956 --> 00:00:57,678
+water.
+
+30
+00:00:58,290 --> 00:01:00,012
+The Moon landing is over.
+
+31
+00:01:00,195 --> 00:01:03,134
+Now there's only one goal: get home.
+
+32
+00:01:03,324 --> 00:01:05,509
+Attached to the spacecraft is the lunar
+
+33
+00:01:05,356 --> 00:01:08,075
+module, Aquarius, built to keep two men
+
+34
+00:01:07,910 --> 00:01:09,584
+alive for about two days.
+
+35
+00:01:09,768 --> 00:01:11,755
+Now it has to keep three men alive for
+
+36
+00:01:11,590 --> 00:01:12,545
+about four.
+
+37
+00:01:12,949 --> 00:01:14,809
+The crew powers it up and shuts the
+
+38
+00:01:14,644 --> 00:01:17,096
+command module down, saving its batteries
+
+39
+00:01:16,931 --> 00:01:18,594
+for the trip through the atmosphere.
+
+40
+00:01:18,777 --> 00:01:21,322
+They switch off almost everything, even
+
+41
+00:01:21,169 --> 00:01:22,030
+the heaters.
+
+42
+00:01:22,155 --> 00:01:24,527
+The cabin falls close to freezing, and
+
+43
+00:01:24,408 --> 00:01:25,943
+water beads on the walls.
+
+44
+00:01:26,126 --> 00:01:28,578
+Each man drinks about six ounces of water
+
+45
+00:01:28,436 --> 00:01:29,345
+a day.
+
+46
+00:01:29,530 --> 00:01:31,831
+Then a new problem: the air.
+
+47
+00:01:32,073 --> 00:01:34,281
+Every breath fills the cabin with carbon
+
+48
+00:01:34,116 --> 00:01:35,152
+dioxide.
+
+49
+00:01:35,335 --> 00:01:38,008
+The lunar module's filters are round, and
+
+50
+00:01:37,854 --> 00:01:40,028
+the spare filters from the command module
+
+51
+00:01:39,886 --> 00:01:40,829
+are square.
+
+52
+00:01:41,140 --> 00:01:43,046
+So engineers on the ground build an
+
+53
+00:01:42,893 --> 00:01:45,067
+adapter out of things the crew has on
+
+54
+00:01:44,925 --> 00:01:48,735
+board: plastic bags, cardboard, hoses, and
+
+55
+00:01:48,605 --> 00:01:49,478
+duct tape.
+
+56
+00:01:49,882 --> 00:01:51,731
+They read the instructions up over the
+
+57
+00:01:51,577 --> 00:01:53,333
+radio, step by step.
+
+58
+00:01:53,644 --> 00:01:54,668
+It works.
+
+59
+00:01:54,858 --> 00:01:56,416
+They can't just turn around.
+
+60
+00:01:56,820 --> 00:01:59,063
+Instead, they swing around the far side of
+
+61
+00:01:58,898 --> 00:02:01,281
+the Moon and let its gravity sling them
+
+62
+00:02:01,127 --> 00:02:03,359
+back toward Earth, firing the lunar
+
+63
+00:02:03,217 --> 00:02:04,996
+module's engine to speed up.
+
+64
+00:02:05,400 --> 00:02:07,759
+Later, to fine-tune their aim, they steer
+
+65
+00:02:07,629 --> 00:02:09,930
+by hand, keeping the edge of the Earth
+
+66
+00:02:09,846 --> 00:02:11,265
+lined up in the window.
+
+67
+00:02:11,416 --> 00:02:13,810
+On the last day, the crew climbs back into
+
+68
+00:02:13,680 --> 00:02:15,935
+the frozen command module and powers it
+
+69
+00:02:15,793 --> 00:02:18,373
+up, with no guarantee it will work.
+
+70
+00:02:18,614 --> 00:02:21,159
+They cast off Aquarius, their lifeboat.
+
+71
+00:02:21,401 --> 00:02:23,388
+Then the heat of re-entry cuts off the
+
+72
+00:02:23,247 --> 00:02:24,015
+radio.
+
+73
+00:02:24,199 --> 00:02:26,825
+In Mission Control, nobody speaks.
+
+74
+00:02:27,066 --> 00:02:29,205
+Then: parachutes.
+
+75
+00:02:29,609 --> 00:02:33,152
+On April 17th, Apollo 13 splashes down in
+
+76
+00:02:32,987 --> 00:02:33,919
+the Pacific.
+
+77
+00:02:34,160 --> 00:02:36,334
+The crew had lost a combined thirty-one
+
+78
+00:02:36,180 --> 00:02:38,156
+pounds, and Fred Haise was fighting an
+
+79
+00:02:38,003 --> 00:02:38,865
+infection.
+
+80
+00:02:39,106 --> 00:02:40,641
+But all three were home.
+
+81
+00:02:40,820 --> 00:02:43,621
+Apollo 13 never landed on the Moon.
+
+82
+00:02:43,746 --> 00:02:46,094
+NASA called it a successful failure.
+
+83
+00:02:46,846 --> 00:02:48,857
+Would you have trusted a duct-tape air
+
+84
+00:02:48,703 --> 00:02:50,006
+filter with your life?
+
+85
+00:02:50,247 --> 00:02:51,701
+Tell us in the comments.

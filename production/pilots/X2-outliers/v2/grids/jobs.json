@@ -1,0 +1,71 @@
+{
+ "jobs": [
+  {
+   "name": "gD1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X2-outliers/v2/refs/ref_slotin_1.png",
+    "production/pilots/X2-outliers/v2/refs/ref_observers_1.png",
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1946, a wooden laboratory at a remote New Mexico research site. Keep every character exactly as in the references. Panel 1 (top-left): extreme close-up: a man's hand holds a flat-head screwdriver wedged under the rim of a silver half-dome metal shell resting over a silver metal sphere that sits in a lower metal cup on a lab table; tense cool light. Panel 2 (top-right): aerial view of a cluster of plain 1940s wooden laboratory buildings on a dry mesa, pine trees, an army jeep driving on a dirt road, morning. Panel 3 (bottom-left): medium shot: the physicist (as in the reference) at a metal lab table with a small silver sphere in a metal cup, explaining, seven colleagues (as in the reference) crowding around watching. Panel 4 (bottom-right): close-up: the physicist's left hand lowers a silver half-dome shell over a silver sphere resting in a lower metal cup on the table, his right hand holds a screwdriver blade in the narrow gap between them. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gD2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X2-outliers/v2/refs/ref_slotin_1.png",
+    "production/pilots/X2-outliers/v2/refs/ref_observers_1.png",
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1945-1946, New Mexico. Keep every character exactly as in the references. Panel 1 (top-left): medium shot: a bright blue flash lights the lab; the physicist (as in the reference) knocks the silver half-dome shell off the table with his hand, colleagues recoiling behind him. Panel 2 (top-right): medium shot: shaken 1946 scientists (as in the reference) hurrying out of a wooden laboratory door into bright desert sunlight. Panel 3 (bottom-left): quiet medium shot of a 1946 hospital room in soft daylight: the physicist (as in the reference) resting in a white hospital bed, a nurse adjusting his blanket, flowers on the bedside table, no visible injuries. Panel 4 (bottom-right): night, 1945: a different young man in his twenties with short dark hair, alone at a lab table under a desk lamp, stacking grey bricks around a small silver sphere, one brick slipping from his hand. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gH1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X2-outliers/v2/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/v2/refs/ref_ueno_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1925, a small 1920s Tokyo railway station entrance with a tiled roof and gas lamps. Keep every character exactly as in the references. Panel 1 (top-left): medium shot at dusk: the cream-white Akita (as in the reference) sits alone by the station entrance, ears up, watching commuters in 1920s clothes stream out past him, a steam train behind. Panel 2 (top-right): medium shot, warm evening light: the professor (as in the reference) steps out of the station and the young Akita bounds up to greet him, tail wagging, the professor smiling and bending to pat him. Panel 3 (bottom-left): medium shot of a 1925 university office on a rainy day: a grieving colleague in a dark suit gently closes a leather briefcase on an empty desk beside a bowler hat and folded round glasses. Panel 4 (bottom-right): medium shot in evening light: the Akita sits at the station entrance watching passengers step off a train and walk past him, none of them stopping. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gH2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X2-outliers/v2/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1926-1934, the same small Tokyo station. Keep every character exactly as in the references. Panel 1 (top-left): wide shot at night in winter: snow falling at the station entrance, the Akita, older with a greying muzzle, sits alone under a gas lamp watching the station door, a train passing behind. Panel 2 (top-right): medium shot: a 1920s station worker in a dark uniform and cap waves a broom to shoo the Akita away from the entrance, the dog stepping back but staying near. Panel 3 (bottom-left): medium shot: commuters in 1930s clothes gather around the older Akita, a woman kneels to pet him, a man holds a folded newspaper. Panel 4 (bottom-right): medium shot, spring 1934: a bronze statue of a sitting Akita on a stone pedestal outside the station, a small crowd applauding, and the real older Akita sitting beside the pedestal looking up. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. No text, no captions, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

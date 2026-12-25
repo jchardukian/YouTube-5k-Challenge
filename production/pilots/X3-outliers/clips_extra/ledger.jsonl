@@ -1,0 +1,1 @@
+{"event": "completed", "name": "K7b", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "hash": "8ff858cbe4dfdb99", "est_cost": 0.21, "secs": 41, "outputs": ["production/pilots/X3-outliers/clips_extra/K7b.mp4"], "seed": null, "ts": "2026-12-09T22:08:56Z"}

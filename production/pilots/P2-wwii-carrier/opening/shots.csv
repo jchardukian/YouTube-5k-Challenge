@@ -1,0 +1,19 @@
+shot,start_s,dur_s,image_file,move,focus_x,focus_y,caption_text
+1,0.0,6.0,assets/01_yorktown_calisthenics_1943.jpg,zoom_in,0.5,0.35,USS Yorktown (CV-10) · ca. Oct 1943
+2,6.0,4.5,assets/01_yorktown_calisthenics_1943.jpg,pan_right,0.55,0.7,
+3,10.5,4.5,assets/02_yorktown_flightdeck_warmup_1943.jpg,zoom_out,0.5,0.4,42 aircraft · late 1943
+4,15.0,3.5,assets/03_yorktown_respot_hellcats_1943.jpg,pan_right,0.45,0.55,
+5,18.5,3.0,assets/06_yorktown_pilots_ready_room_1943.jpg,zoom_in,0.4,0.5,
+6,21.5,6.5,assets/04_yorktown_hangar_bombs_movie_1943.jpg,zoom_in,0.5,0.3,"Hangar deck · bombs, and a movie"
+7,28.0,3.5,assets/05_yorktown_read_relax_1943.jpg,zoom_in,0.37,0.78,
+8,31.5,4.5,assets/07_yorktown_general_quarters_1943.jpg,zoom_out,0.5,0.5,General quarters
+9,36.0,8.0,assets/08_intrepid_midnight_mass_1943.jpg,zoom_in,0.5,0.65,USS Intrepid (CV-11) · 25 Dec 1943
+10,44.0,3.5,assets/09_intrepid_philippine_sea_nov1944.jpg,pan_left,0.5,0.5,Philippine Sea · Nov 1944
+11,47.5,2.5,assets/10_intrepid_island_late1944.jpg,zoom_in,0.5,0.3,
+12,50.0,5.5,assets/11_intrepid_kamikaze_hit_25nov1944.jpg,zoom_in,0.45,0.35,25 November 1944
+13,55.5,4.0,assets/12_intrepid_burning_from_newjersey_25nov1944.jpg,zoom_in,0.45,0.25,Seen from USS New Jersey
+14,59.5,5.5,assets/13_intrepid_hangar_firefighters_25nov1944.jpg,zoom_in,0.35,0.45,
+15,65.0,3.5,assets/14_intrepid_hangar_wreckage_25nov1944.jpg,pan_left,0.6,0.55,
+16,68.5,4.5,assets/15_intrepid_burial_at_sea_26nov1944.jpg,hold,0.5,0.4,Burial at sea · 26 Nov 1944
+17,73.0,5.5,assets/05_yorktown_read_relax_1943.jpg,zoom_in,0.37,0.75,
+18,78.5,3.0,assets/09_intrepid_philippine_sea_nov1944.jpg,zoom_out,0.5,0.5,

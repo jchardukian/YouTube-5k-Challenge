@@ -1,0 +1,105 @@
+{
+ "tts": [
+  {
+   "name": "P4_01_cold",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Fifty-six hours into your flight to the Moon, there's a bang. Warning lights. Something is venting into space. You're about two hundred thousand miles from home. Can you survive?"
+  },
+  {
+   "name": "P4_02_quiet",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "An hour earlier, this was the quiet mission. Apollo 13, April 1970, the third attempt to land on the Moon. It felt so routine that the TV networks didn't even air the crew's broadcast live. Mission thirteen had lifted off at 13:13, Houston time. Nobody on board was superstitious. Yet.",
+   "previous_text": "Fifty-six hours into your flight to the Moon, there's a bang. Warning lights. Something is venting into space. You're about two hundred thousand miles from home. Can you survive?"
+  },
+  {
+   "name": "P4_03_bang_a",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Minutes after that broadcast, Mission Control asked Jack Swigert to stir the oxygen tanks, a routine chore. Then came the bang.",
+   "previous_text": "An hour earlier, this was the quiet mission. Apollo 13, April 1970, the third attempt to land on the Moon. It felt so routine that the TV networks didn't even air the crew's broadcast live. Mission thirteen had lifted off at 13:13, Houston time. Nobody on board was superstitious. Yet."
+  },
+  {
+   "name": "P4_04_bang_b",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Not \"we have a problem.\" That's the movie. One oxygen tank was gone, and the other was leaking. Without oxygen the fuel cells die, and without fuel cells there's no power and no water. The Moon landing is over. Now there's only one goal: get home.",
+   "previous_text": "Minutes after that broadcast, Mission Control asked Jack Swigert to stir the oxygen tanks, a routine chore. Then came the bang."
+  },
+  {
+   "name": "P4_05_lifeboat",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Attached to the spacecraft is the lunar module, Aquarius, built to keep two men alive for about two days. Now it has to keep three men alive for about four. The crew powers it up and shuts the command module down, saving its batteries for the trip through the atmosphere. They switch off almost everything, even the heaters. The cabin falls close to freezing, and water beads on the walls. Each man drinks about six ounces of water a day.",
+   "previous_text": "Not \"we have a problem.\" That's the movie. One oxygen tank was gone, and the other was leaking. Without oxygen the fuel cells die, and without fuel cells there's no power and no water. The Moon landing is over. Now there's only one goal: get home."
+  },
+  {
+   "name": "P4_06_air",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Then a new problem: the air. Every breath fills the cabin with carbon dioxide. The lunar module's filters are round, and the spare filters from the command module are square. So engineers on the ground build an adapter out of things the crew has on board: plastic bags, cardboard, hoses, and duct tape. They read the instructions up over the radio, step by step. It works.",
+   "previous_text": "Attached to the spacecraft is the lunar module, Aquarius, built to keep two men alive for about two days. Now it has to keep three men alive for about four. The crew powers it up and shuts the command module down, saving its batteries for the trip through the atmosphere. They switch off almost everything, even the heaters. The cabin falls close to freezing, and water beads on the walls. Each man drinks about six ounces of water a day."
+  },
+  {
+   "name": "P4_07_home",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "They can't just turn around. Instead, they swing around the far side of the Moon and let its gravity sling them back toward Earth, firing the lunar module's engine to speed up. Later, to fine-tune their aim, they steer by hand, keeping the edge of the Earth lined up in the window.",
+   "previous_text": "Then a new problem: the air. Every breath fills the cabin with carbon dioxide. The lunar module's filters are round, and the spare filters from the command module are square. So engineers on the ground build an adapter out of things the crew has on board: plastic bags, cardboard, hoses, and duct tape. They read the instructions up over the radio, step by step. It works."
+  },
+  {
+   "name": "P4_08_reentry",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "On the last day, the crew climbs back into the frozen command module and powers it up, with no guarantee it will work. They cast off Aquarius, their lifeboat. Then the heat of re-entry cuts off the radio. In Mission Control, nobody speaks. Then: parachutes. On April 17th, Apollo 13 splashes down in the Pacific. The crew had lost a combined thirty-one pounds, and Fred Haise was fighting an infection. But all three were home.",
+   "previous_text": "They can't just turn around. Instead, they swing around the far side of the Moon and let its gravity sling them back toward Earth, firing the lunar module's engine to speed up. Later, to fine-tune their aim, they steer by hand, keeping the edge of the Earth lined up in the window."
+  },
+  {
+   "name": "P4_09_close",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Apollo 13 never landed on the Moon. NASA called it a successful failure. Would you have trusted a duct-tape air filter with your life? Tell us in the comments.",
+   "previous_text": "On the last day, the crew climbs back into the frozen command module and powers it up, with no guarantee it will work. They cast off Aquarius, their lifeboat. Then the heat of re-entry cuts off the radio. In Mission Control, nobody speaks. Then: parachutes. On April 17th, Apollo 13 splashes down in the Pacific. The crew had lost a combined thirty-one pounds, and Fred Haise was fighting an infection. But all three were home."
+  },
+  {
+   "name": "P4_swigert",
+   "voice": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Okay, Houston... we've had a problem here.",
+   "settings": "crew"
+  },
+  {
+   "name": "SA1_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The most famous line in space history? Nobody actually said it. April 1970. Apollo 13 is two hundred thousand miles from Earth when an oxygen tank explodes. Astronaut Jack Swigert radios down: \"Okay, Houston, we've had a problem here.\" Jim Lovell repeats it: \"Houston, we've had a problem.\" Had, not have. The present tense came from the 1995 movie, because the real line wasn't dramatic enough. What really happened next was even more dramatic: three men, a broken spaceship, and four days to get home. Did you know the real quote?"
+  },
+  {
+   "name": "SA2_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Three astronauts were slowly being poisoned by their own breath. On Apollo 13, the lunar module's air filters were round. The spares were square. Carbon dioxide was building up in the cabin, and they had days to go. So engineers on the ground grabbed only what the crew had on board: plastic bags, cardboard, hoses, and duct tape. They built a working adapter, then read the instructions up over the radio, one step at a time. The astronauts built it in space, and the carbon dioxide levels dropped. Could you have built it?"
+  },
+  {
+   "name": "SA3_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "This spacecraft was built to keep two men alive for two days. On Apollo 13, it had to keep three alive for four. After an oxygen tank exploded, the command module was dying. So the crew moved into the lunar module, Aquarius, the craft meant to land on the Moon. They shut down nearly everything to save power. The cabin fell close to freezing. Water was rationed to about six ounces a day each. And it held. Aquarius brought all three men within reach of home. Would you have lasted four days in there?"
+  },
+  {
+   "name": "SA4_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Apollo 13 was crippled and heading away from Earth, so why didn't they just turn around? In space you can't simply hit the brakes. Turning around would have taken a huge engine burn, and the main engine sat right next to the damaged section. So they did something bolder: they kept going, swung around the far side of the Moon, and let its gravity throw them back toward Earth. Four days later, they splashed down in the Pacific. Would you have trusted the Moon to bring you home?"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "sfx_bang_alarm",
+   "seconds": 5.0,
+   "text": "a sharp muffled metallic bang inside a small spacecraft, then a master caution alarm beeping, hissing gas venting"
+  },
+  {
+   "name": "sfx_cabin_hum",
+   "seconds": 8.0,
+   "text": "quiet cold spacecraft cabin ambience, faint fans, soft electrical hum, distant radio static"
+  },
+  {
+   "name": "sfx_radio_static",
+   "seconds": 5.0,
+   "text": "radio static and crackle fading into silence, then a faint beep"
+  },
+  {
+   "name": "sfx_splashdown",
+   "seconds": 6.0,
+   "text": "parachutes snapping open, a capsule splashing into the ocean, waves, distant helicopter"
+  }
+ ]
+}

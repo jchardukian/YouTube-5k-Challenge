@@ -1,0 +1,100 @@
+{
+ "narration": {
+  "audio": "audio/SA_mix.wav",
+  "alignment": "audio/SA_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/HA.mp4",
+   "dur": 3.15
+  },
+  {
+   "clip": "clips/C1.mp4",
+   "x0": 0.62,
+   "static": true,
+   "dur": 3.738
+  },
+  {
+   "clip": "clips/I1.mp4",
+   "x0": 0.5,
+   "dur": 5.225,
+   "vf": "setpts=1.036*PTS"
+  },
+  {
+   "clip": "clips/I2.mp4",
+   "x0": 0.5,
+   "static": true,
+   "dur": 2.252
+  },
+  {
+   "clip": "clips/I4.mp4",
+   "x0": 0.55,
+   "dur": 2.386
+  },
+  {
+   "clip": "clips/I5.mp4",
+   "x0": 0.6,
+   "dur": 3.227
+  },
+  {
+   "clip": "prog/turning-v1-vertical.mp4",
+   "in": 4.0,
+   "dur": 8.487
+  },
+  {
+   "clip": "clips/C3.mp4",
+   "x0": 0.6,
+   "dur": 4.098,
+   "vf": "setpts=1.024*PTS"
+  },
+  {
+   "clip": "clips/I4.mp4",
+   "x0": 0.5,
+   "in": 2.0,
+   "dur": 2.821
+  },
+  {
+   "clip": "clips/C6.mp4",
+   "x0": 0.5,
+   "static": true,
+   "dur": 4.992
+  },
+  {
+   "clip": "prog/turning-v1-vertical-nocap.mp4",
+   "in": 9.0,
+   "dur": 3.379
+  },
+  {
+   "clip": "clips/E3.mp4",
+   "x0": 0.45,
+   "in": 1.5,
+   "dur": 1.762
+  },
+  {
+   "clip": "clips/E5.mp4",
+   "x0": 0.5,
+   "static": true,
+   "dur": 2.963
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_bell.mp3",
+   "t": 0.0,
+   "gain": 0.9
+  },
+  {
+   "file": "audio/sfx_telegraph.mp3",
+   "t": 18.131020000000003,
+   "gain": 0.6
+  },
+  {
+   "file": "audio/sfx_cries.mp3",
+   "t": 45.217020000000005,
+   "gain": 0.4
+  }
+ ],
+ "foley_prompt": "night at sea aboard a 1912 ocean liner: cold wind, creaking, a ship's bow cutting water, ice grinding on steel",
+ "music_seed": 52
+}

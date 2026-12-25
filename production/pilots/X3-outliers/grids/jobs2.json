@@ -1,0 +1,106 @@
+{
+ "jobs": [
+  {
+   "name": "gW2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X3-outliers/kf/W2.png",
+    "production/pilots/X3-outliers/kf/W3.png",
+    "production/pilots/X3-outliers/kf/W4.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1942-1944, the Polish II Corps in Iran and Italy; soldiers in 1940s British-pattern khaki uniforms; Wojtek is a large Syrian brown bear (a small cub in Iran). Keep every character, animal and place exactly as in the references. Panel 1 (top-left): the brown bear holding a plain brown glass bottle in his paws and drinking from it, soldiers laughing around a campfire. Panel 2 (top-right): a 1944 harbour: soldiers lead the big brown bear up a ship's gangway while a British officer checks papers on a clipboard. Panel 3 (bottom-left): an artillery gun firing on a rocky slope below the ruins of a hilltop monastery in Italy, 1944, smoke and dust. Panel 4 (bottom-right): close-up of a 1940s army truck door with a painted emblem of a bear carrying an artillery shell, soldiers walking past. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gY2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X3-outliers/kf/Y2.png",
+    "production/pilots/X3-outliers/kf/Y3.png",
+    "production/pilots/X3-outliers/kf/Y4.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1945 Japan; Tsutomu Yamaguchi is a Japanese engineer in his late twenties with short black hair, white short-sleeved shirt and dark trousers. Keep every character, animal and place exactly as in the references. Panel 1 (top-left): the bandaged engineer explaining with his hands to his older boss in a 1945 office, both serious. Panel 2 (top-right): wide shot of Nagasaki harbour with shipyard cranes as a second mushroom cloud rises over the hills. Panel 3 (bottom-left): the same man aged about ninety, in a dark suit, speaking calmly at a podium to a seated audience in a modern hall. Panel 4 (bottom-right): close-up of the same man as a very old man, looking out of a window, thoughtful. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gB2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X3-outliers/kf/B2.png",
+    "production/pilots/X3-outliers/kf/B3.png",
+    "production/pilots/X3-outliers/kf/B4.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1999, northern Norway in winter; Anna is a woman of 29 with blonde hair in a ponytail, red ski jacket. Keep every character, animal and place exactly as in the references. Panel 1 (top-left): a red rescue helicopter landing on snow beside a frozen stream, rescuers running with tools. Panel 2 (top-right): rescuers lifting the pale, motionless woman on a stretcher out of an ice hole, wrapping her in blankets. Panel 3 (bottom-left): a 1999 hospital operating room: doctors around the woman connected by tubes to a heart-lung machine, warm lights. Panel 4 (bottom-right): years later: the same woman, now in a white doctor's coat, walking down a bright hospital corridor, smiling. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gL2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X3-outliers/kf/L2.png",
+    "production/pilots/X3-outliers/kf/L3.png",
+    "production/pilots/X3-outliers/kf/L4.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 20 November 1980, Lake Peigneur, Louisiana: a shallow freshwater lake with a small wooded island and an oil drilling rig on a platform. Keep every character, animal and place exactly as in the references. Panel 1 (top-left): several river barges being pulled in a circle toward the centre of a giant whirlpool. Panel 2 (top-right): miners crowding into a mine-shaft elevator cage and rising toward daylight. Panel 3 (bottom-left): a tall muddy waterfall pouring from a canal into a drained lake bed. Panel 4 (bottom-right): muddy water where barges suddenly pop back up to the surface, bobbing. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gK2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.16,
+   "images": [
+    "production/pilots/X3-outliers/kf/K2.png",
+    "production/pilots/X3-outliers/kf/K3.png",
+    "production/pilots/X3-outliers/kf/K4.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1957, Moscow; Laika is a small mixed-breed stray dog, mostly white with brown-black patches over her eyes and ears. Keep every character, animal and place exactly as in the references. Panel 1 (top-left): night: a 1957 R-7 rocket lifting off from a snowy launch pad on a pillar of fire. Panel 2 (top-right): the cone-shaped Sputnik 2 spacecraft orbiting above the curve of the Earth. Panel 3 (bottom-left): a 1957 Soviet radio studio: an announcer speaking into a large microphone, serious. Panel 4 (bottom-right): an older scientist alone in a dim office, holding a black-and-white photo of the dog, regretful. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions and skin with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kK1b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X3-outliers/kf/K4.png",
+    "production/pilots/X3-outliers/kf/K3.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A single vertical 9:16 film frame: the same small white dog with brown-black patches (as in the references) in a harness, sitting alone inside a tiny, cramped, windowless 1957 spacecraft cabin lined with padded metal walls, small instrument lights and cables, dim greenish cabin light, the dog looking up. No windows or portholes. Realistic 3D CGI animation, like a high-end video game cinematic, dramatic cinematic lighting. No text, no labels, no logos.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}
