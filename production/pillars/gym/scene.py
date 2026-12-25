@@ -44,7 +44,7 @@ sc.cycles.use_denoising = True
 sc.cycles.max_bounces = 6
 sc.cycles.diffuse_bounces = 1
 sc.cycles.glossy_bounces = 2
-sc.cycles.transmission_bounces = 4
+sc.cycles.transmission_bounces = 3
 sc.cycles.transparent_max_bounces = 4
 sc.cycles.use_adaptive_sampling = True
 sc.cycles.adaptive_threshold = 0.03
@@ -61,7 +61,7 @@ world = bpy.data.worlds.new("w")
 sc.world = world
 world.use_nodes = True
 bg = world.node_tree.nodes["Background"]
-bg.inputs[0].default_value = (0.006, 0.01, 0.014, 1)
+bg.inputs[0].default_value = (0.012, 0.02, 0.026, 1)
 bg.inputs[1].default_value = 1.0
 
 
@@ -74,7 +74,7 @@ def mat(name, base=(0.5, 0.5, 0.5), metal=0.0, rough=0.4, emit=None, estr=0.0, t
     b.inputs["Roughness"].default_value = rough
     b.inputs["Transmission Weight"].default_value = trans
     b.inputs["IOR"].default_value = ior
-    if sss:
+    if sss and False:
         b.inputs["Subsurface Weight"].default_value = sss
         b.inputs["Subsurface Radius"].default_value = (1.0, 0.45, 0.3)
         b.inputs["Subsurface Scale"].default_value = 0.4
@@ -129,10 +129,10 @@ def set_curve(o, pts):
 # ---------------- shared materials ----------------
 M_EPI = mat("epi", (0.80, 0.50, 0.42), 0, 0.5, sss=0.35)
 M_DER = mat("der", (0.42, 0.15, 0.15), 0, 0.55, sss=0.25)
-M_GLASS = mat("glass", (0.92, 1.0, 0.95), 0, 0.04, trans=1.0, ior=1.45)
+M_GLASS = mat("glass", (0.92, 1.0, 0.95), 0, 0.08, trans=1.0, ior=1.33)
 M_TIP = mat("tip", (0.9, 1.0, 1.0), 0, 0.02, emit=(0.75, 1.0, 1.0), estr=1.5, trans=0.6)
-M_CORE = mat("core", (0.2, 1.0, 0.3), 0, 0.3, emit=(0.25, 1.0, 0.3), estr=1.2)
-M_TOX = mat("tox", (0.1, 1.0, 0.2), 0, 0.3, emit=(0.15, 1.0, 0.25), estr=4.0)
+M_CORE = mat("core", (0.2, 1.0, 0.3), 0, 0.3, emit=(0.25, 1.0, 0.3), estr=0.9)
+M_TOX = mat("tox", (0.1, 1.0, 0.2), 0, 0.3, emit=(0.15, 1.0, 0.25), estr=2.0)
 M_LEAF = mat("leaf", (0.10, 0.32, 0.08), 0, 0.45, sss=0.15)
 M_LEAFU = mat("leafu", (0.22, 0.45, 0.16), 0, 0.55, sss=0.15)
 
@@ -145,17 +145,16 @@ def nerve_material():
     b = nt.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (0.85, 0.62, 0.45, 1)
     b.inputs["Roughness"].default_value = 0.35
-    b.inputs["Subsurface Weight"].default_value = 0.3
     b.inputs["Emission Color"].default_value = (1.0, 0.12, 0.02, 1)
     tc = nt.nodes.new("ShaderNodeTexCoord")
     mp = nt.nodes.new("ShaderNodeMapping")
     wv = nt.nodes.new("ShaderNodeTexWave")
     wv.wave_type = "BANDS"
     wv.bands_direction = "X"
-    wv.inputs["Scale"].default_value = 0.35
+    wv.inputs["Scale"].default_value = 0.13
     wv.inputs["Distortion"].default_value = 0.0
     cr = nt.nodes.new("ShaderNodeValToRGB")
-    cr.color_ramp.elements[0].position = 0.35
+    cr.color_ramp.elements[0].position = 0.55
     cr.color_ramp.elements[1].position = 1.0
     mul = nt.nodes.new("ShaderNodeMath")
     mul.operation = "MULTIPLY"
@@ -184,7 +183,7 @@ def nerve_set(phase, pulse, base):
 # ---------------- hair mesh (glassy hollow needle, bulb base, bright silica tip) ----------------
 def make_hair(name, length=2.2, rbase=0.16, rbulb=0.30, with_core=True):
     parts = []
-    bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=rbase, radius2=0.012, depth=length, location=(0, 0, -length / 2))
+    bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=0.012, radius2=rbase, depth=length, location=(0, 0, -length / 2))
     shaft = active()
     shaft.data.materials.append(M_GLASS)
     parts.append(shaft)
@@ -194,7 +193,7 @@ def make_hair(name, length=2.2, rbase=0.16, rbulb=0.30, with_core=True):
     bulb.data.materials.append(M_GLASS)
     parts.append(bulb)
     if with_core:
-        bpy.ops.mesh.primitive_cone_add(vertices=12, radius1=rbase * 0.42, radius2=0.004, depth=length * 0.92,
+        bpy.ops.mesh.primitive_cone_add(vertices=12, radius1=0.004, radius2=rbase * 0.28, depth=length * 0.92,
                                         location=(0, 0, -length * 0.46))
         core = active()
         core.data.materials.append(M_CORE)
@@ -395,7 +394,7 @@ for i in range(3):
     start = np.stack([np.linspace(-3, 3, NP) * 1.0, 1.2 * np.sin(TT * (2 + i) + phase[0]),
                       2.2 * np.sin(TT * (1.5 + 0.5 * i) + phase[1])], 1)
     m = mat(f"mol{i}", MCOL[i], 0.1, 0.25, emit=MCOL[i], estr=0.6)
-    o = curve_obj(f"mol{i}", [tuple(p) for p in start], 0.07, m, extrude=0.32, res=2)
+    o = curve_obj(f"mol{i}", [tuple(p) for p in start], 0.07, m, extrude=0.42, res=2)
     o.location = (0, 0, 60 + MZ[i])
     MOLS.append((o, start, m))
     FOLD.append(o)
@@ -422,7 +421,7 @@ def fold_state(m, rot):
         pts = start * (1 - e) + TARGET * e
         set_curve(o, [tuple(p) for p in pts])
         o.rotation_euler = (0.25, 0, rot + i * 0.0)
-        emis(mm).default_value = 0.6 + 1.6 * e
+        emis(mm).default_value = 0.25 + 0.5 * e
     for i, a, b, c in bridges:
         o = MOLS[i][0]
         pts = MOLS[i][1] * (1 - e) + TARGET * e
@@ -534,72 +533,11 @@ def channel_state(opn, lid_try, wedge_in, flow, t):
             z = CZ + 5.0 + 1.6 * math.sin(6.28 * (s + p["r"]))
             x = p["x"] + 0.8 * math.sin(6.28 * s)
         p.location = (x, -0.6 + 0.4 * math.sin(p["ph"] * 9), z)
-    emis(M_CHBG).default_value = 0.35 * flow * (0.75 + 0.25 * math.sin(t * 5))
+    emis(M_CHBG).default_value = 0.10 * flow * (0.75 + 0.25 * math.sin(t * 5))
 
-# =========================================================================================
-# 5) PLANT: heart-shaped leaves on stems, dark rainforest, hairs on the leaves
-# =========================================================================================
 PL = []
 PZ = 220.0
-
-
-def heart_mesh(name, w=1.0):
-    th = np.linspace(0, 2 * math.pi, 120, endpoint=False)
-    x = 16 * np.sin(th) ** 3
-    y = 13 * np.cos(th) - 5 * np.cos(2 * th) - 2 * np.cos(3 * th) - np.cos(4 * th)
-    pts = np.stack([x, y], 1) / 16.0 * w
-    me = bpy.data.meshes.new(name)
-    verts = [(0.0, 0.0, 0.0)] + [(p[0], p[1], 0.0) for p in pts]
-    faces = [(0, i + 1, (i + 1) % len(pts) + 1) for i in range(len(pts))]
-    me.from_pydata(verts, [], faces)
-    o = link(bpy.data.objects.new(name, me))
-    md = o.modifiers.new("ss", "SUBSURF")
-    md.levels = 2
-    md.render_levels = 2
-    md2 = o.modifiers.new("so", "SOLIDIFY")
-    md2.thickness = 0.03
-    return o
-
-
-M_LEAF2 = mat("leaf2", (0.13, 0.40, 0.10), 0, 0.5, sss=0.2)
-M_STEM = mat("stem", (0.28, 0.38, 0.14), 0, 0.6)
-leaves = []
-for i in range(9):
-    a = i * 2.4
-    rr = 1.2 + 0.35 * i
-    o = heart_mesh(f"hl{i}", 2.2 + 0.25 * rng.uniform(-1, 1))
-    o.data.materials.append(M_LEAF2)
-    o.location = (rr * math.cos(a), rr * math.sin(a), PZ + 3.0 + 0.5 * i - 0.06 * i * i)
-    o.rotation_euler = (math.radians(rng.uniform(50, 75)), 0, a + math.pi / 2)
-    leaves.append(o)
-    PL.append(o)
-    stem = curve_obj(f"st{i}", [(0, 0, PZ - 4), (o.location.x * 0.4, o.location.y * 0.4, o.location.z - 2),
-                                tuple(o.location)], 0.07, M_STEM)
-    PL.append(stem)
-# fuzz: short hairs on leaf faces (instanced glass)
-HAIR_F = make_hair("hair_f", length=0.18, rbase=0.012, rbulb=0.02, with_core=False)
-HAIR_F.hide_render = True
-for o in leaves:
-    for j in range(70):
-        u, v = rng.uniform(-0.8, 0.8), rng.uniform(-0.6, 0.9)
-        h = link(bpy.data.objects.new("hf", HAIR_F.data))
-        h.parent = o
-        h.location = (u * 1.8, v * 1.8, 0.03)
-        h.rotation_euler = (math.pi + rng.uniform(-0.3, 0.3), rng.uniform(-0.3, 0.3), 0)
-        PL.append(h)
-# background foliage: dark, out-of-focus leaf silhouettes
-M_BGL = mat("bgl", (0.02, 0.07, 0.03), 0, 0.7)
-for i in range(40):
-    o = heart_mesh(f"bg{i}", rng.uniform(1.5, 4.0))
-    o.data.materials.append(M_BGL)
-    a = rng.uniform(0, 6.28)
-    rr = rng.uniform(9, 26)
-    o.location = (rr * math.cos(a), rr * math.sin(a) + 12, PZ + rng.uniform(-6, 12))
-    o.rotation_euler = (rng.uniform(0, 3), rng.uniform(0, 3), rng.uniform(0, 6))
-    PL.append(o)
-bpy.ops.mesh.primitive_plane_add(size=200, location=(0, 0, PZ - 4))
-active().data.materials.append(mat("soil", (0.03, 0.025, 0.015), 0, 0.95))
-PL.append(active())
+HAIR_F = HAIR  # plant scene removed (photo used instead)
 
 # ---------------- lights ----------------
 def area(name, loc, rot, size, energy, color=(1, 1, 1)):
@@ -647,16 +585,16 @@ CAMS = {
     "hook_b":   ((0.5, -7.2, -1.6), (0.3, 0.0, -2.0), 45, 4.0),
     "cut_wide": ((0.0, -24.0, 0.5), (0.0, 0.0, -1.8), 36, 8.0),
     "cut_mid":  ((0.8, -17.0, -0.6), (0.4, 0.0, -1.5), 38, 6.0),
-    "nerve_a":  ((-5.0, -8.0, -3.0), (-2.0, 0.0, -3.4), 34, 4.0),
-    "nerve_b":  ((3.0, -7.0, -3.2), (4.5, 0.0, -3.4), 34, 4.0),
+    "nerve_a":  ((-6.0, -12.5, -2.2), (-2.5, 0.0, -3.0), 34, 5.6),
+    "nerve_b":  ((3.0, -11.0, -2.4), (4.0, 0.0, -3.0), 34, 5.6),
     "surf_a":   ((-14.0, -24.0, -33.0), (0.0, 0.0, -39.5), 30, 2.8),
     "surf_b":   ((6.0, -10.0, -36.0), (10.0, 6.0, -39.6), 30, 2.8),
     "surf_c":   ((2.0, -4.0, -37.6), (3.0, 2.0, -39.3), 30, 2.2),
     "fold_a":   ((0.0, -36.0, 60.0), (0.0, 0.0, 60.0), 34, 22.0),
     "fold_b":   ((0.0, -31.0, 60.5), (0.0, 0.0, 60.0), 34, 22.0),
     "fold_c":   ((0.0, -15.0, 53.2), (0.0, 0.0, 52.8), 36, 16.0),
-    "ch_a":     ((0.0, -23.0, CZ + 3.5), (0.0, 0.0, CZ - 0.8), 32, 10.0),
-    "ch_b":     ((1.5, -16.0, CZ + 1.0), (0.5, 0.0, CZ - 1.2), 32, 10.0),
+    "ch_a":     ((0.0, -24.0, CZ + 2.0), (0.0, 0.0, CZ - 2.2), 32, 10.0),
+    "ch_b":     ((1.5, -19.0, CZ + 0.8), (0.8, 0.0, CZ - 2.2), 32, 10.0),
     "pl_in":    ((1.0, -6.0, PZ + 5.0), (0.8, 0.0, PZ + 3.6), 35, 2.8),
     "pl_out":   ((0.0, -20.0, PZ + 8.0), (0.0, 0.0, PZ + 3.0), 35, 5.6),
 }
@@ -699,6 +637,7 @@ ALL = sum(GROUPS.values(), [])
 
 for fi, sh, u, ts in frames:
     k = sh["kind"]
+    u = sh.get("u0", 0.0) + (sh.get("u1", 1.0) - sh.get("u0", 0.0)) * u
     overlay.append({"f": fi, "shot": sh["name"], "kind": k, "u": u, "ts": ts})
     if fi < lo or fi > hi or (fi - lo) % STEP:
         continue
