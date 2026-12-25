@@ -75,3 +75,8 @@ production/pillars/brach/frames/
 production/pillars/brach/out/
 production/pillars/brach/prev/
 production/pillars/brach_*.log
+production/pillars/gym/frames/
+production/pillars/gym/out/
+production/pillars/gym/prev/
+production/pillars/gym/photos/
+production/pillars/gym_*.log
