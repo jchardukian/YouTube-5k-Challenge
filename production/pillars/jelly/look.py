@@ -381,9 +381,9 @@ class Medusa:
         org = 1 + 0.05 * np.sin(7 * MU + 3 * MV * math.pi + 0.6 * t) + 0.03 * np.sin(13 * MU - 5 * MV * math.pi)
         prof = (np.sin(np.minimum(MV, 0.93) * math.pi) + 0.12 * MV) ** 0.6 * (1.05 - 0.55 * MV)
         k = 1 - 0.72 * ce
-        mr = 0.165 * s * prof * cross * org * (1 - 0.12 * p) * k
+        mr = 0.14 * s * prof * cross * org * (1 - 0.12 * p) * k
         top = (1 - ce) * H0 * 0.90 + ce * (Rc * 1.25)
-        mz = top - MV * 0.36 * s * k
+        mz = top - MV * 0.32 * s * k
         manu = np.stack([mr * np.cos(MU), mr * np.sin(MU), mz], -1).reshape(-1, 3)
         set_verts(self.manu, place(manu))
         # cyst tissue: fills the ball as the medusa reorganises
@@ -391,6 +391,7 @@ class Medusa:
         cr = Rc * 0.8 * (0.3 + 0.7 * grow) * (1 + 0.5 * cyst_spread) * (1 - 0.45 * cyst_shrink)
         lump = 1 + 0.06 * np.sin(5 * MU + 2 + 0.25 * t) * np.sin(3 * MV * math.pi) + 0.04 * np.cos(8 * MU - 1) * np.sin(MV * math.pi)
         cz = (np.cos(MV * math.pi) * (1 - 0.35 * cyst_spread) + 1.0) * cr * lump / (1 + 0.5 * cyst_spread) + (Rc - cr) * 0.15
+        cz = cz + (1 - grow) * max(0.0, top - 0.12 * s - cr)
         cyst = np.stack([cr * np.sin(MV * math.pi) * lump * np.cos(MU),
                          cr * np.sin(MV * math.pi) * lump * np.sin(MU), cz], -1).reshape(-1, 3)
         set_verts(self.cyst, place(cyst))
@@ -418,7 +419,7 @@ class Medusa:
             w = 0.09 * s * tt ** 1.2 * np.sin(7.0 * tt - t * 2.4 + self.phase[k])
             w2 = 0.07 * s * tt ** 1.3 * np.sin(5.0 * tt - t * 1.6 + 2 * self.phase[k]) + 0.10 * s * self.curl[k] * tt ** 2
             # flare out after a contraction, then trail
-            flare = (0.16 + 0.16 * p) * s * np.sin(tt * math.pi * 0.5) * (1 - 0.3 * tt)
+            flare = (0.30 + 0.18 * p) * s * np.sin(tt * math.pi * 0.5) * (1 - 0.15 * tt)
             perp = np.array([-math.sin(ang), math.cos(ang), 0.0])
             kk = (1 - ce)
             pts = (base[None, :] + out_dir[None, :] * ((flare + w) * kk)[:, None] + perp[None, :] * (w2 * kk)[:, None]
@@ -528,7 +529,7 @@ def area_light(name, loc, target, energy, size, color=(1, 1, 1)):
     return lo
 
 
-def core_material(name, dark=(0.25, 0.008, 0.003), mid=(0.8, 0.07, 0.012), hot=(1.0, 0.3, 0.05),
+def core_material(name, dark=(0.22, 0.004, 0.006), mid=(0.75, 0.025, 0.03), hot=(1.0, 0.18, 0.08),
                   strength=1.5, alpha=0.92, cells=0.08, contrast=0.5):
     """Glowing translucent organ: noise-varied red/orange emission, bright at the centre,
     see-through toward the silhouette (facing falloff) so it reads as a volume, not a sticker."""

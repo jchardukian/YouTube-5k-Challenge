@@ -280,7 +280,7 @@ def set_cam(eye, tgt, lens=70, fstop=0.6, focus_off=0.0):
 
 
 def shot_hook(t, u, sh):
-    c = 0.40 + 0.22 * u
+    c = 0.30 + 0.36 * u
     oz = GZ + 0.9 * (1 - c) ** 1.5
     med.update(t + 3.0, origin=(0, 0, oz), collapse=c, tilt=(0.25 * (1 - c), 0.05))
     tz = oz + 0.30
@@ -341,9 +341,9 @@ def shot_cells(t, u, sh):
     TISSUE.rotation_euler = (0.0, 0.0, 0.0)
     root = np.array(CELL_ROOT)
     a = -0.15 + 0.3 * u
-    d = 3.0 - 0.4 * ease(u)
-    tgt = root + np.array([0.0, -0.2, 0.1])
-    set_cam(tuple(tgt + np.array([d * math.sin(a), -d * math.cos(a), 0.35])), tuple(tgt), lens=70, fstop=1.0, focus_off=-0.35)
+    d = 5.2 - 0.9 * ease(u)
+    tgt = root + np.array([0.0, 0.0, 0.05])
+    set_cam(tuple(tgt + np.array([d * math.sin(a), -d * math.cos(a), 0.35])), tuple(tgt), lens=70, fstop=1.4, focus_off=-0.5)
     snow.update(t, tuple(root - np.array([0, 0, 1])))
     return {}
 
@@ -390,7 +390,7 @@ def shot_genome(t, u, sh):
 
 def shot_ending(t, u, sh):
     oz = GZ + 1.35 + 0.1 * u
-    gone = u > 0.52
+    gone = u > 0.48
     med.update(t + 11, origin=(0, 0, oz), collapse=0.0, tilt=(0.3, 0.1))
     med.hide(gone)
     med.cyst.hide_render = True
@@ -398,7 +398,7 @@ def shot_ending(t, u, sh):
     tz = oz + 0.15
     set_cam((0.2, -6.6 + 0.5 * u, tz + 0.6), (0, 0, tz), lens=70, fstop=0.3)
     # fish sweeps right->left between camera and medusa at u 0.35..0.65
-    q = (u - 0.33) / 0.34
+    q = (u - 0.36) / 0.24
     if 0 <= q <= 1:
         FISH.hide_render = False
         x = 3.4 - 6.8 * q

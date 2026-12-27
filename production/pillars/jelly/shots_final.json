@@ -1,0 +1,10 @@
+{"fps": 24, "whoosh_at": ["collapse", "genome"], "shots": [
+ {"name": "hook", "kind": "hook", "dur": 2.6, "title": "IT JUST AGED|BACKWARDS", "narr": [["S01", 0.15]]},
+ {"name": "swim", "kind": "swim", "dur": 6.8, "narr": [["S02", 0.1]]},
+ {"name": "collapse", "kind": "collapse", "dur": 6.0, "narr": [["S03", 0.1]]},
+ {"name": "polyp", "kind": "polyp", "dur": 6.3, "narr": [["S04", 0.1]]},
+ {"name": "cells", "kind": "cells", "dur": 6.3, "narr": [["S05", 0.1]]},
+ {"name": "colony", "kind": "colony", "dur": 5.2, "narr": [["S06", 0.1]]},
+ {"name": "genome", "kind": "genome", "dur": 7.2, "narr": [["S07", 0.1]]},
+ {"name": "ending", "kind": "ending", "dur": 8.4, "narr": [["S08", 0.1]]}
+]}
