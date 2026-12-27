@@ -241,7 +241,9 @@ def fish_mesh():
     body = np.where(V < 0.78, np.sin(np.clip(V / 0.78, 0, 1) * math.pi) ** 0.7, 0.0)
     tail = np.where(V >= 0.78, ((V - 0.78) / 0.22) ** 1.2, 0.0)
     ry = 0.16 * body + 0.02
-    rz = 0.32 * body + 0.30 * tail + 0.02
+    dors = 0.16 * np.exp(-((V - 0.38) / 0.09) ** 2) * (np.sin(U) > 0)
+    anal = 0.07 * np.exp(-((V - 0.6) / 0.06) ** 2) * (np.sin(U) < 0)
+    rz = 0.30 * body + dors + anal + 0.38 * tail + 0.02
     x = -V * 1.6
     y = ry * np.cos(U) * np.where(V >= 0.78, 0.15, 1.0)
     z = rz * np.sin(U)
@@ -310,7 +312,7 @@ def shot_collapse(t, u, sh):
     tz = GZ + 0.18 + 0.55 * (1 - c)
     a = 0.4 - 0.55 * u
     d = 5.6 - 2.2 * ease(u)
-    set_cam((d * math.sin(a), -d * math.cos(a), tz + 0.7 - 0.35 * u), (0, 0, tz), lens=70, fstop=0.8)
+    set_cam((d * math.sin(a), -d * math.cos(a), tz + 0.7 + 0.25 * u), (0, 0, tz), lens=70, fstop=0.8)
     snow.update(t, (0, 0, GZ))
     return {"collapse": c}
 
@@ -328,7 +330,7 @@ def shot_polyp(t, u, sh):
     tz = GZ + 0.18 + 0.12 * u
     a = -0.6 + 0.6 * u
     d = 3.3 - 0.3 * u
-    set_cam((d * math.sin(a), -d * math.cos(a), GZ + 0.6), (0, 0, tz), lens=70, fstop=0.9)
+    set_cam((d * math.sin(a), -d * math.cos(a), GZ + 0.95 - 0.1 * u), (0, 0, tz), lens=70, fstop=0.9)
     snow.update(t, (0, 0, GZ))
     return {"days": u}
 
@@ -370,10 +372,10 @@ def shot_colony(t, u, sh):
         rise = 0.28 * 0.85 + 0.12 + 0.9 * ease(q) * q
         b.update(t + k, origin=(base[0] + 0.05 * math.sin(t + k), base[1], base[2] + rise),
                  collapse=0.0, tilt=(0.2, 0.1 * k), tent_len=min(1.0, q * 3))
-    tz = GZ + 0.25 + 0.35 * u
+    tz = GZ + 0.22 + 0.38 * u
     a = 0.25 - 0.3 * u
-    d = 3.6
-    set_cam((d * math.sin(a), -d * math.cos(a), GZ + 0.7 + 0.3 * u), (0.1, 0.2, tz), lens=70, fstop=0.7)
+    d = 3.5
+    set_cam((d * math.sin(a), -d * math.cos(a), GZ + 1.15 + 0.2 * u), (0.1, 0.2, tz), lens=70, fstop=0.7)
     snow.update(t, (0, 0, GZ))
     return {}
 
@@ -390,7 +392,7 @@ def shot_genome(t, u, sh):
 
 def shot_ending(t, u, sh):
     oz = GZ + 1.35 + 0.1 * u
-    gone = u > 0.48
+    gone = u > 0.52
     med.update(t + 11, origin=(0, 0, oz), collapse=0.0, tilt=(0.3, 0.1))
     med.hide(gone)
     med.cyst.hide_render = True
@@ -401,10 +403,10 @@ def shot_ending(t, u, sh):
     q = (u - 0.36) / 0.24
     if 0 <= q <= 1:
         FISH.hide_render = False
-        x = 3.4 - 6.8 * q
-        FISH.location = (x, -2.6, tz + 0.05 - 0.1 * q)
+        x = 4.2 - 8.4 * q
+        FISH.location = (x, -2.6, tz + 0.30 - 0.06 * q)
         FISH.rotation_euler = (0.0, 0.05, math.pi + 0.08 * math.sin(q * 6))
-        FISH.scale = (1.3, 1.3, 1.3)
+        FISH.scale = (1.9, 1.9, 2.3)
     snow.update(t, (0, 0, GZ + 0.5))
     return {"gone": gone}
 

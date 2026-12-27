@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 shots_path, fdir, odir = sys.argv[1:4]
 opt = {sys.argv[i][2:]: sys.argv[i + 1] for i in range(4, len(sys.argv) - 1, 2)}
 STEP = int(opt.get("step", 1))
+FRANGE = [int(x) for x in opt["frames"].split("-")] if opt.get("frames") else None
 cfg = json.load(open(shots_path))
 ov = json.load(open(os.path.join(fdir, "overlay.json")))
 FPS = ov["fps"]
@@ -69,16 +70,16 @@ STAGES = ["MEDUSA", "CYST", "POLYP"]
 def tracker(d, stage_f, a=1.0, reverse_arrow=True):
     """Life-cycle tracker at the top: MEDUSA -> CYST -> POLYP, current stage highlighted."""
     y = 200
-    xs = [230, 540, 850]
+    xs = [205, 540, 875]
     d.rounded_rectangle((70, y - 72, 1010, y + 72), 36, fill=(6, 9, 18, int(175 * a)), outline=(255, 255, 255, int(40 * a)), width=2)
     for i in range(2):
-        x0, x1 = xs[i] + 105, xs[i + 1] - 105
+        x0, x1 = xs[i] + 128, xs[i + 1] - 118
         d.line((x0, y, x1, y), fill=(255, 255, 255, int(110 * a)), width=4)
         d.polygon([(x1, y), (x1 - 16, y - 10), (x1 - 16, y + 10)], fill=(255, 255, 255, int(140 * a)))
     for i, nm in enumerate(STAGES):
         on = max(0.0, 1 - abs(stage_f - i))
         col = tuple(int(c0 + (c1 - c0) * on) for c0, c1 in zip((150, 160, 180), GOLD))
-        d.text((xs[i], y), nm, font=F("Black", 52 if on > 0.5 else 46), fill=(*col, int(255 * a)), anchor="mm")
+        d.text((xs[i], y), nm, font=F("Black", 48 if on > 0.5 else 42), fill=(*col, int(255 * a)), anchor="mm")
 
 
 def genome_card(d, ts, a):
@@ -91,17 +92,17 @@ def genome_card(d, ts, a):
         y = 545 + k * 165
         d.text((120, y - 30), nm, font=F("BoldItalic", 46), fill=(255, 255, 255, int(255 * a)), anchor="lm")
         d.text((120, y + 18), sub, font=F("Medium", 32), fill=(190, 198, 215, int(230 * a)), anchor="lm")
-        x = 520
+        x = 486
         for j in range(n):
             col = (120, 140, 170)
             if j in (2, 5, 7):
                 col = TEAL
-            d.rounded_rectangle((x, y - 26, x + 34, y + 26), 7, fill=(*col, int(235 * a)))
-            x += 42
+            d.rounded_rectangle((x, y - 26, x + 30, y + 26), 7, fill=(*col, int(235 * a)))
+            x += 37
             if extra and j in (2, 5, 7):
                 b = fade(ts, 0.9 + 0.35 * [2, 5, 7].index(j), 0.3) * a
-                d.rounded_rectangle((x, y - 26, x + 34, y + 26), 7, fill=(*TEAL, int(255 * b)), outline=(255, 255, 255, int(200 * b)), width=3)
-                x += 42 * b
+                d.rounded_rectangle((x, y - 26, x + 30, y + 26), 7, fill=(*TEAL, int(255 * b)), outline=(255, 255, 255, int(200 * b)), width=3)
+                x += 37 * b
     b = fade(ts, 2.2) * a
     d.text((540, 860), "Extra copies of DNA-repair & protection genes", font=F("Bold", 40), fill=(*TEAL, int(255 * b)), anchor="mm")
     d.text((540, 960), "Pascual-Torner et al., PNAS (2022)", font=F("Medium", 32), fill=(215, 220, 232, int(220 * a)), anchor="mm",
@@ -115,7 +116,7 @@ for s in cfg["shots"]:
 
 for fr in ov["frames"]:
     fi = fr["f"]
-    if fi % STEP:
+    if fi % STEP or (FRANGE and not (FRANGE[0] <= fi <= FRANGE[1])):
         continue
     src = os.path.join(fdir, f"f_{fi:04d}.png")
     if not os.path.exists(src):
@@ -141,7 +142,7 @@ for fr in ov["frames"]:
         tracker(d, min(1.0, fr.get("collapse", 0.0) * 1.1), a)
     if k == "polyp":
         a = 1.0
-        tracker(d, 1.0 + min(1.0, max(0.0, (fr.get("days", 0.0) - 0.25) / 0.5)), a)
+        tracker(d, 1.0 + min(1.0, max(0.0, (fr.get("days", 0.0) - 0.08) / 0.3)), a)
         small_tag(d, "timeline sped up", fade(ts, 0.5), xy=(540, 320), anchor="mm")
     if k == "cells":
         small_tag(d, "illustration", 1.0)

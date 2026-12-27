@@ -389,7 +389,7 @@ class Medusa:
         # cyst tissue: fills the ball as the medusa reorganises
         grow = float(np.clip((ce - 0.45) / 0.5, 0, 1))
         cr = Rc * 0.8 * (0.3 + 0.7 * grow) * (1 + 0.5 * cyst_spread) * (1 - 0.45 * cyst_shrink)
-        lump = 1 + 0.06 * np.sin(5 * MU + 2 + 0.25 * t) * np.sin(3 * MV * math.pi) + 0.04 * np.cos(8 * MU - 1) * np.sin(MV * math.pi)
+        lump = 1 + 0.035 * np.sin(5 * MU + 2 + 0.25 * t) * np.sin(3 * MV * math.pi) + 0.02 * np.cos(3 * MU - 1) * np.sin(MV * math.pi)
         cz = (np.cos(MV * math.pi) * (1 - 0.35 * cyst_spread) + 1.0) * cr * lump / (1 + 0.5 * cyst_spread) + (Rc - cr) * 0.15
         cz = cz + (1 - grow) * max(0.0, top - 0.12 * s - cr)
         cyst = np.stack([cr * np.sin(MV * math.pi) * lump * np.cos(MU),
@@ -647,8 +647,8 @@ def make_mats():
     gel, gel_rim, _ = gel_material("gel")
     gel_in, _, _ = gel_material("gel_in", rim=(0.5, 0.75, 1.0), rim_str=1.1, body_str=0.0)
     manu, manu_st, _ = core_material("manu")
-    cyst, _, cyst_al = core_material("cyst", dark=(0.2, 0.02, 0.01), mid=(0.85, 0.18, 0.05),
-                                     hot=(1.0, 0.5, 0.2), strength=0.9, alpha=0.65, cells=0.1, contrast=0.45)
+    cyst, _, cyst_al = core_material("cyst", dark=(0.22, 0.02, 0.008), mid=(0.85, 0.17, 0.04),
+                                     hot=(1.0, 0.42, 0.12), strength=0.65, alpha=0.7, cells=0.05, contrast=0.3)
     canal, _, _ = glow_material("canal", (0.9, 0.7, 0.6), 0.5, alpha=0.16)
     bulb, _, _ = glow_material("bulb", (1.0, 0.75, 0.55), 1.6, alpha=0.8)
     tent, _, _ = glow_material("tent", (0.85, 0.93, 1.0), 0.8, alpha=0.4)
