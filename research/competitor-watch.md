@@ -111,3 +111,40 @@ Sources: [research/2026-12-21-trend-watch.md](2026-12-21-trend-watch.md) (watchl
 - **Saturation:** the plain "X to scale" Short is now mass-produced. Ocean dives, structures, canyons, ships, tsunamis and lakes each had about 12–25 copies in 14 days. "Hottest things" went from about 5 copies on Dec 19 to 15+ on Dec 21. What separates hits from copies in that lane is the angle (a viewer-centered open loop, a physical test, a paradox), not the topic.
 - **Rising strands:** "your body does X" mechanisms; "what happens if" physics; ranked comparisons with one physical test ("which bite can crush a car?", which fails our freshness check); seasonal tie-ins in the week before a holiday.
 - **Caveats:** single-run lower-bound counts, logged-out search, survivorship bias (we only see the winners), and inference from frame 0 rather than full viewing.
+
+## 2026-12-28 (weekly review; extends research/2026-12-25-trend-watch.md and research/2026-12-27-trend-watch.md)
+Observed 2026-12-28, about 19:30–20:00 UTC. Read-only and logged out. Sources:
+- public `/@channel/shorts` tabs (titles and order only; the view text didn't load this run);
+- logged-out YouTube search with the Shorts filter (relevance order, lower bounds);
+- vidIQ `get_videos_by_ids` on 43 competitor IDs, for exact views, UTC publish times and durations (5 credits, paid from the free daily claim).
+Nothing was watched or downloaded. Structure notes come from titles, descriptions and length. Ages are measured to about 19:45 UTC.
+
+### Watchlist (9 channels)
+| Channel | New since Dec 27 (exact views, vidIQ) | Read |
+|---|---|---|
+| **Zack D. Films** | 8 Shorts in ~30 h. "What If Every Dead Person Came Back?" 2,880,614 (Dec 27, 46 s); "The Thief Who Reported A Theft" 2,555,879; "The World's Narrowest Drivable Car" 2,253,021; **"How This Hidden Magnetic Lock Works" 2,143,595 at ~24 h (27 s)**; "Olympian Halts Race To Save Sailors" 1,033,542; today's three at 0.07–0.87M after 1–6 h | His normal level. The mechanism Short ("How This … Works") keeps pace with his story Shorts again. Still ~4 a day. |
+| **Abhupfilms** | "How nature Built the Emperor Penguin" 132,439 (Dec 26, 96 s); "How Do You Build a Hummingbird?" 1,662 at ~13 h (100 s). The grizzly is now 2,016,645, the woodpecker 10,894,575 | **The template is cooling on its own channel**: two follow-ups after the grizzly are far below it. One Shorts search for "how nature built" returned about 20 same-template titles from other channels (octopus, owl, horse, mantis shrimp, giraffe…). It is already being farmed. |
+| **Deep Cut Explained** | 7 since Dec 26. "How Do Spiders Build Their Webs?" 141,294 at ~17 h; "How Is Caffeine Removed From Coffee?" 108,762 at ~21 h; "Why Do Traffic Jams Happen for No Reason?" 71,594; "Where Does Your Oxygen Come From on an Airplane?" 38,622; igloos 22,168; "Why Don't You Bite Your Tongue…?" 10,117; Taipei 101 damper 3,388 at 5 h. All 69–82 s | The 3D process-explainer format holds a steady 0.1M floor on a small channel; nothing near Dec 22's 1.7M desalination Short. **Nature and everyday process** beat the body question this time. |
+| **Hoodie Guy** | "How Cats Domesticated Humans..." 7,742,080 at ~2 days (84 s) | One upload a week, nearly every one a hit. Presenter plus cartoon, humour-led. |
+| **CL_Animationz** | "How does a star sound on Jupiter?" 315,113 at ~8 h (16 s, same star, different gravity); "When does the ramp become a circle?" 182,206; three others 25–54K | **A partial recovery** from last week's collapse came from a new variable (gravity, with sound), not another shape variant. That supports "one sim per concept". |
+| **Lineheart Studios** | "How You Get WATER Out of Your EAR" 99,903 (Dec 26, 30 s); a sticky ear-cleaning tool 36,787; **Leaning Tower of Pisa 20,475** (Dec 25); Santa in daylight 8,739; an electric ear cleaner 4,276 at 3 h | The wrinkled-fingers 4M hit didn't repeat. Its Pisa Short (20K) is well ahead of ours, but it's one of its weaker uploads too. |
+| **Science Buddy** (added) | "You Can't Drink Through a Straw as Tall as a Skyscraper" now 2,158,547 (Dec 22). The follow-ups: "Melt All the Ice on Earth…" 6,552; a lunch roller coaster 4,206; one-wire bulb 2,879; lava wall 2,170 | **One paradox Short broke out on a 6.5K channel; its non-paradox kids' Shorts stay at 2–7K.** The difference is the impossible claim on frame 0, not the art. |
+| **Get Knowledged Raw** (added) | Ice bullet now 1,111,911 (Dec 25). Since then: pelican pouch 23,895 at ~11 h (33 s); NEAT/"Why Your Friend Never Gains Weight" 2,889; mosquito POV 2,321; mosquito picks 1,205; Tesla machine 621 | Five uploads in one day, all small. A sourced description doesn't carry a weak question. The ice bullet's "what would it take" escalation is the format that worked. |
+| **Low Poly / The Hidden Comet / One Wild Story** | Not re-read this run (no new outliers on Dec 27) | Carried forward from Dec 27. |
+
+### What changed this week
+1. **The paradox claim keeps winning on cheap art, and the same holds on our own channel.** Science Buddy (straw) and Get Knowledged (ice bullet) each have one 1M+ Short next to siblings at 1–7K. The only difference is an impossible-sounding claim on frame 0. Our own data agrees (qualitative): the brachistochrone Short ("the straight line loses") and the Apollo "couldn't just turn around" Short beat their siblings by a wide margin.
+2. **Hot templates get farmed within days and then stall, even on the channel that started them.** "How Nature Built" has about 20 copies, and Abhupfilms' own last two uploads are at 1.7K and 132K. CL_Animationz recovered only with a new variable. Copying a template is not a plan. Copying the *question type* (a paradox, a "what would it take") is.
+3. **Process explainers have a reliable ~0.1M floor at 70–80 s on a small channel** (Deep Cut). That's a lower-variance alternative to hunting outliers. It needs a strong stylised 3D look, which is our Blender lane.
+4. **Brachistochrone saturation:** a Shorts search for it returned 25+ titles, one with exactly our title (another channel, Dec 11, ~2.6K). The topic is old and crowded, so the early lift on ours is probably the sim plus the paradox hook, not freshness. **Don't make a second brachistochrone Short.**
+
+### Moves worth trying (for the plan; none started)
+- **A paradox claim as the title and frame-0 caption on every new Short** ("The straight line loses", "You can't drink through this straw"). It costs nothing and fits our $0 Blender lane.
+- **A "what would it take" escalation** for physics (ice bullet): sourced, honest labels ("this is a could"), 3–4 escalation steps. It fits proposal A (fired vs dropped bullet).
+- **Sound as a variable in a sim** (CL_Animationz's Jupiter star): sounds driven by the physics are free in Blender and add rewatch value. Test it once in the next physics sim.
+- **Not worth copying:** the "How Nature Built X" title template (farmed), the kids'-science framing, and 5-a-day volume at low quality (Get Knowledged's five same-day Shorts were all small).
+
+### Caveats
+- **Survivorship bias:** channels were picked because they had hits. Most of each channel's own uploads sit far below its hits, and that base rate is the useful number.
+- **Young counts:** many counts are under 24 h old and will grow. Search results are relevance samples, so template and copy counts are lower bounds.
+- **Not observed:** subscriber counts weren't read this run (the header text didn't load logged out). Retention and swipe rates can't be seen for other channels.

@@ -171,3 +171,16 @@ The repeated transition whoosh is annoying. At most 2 whooshes per Short (the fi
 - **The 3D engine needs an angle, not just a topic:** plain "X to scale" lists are saturated. Use a viewer-centered open loop ("wait until you see where you are"), a physical test, or a paradox question on frame 0.
 - **Keep pull-back finales short:** at most about 6 s on a static wide shot. Use the remaining time for a moving reveal or the loop line.
 - **Seasonal tie-in:** in the week before a holiday, a holiday frame on a science fact is a $0 option (Hoodie Guy, Dec 19).
+
+## Additions from the 2026-12-28 weekly review
+Evidence (qualitative): the brachistochrone Short and the Apollo "couldn't just turn around" Short far outran their siblings, while the plain mountains to-scale Short is our weakest science Short. Frame sheets of MTN1, BRACH1, GYM1 and JELLY1 were checked (reviews/2026-12-28-weekly.md).
+- **Paradox claim first (blocking for new Shorts):** the title and the frame-0 caption state an outcome that sounds wrong or impossible ("The straight line loses", "It just aged backwards"). A topic name alone ("Tallest mountains, to scale") fails. For physics, prefer a "what would it take" escalation with honest labels ("this is a could").
+- **No dead frames (blocking):** every shot shows a recognisable subject at phone size. Flag any near-empty, near-black or abstract-only shot over about 1.5 s. Check by eye on a brightened frame strip, since freezedetect doesn't catch it. **The punchline and the last 3 s must show the subject.** An implied action (e.g., a predator) must read clearly in at least 3 frames at phone size.
+- **Quality bar for the Blender engine (owner: "high quality and credible, not computer-generated cheap-looking"):**
+  - no untextured grey boxes, flat 2D line diagrams on empty backgrounds, or abstract squiggles standing in for real objects;
+  - build diagrams into the scene (e.g., a 3D wheel rolling along the actual track to trace the cycloid);
+  - show molecules as recognisable structures, or leave them out;
+  - **retire the pillar-and-photo look** (MTN1) for new Shorts.
+- **Context beats keep new motion on screen:** a history or name beat after the payoff (e.g., "In 1696…") gets new footage or a new variable, not a replay of the shot just seen, and stays under about 5 s.
+- **One sim per concept:** after a physics sim works, the next one is a different concept, not a variant (CL_Animationz collapsed on variants and recovered only with a new variable). No second brachistochrone.
+- **Scheduling:** at most 2 uploads a day. A flagship science Short gets its day's prime slot with no other upload within about 3 h. (The owner decides any queue change; this applies to new scheduling.)

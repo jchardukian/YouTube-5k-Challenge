@@ -260,3 +260,10 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
   (Pompeii casts, Apollo 13 quote, LM lifeboat, Mariana, Mariana life, Titanic violin). Replacements uploaded at the same
   times (slugs *-h); old versions set private; TikTok posts re-pointed. Duct-tape recut rejected (smiling faces under
   "being poisoned"), original kept. Cost ≈ $0.25 foley. Script: production/hookfix/recut_hooks.py.
+
+## 2026-12-28: weekly review (Claude)
+- **Review:** [reviews/2026-12-28-weekly.md](reviews/2026-12-28-weekly.md). Competitor section appended to research/competitor-watch.md; experiment verdicts in experiments/E-competitor-learnings.md; playbook additions in production/playbook/hooks-and-thumbnails.md (paradox claim first, no dead frames, quality bar for the engine, 2 uploads a day max).
+- **Findings:** MTN1 flopped at 7 d. BRACH1 had the fastest start on the channel (early read; judge at 72 h, Dec 30 20:00Z). The physics-framed Apollo turnaround Short beat its Apollo siblings. History stays far below science.
+- **Next:** GYM1 (Dec 29 20:00Z) and JELLY1 (Dec 31 20:00Z) are scheduled. Then judge BRACH1 at 72 h. If it holds, start proposal A (fired vs dropped bullet) after re-running the gates.
+- **Owner:** Studio screenshots (BRACH1, MTN1, Apollo turnaround, GYM1) and a decision on the queue recommendation. Claude did not change the queue.
+- **Spend:** $0 this week.
