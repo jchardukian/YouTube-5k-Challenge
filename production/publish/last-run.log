@@ -1,4 +1,4 @@
-2026-12-29T02:55:57.915Z
+2026-12-29T12:35:31.832Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -87,6 +87,8 @@ skip mtn1-short: already uploaded (hY2iXR5K9Gs)
 skip brach1-short: already uploaded (LYtbcJrHmWc)
 skip gym1-short: already uploaded (X-xv2BQPKsQ)
 skip jelly1-short: already uploaded (zNz7PLVH_6I)
+ok manch1-short: https://youtu.be/0Lr0-Elw8lQ publishes 2027-01-01T20:00:00Z
+
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
 skip op titanic-v1-unschedule-2026-12-05: done
@@ -189,13 +191,13 @@ skip op x4-m5-pitchdrop-whoosh-replaced: done
 skip op x4-m9-balloonfest-whoosh-replaced: done
 skip op x4-m10-kola-whoosh-replaced: done
 skip op x6-n3-radiumgirls-whoosh-replaced: done
-ok op p3-sp3-admiral-hold-2026-12-29: updated https://youtu.be/yE9mCoK2Dvg -> private (no scheduled publish)
-ok op x1-sx1-herculaneum-hold-2026-12-29: updated https://youtu.be/3p8CP2rhrEE -> private (no scheduled publish)
-ok op x1-sx2-violin-h-hold-2026-12-29: updated https://youtu.be/-2yDr6gkL6Y -> private (no scheduled publish)
-ok op x4-m6-beerflood-nw-hold-2026-12-29: updated https://youtu.be/3WzkwgDlT3E -> private (no scheduled publish)
-ok op x4-m9-balloonfest-nw-hold-2026-12-29: updated https://youtu.be/9TeF3mw-MOw -> private (no scheduled publish)
-ok op p2-sm-mariana-h-to-2026-12-30T16: updated https://youtu.be/V06uoJHTbwU -> private publishes 2026-12-30T16:00:00Z
-ok op x1-sx3-marianalife-h-to-2027-01-01T16: updated https://youtu.be/zoCj3nqQ8tM -> private publishes 2027-01-01T16:00:00Z
-ok op deep1-long-to-2027-01-02T23: updated https://youtu.be/lM2ukhGiKbA -> private publishes 2027-01-02T23:00:00Z
-ok op x4-m8-dancingplague-nw-to-2027-01-07T18: updated https://youtu.be/ir55-PSml8g -> private publishes 2027-01-07T18:00:00Z
-ok op x6-n3-radiumgirls-nw-to-2027-01-08T18: updated https://youtu.be/Vct8GqMXjG8 -> private publishes 2027-01-08T18:00:00Z
+skip op p3-sp3-admiral-hold-2026-12-29: done
+skip op x1-sx1-herculaneum-hold-2026-12-29: done
+skip op x1-sx2-violin-h-hold-2026-12-29: done
+skip op x4-m6-beerflood-nw-hold-2026-12-29: done
+skip op x4-m9-balloonfest-nw-hold-2026-12-29: done
+skip op p2-sm-mariana-h-to-2026-12-30T16: done
+skip op x1-sx3-marianalife-h-to-2027-01-01T16: done
+skip op deep1-long-to-2027-01-02T23: done
+skip op x4-m8-dancingplague-nw-to-2027-01-07T18: done
+skip op x6-n3-radiumgirls-nw-to-2027-01-08T18: done
