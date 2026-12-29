@@ -1,4 +1,4 @@
-2026-12-27T22:04:41.516Z
+2026-12-29T02:55:57.915Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -189,3 +189,13 @@ skip op x4-m5-pitchdrop-whoosh-replaced: done
 skip op x4-m9-balloonfest-whoosh-replaced: done
 skip op x4-m10-kola-whoosh-replaced: done
 skip op x6-n3-radiumgirls-whoosh-replaced: done
+ok op p3-sp3-admiral-hold-2026-12-29: updated https://youtu.be/yE9mCoK2Dvg -> private (no scheduled publish)
+ok op x1-sx1-herculaneum-hold-2026-12-29: updated https://youtu.be/3p8CP2rhrEE -> private (no scheduled publish)
+ok op x1-sx2-violin-h-hold-2026-12-29: updated https://youtu.be/-2yDr6gkL6Y -> private (no scheduled publish)
+ok op x4-m6-beerflood-nw-hold-2026-12-29: updated https://youtu.be/3WzkwgDlT3E -> private (no scheduled publish)
+ok op x4-m9-balloonfest-nw-hold-2026-12-29: updated https://youtu.be/9TeF3mw-MOw -> private (no scheduled publish)
+ok op p2-sm-mariana-h-to-2026-12-30T16: updated https://youtu.be/V06uoJHTbwU -> private publishes 2026-12-30T16:00:00Z
+ok op x1-sx3-marianalife-h-to-2027-01-01T16: updated https://youtu.be/zoCj3nqQ8tM -> private publishes 2027-01-01T16:00:00Z
+ok op deep1-long-to-2027-01-02T23: updated https://youtu.be/lM2ukhGiKbA -> private publishes 2027-01-02T23:00:00Z
+ok op x4-m8-dancingplague-nw-to-2027-01-07T18: updated https://youtu.be/ir55-PSml8g -> private publishes 2027-01-07T18:00:00Z
+ok op x6-n3-radiumgirls-nw-to-2027-01-08T18: updated https://youtu.be/Vct8GqMXjG8 -> private publishes 2027-01-08T18:00:00Z
