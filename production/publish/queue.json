@@ -282,11 +282,11 @@
   },
   {
    "slug": "p2-sm-mariana-h",
-   "publish_at": "2026-12-29T18:00:00Z"
+   "publish_at": "2026-12-30T16:00:00Z"
   },
   {
    "slug": "x1-sx3-marianalife-h",
-   "publish_at": "2026-12-31T16:00:00Z"
+   "publish_at": "2027-01-01T16:00:00Z"
   },
   {
    "slug": "x1-sx2-violin-h",
@@ -320,7 +320,7 @@
   },
   {
    "slug": "deep1-long",
-   "publish_at": "2026-12-29T23:00:00Z"
+   "publish_at": "2027-01-02T23:00:00Z"
   },
   {
    "slug": "x3-sy1-yamaguchi-nw",
@@ -368,7 +368,7 @@
   },
   {
    "slug": "x4-m8-dancingplague-nw",
-   "publish_at": "2027-01-02T18:00:00Z"
+   "publish_at": "2027-01-07T18:00:00Z"
   },
   {
    "slug": "x6-n2-lakenyos-nw",
@@ -392,7 +392,7 @@
   },
   {
    "slug": "x6-n3-radiumgirls-nw",
-   "publish_at": "2027-01-06T18:00:00Z"
+   "publish_at": "2027-01-08T18:00:00Z"
   },
   {
    "slug": "x8-q4-zeer",
@@ -1161,6 +1161,61 @@
    "requires": [
     "x6-n3-radiumgirls-nw"
    ]
+  },
+  {
+   "op": "p3-sp3-admiral-hold-2026-12-29",
+   "slug": "p3-sp3-admiral",
+   "privacy": "private",
+   "clear_schedule": true
+  },
+  {
+   "op": "x1-sx1-herculaneum-hold-2026-12-29",
+   "slug": "x1-sx1-herculaneum",
+   "privacy": "private",
+   "clear_schedule": true
+  },
+  {
+   "op": "x1-sx2-violin-h-hold-2026-12-29",
+   "slug": "x1-sx2-violin-h",
+   "privacy": "private",
+   "clear_schedule": true
+  },
+  {
+   "op": "x4-m6-beerflood-nw-hold-2026-12-29",
+   "slug": "x4-m6-beerflood-nw",
+   "privacy": "private",
+   "clear_schedule": true
+  },
+  {
+   "op": "x4-m9-balloonfest-nw-hold-2026-12-29",
+   "slug": "x4-m9-balloonfest-nw",
+   "privacy": "private",
+   "clear_schedule": true
+  },
+  {
+   "op": "p2-sm-mariana-h-to-2026-12-30T16",
+   "slug": "p2-sm-mariana-h",
+   "publish_at": "2026-12-30T16:00:00Z"
+  },
+  {
+   "op": "x1-sx3-marianalife-h-to-2027-01-01T16",
+   "slug": "x1-sx3-marianalife-h",
+   "publish_at": "2027-01-01T16:00:00Z"
+  },
+  {
+   "op": "deep1-long-to-2027-01-02T23",
+   "slug": "deep1-long",
+   "publish_at": "2027-01-02T23:00:00Z"
+  },
+  {
+   "op": "x4-m8-dancingplague-nw-to-2027-01-07T18",
+   "slug": "x4-m8-dancingplague-nw",
+   "publish_at": "2027-01-07T18:00:00Z"
+  },
+  {
+   "op": "x6-n3-radiumgirls-nw-to-2027-01-08T18",
+   "slug": "x6-n3-radiumgirls-nw",
+   "publish_at": "2027-01-08T18:00:00Z"
   }
  ],
  "retry_note": "2026-12-18T02:30Z retry after daily upload limit (X8 + 8 whoosh-fix replacements)"
