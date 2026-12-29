@@ -540,6 +540,54 @@ def bark_material(name="bark", paint_band=None, wet=0.5):
     return m
 
 
+def paleBark_material(name="palebark", paint_band=None):
+    """Manchineel-like bark: smooth pale grey-brown, mottled with lighter/darker flakes and lichen; wet sheen.
+    Optional red painted band (object z range)."""
+    m, nt, out = node_mat(name)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    vo = nt.nodes.new("ShaderNodeTexVoronoi")
+    vo.inputs["Scale"].default_value = 45.0
+    vo.inputs["Randomness"].default_value = 1.0
+    nt.links.new(tc.outputs["Object"], vo.inputs["Vector"])
+    n1 = noise(nt, 4.0, 8.0, 0.68, coord=tc.outputs["Object"])
+    n3 = noise(nt, 60.0, 4.0, 0.6, coord=tc.outputs["Object"])
+    c0 = ramp(nt, vo.outputs["Color"], [(0.0, (0.36, 0.33, 0.29)), (0.5, (0.44, 0.41, 0.36)),
+                                        (0.85, (0.52, 0.50, 0.45)), (1.0, (0.40, 0.35, 0.29))])
+    cm = nt.nodes.new("ShaderNodeMix")
+    cm.data_type = "RGBA"
+    cm.blend_type = "MULTIPLY"
+    cm.inputs["Factor"].default_value = 0.85
+    nt.links.new(c0.outputs[0], cm.inputs[6])
+    nt.links.new(ramp(nt, n1.outputs["Fac"], [(0.25, (0.45, 0.43, 0.40)), (0.5, (0.8, 0.8, 0.78)), (0.75, (1.0, 1.0, 1.0))]).outputs[0], cm.inputs[7])
+    edges = math_node(nt, "LESS_THAN", vo.outputs["Distance"], vb=0.08)
+    hgt = math_node(nt, "ADD", math_node(nt, "MULTIPLY", n3.outputs["Fac"], vb=0.4).outputs[0],
+                    math_node(nt, "MULTIPLY", edges.outputs[0], vb=-0.5).outputs[0])
+    bp = bump(nt, hgt.outputs[0], 0.7, 0.004)
+    b = P(nt, Roughness=0.55, Coat_Weight=0.35, Coat_Roughness=0.2)
+    base = cm.outputs[2]
+    if paint_band:
+        z0, z1 = paint_band
+        sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+        nt.links.new(tc.outputs["Object"], sep.inputs[0])
+        edge = noise(nt, 14.0, 4.0, 0.6, coord=tc.outputs["Object"])
+        zz = math_node(nt, "MULTIPLY_ADD", edge.outputs["Fac"], vb=0.04)
+        nt.links.new(sep.outputs["Z"], zz.inputs[2])
+        inb = math_node(nt, "MULTIPLY", math_node(nt, "GREATER_THAN", zz.outputs[0], vb=z0).outputs[0],
+                        math_node(nt, "LESS_THAN", zz.outputs[0], vb=z1).outputs[0])
+        wear = math_node(nt, "GREATER_THAN", n3.outputs["Fac"], vb=0.7)
+        pm = math_node(nt, "MULTIPLY", inb.outputs[0], math_node(nt, "SUBTRACT", va=1.0, b=wear.outputs[0]).outputs[0])
+        mx = nt.nodes.new("ShaderNodeMix")
+        mx.data_type = "RGBA"
+        nt.links.new(pm.outputs[0], mx.inputs["Factor"])
+        nt.links.new(base, mx.inputs[6])
+        mx.inputs[7].default_value = (0.6, 0.035, 0.025, 1)
+        base = mx.outputs[2]
+    nt.links.new(base, b.inputs["Base Color"])
+    nt.links.new(bp.outputs[0], b.inputs["Normal"])
+    nt.links.new(b.outputs[0], out.inputs["Surface"])
+    return m
+
+
 def wood_material(name="wood"):
     """Sawn manchineel-like hardwood: warm walnut-brown, ring/grain stripes distorted by noise."""
     m, nt, out = node_mat(name)

@@ -1,0 +1,32 @@
+# MANCH1 gates and publish record: "Never Stand Under This Tree When It Rains"
+
+- **Pre-spend gate:** passes (research/2026-12-25-trend-watch.md proposal B; rechecked in research/2026-12-27-trend-watch.md).
+  - 1M+ Shorts: Gqv-sJwX0D0 14.0M and nUqQc74j8-Y 13.8M.
+  - Traction freshness: no copy over 100K in 14 days (the biggest was about 52K, and about 10K on Dec 26); the newest 1M+ is about 6 months old.
+- **Facts:** factcheck.md.
+  - Sources: Guinness World Records, Strickland (BMJ 2000), UF/IFAS FR370 and the USF Atlas of Florida Plants.
+  - Dropped as weakly sourced: "Spanish sailors called it", Ponce de León and the death claims.
+- **Owner condition:** "high quality and credible, not cheap-looking CGI".
+  - Render: full 1080x1920, Cycles at 6 samples with OpenImageDenoise, no upscale.
+  - Look: a macro look with shallow depth of field, a wet glossy fruit and leaves, rain, and milky sap; graded with vignette and grain.
+- **Benchmark at preview (before narration):** passes. Sheet: bench/manch_vs_refs.jpg (local only, not committed).
+  - Both references are a real tree photo with a cartoon face or meme stickers.
+  - Ours shows the claim happening: rain runs off a glossy leaf and leaves milky sap streaks on the fruit.
+  - It also shows a bitten fruit welling sap, a cut twig oozing latex, the red-band trunk and sun-dried planks.
+  - The macro hook and leaf-drip shots are the strongest.
+  - Remaining risk: it is plainly 3D. The trunk shot (smooth stems, sparse canopy) is the weakest, then the cut-twig shot.
+  - The one real photo (Hillewaert, CC BY-SA 3.0) anchors the species.
+- **Hook gate:** passes.
+  - Frame 0 shows a drip hanging from a leaf tip over a beach apple with a milky sap streak already running down it, in motion, with "DON'T SHELTER HERE / WHEN IT RAINS" on screen from 0 s.
+  - The narration starts at 0.15 s, and the first caption is up at 0.15 s.
+- **Playbook 2026-12-28:**
+  - The title states the claim.
+  - No dead frames.
+  - The last 3.2 s show the subject (the fruit in the rain), and the loop cuts back to frame 0.
+- **Photo rule:** one real photo, 10.9–15.2 s (4.3 s, after 10 s), credited on screen and in the description.
+- **Final QC (out/S-MANCH1.mp4, web encode of the master):**
+  - 45.33 s, 1080x1920 at 24 fps, -14.8 LUFS integrated;
+  - freezedetect (n=0.002, d=1.5): none;
+  - 2 quiet whooshes (into the bite and the wood shots);
+  - a soft rain bed under the rainy shots.
+- **Cost:** $0. Blender (bpy) in the sandbox; 692 narration characters on the existing ElevenLabs plan through a helper session (archived).

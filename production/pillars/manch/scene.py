@@ -610,35 +610,45 @@ def build_trunk(shot):
     L.sand_ground("sand", sandm, size=30.0, res=160, amp=0.03, center=(0, 5, 0))
     L.mesh_obj("sea", [(-60, 9, -0.02), (60, 9, -0.02), (60, 200, -0.02), (-60, 200, -0.02)], [(0, 1, 2, 3)],
                L.sea_material())
-    bark = L.bark_material("barkR", paint_band=(0.85, 1.12), wet=0.7)
-    # leaning, slightly crooked trunk
-    tp = [np.array([0.0, 0.0, 0.0]) + np.array([0.35 * s * s + 0.03 * math.sin(s * 7), 0.08 * s, s * 2.6])
+    bark = L.paleBark_material("barkR", paint_band=(0.85, 1.12))
+    pb2 = L.paleBark_material("barkP")
+    # multi-stemmed, leaning trunk: main stem (with the red band) + two secondary stems
+    tp = [np.array([0.0, 0.0, 0.0]) + np.array([0.25 * s * s + 0.02 * math.sin(s * 7), 0.06 * s, s * 2.6])
           for s in np.linspace(0, 1, 32)]
-    rad = [0.2 - 0.07 * s + 0.012 * math.sin(s * 11) for s in np.linspace(0, 1, 32)]
+    rad = [0.17 - 0.06 * s + 0.01 * math.sin(s * 11) for s in np.linspace(0, 1, 32)]
     L.tube("trunk", tp, rad, bark, nseg=48)
-    # roots flare
-    for k in range(5):
-        a = k * 1.25 + 0.3
-        L.tube("root%d" % k, [np.array([math.cos(a) * 0.1, math.sin(a) * 0.1, 0.12]),
-                              np.array([math.cos(a) * 0.35, math.sin(a) * 0.35, -0.02])],
-               [0.06, 0.02], M["bark"], nseg=12)
+    for k, (dx, dy, lean) in enumerate([(-0.22, 0.25, -0.5), (0.3, 0.35, 0.6)]):
+        sp = [np.array([dx * 0.4, dy * 0.4, 0.0]) + np.array([lean * s * s + dx * s, dy * s * 0.5, s * 2.4])
+              for s in np.linspace(0, 1, 24)]
+        L.tube("stem%d" % k, sp, np.linspace(0.12, 0.06, 24), pb2, nseg=36)
     # canopy leaves at the top of frame
-    for k in range(40):
-        loc = (rng.uniform(-1.2, 1.2), rng.uniform(-0.6, 0.8), rng.uniform(2.0, 2.6))
-        leaf_obj("tc%d" % k, M["leaf"][k % 4], loc, rng.uniform(0, 6.28), rng.uniform(-0.6, 0.0),
-                 rng.uniform(-0.3, 0.3), L_=0.1, W_=0.07, seed=80 + k)
+    tops = [tp[-1], np.array([-0.22 * 0.4 - 0.5 - 0.22, 0.25 * 0.4 + 0.125, 2.4]),
+            np.array([0.3 * 0.4 + 0.6 + 0.3, 0.35 * 0.4 + 0.175, 2.4])]
+    kk = 0
+    for ti, top in enumerate(tops):
+        for br in range(6):
+            d = np.array([rng.uniform(-1, 1), rng.uniform(-0.6, 0.6), rng.uniform(0.1, 0.6)])
+            d /= np.linalg.norm(d)
+            bp_ = [top + d * s_ * 0.7 + np.array([0, 0, -0.1 * s_ * s_]) for s_ in np.linspace(0, 1, 8)]
+            L.tube("cb%d_%d" % (ti, br), bp_, np.linspace(0.04, 0.012, 8), pb2, nseg=10)
+            for k in range(14):
+                s_ = rng.uniform(0.3, 1.0)
+                p = top + d * s_ * 0.7 + np.array([0, 0, -0.1 * s_ * s_]) + rng.normal(0, 0.06, 3)
+                leaf_obj("tc%d" % kk, M["leaf"][kk % 4], p, rng.uniform(0, 6.28), rng.uniform(-0.7, 0.1),
+                         rng.uniform(-0.4, 0.4), L_=0.1, W_=0.07, seed=80 + kk)
+                kk += 1
     for k in range(10):
         L.fruit("gf%d" % k, (rng.uniform(-0.9, 0.9), rng.uniform(-0.6, 0.6), 0.015), 0.018,
                 M["fruit"] if k % 2 else M["fruit2"], rot=k)
     ground_litter(M, rng, 30, 0.9, avoid=(0, 0, 0.25))
-    rain = Rain(120, (-1.0, -1.2, 0.0), (1.0, 1.5, 2.5), length=(0.25, 0.5), radius=0.002, seed=6)
-    cam = L.make_camera(lens=40, fstop=2.8)
+    rain = Rain(160, (-1.4, -1.2, 0.0), (1.4, 2.0, 3.2), length=(0.25, 0.5), radius=0.0018, seed=6)
+    cam = L.make_camera(lens=35, fstop=4.0)
     L.sun_light("sky", (0.3, 0.2, -1), 0.8, color=(0.9, 0.95, 1.0), angle=0.5)
 
     def update(t, fi):
         k_ = ease(t / shot["dur"])
-        eye = lerp((0.6, -1.9, 0.95), (0.45, -1.45, 1.0), k_)
-        L.look_at(cam, eye, (0.04, 0.0, 1.05), focus=np.linalg.norm(np.asarray(eye) - [0.04, 0, 1.0]) - 0.15)
+        eye = lerp((0.7, -3.0, 0.9), (0.5, -2.4, 0.95), k_)
+        L.look_at(cam, eye, (0.08, 0.0, 1.55), focus=np.linalg.norm(np.asarray(eye) - [0.04, 0, 1.0]) - 0.15)
         rain.update(fi)
     return update
 
