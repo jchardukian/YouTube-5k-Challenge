@@ -30,3 +30,7 @@
   - 2 quiet whooshes (into the bite and the wood shots);
   - a soft rain bed under the rainy shots.
 - **Cost:** $0. Blender (bpy) in the sandbox; 692 narration characters on the existing ElevenLabs plan through a helper session (archived).
+- **Published:**
+  - YouTube https://youtu.be/0Lr0-Elw8lQ, scheduled 2027-01-01T20:00Z (last-run.log confirms).
+  - TikTok via Buffer, post 6b33db3c816c717eb72e7c0f, same time, isAiGenerated true.
+  - Media branch media-p18 (web encode, 56 MB; the master stays local at out/S-MANCH1_master.mp4).
