@@ -272,3 +272,6 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
 - **File:** [research/2026-12-29-trend-watch.md](research/2026-12-29-trend-watch.md). Breakout lanes this week: 30 s inside-the-body questions (2–21M on small channels, low like rates) and "you invent it" object chains (2–10M).
 - **New $0 proposals, ranked (none started):** 1. Onions make tear gas only when cut; 2. Tattoos last because cells eat the ink (needs a benchmark against the 43M/41M references); 3. Popcorn jumps on a starch leg; 4. Bee stinger keeps stinging without the bee (benchmark risk vs Zack). All pass the 1M+ and traction-freshness gates as of Dec 29; re-run freshness the day before production.
 - **Spend:** $0. vidIQ: 10 credits from the free daily claim.
+
+## 2026-12-30: owner decision
+Owner: keep going until Jan 12. One $0 science Short per day (daily routine). Hard review on 2027-01-12: if no Short has passed 10K views, stop or change format completely. No number predictions in owner updates; report actuals only.
