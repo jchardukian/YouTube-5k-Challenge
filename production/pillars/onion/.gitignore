@@ -7,3 +7,5 @@ __pycache__/
 photos/
 bench/
 log_*.txt
+fr_*/
+log_*.txt

@@ -29,3 +29,10 @@
 
 ## Cost
 - $0: Blender locally, 532 narration characters on the existing ElevenLabs plan, and an original score.
+
+## Published (2026-12-30)
+- YouTube: https://youtu.be/qX6AuVk2ToY, scheduled 2027-01-03 20:00 UTC (last-run.log: ok). Jan 3 has one other public upload (beer flood, 18:00).
+- TikTok: Buffer post 6b358aa2897ea29066c1793a, same time, isAiGenerated true, title set.
+- Media: media-p19 (620df17, S-ONION1.mp4, CRF 22, 54 MB). Queue: publish-queue b98e3ec (+manifest, +4 queue lines).
+- QC: 36.29 s, 1080x1920 at 24 fps, -15.3 LUFS, no freezes (n=0.002, d=1.5), 2 quiet whooshes plus 2 knife thunks, frame 0 = knife mid-slice + vapor + title at 0 s, narration at 0.15 s, last 2.6 s approach the frame-0 moment (loop).
+- Weakest shots: the macro onion reads as clean 3D, slightly clay-like (hook, calm, lab); the 7.2 s lab orbit is the weakest. The micro shots (cells, cut, gas, eye) are the strongest.
