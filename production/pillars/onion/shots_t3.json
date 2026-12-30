@@ -1,0 +1,6 @@
+{"fps": 24, "shots": [
+ {"name": "hook", "kind": "hook", "dur": 3.0, "frames_local": [0, 30, 66]},
+ {"name": "lab", "kind": "lab", "dur": 5.0, "frames_local": [0, 110]},
+ {"name": "calm", "kind": "calm", "dur": 6.0, "frames_local": [30, 130]},
+ {"name": "ending", "kind": "ending", "dur": 3.0, "frames_local": [0, 71]}
+]}

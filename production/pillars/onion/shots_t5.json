@@ -1,0 +1,5 @@
+{"fps": 24, "shots": [
+ {"name": "cells", "kind": "cells", "dur": 5.0, "frames_local": [100]},
+ {"name": "cut", "kind": "cut", "dur": 2.5, "frames_local": [12, 24, 50]},
+ {"name": "gas", "kind": "gas", "dur": 5.0, "frames_local": [70]}
+]}
