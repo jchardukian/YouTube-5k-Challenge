@@ -1117,8 +1117,8 @@ def peeled_material(name="peeled"):
     nt.links.new(tc.outputs["Object"], sep.inputs[0])
     ang = math_node(nt, "ARCTAN2", sep.outputs["Z"], sep.outputs["X"])
     comb = nt.nodes.new("ShaderNodeCombineXYZ")
-    nt.links.new(math_node(nt, "MULTIPLY", ang.outputs[0], vb=14.0).outputs[0], comb.inputs[0])
-    nt.links.new(math_node(nt, "MULTIPLY", sep.outputs["Y"], vb=40.0).outputs[0], comb.inputs[1])
+    nt.links.new(math_node(nt, "MULTIPLY", ang.outputs[0], vb=30.0).outputs[0], comb.inputs[0])
+    nt.links.new(math_node(nt, "MULTIPLY", sep.outputs["Y"], vb=3.0).outputs[0], comb.inputs[1])
     wv = nt.nodes.new("ShaderNodeTexWave")
     wv.wave_type = "BANDS"
     wv.bands_direction = "X"

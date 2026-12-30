@@ -384,12 +384,15 @@ def build_hook(shot, ending=False, calm=False, lab=False):
         elif calm:
             eye = lerp((0.16, 0.23, 0.12), (0.14, 0.21, 0.105), a)
         elif lab:
-            ang = lerp(0.9, 0.35, ease(a))
+            ang = lerp(1.15, 0.25, ease(a))
             eye = np.array((0.24 * math.sin(ang), 0.24 * math.cos(ang) + 0.01, 0.16 - 0.02 * a))
         else:
             eye = lerp((0.12, 0.25, 0.115), (0.105, 0.215, 0.10), a)
         L.look_at(cam, tuple(eye), (0.004, yf - 0.006, 0.030 if not lab else 0.02),
                   focus=float(np.linalg.norm(eye - np.array((0, yf, 0.022)))))
+        if lab:
+            cam.data.dof.aperture_fstop = 5.6
+            cam.data.dof.focus_distance = float(np.linalg.norm(eye - np.array((0.0, yf - 0.004, 0.02))))
     return upd
 
 
