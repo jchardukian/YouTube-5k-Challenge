@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compose MANCH1: overlaid frames + narration + captions + quiet score + soft rain bed + 2 quiet whooshes.
+"""Compose ONION1: overlaid frames + narration + captions + quiet score + knife thunks + 2 quiet whooshes.
 
   python3 compose_jelly.py SHOTS_FINAL.json OVERLAID_FRAMES_DIR OUT.mp4
 
@@ -65,7 +65,7 @@ for s, t0 in zip(cfg["shots"], starts):
             words.append({"w": cur, "s": s0 + t0 + off, "e": last + t0 + off})
 
 # score
-run([sys.executable, os.path.join(ENGINE, "score.py"), f"{work}/score.wav", str(int(dur) + 4), "--seed", "61"])
+run([sys.executable, os.path.join(ENGINE, "score.py"), f"{work}/score.wav", str(int(dur) + 4), "--seed", "73"])
 mus, msr = sf.read(f"{work}/score.wav", dtype="float32")
 if mus.ndim > 1:
     mus = mus.mean(axis=1)
@@ -74,24 +74,15 @@ if msr != SR:
     mus = np.interp(idx, np.arange(len(mus)), mus).astype(np.float32)
 mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
 
-# soft rain bed on the rainy shots (filtered noise + sparse droplet ticks), and two quiet whooshes
+# knife thunks (blade meets the board) on the kitchen shots, plus two quiet whooshes
 rng = np.random.default_rng(7)
 fx = np.zeros(N, np.float32)
-wn = rng.standard_normal(N).astype(np.float32)
-hiss = (wn - np.convolve(wn, np.ones(6) / 6, mode="same")).astype(np.float32)
-hiss = np.convolve(hiss, np.ones(3) / 3, mode="same").astype(np.float32)
-ticks = np.zeros(N, np.float32)
-for p in rng.integers(0, N - 400, int(dur * 35)):
-    ticks[p:p + 300] += (rng.uniform(0.2, 1.0) * np.exp(-np.arange(300) / 40.0) * rng.standard_normal(300)).astype(np.float32)
-rainbed = hiss * 0.5 + ticks * 0.35
-for s, t0 in zip(cfg["shots"], starts):
-    if s["kind"] not in ("wood", "photo"):
-        a, b = int(t0 * SR), min(N, int((t0 + s["dur"]) * SR))
-        env = np.ones(b - a, np.float32)
-        ramp_ = min(int(0.3 * SR), (b - a) // 2)
-        env[:ramp_] = np.linspace(0.3, 1, ramp_)
-        env[-ramp_:] = np.linspace(1, 0.3, ramp_)
-        fx[a:b] += rainbed[a:b] * env * 0.5
+tt = np.arange(int(0.18 * SR)) / SR
+thunk = (np.sin(2 * np.pi * 150 * tt) * np.exp(-tt / 0.035) + 0.5 * rng.standard_normal(len(tt)) * np.exp(-tt / 0.006)).astype(np.float32)
+for s_, t0 in zip(cfg["shots"], starts):
+    for tk in s_.get("thunk_at", []):
+        a_ = int((t0 + tk) * SR)
+        fx[a_:a_ + len(thunk)] += thunk[:max(0, N - a_)] * 0.9
 t = np.linspace(0, 0.7, int(0.7 * SR))
 wh = (np.convolve(rng.standard_normal(len(t)), np.ones(40) / 40, mode="same") * np.sin(np.pi * t / 0.7) ** 2).astype(np.float32)
 for name in cfg.get("whoosh_at", []):

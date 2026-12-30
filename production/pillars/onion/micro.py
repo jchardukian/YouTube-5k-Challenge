@@ -157,7 +157,7 @@ class Bubbles:
 
     def __init__(self, n, region, t0, t1, seed=9):
         r = np.random.default_rng(seed)
-        self.b = [(r.uniform(*region[0]), r.uniform(*region[1]), r.uniform(t0, t1), r.uniform(5, 13),
+        self.b = [(r.uniform(*region[0]), r.uniform(*region[1]), r.uniform(t0, t1), r.uniform(8, 20),
                    r.uniform(18, 40), r.normal(0, 8)) for _ in range(n)]
 
     def __call__(self, t):
@@ -176,7 +176,7 @@ class Bubbles:
             cv2.circle(halo, (int(px), int(py)), max(1, int(rr * 1.6)), fade * 0.5, -1, cv2.LINE_AA)
         layer = cv2.GaussianBlur(layer, (0, 0), 1.2)
         halo = cv2.GaussianBlur(halo, (0, 0), 9)
-        return (layer * 1.6 + halo * 0.5)[..., None] * np.array([0.85, 0.97, 1.0], np.float32)
+        return (layer * 2.6 + halo * 0.9)[..., None] * np.array([0.85, 0.97, 1.0], np.float32)
 
 
 # ---------------------------------------------------------------- shots
@@ -199,12 +199,12 @@ def shot_cut(t, D):
     return img, lerp(1330, 1380, a), lerp(2150, 2100, a), lerp(1.25, 1.15, a), 0.0
 
 
-GAS = Bubbles(160, ((900, 1900), (1500, 2900)), 0.1, 4.2)
+GAS = Bubbles(240, ((950, 1850), (1450, 2750)), -0.6, 3.6)
 
 
 def shot_gas(t, D):
     tc = t + 4.0          # the cut is long finished: everything in view is mixed
-    img = compose(tc, cut=CUT, gas=lambda _t: GAS(t))
+    img = compose(tc, cut=CUT) * 0.6 + GAS(t)
     a = ease(t / D)
     return img, lerp(1380, 1400, a), lerp(2100, 1950, a), lerp(1.4, 1.75, a), 0.0
 

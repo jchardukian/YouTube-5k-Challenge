@@ -1,0 +1,117 @@
+{
+ "fps": 24,
+ "whoosh_at": [
+  "cells",
+  "lab"
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "kind": "hook",
+   "dur": 3.9,
+   "narr": [
+    [
+     "S01",
+     0.15
+    ]
+   ],
+   "title": "THERE'S NO TEAR GAS|IN AN ONION",
+   "src": "fr_hook",
+   "thunk_at": [
+    1.5
+   ]
+  },
+  {
+   "name": "cells",
+   "kind": "cells",
+   "dur": 6.3,
+   "narr": [
+    [
+     "S02",
+     0.1
+    ]
+   ],
+   "src": "fr_micro",
+   "global": true
+  },
+  {
+   "name": "cut",
+   "kind": "cut",
+   "dur": 2.3,
+   "narr": [
+    [
+     "S03",
+     0.1
+    ]
+   ],
+   "src": "fr_micro",
+   "global": true
+  },
+  {
+   "name": "gas",
+   "kind": "gas",
+   "dur": 3.9,
+   "narr": [
+    [
+     "S04",
+     0.1
+    ]
+   ],
+   "src": "fr_micro",
+   "global": true
+  },
+  {
+   "name": "eye",
+   "kind": "eye",
+   "dur": 4.6,
+   "narr": [
+    [
+     "S05",
+     0.1
+    ]
+   ],
+   "src": "fr_micro",
+   "global": true
+  },
+  {
+   "name": "lab",
+   "kind": "lab",
+   "dur": 7.2,
+   "narr": [
+    [
+     "S06",
+     0.1
+    ]
+   ],
+   "src": "fr_lab",
+   "ig_at": 5.6
+  },
+  {
+   "name": "calm",
+   "kind": "calm",
+   "dur": 5.5,
+   "narr": [
+    [
+     "S07",
+     0.1
+    ]
+   ],
+   "src": "fr_calm",
+   "thunk_at": [
+    2.4
+   ]
+  },
+  {
+   "name": "ending",
+   "kind": "ending",
+   "dur": 2.6,
+   "narr": [
+    [
+     "S08",
+     0.1
+    ]
+   ],
+   "src": "fr_ending"
+  }
+ ]
+}
