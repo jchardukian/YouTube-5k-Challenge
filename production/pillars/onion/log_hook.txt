@@ -71,3 +71,87 @@ frame 42 hook 68.9s
 frame 43 hook 59.7s
 36:08.275  render           | Saved: 'fr_hook/f_0044.png'
 frame 44 hook 48.1s
+37:07.242  render           | Saved: 'fr_hook/f_0045.png'
+frame 45 hook 59.0s
+37:55.370  render           | Saved: 'fr_hook/f_0046.png'
+frame 46 hook 48.1s
+38:40.168  render           | Saved: 'fr_hook/f_0047.png'
+frame 47 hook 44.8s
+39:31.085  render           | Saved: 'fr_hook/f_0048.png'
+frame 48 hook 50.9s
+40:19.916  render           | Saved: 'fr_hook/f_0049.png'
+frame 49 hook 48.8s
+41:05.092  render           | Saved: 'fr_hook/f_0050.png'
+frame 50 hook 45.2s
+41:54.230  render           | Saved: 'fr_hook/f_0051.png'
+frame 51 hook 49.1s
+42:44.412  render           | Saved: 'fr_hook/f_0052.png'
+frame 52 hook 50.2s
+43:35.342  render           | Saved: 'fr_hook/f_0053.png'
+frame 53 hook 50.9s
+44:28.800  render           | Saved: 'fr_hook/f_0054.png'
+frame 54 hook 53.5s
+45:21.916  render           | Saved: 'fr_hook/f_0055.png'
+frame 55 hook 53.1s
+46:10.967  render           | Saved: 'fr_hook/f_0056.png'
+frame 56 hook 49.1s
+46:58.943  render           | Saved: 'fr_hook/f_0057.png'
+frame 57 hook 48.0s
+47:48.299  render           | Saved: 'fr_hook/f_0058.png'
+frame 58 hook 49.4s
+48:38.030  render           | Saved: 'fr_hook/f_0059.png'
+frame 59 hook 49.7s
+49:24.039  render           | Saved: 'fr_hook/f_0060.png'
+frame 60 hook 46.0s
+50:07.888  render           | Saved: 'fr_hook/f_0061.png'
+frame 61 hook 43.9s
+50:55.478  render           | Saved: 'fr_hook/f_0062.png'
+frame 62 hook 47.6s
+51:41.559  render           | Saved: 'fr_hook/f_0063.png'
+frame 63 hook 46.1s
+52:31.168  render           | Saved: 'fr_hook/f_0064.png'
+frame 64 hook 49.6s
+53:19.385  render           | Saved: 'fr_hook/f_0065.png'
+frame 65 hook 48.2s
+54:06.913  render           | Saved: 'fr_hook/f_0066.png'
+frame 66 hook 47.5s
+54:49.915  render           | Saved: 'fr_hook/f_0067.png'
+frame 67 hook 43.0s
+55:34.230  render           | Saved: 'fr_hook/f_0068.png'
+frame 68 hook 44.3s
+56:21.258  render           | Saved: 'fr_hook/f_0069.png'
+frame 69 hook 47.0s
+57:11.613  render           | Saved: 'fr_hook/f_0070.png'
+frame 70 hook 50.4s
+58:01.394  render           | Saved: 'fr_hook/f_0071.png'
+frame 71 hook 49.8s
+58:48.052  render           | Saved: 'fr_hook/f_0072.png'
+frame 72 hook 46.7s
+59:38.633  render           | Saved: 'fr_hook/f_0073.png'
+frame 73 hook 50.6s
+01:00:26.177  render           | Saved: 'fr_hook/f_0074.png'
+frame 74 hook 47.5s
+01:01:17.120  render           | Saved: 'fr_hook/f_0075.png'
+frame 75 hook 50.9s
+01:02:04.529  render           | Saved: 'fr_hook/f_0076.png'
+frame 76 hook 47.4s
+01:02:49.305  render           | Saved: 'fr_hook/f_0077.png'
+frame 77 hook 44.8s
+01:03:33.234  render           | Saved: 'fr_hook/f_0078.png'
+frame 78 hook 43.9s
+01:04:21.763  render           | Saved: 'fr_hook/f_0079.png'
+frame 79 hook 48.5s
+01:05:21.708  render           | Saved: 'fr_hook/f_0080.png'
+frame 80 hook 59.9s
+01:06:31.825  render           | Saved: 'fr_hook/f_0081.png'
+frame 81 hook 70.1s
+01:07:36.283  render           | Saved: 'fr_hook/f_0082.png'
+frame 82 hook 64.5s
+01:08:37.745  render           | Saved: 'fr_hook/f_0083.png'
+frame 83 hook 61.5s
+01:09:44.923  render           | Saved: 'fr_hook/f_0084.png'
+frame 84 hook 67.2s
+01:10:53.858  render           | Saved: 'fr_hook/f_0085.png'
+frame 85 hook 68.9s
+01:12:11.090  render           | Saved: 'fr_hook/f_0086.png'
+frame 86 hook 77.2s
