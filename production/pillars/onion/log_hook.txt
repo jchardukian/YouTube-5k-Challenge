@@ -155,3 +155,17 @@ frame 84 hook 67.2s
 frame 85 hook 68.9s
 01:12:11.090  render           | Saved: 'fr_hook/f_0086.png'
 frame 86 hook 77.2s
+01:13:01.912  render           | Saved: 'fr_hook/f_0087.png'
+frame 87 hook 50.8s
+01:13:51.577  render           | Saved: 'fr_hook/f_0088.png'
+frame 88 hook 49.7s
+01:14:44.996  render           | Saved: 'fr_hook/f_0089.png'
+frame 89 hook 53.4s
+01:15:32.217  render           | Saved: 'fr_hook/f_0090.png'
+frame 90 hook 47.2s
+01:16:20.139  render           | Saved: 'fr_hook/f_0091.png'
+frame 91 hook 47.9s
+01:17:11.881  render           | Saved: 'fr_hook/f_0092.png'
+frame 92 hook 51.7s
+01:18:04.383  render           | Saved: 'fr_hook/f_0093.png'
+frame 93 hook 52.5s

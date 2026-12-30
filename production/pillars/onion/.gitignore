@@ -6,3 +6,4 @@ prev*/
 __pycache__/
 photos/
 bench/
+log_*.txt
