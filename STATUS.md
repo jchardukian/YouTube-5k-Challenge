@@ -275,3 +275,6 @@ Spend week Dec 8–14: ≈ $18.96 of $25.
 
 ## 2026-12-30: owner decision
 Owner: keep going until Jan 12. One $0 science Short per day (daily routine). Hard review on 2027-01-12: if no Short has passed 10K views, stop or change format completely. No number predictions in owner updates; report actuals only.
+## 2026-12-31: trend watch (Claude)
+- [research/2026-12-31-trend-watch.md](research/2026-12-31-trend-watch.md): body questions became a volume game (7–14M hits beside sub-5K misses); paradox titles earn far higher like rates. Ranked $0 ideas (none started): 1. You breathe out the fat you lose; 2. The Moon does spin (tidal locking); 3. Goosebumps' muscle has a second job; 4. Tattoos (carried over, benchmark risk now confirmed). Knuckles on hold (re-check Jan 2); popcorn and bee dropped (macro organic CG).
+- Spend: $0. vidIQ: 10 credits from the free daily claim. Re-run freshness the day before production.
