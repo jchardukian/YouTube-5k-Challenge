@@ -137,8 +137,8 @@ for sh in cfg["shots"]:
             pill(d, (540, 355), "FIRST SEEN 1959 \u00b7 LUNA 3", F("Bold", 40), GOLD, fade(ts, D * 0.5))
             tag(d, "Surface map: Solar System Scope (CC BY 4.0), from NASA data")
         if k == "laser":
-            pill(d, (540, 230), "+3.8 CM EVERY YEAR", F("Black", 54), GREEN, fade(ts, D * 0.45))
-            pill(d, (540, 335), "LASER PULSE \u2192 APOLLO MIRRORS", F("Bold", 38), WHITE, fade(ts, 0.2))
+            pill(d, (268, 860), "+3.8 CM A YEAR", F("Black", 46), GREEN, fade(ts, D * 0.45))
+            pill(d, (268, 760), "LASER \u2192 APOLLO MIRROR", F("Bold", 32), WHITE, fade(ts, 0.2))
             tag(d, "Not to scale")
         out = Image.alpha_composite(im, lay)
         finish(out, g).save(os.path.join(odir, f"f_{g:04d}.png"))
