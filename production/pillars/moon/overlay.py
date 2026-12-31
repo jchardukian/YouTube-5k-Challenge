@@ -70,10 +70,12 @@ def tag(d, text, a=1.0, y=1862, size=28):
            stroke_width=2, stroke_fill=(0, 0, 0))
 
 
-def follow_label(d, gi, key, text, color, dx, dy, a=1.0):
+def follow_label(d, gi, key, text, color, dx, dy, a=1.0, side=False):
     an = anchors.get(str(gi), {}).get(key)
     if not an or an[2] <= 0:
         return
+    if side:
+        dx = 200 if an[0] < 540 else -200
     x, y = an[0] + dx, an[1] + dy
     x = min(max(x, 170), W - 170)
     pill(d, (x, y), text, F("Black", 40), color, a)
@@ -109,7 +111,7 @@ for sh in cfg["shots"]:
                 outlined(d, (540, 215 + kk * 88), ln, F("Black", 72), GOLD if kk == len(lines) - 1 else (255, 255, 255))
         if k in ("hook", "ending"):
             a = 1.0 if k == "hook" else fade(ts, 0.2)
-            follow_label(d, g, "moon", "SPINS", RED, 0, -150, a)
+            follow_label(d, g, "moon", "SPINS", RED, 0, 10, a, side=True)
             follow_label(d, g, "ghost", "NO SPIN", CYAN, 0, -82, a)
             tag(d, "Not to scale", a)
         if k == "nospin":
