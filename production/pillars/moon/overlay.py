@@ -135,8 +135,8 @@ for sh in cfg["shots"]:
             pill(d, (540, 355), "EARTH'S PULL BRAKES ITS SPIN", F("Bold", 40), WHITE, fade(ts, D * 0.4))
             tag(d, "Illustration")
         if k == "farside":
-            pill(d, (540, 250), "THE FAR SIDE", F("Black", 52), WHITE, fade(ts, D * 0.35))
-            pill(d, (540, 355), "FIRST SEEN 1959 \u00b7 LUNA 3", F("Bold", 40), GOLD, fade(ts, D * 0.5))
+            pill(d, (540, 250), "THE FAR SIDE", F("Black", 52), WHITE, fade(ts, D * 0.6))
+            pill(d, (540, 355), "FIRST SEEN 1959 \u00b7 LUNA 3", F("Bold", 40), GOLD, fade(ts, D * 0.72))
             tag(d, "Surface map: Solar System Scope (CC BY 4.0), from NASA data")
         if k == "laser":
             pill(d, (268, 860), "+3.8 CM A YEAR", F("Black", 46), GREEN, fade(ts, D * 0.45))
