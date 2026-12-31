@@ -943,7 +943,7 @@ def board_material(name="board"):
     wv.inputs["Distortion"].default_value = 6.0
     wv.inputs["Detail"].default_value = 5.0
     nt.links.new(mp.outputs[0], wv.inputs["Vector"])
-    c = ramp(nt, wv.outputs["Fac"], [(0.0, (0.42, 0.26, 0.14)), (0.5, (0.58, 0.40, 0.23)), (1.0, (0.66, 0.48, 0.30))])
+    c = ramp(nt, wv.outputs["Fac"], [(0.0, (0.22, 0.12, 0.06)), (0.5, (0.33, 0.20, 0.10)), (1.0, (0.40, 0.26, 0.14))])
     mp2 = nt.nodes.new("ShaderNodeMapping")
     mp2.inputs["Scale"].default_value = (3000.0, 6.0, 1.0)
     mp2.inputs["Rotation"].default_value = (0, 0, 0.3)
@@ -1140,5 +1140,157 @@ def peeled_material(name="peeled"):
     b.inputs["Subsurface Radius"].default_value = (1.0, 0.7, 0.4)
     nt.links.new(mx.outputs[2], b.inputs["Base Color"])
     nt.links.new(bp.outputs[0], b.inputs["Normal"])
+    nt.links.new(b.outputs[0], out.inputs["Surface"])
+    return m
+
+
+# ================================================================ ONION1b: translucent flesh + papery skin
+def onion_flesh2_material(name="flesh2", R=0.04, seed=0):
+    """Single SSS material for a closed onion solid (axis = object Y). Rings come from thin translucent membranes at
+    irregular radii (wobbled), not dark lines: membranes are clearer (less scatter, a little transmission), faintly
+    greener, and sit in a hair-fine groove. Pale white centre to faint green-yellow outer layers. Wet coat with an
+    uneven juice film."""
+    rng = np.random.default_rng(seed)
+    m, nt, out = node_mat(name)
+    r, tc = _polar_r(nt)
+    wob = noise(nt, 140.0, 3.0, 0.5)
+    wob2 = noise(nt, 35.0, 2.0, 0.5)
+    rr = math_node(nt, "ADD", r, math_node(nt, "MULTIPLY", math_node(nt, "SUBTRACT", wob.outputs["Fac"], vb=0.5).outputs[0], vb=0.0016).outputs[0])
+    rr = math_node(nt, "ADD", rr.outputs[0], math_node(nt, "MULTIPLY", math_node(nt, "SUBTRACT", wob2.outputs["Fac"], vb=0.5).outputs[0], vb=0.0022).outputs[0])
+    # membrane radii: irregular spacing, thicker outer layers
+    fr = [0.06, 0.125, 0.20, 0.28, 0.365, 0.45, 0.54, 0.63, 0.715, 0.80, 0.875, 0.94]
+    acc = None
+    acc2 = None
+    k2 = None
+    for f in fr:
+        rk = R * (f + rng.uniform(-0.012, 0.012))
+        wdt = R * rng.uniform(0.0045, 0.0085)
+        d = math_node(nt, "ABSOLUTE", math_node(nt, "SUBTRACT", rr.outputs[0], vb=rk).outputs[0])
+        g = math_node(nt, "SUBTRACT", va=1.0, b=math_node(nt, "MINIMUM", math_node(nt, "DIVIDE", d.outputs[0], vb=wdt).outputs[0], vb=1.0).outputs[0])
+        g = math_node(nt, "POWER", g.outputs[0], vb=1.5)
+        acc = g if acc is None else math_node(nt, "MAXIMUM", acc.outputs[0], g.outputs[0])
+        # soft translucent band just inside each membrane (inner edge of the layer looks glassier)
+        d2 = math_node(nt, "ABSOLUTE", math_node(nt, "SUBTRACT", rr.outputs[0], vb=rk - wdt * 2.6).outputs[0])
+        g2 = math_node(nt, "SUBTRACT", va=1.0, b=math_node(nt, "MINIMUM", math_node(nt, "DIVIDE", d2.outputs[0], vb=wdt * 2.4).outputs[0], vb=1.0).outputs[0])
+        acc2 = g2 if k2 is None else math_node(nt, "MAXIMUM", acc2.outputs[0], g2.outputs[0])
+        k2 = 1
+    memb = acc.outputs[0]
+    band = acc2.outputs[0]
+    # radial colour gradient
+    rn = math_node(nt, "DIVIDE", r, vb=R, clamp=True)
+    grad = ramp(nt, rn.outputs[0], [(0.0, (0.93, 0.92, 0.80)), (0.55, (0.92, 0.89, 0.72)), (1.0, (0.90, 0.85, 0.60))])
+    n2 = noise(nt, 900.0, 4.0, 0.6)
+    tint = math_node(nt, "ADD", math_node(nt, "MULTIPLY", n2.outputs["Fac"], vb=0.08).outputs[0], vb=0.96)
+    flesh = nt.nodes.new("ShaderNodeMix")
+    flesh.data_type = "RGBA"
+    flesh.blend_type = "MULTIPLY"
+    flesh.inputs[0].default_value = 1.0
+    nt.links.new(grad.outputs[0], flesh.inputs[6])
+    comb = nt.nodes.new("ShaderNodeCombineXYZ")
+    for i in range(3):
+        nt.links.new(tint.outputs[0], comb.inputs[i])
+    nt.links.new(comb.outputs[0], flesh.inputs[7])
+    col = nt.nodes.new("ShaderNodeMix")
+    col.data_type = "RGBA"
+    nt.links.new(math_node(nt, "MULTIPLY", band, vb=0.35).outputs[0], col.inputs[0])
+    nt.links.new(flesh.outputs[2], col.inputs[6])
+    col.inputs[7].default_value = (0.78, 0.80, 0.60, 1)
+    col2 = nt.nodes.new("ShaderNodeMix")
+    col2.data_type = "RGBA"
+    nt.links.new(memb, col2.inputs[0])
+    nt.links.new(col.outputs[2], col2.inputs[6])
+    col2.inputs[7].default_value = (0.66, 0.70, 0.48, 1)
+    col = col2
+    # surface relief: hair-fine groove at membranes, faint cell texture, juice film ripples
+    vo = nt.nodes.new("ShaderNodeTexVoronoi")
+    vo.inputs["Scale"].default_value = 2200.0
+    nt.links.new(tc.outputs["Object"], vo.inputs["Vector"])
+    film = noise(nt, 260.0, 3.0, 0.5)
+    h = math_node(nt, "ADD", math_node(nt, "MULTIPLY", memb, vb=-1.0).outputs[0],
+                  math_node(nt, "MULTIPLY", vo.outputs["Distance"], vb=0.25).outputs[0])
+    bp = bump(nt, h.outputs[0], 0.35, 0.0002)
+    bpc = bump(nt, film.outputs["Fac"], 0.12, 0.0003)
+    b = P(nt, Roughness=0.32, Subsurface_Weight=1.0, Subsurface_Scale=0.0045, IOR=1.36, Specular_IOR_Level=0.55,
+          Coat_Weight=1.0, Coat_Roughness=0.025, Coat_IOR=1.33)
+    b.subsurface_method = "RANDOM_WALK"
+    b.inputs["Subsurface Radius"].default_value = (1.0, 0.95, 0.72)
+    nt.links.new(col.outputs[2], b.inputs["Base Color"])
+    tr = math_node(nt, "ADD", math_node(nt, "MULTIPLY", memb, vb=0.12).outputs[0], math_node(nt, "MULTIPLY", band, vb=0.04).outputs[0])
+    nt.links.new(tr.outputs[0], b.inputs["Transmission Weight"])
+    nt.links.new(bp.outputs[0], b.inputs["Normal"])
+    nt.links.new(bpc.outputs[0], b.inputs["Coat Normal"])
+    # coat thinner in patches (juice film not uniform)
+    cw = ramp(nt, film.outputs["Fac"], [(0.3, (0.55, 0.55, 0.55)), (0.65, (1, 1, 1))])
+    nt.links.new(cw.outputs[0], b.inputs["Coat Weight"])
+    nt.links.new(b.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def papery_skin_material(name="paper", face_y=None, recede=0.0012, lo_y=None):
+    """Dry golden-brown papery outer skin, fine longitudinal veins (axis = object Y), thin and translucent, with a
+    ragged torn edge that stops short of the cut face at face_y (alpha)."""
+    m, nt, out = node_mat(name)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Object"], sep.inputs[0])
+    ang = math_node(nt, "ARCTAN2", sep.outputs["Z"], sep.outputs["X"])
+    # veins: thin lines of constant angle (wobbling slowly along Y)
+    wn = noise(nt, 25.0, 2.0, 0.5)
+    a2 = math_node(nt, "ADD", math_node(nt, "MULTIPLY", ang.outputs[0], vb=70.0).outputs[0],
+                   math_node(nt, "MULTIPLY", wn.outputs["Fac"], vb=3.0).outputs[0])
+    sn = math_node(nt, "SINE", a2.outputs[0])
+    vein = math_node(nt, "POWER", math_node(nt, "ABSOLUTE", sn.outputs[0]).outputs[0], vb=18.0)
+    n1 = noise(nt, 60.0, 5.0, 0.6)
+    n3 = noise(nt, 9.0, 3.0, 0.5)
+    base = ramp(nt, math_node(nt, "ADD", math_node(nt, "MULTIPLY", n3.outputs["Fac"], vb=0.7).outputs[0],
+                              math_node(nt, "MULTIPLY", n1.outputs["Fac"], vb=0.3).outputs[0]).outputs[0],
+                [(0.3, (0.62, 0.34, 0.12)), (0.5, (0.78, 0.50, 0.22)), (0.7, (0.86, 0.62, 0.32))])
+    mx = nt.nodes.new("ShaderNodeMix")
+    mx.data_type = "RGBA"
+    nt.links.new(math_node(nt, "MULTIPLY", vein.outputs[0], vb=0.6).outputs[0], mx.inputs[0])
+    nt.links.new(base.outputs[0], mx.inputs[6])
+    mx.inputs[7].default_value = (0.45, 0.22, 0.07, 1)
+    crink = noise(nt, 180.0, 4.0, 0.6)
+    bp = bump(nt, math_node(nt, "ADD", vein.outputs[0], math_node(nt, "MULTIPLY", crink.outputs["Fac"], vb=0.6).outputs[0]).outputs[0], 0.3, 0.0003)
+    b = P(nt, Roughness=0.45, Sheen_Weight=0.5, Sheen_Roughness=0.35, Subsurface_Weight=0.35, Subsurface_Scale=0.0008,
+          Coat_Weight=0.2, Coat_Roughness=0.25, Transmission_Weight=0.1)
+    nt.links.new(mx.outputs[2], b.inputs["Base Color"])
+    nt.links.new(bp.outputs[0], b.inputs["Normal"])
+    if face_y is not None:
+        # alpha: 1 where y < face_y - recede*(0.5..1.5) (ragged), else 0; works for faces at +y side
+        rag = noise(nt, 300.0, 3.0, 0.6)
+        lim = math_node(nt, "SUBTRACT", va=face_y, b=math_node(nt, "MULTIPLY", rag.outputs["Fac"], vb=recede * 2.0).outputs[0])
+        a = math_node(nt, "LESS_THAN", sep.outputs["Y"], lim.outputs[0])
+        if lo_y is not None:
+            rag2 = noise(nt, 310.0, 3.0, 0.6)
+            lim2 = math_node(nt, "ADD", va=lo_y, b=math_node(nt, "MULTIPLY", rag2.outputs["Fac"], vb=recede * 2.0).outputs[0])
+            a = math_node(nt, "MULTIPLY", a.outputs[0], math_node(nt, "GREATER_THAN", sep.outputs["Y"], lim2.outputs[0]).outputs[0])
+        nt.links.new(a.outputs[0], b.inputs["Alpha"])
+    nt.links.new(b.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def onion_layer_material(name, color, seed=0):
+    """One fleshy onion layer as a closed solid: strong random-walk subsurface (milky, translucent), faint cell
+    texture, a few vascular dots, wet coat with patchy juice film."""
+    m, nt, out = node_mat(name)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    vo = nt.nodes.new("ShaderNodeTexVoronoi")
+    vo.inputs["Scale"].default_value = 2400.0
+    nt.links.new(tc.outputs["Object"], vo.inputs["Vector"])
+    n = noise(nt, 500.0 + 37 * seed, 4.0, 0.6)
+    c = ramp(nt, n.outputs["Fac"], [(0.3, tuple(x * 0.95 for x in color)), (0.7, color)])
+    film = noise(nt, 240.0 + 11 * seed, 3.0, 0.5)
+    bp = bump(nt, math_node(nt, "ADD", vo.outputs["Distance"], math_node(nt, "MULTIPLY", n.outputs["Fac"], vb=0.5).outputs[0]).outputs[0], 0.15, 0.0002)
+    bpc = bump(nt, film.outputs["Fac"], 0.1, 0.0003)
+    b = P(nt, Roughness=0.3, Subsurface_Weight=1.0, Subsurface_Scale=0.0035, IOR=1.36, Specular_IOR_Level=0.55,
+          Coat_Roughness=0.02, Coat_IOR=1.33)
+    b.subsurface_method = "RANDOM_WALK"
+    b.inputs["Subsurface Radius"].default_value = (1.0, 0.92, 0.65)
+    cw = ramp(nt, film.outputs["Fac"], [(0.3, (0.5, 0.5, 0.5)), (0.65, (1, 1, 1))])
+    nt.links.new(cw.outputs[0], b.inputs["Coat Weight"])
+    nt.links.new(c.outputs[0], b.inputs["Base Color"])
+    nt.links.new(bp.outputs[0], b.inputs["Normal"])
+    nt.links.new(bpc.outputs[0], b.inputs["Coat Normal"])
     nt.links.new(b.outputs[0], out.inputs["Surface"])
     return m

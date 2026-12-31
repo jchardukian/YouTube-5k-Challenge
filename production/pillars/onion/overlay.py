@@ -135,9 +135,9 @@ for sh in cfg["shots"]:
         if im.size != (W, H):
             im = im.resize((W, H), Image.LANCZOS)
         k = sh["kind"]
-        if k == "hook":
+        if k == "hook" and not sh.get("novapor"):
             im = apply_vapor(im, vapor(ts + 2.0, 1.0))
-        elif k == "ending":
+        elif k == "ending" and not sh.get("novapor"):
             D = sh["dur"]
             im = apply_vapor(im, vapor(ts - D + 2.0, 0.35 + 0.65 * min(1.0, ts / D)))
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -146,6 +146,8 @@ for sh in cfg["shots"]:
             lines = sh["title"].split("|")
             for kk, ln in enumerate(lines):
                 outlined(d, (540, 300 + kk * 112), ln, F("Black", 88), GOLD if kk == len(lines) - 1 else (255, 255, 255))
+        if sh.get("novapor") and k in ("hook", "ending", "lab", "calm"):
+            small_tag(d, "Illustration", 1.0, xy=(540, 1820) if k in ("calm",) else (540, 1860), size=28)
         if k == "cells":
             pill(d, (540, 250), "SULFUR COMPOUND", F("Black", 54), GOLD, fade(ts, 2.8), dot=(255, 170, 40))
             pill(d, (540, 350), "ENZYME", F("Black", 54), TEALC, fade(ts, 4.3), dot=(40, 220, 200))

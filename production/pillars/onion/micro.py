@@ -179,6 +179,86 @@ class Bubbles:
         return (layer * 2.6 + halo * 0.9)[..., None] * np.array([0.85, 0.97, 1.0], np.float32)
 
 
+class CutBubbles(Bubbles):
+    """Bubbles that appear only after the knife line has passed their spot (cross time + a short delay)."""
+
+    def __init__(self, n, region, cut, delay=(0.25, 1.2), seed=10):
+        r = np.random.default_rng(seed)
+        th = cut["theta"]
+        self.b = []
+        for _ in range(n):
+            x, y = r.uniform(*region[0]), r.uniform(*region[1])
+            tc = (x * math.cos(th) + y * math.sin(th) - cut["pos"](0.0)) / cut["speed"]
+            self.b.append((x, y, tc + r.uniform(*delay), r.uniform(7, 18), r.uniform(18, 40), r.normal(0, 8)))
+
+
+class Enzymes:
+    """Glowing magenta 'second enzyme' specks in the mixed juice, each giving off bubbles (for the 2002 beat)."""
+
+    def __init__(self, n, region, seed=12):
+        r = np.random.default_rng(seed)
+        self.e = [(r.uniform(*region[0]), r.uniform(*region[1]), r.uniform(0, 6.28)) for _ in range(n)]
+        self.bub = []
+        for (x, y, ph) in self.e:
+            for k in range(6):
+                self.bub.append((x + r.normal(0, 6), y + r.normal(0, 6), r.uniform(-1.0, 7.0), r.uniform(5, 12),
+                                 r.uniform(18, 34), r.normal(0, 6)))
+        self.B = Bubbles(1, ((0, 1), (0, 1)), 0, 1)
+        self.B.b = self.bub
+
+    def __call__(self, t):
+        lay = np.zeros((WH, WW), np.float32)
+        for (x, y, ph) in self.e:
+            px, py = x + 6 * math.sin(t * 0.8 + ph), y + 6 * math.cos(t * 0.6 + ph)
+            cv2.circle(lay, (int(px), int(py)), 9, 1.0, -1, cv2.LINE_AA)
+        lay = cv2.GaussianBlur(lay, (0, 0), 4)
+        glow = cv2.GaussianBlur(lay, (0, 0), 16)
+        return (lay * 1.6 + glow * 1.4)[..., None] * np.array([0.95, 0.35, 0.95], np.float32) + self.B(t)
+
+
+CUT_H = {"theta": math.radians(28), "speed": 1000.0}
+CUT_H["pos"] = lambda t: 2183 + CUT_H["speed"] * t
+HB = CutBubbles(420, ((850, 1810), (1350, 2950)), CUT_H, delay=(0.05, 3.6))
+
+
+def shot_hook(t, D, shift=0.0):
+    tt = t + shift
+    img = compose(tt, cut=CUT_H) + HB(tt)
+    a = ease(max(0.0, tt) / 3.9)
+    return img, lerp(1330, 1300, a), lerp(2150, 2080, a), lerp(1.25, 1.45, a), 0.0
+
+
+def shot_ending(t, D):
+    return shot_hook(t, D, shift=-D)
+
+
+CUT_C = {"theta": math.radians(-24), "speed": 900.0}
+CUT_C["pos"] = lambda t: (700 * math.cos(-0.419) + 3100 * math.sin(-0.419)) - 650 + CUT_C["speed"] * t
+
+
+CB = None
+
+
+def shot_calm(t, D):
+    global CB
+    if CB is None:
+        CB = CutBubbles(14, ((250, 1150), (2300, 3900)), CUT_C, delay=(0.5, 3.0), seed=14)
+    img = compose(t + 0.0, cut=CUT_C) + CB(t)
+    a = ease(t / D)
+    return img, lerp(700, 760, a), lerp(3100, 3020, a), lerp(1.2, 1.3, a), 0.0
+
+
+ENZ = Enzymes(14, ((1950, 2450), (900, 1700)))
+CUT_L = {"theta": math.radians(28), "speed": 1000.0}
+CUT_L["pos"] = lambda t: 99999.0      # everything in view long since cut and mixed
+
+
+def shot_lab(t, D):
+    img = compose(t + 20.0, cut=CUT_L) * 0.55 + ENZ(t)
+    a = ease(t / D)
+    return img, lerp(2200, 2210, a), lerp(1300, 1260, a), lerp(1.3, 1.75, a), max(0.0, 3.0 * (1 - t / 0.5))
+
+
 # ---------------------------------------------------------------- shots
 def shot_cells(t, D):
     a = ease(t / D)
@@ -189,14 +269,14 @@ def shot_cells(t, D):
     return img, cx, cy, zoom, blur
 
 
-CUT = {"theta": math.radians(28), "speed": 1000.0}
-CUT["pos"] = lambda t: 1385 + CUT["speed"] * t
+CUT = {"theta": math.radians(152), "speed": 1000.0}
+CUT["pos"] = lambda t: (1100 * math.cos(math.radians(152)) + 2500 * math.sin(math.radians(152))) - 700 + CUT["speed"] * t
 
 
 def shot_cut(t, D):
     img = compose(t, cut=CUT)
     a = t / D
-    return img, lerp(1330, 1380, a), lerp(2150, 2100, a), lerp(1.25, 1.15, a), 0.0
+    return img, lerp(1100, 1140, a), lerp(2500, 2460, a), lerp(1.6, 1.5, a), 0.0
 
 
 GAS = Bubbles(240, ((950, 1850), (1450, 2750)), -0.6, 3.6)
@@ -293,7 +373,8 @@ def shot_eye(t, D):
     return img, lerp(700, 700, a), lerp(1250, 1150, a), lerp(1.0, 1.12, a), max(0.0, 4.0 * (1 - t / 0.6))
 
 
-SHOTS = {"cells": shot_cells, "cut": shot_cut, "gas": shot_gas, "eye": shot_eye}
+SHOTS = {"cells": shot_cells, "cut": shot_cut, "gas": shot_gas, "eye": shot_eye, "hook": shot_hook, "ending": shot_ending,
+         "calm": shot_calm, "lab": shot_lab}
 
 g = 0
 for sh in cfg["shots"]:

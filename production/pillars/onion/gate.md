@@ -36,3 +36,10 @@
 - Media: media-p19 (620df17, S-ONION1.mp4, CRF 22, 54 MB). Queue: publish-queue b98e3ec (+manifest, +4 queue lines).
 - QC: 36.29 s, 1080x1920 at 24 fps, -15.3 LUFS, no freezes (n=0.002, d=1.5), 2 quiet whooshes plus 2 knife thunks, frame 0 = knife mid-slice + vapor + title at 0 s, narration at 0.15 s, last 2.6 s approach the frame-0 moment (loop).
 - Weakest shots: the macro onion reads as clean 3D, slightly clay-like (hook, calm, lab); the 7.2 s lab orbit is the weakest. The micro shots (cells, cut, gas, eye) are the strongest.
+
+## ONION1b replacement (2026-12-31)
+- The coordinator's review found the macro 3D onion (about 60% of screen time, including frame 0) read as a clay/plastic model. I rebuilt the material twice (closed SSS layer solids, translucent membranes, papery skin, wet coat, wood board). It still read as plaster, not a real onion, so per the fallback I cut every macro-onion shot.
+- New cut: all scenes in the fluorescence-micrograph illustration style. Frame 0 is the knife edge mid-sweep through onion skin cells, the cut cells' contents mixing and gas bubbles rising behind the blade, with the title from 0 s. The 2002 beat shows glowing "second enzyme" specks giving off bubbles. The gene-off beat shows a knife sweep with mixing but almost no bubbles. The ending approaches the frame-0 sweep (loop).
+- QC: 36.29 s, 1080x1920 at 24 fps, -15.2 LUFS, no freezes, 2 quiet whooshes, frame 0 in motion with caption at 0 s, narration at 0.15 s.
+- Published: YouTube https://youtu.be/u55TfiFBjm8 (onion1b-short, 2027-01-03 20:00 UTC). onion1-short (qX6AuVk2ToY) set private with no schedule (op onion1-v1-unschedule, ok). Media: media-p20 (c46af99). Queue: publish-queue 72e2f4e. TikTok: Buffer post 6b358aa2897ea29066c1793a now uses the new video, same time.
+- Weakest point: one visual style for the whole Short, with four knife-sweep beats (hook, cut, gene-off, ending), so it is less varied. The mixed-juice frames are a fairly flat green texture.

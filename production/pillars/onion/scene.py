@@ -162,23 +162,25 @@ def layer_mats(n, seed=0):
     mats = []
     for i in range(n):
         f = i / max(1, n - 1)          # 0 centre .. 1 outer
-        base = lerp((0.78, 0.80, 0.60), (0.86, 0.80, 0.58), f) * rng.uniform(0.93, 1.04)
-        mats.append(L.onion_flesh_material("fl%d_%d" % (seed, i), tuple(np.clip(base, 0, 1)), seed=i + seed * 10))
+        base = lerp((0.90, 0.92, 0.82), (0.93, 0.88, 0.66), f) * rng.uniform(0.95, 1.02)
+        if i % 3 == 1:
+            base = base * np.array([0.98, 1.0, 0.94])
+        mats.append(L.onion_layer_material("ly%d_%d" % (seed, i), tuple(np.clip(base, 0, 1)), seed=i + seed * 10))
     return mats
 
 
-def ring_face(name, y, mats, memb, nth=180, flip=False, seed=0, film=None):
-    """Real layered cut face: each fleshy layer is a half-annulus band whose thickness, centre, protrusion and
-    gap vary around the ring (no two alike); rounded edges; darker membrane behind; optional wet juice film."""
+def ring_face(name, y, mats, memb, nth=180, flip=False, seed=0, film=None, depth=0.0045, skin=None):
+    """Cut face built from CLOSED layer solids (front face, back face, inner and outer walls), so subsurface
+    scattering gives real translucency and the hair-thin gaps between layers read as membranes. Thickness, centre,
+    protrusion and gap vary around each ring. The outermost thin layer uses the papery skin material."""
     rng = np.random.default_rng(seed)
     r = float(onion_r(y))
     sgn = -1.0 if flip else 1.0
     objs = []
     edges = RING_FR * r
-    nb = 8
+    nb = 6
     ts = np.linspace(0, math.pi, nth)
     nl = len(edges) - 1
-    # per-boundary angular wobble (shared by the two layers it separates, so no overlaps)
     wob = []
     for i in range(nl + 1):
         ph = rng.uniform(0, 6.28, 3)
@@ -188,44 +190,105 @@ def ring_face(name, y, mats, memb, nth=180, flip=False, seed=0, film=None):
     for i in range(nl):
         e0 = edges[i] + wob[i] + cx * (1 - i / nl) ** 2
         e1 = edges[i + 1] + wob[i + 1] + cx * (1 - (i + 1) / nl) ** 2
-        gap0 = 0.00005 + 0.00004 * (1 + np.sin(3 * ts + rng.uniform(0, 6)))
-        a0 = (0.0 if i == 0 else e0 + gap0)
+        gap0 = 0.00004 + 0.00003 * (1 + np.sin(3 * ts + rng.uniform(0, 6)))
+        a0 = (np.zeros(nth) if i == 0 else e0 + gap0)
         a1 = e1 - gap0
-        dy = rng.uniform(-0.0004, 0.0004) + 0.00015 * np.sin(ts * 2 + rng.uniform(0, 6))
-        bev = rng.uniform(0.00005, 0.00016)
-        v = []
-        for k in range(nb):
-            u = k / (nb - 1)
-            rr = a0 + (a1 - a0) * u
-            rec = bev * (1 - math.sin(math.pi * u)) ** 3.0 - 0.00008 * math.sin(math.pi * u)
-            for j, t in enumerate(ts):
-                rj = rr[j] if np.ndim(rr) else rr
-                dyj = dy[j] if np.ndim(dy) else dy
-                v.append((rj * math.cos(t), y + sgn * (dyj - rec), rj * math.sin(t)))
-        f = L.grid_faces(nth, nb)
-        if flip:
-            f = [tuple(reversed(q)) for q in f]
-        objs.append(L.mesh_obj("%s_l%d" % (name, i), v, f, mats[i % len(mats)]))
-    v = [(0.0, y - sgn * 0.0008, 0.0)]
-    for t in ts:
-        v.append(((r + 0.0005) * math.cos(t), y - sgn * 0.0008, (r + 0.0005) * math.sin(t)))
-    f = [(0, j + 1, j + 2) for j in range(nth - 1)]
-    if not flip:
-        f = [tuple(reversed(q)) for q in f]
-    objs.append(L.mesh_obj(name + "_memb", v, f, memb))
+        dy = rng.uniform(-0.0003, 0.0003) + 0.00012 * np.sin(ts * 2 + rng.uniform(0, 6))
+        bev = rng.uniform(0.00004, 0.00012)
+        V = []
+        for side in (0, 1):      # 0 front, 1 back
+            for k in range(nb):
+                u = k / (nb - 1)
+                rr = a0 + (a1 - a0) * u
+                rec = (bev * (1 - math.sin(math.pi * u)) ** 3.0 - 0.00006 * math.sin(math.pi * u)) if side == 0 else 0.0
+                for j, t in enumerate(ts):
+                    yy_ = y + sgn * (dy[j] - rec) if side == 0 else y - sgn * depth
+                    V.append((rr[j] * math.cos(t), yy_, rr[j] * math.sin(t)))
+        n = nb * nth
+        F = []
+        for k in range(nb - 1):
+            for j in range(nth - 1):
+                a_ = k * nth + j
+                q = (a_, a_ + 1, a_ + nth + 1, a_ + nth)       # front
+                F.append(q if flip else q[::-1])
+                qb = (n + a_, n + a_ + 1, n + a_ + nth + 1, n + a_ + nth)
+                F.append(qb[::-1] if flip else qb)
+        for j in range(nth - 1):   # inner wall (k=0) and outer wall (k=nb-1)
+            a_, b_ = j, j + 1
+            q = (a_, b_, n + b_, n + a_)
+            F.append(q[::-1] if flip else q)
+            a_, b_ = (nb - 1) * nth + j, (nb - 1) * nth + j + 1
+            q = (a_, n + a_, n + b_, b_)
+            F.append(q[::-1] if flip else q)
+        for j in (0, nth - 1):     # the two flat ends on the board
+            for k in range(nb - 1):
+                a_, b_ = k * nth + j, (k + 1) * nth + j
+                q = (a_, b_, n + b_, n + a_)
+                F.append(q if (j == 0) != flip else q[::-1])
+        mat = skin if (skin is not None and i == nl - 1) else mats[i % len(mats)]
+        objs.append(L.mesh_obj("%s_l%d" % (name, i), V, F, mat))
     if film is not None:   # thin wet juice film with tiny ripples, just proud of the face
         nr = 50
-        v = []
+        V = []
         for k in range(nr):
-            rr = r * 0.995 * k / (nr - 1)
+            rr = r * 0.97 * k / (nr - 1)
             for t in ts:
                 bumpy = 0.00004 * math.sin(rr * 9000 + t * 7) * math.sin(t * 23 + rr * 4000)
-                v.append((rr * math.cos(t), y + sgn * (0.0004 + bumpy), rr * math.sin(t)))
-        f = L.grid_faces(nth, nr)
+                V.append((rr * math.cos(t), y + sgn * (0.00045 + bumpy), rr * math.sin(t)))
+        F = L.grid_faces(nth, nr)
         if flip:
-            f = [tuple(reversed(q)) for q in f]
-        objs.append(L.mesh_obj(name + "_film", v, f, film))
+            F = [tuple(reversed(q)) for q in F]
+        objs.append(L.mesh_obj(name + "_film", V, F, film))
     return objs, r
+
+
+def onion_solid(name, y0, y1, mat, nth=160, ny=30, nr=36, cap0=True, cap1=True, scale=1.0):
+    """Closed upper-half bulb section between y0<y1 (side + flat bottom + half-disc caps), one mesh, so subsurface
+    scattering behaves like a real solid."""
+    ys = np.linspace(y0, y1, ny)
+    th = np.linspace(0, math.pi, nth)
+    V, F = [], []
+
+    def rad(y, t):
+        r = float(onion_r(y)) * scale
+        return r * (1 + 0.012 * math.sin(5 * t + 3 * y / OL) + 0.006 * math.sin(13 * t))
+    for y in ys:
+        for t in th:
+            r = rad(y, t)
+            V.append((r * math.cos(t), y, r * math.sin(t)))
+    for j in range(ny - 1):
+        for i in range(nth - 1):
+            a = j * nth + i
+            F.append((a, a + nth, a + nth + 1, a + 1))
+    for j in range(ny - 1):          # bottom (z = 0)
+        a0, a1 = j * nth, j * nth + nth - 1
+        b0, b1 = (j + 1) * nth, (j + 1) * nth + nth - 1
+        F.append((a0, a1, b1, b0))
+
+    def cap(j, flip):
+        y = ys[j]
+        base = len(V)
+        for k in range(1, nr):
+            f = k / nr
+            for i, t in enumerate(th):
+                r = rad(y, t) * f
+                V.append((r * math.cos(t), y, r * math.sin(t)))
+        c = len(V)
+        V.append((0.0, y, 0.0))
+        ring = [base + (k - 1) * nth for k in range(1, nr)] + [j * nth]
+        for i in range(nth - 1):
+            q = (c, ring[0] + i, ring[0] + i + 1)
+            F.append(q[::-1] if flip else q)
+        for k in range(len(ring) - 1):
+            for i in range(nth - 1):
+                a, b = ring[k] + i, ring[k + 1] + i
+                q = (a, b, b + 1, a + 1)
+                F.append(q[::-1] if flip else q)
+    if cap0:
+        cap(0, True)
+    if cap1:
+        cap(ny - 1, False)
+    return L.mesh_obj(name, V, F, mat)
 
 
 def knife(name, steel, y, length=0.24, height=0.032, thick=0.0018):
@@ -268,7 +331,7 @@ def knife(name, steel, y, length=0.24, height=0.032, thick=0.0018):
 
 
 def kitchen_set(rng, dark=True):
-    M = {"board": L.slate_material(), "skin": L.peeled_material(), "steel": L.steel_material(),
+    M = {"board": L.wood_material("board"), "skin": L.peeled_material(), "steel": L.steel_material(),
          "glint": L.glint_material()}
     bv, bf = box((0, -0.05, -0.009), (0.6, 0.45, 0.018))
     L.mesh_obj("board", bv, bf, M["board"], smooth=False)
@@ -282,12 +345,12 @@ def kitchen_set(rng, dark=True):
     wv, wf = box((-0.25, -1.4, 0.35), (0.5, 0.02, 0.5))
     L.mesh_obj("window", wv, wf, L.emissive("win", (0.75, 0.85, 1.0), 1.2), smooth=False)
     # lights: warm key front-left, strong cool back light (rim + vapour), soft fill
-    L.area_light("key", (0.16, 0.30, 0.34), (0, 0, 0.02), 7.0, 0.25, (1.0, 0.84, 0.64))
+    L.area_light("key", (0.16, 0.30, 0.34), (0, 0, 0.02), 4.0, 0.25, (1.0, 0.84, 0.64))
     sv, sf = box((0.05, 0.10, 0.55), (0.7, 0.5, 0.01))
     L.mesh_obj("softbox", sv, sf, L.emissive("soft", (1.0, 0.95, 0.88), 1.6), smooth=False)
-    L.area_light("back", (0.10, -0.25, 0.12), (0, 0.01, 0.03), 22.0, 0.10, (0.85, 0.92, 1.0))
+    L.area_light("back", (0.10, -0.25, 0.12), (0, 0.01, 0.03), 12.0, 0.10, (1.0, 0.95, 0.88))
     L.area_light("fill", (0.35, 0.30, 0.10), (0, 0, 0.02), 1.5, 0.4, (0.9, 0.92, 1.0))
-    L.area_light("face", (0.02, 0.32, 0.09), (0, 0.012, 0.02), 1.8, 0.16, (1.0, 0.88, 0.72))
+    L.area_light("face", (0.02, 0.32, 0.09), (0, 0.012, 0.02), 1.4, 0.16, (1.0, 0.88, 0.72))
     return M
 
 
@@ -331,17 +394,19 @@ def build_hook(shot, ending=False, calm=False, lab=False):
     yf = 0.012                   # front ring face (toward camera, +y)
     sl = 0.006                   # slice thickness
     yk = yf - sl                 # knife plane
-    body = onion_section("body", -OL / 2 + 0.004, yk, M["skin"])
     rf = float(onion_r(yk))
     mats = layer_mats(len(RING_FR) - 1)
-    memb = L.membrane_material()
+    skin_s = L.papery_skin_material("papers")
+    film = L.glint_material("film")
+    y_root = -OL / 2 + 0.006
+    onion_solid("body", y_root, yk - 0.0035, L.onion_flesh2_material("flesh2", R=rf, seed=4), cap0=True, cap1=False)
+    onion_solid("bodyskin", y_root - 0.001, yk, L.papery_skin_material("paperb", face_y=yk, recede=0.0008), cap0=False,
+                cap1=False, scale=1.004, nr=2)
+    ring_face("bodyface", yk - 0.0001, mats, None, seed=3, film=film, depth=0.0035, skin=skin_s)
     piv = L.link(bpy.data.objects.new("piv", None))
     piv.location = (0, yf, 0)
-    s_side = onion_section("slice", yk, yf, M["skin"], ny=6)
-    ff, rface = ring_face("sliceface", yf, mats, memb, seed=1, film=L.glint_material("film"))
-    fb, _ = ring_face("sliceback", yk + 0.0001, mats, memb, flip=True, seed=2)
-    ring_face("bodyface", yk - 0.0001, mats, memb, seed=3, film=L.glint_material("film2"))
-    for o in [s_side] + ff + fb:
+    ff, rface = ring_face("sliceface", yf, mats, None, seed=1, film=film, depth=(yf - yk - 0.0002), skin=skin_s)
+    for o in ff:
         o.parent = piv
         o.location = (0, -yf, 0)
     juice_beads(rng, yf, rface, M["glint"])
