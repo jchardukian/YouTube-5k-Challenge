@@ -1,4 +1,4 @@
-2026-12-31T00:04:04.604Z
+2026-12-31T22:15:42.950Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -89,7 +89,8 @@ skip gym1-short: already uploaded (X-xv2BQPKsQ)
 skip jelly1-short: already uploaded (zNz7PLVH_6I)
 skip manch1-short: already uploaded (0Lr0-Elw8lQ)
 skip onion1-short: already uploaded (qX6AuVk2ToY)
-ok onion1b-short: https://youtu.be/u55TfiFBjm8 publishes 2027-01-03T20:00:00Z
+skip onion1b-short: already uploaded (u55TfiFBjm8)
+ok moon1-short: https://youtu.be/YCeT7cpz9GM publishes 2027-01-04T20:00:00Z
 
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
@@ -203,4 +204,4 @@ skip op x1-sx3-marianalife-h-to-2027-01-01T16: done
 skip op deep1-long-to-2027-01-02T23: done
 skip op x4-m8-dancingplague-nw-to-2027-01-07T18: done
 skip op x6-n3-radiumgirls-nw-to-2027-01-08T18: done
-ok op onion1-v1-unschedule: updated https://youtu.be/qX6AuVk2ToY -> private (no scheduled publish)
+skip op onion1-v1-unschedule: done
