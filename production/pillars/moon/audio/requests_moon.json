@@ -1,0 +1,39 @@
+{
+ "tts": [
+  {
+   "name": "S01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The Moon is spinning right now. That's exactly why you never see its back."
+  },
+  {
+   "name": "S02",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "If it didn't spin, its far side would swing into view every month."
+  },
+  {
+   "name": "S03",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Instead, it turns once every 27 days, exactly as long as one trip around Earth."
+  },
+  {
+   "name": "S04",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "That's no coincidence. Earth's gravity braked the young Moon's spin until the two matched."
+  },
+  {
+   "name": "S05",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "No one saw the far side until 1959, when a Soviet probe photographed it."
+  },
+  {
+   "name": "S06",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "And that pull isn't done. The Moon drifts about 3.8 centimeters farther away every year."
+  },
+  {
+   "name": "S07",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The Moon only ever shows us its good side."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"fps": 24, "shots": [
+ {"name":"hook","kind":"hook","dur":4.4},
+ {"name":"nospin","kind":"nospin","dur":4.6},
+ {"name":"sync","kind":"sync","dur":5.0},
+ {"name":"tides","kind":"tides","dur":6.0},
+ {"name":"farside","kind":"farside","dur":4.6},
+ {"name":"laser","kind":"laser","dur":6.0},
+ {"name":"ending","kind":"ending","dur":3.0}
+]}
