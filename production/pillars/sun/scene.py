@@ -243,7 +243,7 @@ def alt_at(u):
 
 def sun_int_for(alt):
     u = ease((math.log(alt) - math.log(ALT0)) / (math.log(ALT1) - math.log(ALT0)))
-    return lerp(4.2, 14.0, u ** 1.6)
+    return lerp(6.5, 14.0, u ** 1.6)
 
 
 # ------------------------------------------------------------------ spectrum colors
