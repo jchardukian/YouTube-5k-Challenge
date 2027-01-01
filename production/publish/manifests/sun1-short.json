@@ -1,0 +1,24 @@
+{
+ "video": "S-SUN1.mp4",
+ "thumbnail": null,
+ "captions": null,
+ "title": "The Sun Isn't Yellow. It Peaks in Blue-Green",
+ "description": "The Sun isn't yellow. Above the air, it looks white: sunlight is every color at once, and all of them together look white.\n\nFrom the ground, air scatters blue light far more than red (Rayleigh scattering). That scattered blue is the blue sky, and the sunlight left behind looks a little yellow. At sunset the light crosses much more air, so even more blue is lost and the Sun turns orange, then red.\n\nThe strange part: the Sun's light is brightest in blue-green, around 500 nm (measured per wavelength; plotted per frequency the peak moves into the infrared). But it shines almost as much red and blue, so our eyes blend it all into white. That's why no star looks green.\n\nWhich sky question should we answer next? Never look straight at the Sun.\n\nSources: NASA Goddard, Total Solar Eclipse 2017, \"What color is the Sun?\"; NASA Space Place, \"Why is the sky blue?\"; Stanford Solar Center, \"What color is the Sun?\"; Pr\u0161a et al. 2016, AJ 152:41 (IAU nominal solar temperature 5,772 K); Scientific American and Astronomy.com, \"Why are there no green stars?\".\nSky shots use Blender's physically based sky model (Rayleigh, Mie and ozone scattering); the Sun is enlarged. Light beams, molecules, the spectrum and the stars are simplified illustrations, not to scale.\n3D animation made with Blender. Narration: AI voice. Music: original score.\n#shorts #space #sun #science #physics",
+ "tags": [
+  "sun",
+  "what color is the sun",
+  "sun is white",
+  "why is the sky blue",
+  "rayleigh scattering",
+  "sunset",
+  "why are there no green stars",
+  "solar spectrum",
+  "physics",
+  "space",
+  "science",
+  "shorts"
+ ],
+ "release": "media-p22",
+ "categoryId": "27",
+ "contains_synthetic_media": true
+}
