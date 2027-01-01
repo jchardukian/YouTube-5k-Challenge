@@ -278,3 +278,6 @@ Owner: keep going until Jan 12. One $0 science Short per day (daily routine). Ha
 ## 2026-12-31: trend watch (Claude)
 - [research/2026-12-31-trend-watch.md](research/2026-12-31-trend-watch.md): body questions became a volume game (7–14M hits beside sub-5K misses); paradox titles earn far higher like rates. Ranked $0 ideas (none started): 1. You breathe out the fat you lose; 2. The Moon does spin (tidal locking); 3. Goosebumps' muscle has a second job; 4. Tattoos (carried over, benchmark risk now confirmed). Knuckles on hold (re-check Jan 2); popcorn and bee dropped (macro organic CG).
 - Spend: $0. vidIQ: 10 credits from the free daily claim. Re-run freshness the day before production.
+## 2027-01-01: trend watch, light (Claude)
+- [research/2027-01-01-trend-watch.md](research/2027-01-01-trend-watch.md): a space-station Short hit 27M in 4 days; copy farms now clone titles within hours. Carry-overs re-checked: goosebumps passes (retitled), tattoos formally pass but our relay angle is taken (reserve), knuckles pass but stay on hold. Ranked $0 builds for Jan 2–5 (none started): 1. The Sun isn't yellow (space sim); 2. Your eye sees the world upside down (optics sim + retina micrograph); 3. Goosebumps are useless, their muscle isn't.
+- Spend: $0. vidIQ: 15 credits from the free daily claim. Re-run freshness and the exact-title check the day before production.
