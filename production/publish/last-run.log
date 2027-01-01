@@ -1,4 +1,4 @@
-2026-12-31T22:15:42.950Z
+2027-01-01T19:42:08.651Z
 skip p1-v2-longform: already uploaded (jbn5yGEktFg)
 skip p1-v3-xray: already uploaded (bgz6M7t8EcQ)
 skip p1-v1-microwave: already uploaded (iI1CGaNDnaE)
@@ -90,7 +90,8 @@ skip jelly1-short: already uploaded (zNz7PLVH_6I)
 skip manch1-short: already uploaded (0Lr0-Elw8lQ)
 skip onion1-short: already uploaded (qX6AuVk2ToY)
 skip onion1b-short: already uploaded (u55TfiFBjm8)
-ok moon1-short: https://youtu.be/YCeT7cpz9GM publishes 2027-01-04T20:00:00Z
+skip moon1-short: already uploaded (YCeT7cpz9GM)
+ok sun1-short: https://youtu.be/XBswikgEA8Y publishes 2027-01-05T20:00:00Z
 
 skip op v2-publish-now-2026-12-03: done
 skip op v4-move-wed-7am-retry: done
