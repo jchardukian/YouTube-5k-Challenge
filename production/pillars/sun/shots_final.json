@@ -1,0 +1,87 @@
+{
+ "fps": 24,
+ "whoosh_at": [
+  "split",
+  "stars"
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "kind": "hook",
+   "dur": 3.6,
+   "narr": [
+    [
+     "S01",
+     0.15
+    ]
+   ],
+   "title": "THE SUN ISN'T|YELLOW."
+  },
+  {
+   "name": "split",
+   "kind": "split",
+   "dur": 4.3,
+   "narr": [
+    [
+     "S02",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "scatter",
+   "kind": "scatter",
+   "dur": 7.5,
+   "narr": [
+    [
+     "S03",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "sunset",
+   "kind": "sunset",
+   "dur": 5.1,
+   "narr": [
+    [
+     "S04",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "curve",
+   "kind": "curve",
+   "dur": 3.8,
+   "narr": [
+    [
+     "S05",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "stars",
+   "kind": "stars",
+   "dur": 7.2,
+   "narr": [
+    [
+     "S06",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "ending",
+   "kind": "ending",
+   "dur": 3.6,
+   "narr": [
+    [
+     "S07",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

@@ -201,7 +201,8 @@ class Sky:
             p.data.materials.append(m)
             self.sea = (p, m)
 
-    def set(self, alt, elev_deg, sun_int, t, pitch_extra=0.0):
+    def set(self, alt, elev_deg, sun_int, t, pitch_extra=0.0, expo=0.12):
+        self.bg.inputs[1].default_value = expo
         self.sky.altitude = alt
         self.sky.sun_elevation = math.radians(elev_deg)
         self.sky.sun_intensity = sun_int
@@ -215,7 +216,7 @@ class Sky:
         m *= math.exp(-alt / 8000.0)
         tau = [0.0088 * (w ** -4.05) + 0.02 * (w ** -1.3) for w in (0.68, 0.55, 0.44)]
         T = [math.exp(-t * m) for t in tau]
-        T = [x ** 0.5 for x in T]
+        T = [x ** 0.8 for x in T]
         mx = max(T)
         col = tuple(x / mx for x in T)
         self.discm.node_tree.nodes["em"].inputs["Color"].default_value = (*col, 1)
@@ -242,7 +243,7 @@ def alt_at(u):
 
 def sun_int_for(alt):
     u = ease((math.log(alt) - math.log(ALT0)) / (math.log(ALT1) - math.log(ALT0)))
-    return lerp(2.2, 14.0, u ** 1.6)
+    return lerp(4.2, 14.0, u ** 1.6)
 
 
 # ------------------------------------------------------------------ spectrum colors
@@ -329,7 +330,8 @@ def frame_hook(S, i, n, D, k):
     else:                                              # ending: descend, arrive at frame-0 state
         u = lerp(1.0, U0, ease(min(1.0, ts / (D - 1.0 / FPS))))
     alt = alt_at(u)
-    S["sky"].set(alt, SUN_ELEV0, sun_int_for(alt), ts + (0 if k == "hook" else 40))
+    ua = (math.log(alt) - math.log(ALT0)) / (math.log(ALT1) - math.log(ALT0))
+    S["sky"].set(alt, SUN_ELEV0, sun_int_for(alt), ts + (0 if k == "hook" else 40), expo=lerp(0.06, 0.12, ease(ua)))
     return {"alt_km": round(alt / 1000.0, 2)}
 
 
@@ -342,7 +344,8 @@ def frame_sunset(S, i, n, D, k):
     ts = i / FPS
     u = ease(ts / D)
     elev = lerp(7.0, -0.35, u)
-    S["sky"].set(ALT0, elev, 2.6, ts + 80, pitch_extra=-(elev * 0.55) + 1.2 + elev * 0.8)
+    S["sky"].set(ALT0, elev, 7.0, ts + 80, pitch_extra=-(elev * 0.55) + 1.2 + elev * 0.8,
+                 expo=lerp(0.035, 0.07, u))
     return {"elev": round(elev, 2)}
 
 
@@ -366,7 +369,7 @@ def frame_split(S, i, n, D, k):
     src = Vector((1.1, 0, 7.0))
     hub = Vector((0.0, 0, 1.1))
     grow = ease((ts + 0.2) / 0.45)
-    place_segment(S["in"], src, lerp(src, hub, grow), 0.07)
+    place_segment(S["in"], src, lerp(src, hub, grow), 0.11)
     spread = ease((ts - 0.3) / 1.1) * (1 - ease((ts - D * 0.6) / 0.9))
     reach = ease((ts - 0.3) / 0.8)
     end_c = Vector((-0.5, 0, -6.0))
@@ -374,12 +377,12 @@ def frame_split(S, i, n, D, k):
     L = (end_c - hub).length * reach
     nr = len(S["rays"])
     for j, o in enumerate(S["rays"]):
-        ang = (j - (nr - 1) / 2) * 0.07 * spread
+        ang = (j - (nr - 1) / 2) * 0.085 * spread
         rot = Vector((d.x * math.cos(ang) - d.z * math.sin(ang), 0, d.x * math.sin(ang) + d.z * math.cos(ang)))
         o.hide_render = bool(L < 0.02 or spread <= 0.06)
-        place_segment(o, hub, hub + rot * max(L, 0.02), 0.055)
+        place_segment(o, hub, hub + rot * max(L, 0.02), 0.085)
     S["out"].hide_render = bool(spread > 0.06 or L < 0.02)
-    place_segment(S["out"], hub, hub + d * max(L, 0.02), 0.07)
+    place_segment(S["out"], hub, hub + d * max(L, 0.02), 0.11)
     S["core"].location = hub
     S["cam"].location = (0.2 * math.sin(ts * 0.5), -7.5 + ts * 0.3, -0.4)
     return {}
@@ -392,11 +395,11 @@ def setup_scatter(sh):
     cam.location = (0, -17, -1.0)
     cam.rotation_euler = (math.radians(90), 0, 0)
     rng = np.random.default_rng(5)
-    mm = emis_mat("mol", (0.78, 0.84, 0.95), 0.9)
+    mm = emis_mat("mol", (0.70, 0.76, 0.88), 0.35)
     mols = []
     for _ in range(70):
         p = Vector((rng.uniform(-4.6, 4.6), rng.uniform(-1.0, 1.0), rng.uniform(-9.0, 2.5)))
-        o = sphere("m", mm, rng.uniform(0.11, 0.16), seg=16)
+        o = sphere("m", mm, rng.uniform(0.08, 0.12), seg=16)
         o.location = p
         mols.append(p)
     # ground silhouette
@@ -433,7 +436,7 @@ def setup_scatter(sh):
             ang = rng.uniform(0, 2 * math.pi)
             nd = Vector((math.cos(ang), rng.uniform(-0.2, 0.2), math.sin(ang) * 0.8 + 0.15)).normalized()
             hit = best[1]
-        m = emis_mat(f"p{j}", cols[kind], 3.2)
+        m = emis_mat(f"p{j}", cols[kind], 6.0)
         o = cylinder(f"ph{j}", m, verts=8)
         phot.append({"o": o, "t0": t0, "s": start, "d": dvec, "st": st, "nd": nd, "k": kind,
                      "hit": hit if st is not None else None})
@@ -463,7 +466,7 @@ def frame_scatter(S, i, n, D, k):
             tip = p["s"] + p["d"] * dist
             tail = p["s"] + p["d"] * max(0.0, dist - L)
         p["o"].hide_render = bool(tip.z < -10.6 or abs(tip.x) > 9 or tip.z > 9.5)
-        place_segment(p["o"], tail, tip, 0.06)
+        place_segment(p["o"], tail, tip, 0.11)
     bg = S["w"].node_tree.nodes["Background"]
     u = ease((ts - 1.0) / (D * 0.65))
     bg.inputs[0].default_value = (0.02, 0.10, 0.55, 1)
@@ -513,7 +516,7 @@ def setup_curve(sh):
 
 def frame_curve(S, i, n, D, k):
     ts = i / FPS
-    reveal = lerp(-4.2, 4.2, ease(ts / (D * 0.55)))
+    reveal = lerp(-3.4, 4.2, ease((ts + 0.3) / (D * 0.55)))
     for o, x, z in S["bars"]:
         o.hide_render = bool(x > reveal)
     for o, x in S["segs"]:
