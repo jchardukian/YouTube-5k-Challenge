@@ -1,0 +1,16 @@
+frames/
+frames_ov/
+prev*/
+bench*/
+benchfr/
+benchov/
+out/
+tex/
+*.png
+*.mp4
+__pycache__/
+log_*.txt
+render_done.txt
+prev_frames.txt
+prev1ov/
+prev_done.txt
