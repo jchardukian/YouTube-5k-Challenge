@@ -155,10 +155,10 @@ The owner and ChatGPT want one distinctive main dog, a consistent look and voice
 
 ### Update (owner, 2027-01-02): use the owner's real dogs, Bentley and Sage
 
-The owner has a German Shepherd and a French Bulldog, Bentley and Sage. **This is the strongest option found, and it replaces the invented concepts as the recommendation:**
+The owner has a German Shepherd (**Bentley**) and a French Bulldog (**Sage**). **Owner rule: the videos are 100% AI-generated; no real footage is filmed.** Real photos serve only as the look reference for the AI, so the characters resemble the real dogs. **This is the strongest option found, and it replaces the invented concepts as the recommendation:**
 
 - **Real differentiation.** Nobody can copy a real dog. Real-pet brands are the proven ceiling: Hammy & Olivia has 6.9M subscribers (R). The airport and traffic-stop references both use a real-looking pet as the anchor.
-- **Consistency gets easier.** Real photos of the same two dogs become the reference images for every AI clip. Optional real phone clips can carry the reaction shots, the way the airport video's schnauzer does, so only the "action" cutaways need AI.
+- **Consistency gets easier.** Real photos of the same two dogs become the reference images for every AI clip, so both characters stay recognisable across hundreds of videos. Every shot, including reactions, is generated.
 - **Lower policy risk.** A channel built around real, named pets with original writing reads as an original show, not an inauthentic AI template farm. Always label the AI parts.
 - **Keep the real names.** "Bentley" and "Sage" are already cute, short and searchable, and they carry a real story ("our dogs, if they had jobs"). A made-up name like "Mango" throws that away. A handle like @BentleyAndSage or @SageTheFrenchie is checked for availability before launch.
 
@@ -166,10 +166,10 @@ The owner has a German Shepherd and a French Bulldog, Bentley and Sage. **This i
 - **Recommendation: one star whose name is the channel, plus the other dog as a recurring co-star in most videos.** The evidence cuts both ways:
   - Subscription decisions follow one recognisable face.
   - The best-performing formats are two-character: the airport video (a deadpan reactor cut against a chaotic actor), Goldie & Frenchie, and Hammy & Olivia.
-- **Proposed split:** the German Shepherd as the deadpan, serious straight man who reacts (shepherds read as "responsible adult"); the Frenchie as the chaotic, confident troublemaker who does the human thing badly. One breed alone is simpler to produce, but it loses the reactor/actor rhythm that makes the airport format work.
+- **Proposed split:** Bentley (the German Shepherd) as the deadpan, serious straight man who reacts (shepherds read as "responsible adult"); Sage (the Frenchie) as the chaotic, confident troublemaker who does the human thing badly. One breed alone is simpler to produce, but it loses the reactor/actor rhythm that makes the airport format work.
 - **Which dog leads:** lead with the dog that is most expressive on camera. The Frenchie lead overlaps with Goldie & Frenchie, so if the Frenchie leads, its persona and look must be clearly different (e.g. a real coat pattern and a signature item).
 
-**Needed from the owner (free):** 10–15 clear phone photos of each dog (face front, face 3/4, full body standing, sitting, in good daylight), and which name belongs to which dog. Optional: 5–10 short phone clips of each dog looking at the camera, reacting or tilting its head.
+**Needed from the owner (free):** 10–15 clear phone photos of each dog (face front, face 3/4, full body standing, sitting, in good daylight), (Bentley = German Shepherd, Sage = French Bulldog, confirmed).
 
 ### Five original character concepts (fallback if the real dogs are not used)
 
