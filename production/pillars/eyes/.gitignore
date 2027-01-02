@@ -1,0 +1,13 @@
+frames/
+frames_ov/
+prev*/
+test/
+mt/
+out/
+_work/
+*.png
+*.mp4
+*.wav
+log_*.txt
+*_done.txt
+bench/
