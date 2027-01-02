@@ -1,0 +1,405 @@
+{
+ "segments": [
+  {
+   "narration": null,
+   "len": 3.25,
+   "text": [
+    {
+     "t": 0.2,
+     "dur": 2.6,
+     "line1": "April 14, 1912",
+     "line2": "11:40 p.m. \u00b7 North Atlantic"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/C1.mp4",
+     "dur": 3.25,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_01_cold.mp3",
+   "alignment": "audio/L1_01_cold_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 3.6,
+     "dur": 4.0,
+     "line1": "Dramatised: you are a fictional passenger.",
+     "line2": "The events are real."
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/C2.mp4",
+     "dur": 3.446,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/C3.mp4",
+     "dur": 3.446,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/C4.mp4",
+     "dur": 2.757,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/C5.mp4",
+     "dur": 2.757,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/C6.mp4",
+     "dur": 4.48,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_02_dry.mp3",
+   "alignment": "audio/L1_02_dry_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/C7.mp4",
+     "dur": 4.591,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/C1.mp4",
+     "dur": 2.525,
+     "in": 2.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_03_iceberg_a.mp3",
+   "alignment": "audio/L1_03_iceberg_a_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 0.6,
+     "dur": 2.8,
+     "line1": "Frederick Fleet",
+     "line2": "Lookout"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/I1.mp4",
+     "dur": 4.866,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/I2.mp4",
+     "dur": 5.839,
+     "in": 0.0,
+     "vf": "setpts=1.158*PTS"
+    },
+    {
+     "clip": "clips/I3.mp4",
+     "dur": 3.893,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/I4.mp4",
+     "dur": 5.839,
+     "in": 0.0,
+     "vf": "setpts=1.158*PTS"
+    }
+   ]
+  },
+  {
+   "narration": null,
+   "len": 1.98,
+   "text": [
+    {
+     "t": 0.0,
+     "dur": 2.2,
+     "line1": "First Officer William Murdoch",
+     "line2": "The bridge"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/I5.mp4",
+     "dur": 1.98,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_04_iceberg_b.mp3",
+   "alignment": "audio/L1_04_iceberg_b_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "prog/turning-v1.mp4",
+     "dur": 9.279,
+     "in": 4.0
+    },
+    {
+     "clip": "clips/C3.mp4",
+     "dur": 3.374,
+     "in": 1.0,
+     "vf": "setpts=1.125*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_05_flooding.mp3",
+   "alignment": "audio/L1_05_flooding_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/F1.mp4",
+     "dur": 5.319,
+     "in": 0.0,
+     "vf": "setpts=1.330*PTS"
+    },
+    {
+     "clip": "clips/F2.mp4",
+     "dur": 4.256,
+     "in": 0.0
+    },
+    {
+     "clip": "prog/flooding-v3.mp4",
+     "dur": 17.022,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/F3.mp4",
+     "dur": 4.787,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/F4.mp4",
+     "dur": 5.319,
+     "in": 0.0,
+     "vf": "setpts=1.055*PTS"
+    },
+    {
+     "clip": "clips/F5.mp4",
+     "dur": 3.3,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_06_boats.mp3",
+   "alignment": "audio/L1_06_boats_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 0.4,
+     "dur": 2.6,
+     "line1": "12:15 a.m.",
+     "line2": "First distress calls"
+    },
+    {
+     "t": 16.5,
+     "dur": 2.6,
+     "line1": "12:45 a.m.",
+     "line2": "First lifeboat lowered"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/B1.mp4",
+     "dur": 5.409,
+     "in": 0.0,
+     "vf": "setpts=1.073*PTS"
+    },
+    {
+     "clip": "clips/B2.mp4",
+     "dur": 5.409,
+     "in": 0.0,
+     "vf": "setpts=1.073*PTS"
+    },
+    {
+     "clip": "clips/B3.mp4",
+     "dur": 6.01,
+     "in": 0.0,
+     "vf": "setpts=1.192*PTS"
+    },
+    {
+     "clip": "clips/B4.mp4",
+     "dur": 6.611,
+     "in": 0.0,
+     "vf": "setpts=1.311*PTS"
+    },
+    {
+     "clip": "clips/B5.mp4",
+     "dur": 6.01,
+     "in": 0.0,
+     "vf": "setpts=1.192*PTS"
+    },
+    {
+     "clip": "clips/B6.mp4",
+     "dur": 6.611,
+     "in": 0.0,
+     "vf": "setpts=1.311*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_07_final.mp3",
+   "alignment": "audio/L1_07_final_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 11.5,
+     "dur": 2.6,
+     "line1": "2:20 a.m.",
+     "line2": "The Titanic sinks"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/E1.mp4",
+     "dur": 3.0,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/E2.mp4",
+     "dur": 5.236,
+     "in": 0.0,
+     "vf": "setpts=1.039*PTS"
+    },
+    {
+     "clip": "clips/E3.mp4",
+     "dur": 3.4,
+     "in": 1.5,
+     "vf": "setpts=1.360*PTS"
+    },
+    {
+     "clip": "clips/E5.mp4",
+     "dur": 5.818,
+     "in": 0.0,
+     "vf": "setpts=1.154*PTS"
+    },
+    {
+     "clip": "clips/E4.mp4",
+     "dur": 6.981,
+     "in": 0.0,
+     "vf": "setpts=1.385*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/L1_08_dawn.mp3",
+   "alignment": "audio/L1_08_dawn_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 4.0,
+     "dur": 2.6,
+     "line1": "About 4:00 a.m.",
+     "line2": "RMS Carpathia arrives"
+    },
+    {
+     "t": 32.649184,
+     "dur": 5.0,
+     "line1": "Would you have made it to a lifeboat?",
+     "line2": "Tell us in the comments"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/D1.mp4",
+     "dur": 5.824,
+     "in": 0.0,
+     "vf": "setpts=1.155*PTS"
+    },
+    {
+     "clip": "clips/D2.mp4",
+     "dur": 5.824,
+     "in": 0.0,
+     "vf": "setpts=1.155*PTS"
+    },
+    {
+     "clip": "clips/D3.mp4",
+     "dur": 6.407,
+     "in": 0.0,
+     "vf": "setpts=1.271*PTS"
+    },
+    {
+     "clip": "clips/D4.mp4",
+     "dur": 6.407,
+     "in": 0.0,
+     "vf": "setpts=1.271*PTS"
+    },
+    {
+     "clip": "clips/D5.mp4",
+     "dur": 6.407,
+     "in": 0.0,
+     "vf": "setpts=1.271*PTS"
+    },
+    {
+     "clip": "clips/D7.mp4",
+     "dur": 7.28,
+     "in": 0.0,
+     "vf": "setpts=1.400*PTS"
+    }
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_bell.mp3",
+   "t": 0.0,
+   "gain": 0.9
+  },
+  {
+   "file": "audio/sA_lookout.mp3",
+   "t": 1.0,
+   "track": "voice",
+   "alignment": "audio/sA_lookout_alignment.json"
+  },
+  {
+   "file": "audio/sA_officer.mp3",
+   "t": 47.78959100000001,
+   "track": "voice",
+   "alignment": "audio/sA_officer_alignment.json"
+  },
+  {
+   "file": "audio/sfx_telegraph.mp3",
+   "t": 49.06959100000001,
+   "gain": 0.6
+  },
+  {
+   "file": "audio/sfx_groan_rush.mp3",
+   "t": 62.523264000000005,
+   "gain": 0.5
+  },
+  {
+   "file": "audio/sfx_boatdeck_steam.mp3",
+   "t": 106.32714200000001,
+   "gain": 0.35
+  },
+  {
+   "file": "audio/sfx_ship_break.mp3",
+   "t": 147.38653,
+   "gain": 0.5
+  },
+  {
+   "file": "audio/sfx_cries.mp3",
+   "t": 159.471428,
+   "gain": 0.4
+  }
+ ],
+ "music_seed": 51,
+ "foley_prompt": "night aboard a 1912 ocean liner and on the open sea: cold wind, creaking wood and steel, water lapping and rushing, footsteps on deck, distant crowd murmuring, natural movement sounds"
+}

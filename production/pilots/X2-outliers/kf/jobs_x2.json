@@ -1,0 +1,271 @@
+{
+ "jobs": [
+  {
+   "name": "kf_D1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_slotin_1.png",
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up on a lab table: a man's hand (as in the character reference) holds a flat-head screwdriver wedged under the rim of a half-dome metal shell resting over a silver metal sphere, the shell almost closed around it. Tense, cool light, dark background. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 slow close-up of a single silver metal sphere the size of a grapefruit on a small stand on a lab table, a faint cold glint on its surface, dark room, ominous. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide establishing shot of a cluster of plain 1940s wooden laboratory buildings on a dry New Mexico mesa, pine trees, a dirt road, an army jeep, clear morning sky. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_slotin_1.png",
+    "production/pilots/X2-outliers/refs/ref_observers_1.png",
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot in the 1946 laboratory: the physicist (as in the character reference) stands at the metal table with the sphere, explaining, while seven colleagues (as in the observers reference) stand around the table watching. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_slotin_1.png",
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up of the physicist's hands (as in the character reference): his left hand lowers a half-dome metal shell over the silver sphere while his right hand holds a screwdriver blade in the narrow gap to keep the two apart. Concentration, cool light. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_slotin_1.png",
+    "production/pilots/X2-outliers/refs/ref_observers_1.png",
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: the physicist (as in the character reference) flinches back from the table, his hand flicking a half-dome metal shell off the sphere so it tumbles to the floor, colleagues behind him recoiling, a fading blue glow lighting their faces. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_slotin_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 quiet medium shot of a 1946 hospital room in soft daylight: the physicist (as in the character reference) resting in a white hospital bed, eyes closed, calm, a vase of flowers on the bedside table. No visible injuries. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D8",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at night in the 1945 laboratory: a young man in his twenties with short dark hair, alone at the table, stacking grey bricks around the silver sphere by lamplight; one brick slipping from his hand. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D9",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/env_lab_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 the silver metal sphere alone on its stand in a dark empty laboratory, a single shaft of light from a high window, long shadows, ominous and still. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at a 1920s Tokyo station entrance at dusk: a cream-white Akita dog (as in the reference) sits alone by the entrance, ears up, watching commuters stream out past him, a steam train at the platform behind. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/ref_ueno_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot, warm evening light: the professor (as in the character reference) steps out of the station and the young cream-white Akita (as in the reference) bounds up to greet him, tail wagging; he smiles and bends to pat him. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_ueno_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 quiet shot of a 1925 university office: an empty wooden desk with a bowler hat and a leather briefcase on it, papers, round glasses folded on top, rain on the window, grey light. No people. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 the cream-white Akita (as in the reference) sits at the station entrance in evening light, watching the train doors as passengers step off and walk away, none of them stopping. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in winter: snow falling at the station entrance at night, the cream-white Akita (as in the reference), older and greyer around the muzzle, sits alone in the snow under a street lamp watching the station door. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: a 1920s station worker in a dark uniform and cap waves a broom to shoo the cream-white Akita (as in the reference) away from the entrance; the dog steps back but stays nearby. Not violent. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: commuters in 1930s clothes gather around the older cream-white Akita (as in the reference) at the station, a woman kneels to pet him, a man holds a folded newspaper with no readable text. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H8",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot, spring 1934: a bronze statue of a sitting Akita dog on a stone pedestal outside the station, with a small crowd gathered, and the real older cream-white Akita (as in the reference) sitting beside the pedestal looking up at the crowd. No readable text. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H9",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/X2-outliers/refs/ref_hachiko_1.png",
+    "production/pilots/X2-outliers/refs/env_shibuya_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 quiet wide shot at night: the old cream-white Akita (as in the reference) lying peacefully by the station entrance under a street lamp, light snow, a last train lit up behind. Peaceful, no distress. Main subject centred so it survives a vertical 9:16 crop. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

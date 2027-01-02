@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "name": "hl_c1",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.27,
+   "image": "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "The man turns two dials and flips a switch on the humming radar machine, the vacuum tubes glow brighter, he leans in and taps a gauge with his finger. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "6",
+    "resolution": "768P",
+    "prompt_optimizer": false
+   }
+  },
+  {
+   "name": "hl_c2",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.27,
+   "image": "production/pilots/H1-microwave/bench/d3d/d3d_kf2_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "His hands are clean. He glances down at his shirt pocket, reaches into the pocket with his right hand and slowly pulls out the chocolate bar; the bar is soft and melted, and brown chocolate drips from the bar onto his fingers only after he pulls it out. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "6",
+    "resolution": "768P",
+    "prompt_optimizer": false
+   }
+  },
+  {
+   "name": "hl_c3",
+   "model": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "est_cost": 0.27,
+   "image": "production/pilots/H1-microwave/bench/d3d/d3d_kf3_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "His eyes go wide and his eyebrows shoot up in surprise, he stares down at the melted chocolate, then slowly turns his head to look at the glowing machine in amazement. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "6",
+    "resolution": "768P",
+    "prompt_optimizer": false
+   }
+  }
+ ]
+}

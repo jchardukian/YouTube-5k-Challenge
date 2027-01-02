@@ -1,0 +1,18 @@
+{
+ "jobs": [
+  {
+   "name": "kf_B4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: the docked Apollo spacecraft drifts, a long glittering white cloud of venting oxygen trailing from a torn-open rectangular bay on the side of the rear cylindrical service module; the cone-shaped crew capsule at the front is intact with closed windows, no people visible, and the spidery gold lunar module is still docked to the tip of the capsule; the Moon large ahead. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

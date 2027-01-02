@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "name": "Q1_0e",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_0n.png"
+   ],
+   "params": {
+    "prompt": "Edit this image: the airliner's nose landing gear has collapsed and is gone. Remove the nose wheel completely and lower the front of the plane so the nose cone rests directly on the runway, the fuselage tilted nose-down, tail higher; the main wheels under the wings stay down. The airliner is sliding along the runway with a long trail of bright sparks and smoke where the nose scrapes. Keep everything else (style, lighting, livery, people, landscape) the same. No text, no logos.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "Q1_15e",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_15n.png"
+   ],
+   "params": {
+    "prompt": "Edit this image: the airliner's nose landing gear has collapsed and is gone. Remove the nose wheel completely and lower the front of the plane so the nose cone rests directly on the runway, the fuselage tilted nose-down, tail higher; the main wheels under the wings stay down. The airliner is stopped, with emergency slides deployed and passengers walking away. Keep everything else (style, lighting, livery, people, landscape) the same. No text, no logos.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

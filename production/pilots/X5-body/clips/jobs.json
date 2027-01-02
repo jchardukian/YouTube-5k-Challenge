@@ -1,0 +1,180 @@
+{
+ "jobs": [
+  {
+   "name": "B1_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_1.png",
+   "params": {
+    "prompt": "Inside a fallopian tube, warm translucent pink tissue: a swarm of sperm cells swims toward a large glowing round egg cell. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_2.png",
+   "params": {
+    "prompt": "Close-up: one sperm cell pushes through the egg's outer layer, a ripple spreading across its surface as the others fall away. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_3.png",
+   "params": {
+    "prompt": "Inside the single fertilised cell: glowing DNA strands coil and pair inside the nucleus, soft golden light. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_4.png",
+   "params": {
+    "prompt": "The single cell pinches in the middle and divides into two cells. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_5.png",
+   "params": {
+    "prompt": "A tight ball of about sixteen round cells drifts slowly along the tube, tiny hair-like cilia waving around it. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_6.png",
+   "params": {
+    "prompt": "A hollow ball of cells settles onto the soft, thick lining of the womb wall and sinks into it. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_7.png",
+   "params": {
+    "prompt": "An early embryo: a tiny tube-shaped heart glowing red, beginning to pulse rhythmically. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B1_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B1_8.png",
+   "params": {
+    "prompt": "An eight-week embryo floating peacefully in a clear fluid-filled sac, tiny limbs forming, soft warm light. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_1.png",
+   "params": {
+    "prompt": "Close-up under a microscope: a round egg cell in a glass dish, surrounded by swimming sperm cells, soft blue lab light. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_2.png",
+   "params": {
+    "prompt": "A 1970s laboratory: a doctor in a white coat with sideburns leans over a microscope, adjusting the focus. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_3.png",
+   "params": {
+    "prompt": "Under the microscope: the fertilised egg divides into two cells, then four. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_4.png",
+   "params": {
+    "prompt": "Under the microscope: a tiny cluster of eight cells, glowing faintly. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_5.png",
+   "params": {
+    "prompt": "A 1970s English hospital at night, brick building, lit windows, rain on the pavement. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_6.png",
+   "params": {
+    "prompt": "A hospital room: a nurse gently places a newborn baby wrapped in a white blanket into her smiling mother's arms. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_7.png",
+   "params": {
+    "prompt": "Outside the hospital: press photographers with 1970s cameras crowd the entrance, flashbulbs popping. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "B2_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X5-body/kf/B2_8.png",
+   "params": {
+    "prompt": "A modern fertility lab: rows of glowing incubators, an embryologist working at a microscope. Realistic 3D CGI medical animation, cinematic, smooth gentle motion, keep the exact shapes and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+# Uploads one video to the Son of a Story YouTube channel (YouTube Data API v3, free).
+# Run by hand: Actions > YouTube upload > Run workflow. Adapted from ReccoDesk's workflow.
+#
+# Setup (owner, once): repository secrets YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and
+# YOUTUBE_REFRESH_TOKEN. The client can be the same Google Cloud OAuth client ReccoDesk uses;
+# the refresh token must be authorized while signed in as the Son of a Story channel, with
+# scopes youtube.upload and youtube.force-ssl (captions). Media sits on a media-only branch.
+
+name: YouTube upload
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Manifest slug (production/publish/manifests/<slug>.json)"
+        required: true
+      publish_at:
+        description: "Scheduled publish time, ISO 8601 UTC (e.g. 2026-12-03T18:00:00Z); blank = upload as private"
+        default: ""
+      vars:
+        description: "Description placeholders, e.g. V2_URL=https://youtu.be/abc"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Media branch from the manifest
+        id: media
+        env:
+          SLUG: ${{ github.event.inputs.slug }}
+        run: |
+          set -euo pipefail
+          [[ "$SLUG" =~ ^[a-z0-9-]+$ ]] || { echo "bad slug"; exit 1; }
+          echo "branch=$(node -e 'console.log(require("./production/publish/manifests/" + process.env.SLUG + ".json").release)')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.media.outputs.branch }}
+          path: media
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Upload
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          MEDIA_DIR: media
+          SLUG: ${{ github.event.inputs.slug }}
+          PUBLISH_AT: ${{ github.event.inputs.publish_at }}
+          VARS: ${{ github.event.inputs.vars }}
+        run: |
+          set -euo pipefail
+          extra=()
+          [ -n "$PUBLISH_AT" ] && extra+=(--publish-at "$PUBLISH_AT")
+          [ -n "$VARS" ] && extra+=(--vars "$VARS")
+          node production/publish/youtube-upload.mjs "$SLUG" "${extra[@]}"

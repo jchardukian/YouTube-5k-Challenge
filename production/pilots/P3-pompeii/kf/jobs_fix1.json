@@ -1,0 +1,60 @@
+{
+ "jobs": [
+  {
+   "name": "kf_A1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide pastoral landscape with NO people at all: rolling grassy fields, a few trees and grazing sheep where a town once stood, nothing of the town visible, the mountain behind with a faint wisp of smoke, soft light. Empty of people. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at a 19th-century excavation pit (year 1863): a bearded archaeologist in a dark 1860s frock coat and waistcoat kneels and carefully pours liquid white plaster from a bucket into a small opening in a wall of hardened grey volcanic ash; two workmen in 1860s shirts, waistcoats and flat caps watch. Grey ash walls, ruined walls partly dug out behind. Everyone wears 19th-century clothing, nobody in Roman clothes. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_street_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide respectful shot of a quiet, empty modern museum hall with plain white walls: a few white plaster casts of curled-up human figures inside glass display cases, soft daylight from high windows, no visitors. Not graphic, no faces in detail. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of the excavated archaeological RUINS of a Roman town as they are today, in bright sun: roofless broken brick and stone walls with no roofs at all, a forum with broken column stumps, grass between the stones, a few modern tourists in sunhats far away, the mountain rising behind under a blue sky. Soft natural daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

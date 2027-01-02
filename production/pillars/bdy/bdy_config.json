@@ -1,0 +1,89 @@
+{
+ "title": [
+  "LONGEST BODY PARTS EVER",
+  "To scale"
+ ],
+ "unit_per_value": 1.25,
+ "fps": 30,
+ "aspect": "9:16",
+ "move": 1.8,
+ "intro_sec": 1.0,
+ "sparse": 6,
+ "entities": [
+  {
+   "label": "You",
+   "value": 1.7,
+   "value_text": "~5 ft 7 in",
+   "sub": "1.7 m · for scale",
+   "hold": 4.3
+  },
+  {
+   "label": "Longest legs",
+   "value": 1.35,
+   "value_text": "4 ft 5 in",
+   "sub": "135 cm · one leg · 2020",
+   "hold": 3.2
+  },
+  {
+   "label": "Longest beard",
+   "value": 5.33,
+   "value_text": "17 ft 6 in",
+   "sub": "5.33 m · measured 1927",
+   "hold": 3.2
+  },
+  {
+   "label": "Longest hair",
+   "value": 5.63,
+   "value_text": "18 ft 6 in",
+   "sub": "5.63 m · measured 2004",
+   "hold": 3.2
+  },
+  {
+   "label": "Longest nails",
+   "value": 13.07,
+   "value_text": "42 ft 10 in",
+   "sub": "13.07 m · all ten · 2022"
+  }
+ ],
+ "final": {
+  "mode": "present",
+  "tilt": 0.0,
+  "look": 3.2,
+  "wide": 2.8,
+  "outro": 6.5
+ },
+ "narration": [
+  {
+   "file": "audio/S02.mp3",
+   "start": 0.3
+  },
+  {
+   "file": "audio/S03.mp3",
+   "start": 5.3
+  },
+  {
+   "file": "audio/S04.mp3",
+   "start": 10.3
+  },
+  {
+   "file": "audio/S05.mp3",
+   "start": 15.3
+  },
+  {
+   "file": "audio/S06.mp3",
+   "start": 20.3
+  },
+  {
+   "file": "audio/S07.mp3",
+   "start": 25.3
+  }
+ ],
+ "hook": {
+  "file": "audio/S01.mp3"
+ },
+ "cold_open": [
+  22.3,
+  25.7
+ ],
+ "music_seed": 73
+}

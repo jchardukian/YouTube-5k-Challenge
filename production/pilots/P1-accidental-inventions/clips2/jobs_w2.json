@@ -1,0 +1,164 @@
+{
+ "jobs": [
+  {
+   "name": "G3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The chemist frowns, shakes his head and drops the vial into the metal waste bin, then turns away. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "G7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_G7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "He grips the closed refractometer prisms and pulls hard to open them, straining with all his strength, but they are completely stuck together; he stares at them in disbelief. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The physicist carefully wraps black cardboard around the glass tube and smooths it down, the lamp flame flickering. Slow camera push-in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The physicist gently guides the woman's hand down onto the photographic plate and she holds it still, glancing at him. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "X9",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_X9_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The physicist walks slowly into the dark laboratory carrying the oil lamp, its light sweeping over the apparatus and shelves. Camera tracks with him. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "P2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_P2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "His fingers pick one striped resistor out of the cluttered tray and lift it toward the camera. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "P7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_P7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The elderly patient slowly opens his eyes and smiles faintly as the nurse checks his pulse and nods reassuringly. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Very slow camera push-in toward the petri dish: the fuzzy blue-green mould colony and the clear empty ring around it. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Vials move steadily along the conveyor while workers check the steel fermentation tanks. Slow camera pan. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "F11",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf2/kf_F11_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The nurse tilts the nearly empty vial, the last drop sliding to the bottom, her expression worried. Static camera. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra people",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

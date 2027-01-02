@@ -1,0 +1,18 @@
+{
+ "jobs": [
+  {
+   "name": "foley_kstd_c2",
+   "model": "fal-ai/mmaudio-v2",
+   "est_cost": 0.01,
+   "files": {
+    "video_url": "/tmp/claude-0/c2_small.mp4"
+   },
+   "params": {
+    "prompt": "quiet 1940s laboratory room tone, low electrical hum, fabric rustle, crinkle of foil candy wrapper, soft sticky squish of melted chocolate",
+    "negative_prompt": "music, speech, voices",
+    "duration": 5,
+    "num_steps": 25
+   }
+  }
+ ]
+}

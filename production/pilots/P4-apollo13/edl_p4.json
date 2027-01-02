@@ -1,0 +1,365 @@
+{
+ "segments": [
+  {
+   "narration": "audio/P4_01_cold.mp3",
+   "alignment": "audio/P4_01_cold_alignment.json",
+   "lead": 0.4,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 6.0,
+     "dur": 3.4,
+     "line1": "April 13, 1970",
+     "line2": "About 200,000 miles from Earth"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/O1.mp4",
+     "dur": 1.6,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/B4.mp4",
+     "dur": 3.443,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/O2.mp4",
+     "dur": 3.443,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/O3.mp4",
+     "dur": 3.443,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_02_quiet.mp3",
+   "alignment": "audio/P4_02_quiet_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 0.5,
+     "dur": 3.5,
+     "line1": "Dramatised: you are a fictional observer.",
+     "line2": "The events are real."
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/Q1.mp4",
+     "dur": 5.6,
+     "in": 0.0,
+     "vf": "setpts=1.400*PTS"
+    },
+    {
+     "clip": "clips/Q2.mp4",
+     "dur": 5.277,
+     "in": 0.0,
+     "vf": "setpts=1.047*PTS"
+    },
+    {
+     "clip": "clips/Q3.mp4",
+     "dur": 4.749,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/Q4.mp4",
+     "dur": 5.805,
+     "in": 0.0,
+     "vf": "setpts=1.151*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_03_bang_a.mp3",
+   "alignment": "audio/P4_03_bang_a_alignment.json",
+   "lead": 0.0,
+   "tail": 4.158571,
+   "shots": [
+    {
+     "clip": "clips/B1.mp4",
+     "dur": 2.5,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/O1.mp4",
+     "dur": 1.6,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/O2.mp4",
+     "dur": 3.83,
+     "in": 1.0
+    },
+    {
+     "clip": "clips/B5.mp4",
+     "dur": 3.83,
+     "in": 1.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_04_bang_b.mp3",
+   "alignment": "audio/P4_04_bang_b_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/B3.mp4",
+     "dur": 4.541,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/B4.mp4",
+     "dur": 4.996,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/B5.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/B6.mp4",
+     "dur": 4.541,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_05_lifeboat.mp3",
+   "alignment": "audio/P4_05_lifeboat_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 1.0,
+     "dur": 2.8,
+     "line1": "Aquarius",
+     "line2": "The lunar module"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/L1.mp4",
+     "dur": 1.8,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/L2.mp4",
+     "dur": 6.259,
+     "in": 0.0,
+     "vf": "setpts=1.241*PTS"
+    },
+    {
+     "clip": "clips/L3.mp4",
+     "dur": 6.259,
+     "in": 0.0,
+     "vf": "setpts=1.241*PTS"
+    },
+    {
+     "clip": "clips/L4.mp4",
+     "dur": 6.259,
+     "in": 0.0,
+     "vf": "setpts=1.241*PTS"
+    },
+    {
+     "clip": "clips/L5.mp4",
+     "dur": 5.633,
+     "in": 0.0,
+     "vf": "setpts=1.117*PTS"
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_06_air.mp3",
+   "alignment": "audio/P4_06_air_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/A1.mp4",
+     "dur": 5.065,
+     "in": 0.0,
+     "vf": "setpts=1.005*PTS"
+    },
+    {
+     "clip": "clips/A2.mp4",
+     "dur": 5.571,
+     "in": 0.0,
+     "vf": "setpts=1.105*PTS"
+    },
+    {
+     "clip": "clips/A3.mp4",
+     "dur": 4.558,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/A4.mp4",
+     "dur": 5.571,
+     "in": 0.0,
+     "vf": "setpts=1.105*PTS"
+    },
+    {
+     "clip": "clips/A5.mp4",
+     "dur": 4.558,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_07_home.mp3",
+   "alignment": "audio/P4_07_home_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/H1.mp4",
+     "dur": 4.238,
+     "in": 0.0,
+     "vf": "setpts=1.060*PTS"
+    },
+    {
+     "clip": "prog/freereturn-v1.mp4",
+     "dur": 5.65,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/H2.mp4",
+     "dur": 3.178,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/H3.mp4",
+     "dur": 3.532,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_08_reentry.mp3",
+   "alignment": "audio/P4_08_reentry_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "text": [
+    {
+     "t": 24.0,
+     "dur": 2.8,
+     "line1": "April 17, 1970",
+     "line2": "Splashdown, South Pacific"
+    }
+   ],
+   "shots": [
+    {
+     "clip": "clips/R1.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/R2.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/R3.mp4",
+     "dur": 4.904,
+     "in": 0.0,
+     "vf": "setpts=1.226*PTS"
+    },
+    {
+     "clip": "clips/R4.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/R5.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/R6.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    },
+    {
+     "clip": "clips/R7.mp4",
+     "dur": 4.087,
+     "in": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "audio/P4_09_close.mp3",
+   "alignment": "audio/P4_09_close_alignment.json",
+   "lead": 0.0,
+   "tail": 0.35,
+   "shots": [
+    {
+     "clip": "clips/H1.mp4",
+     "dur": 4.4,
+     "in": 0.0,
+     "vf": "setpts=1.100*PTS"
+    },
+    {
+     "clip": "clips/C1.mp4",
+     "dur": 6.66,
+     "in": 0.0,
+     "vf": "setpts=1.321*PTS"
+    }
+   ],
+   "text": [
+    {
+     "t": 0.2,
+     "dur": 10.660203999999998,
+     "line1": "Would you trust a duct-tape air filter?",
+     "line2": "Tell us in the comments"
+    }
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_bang_alarm.mp3",
+   "t": 0.0,
+   "gain": 0.8
+  },
+  {
+   "file": "audio/sfx_bang_alarm.mp3",
+   "t": 40.362857,
+   "gain": 0.7
+  },
+  {
+   "file": "audio/P4_swigert.mp3",
+   "t": 41.512857000000004,
+   "track": "voice",
+   "alignment": "audio/P4_swigert_alignment.json"
+  },
+  {
+   "file": "audio/sfx_cabin_hum.mp3",
+   "t": 63.286938000000006,
+   "gain": 0.3
+  },
+  {
+   "file": "audio/sfx_cabin_hum.mp3",
+   "t": 89.49816200000001,
+   "gain": 0.3
+  },
+  {
+   "file": "audio/sfx_radio_static.mp3",
+   "t": 143.419386,
+   "gain": 0.5
+  },
+  {
+   "file": "audio/sfx_splashdown.mp3",
+   "t": 149.419386,
+   "gain": 0.5
+  }
+ ],
+ "music_seed": 71,
+ "foley_prompt": "a cramped 1970 spacecraft and Mission Control: fans humming, switches clicking, radio static, creaking metal, breathing, murmuring controllers, natural movement sounds"
+}

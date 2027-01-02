@@ -1,0 +1,105 @@
+{
+ "narration": {
+  "audio": "audio/Q4_01_fast.wav",
+  "alignment": "audio/Q4_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/Q4_0.mp4",
+   "in": 0.0,
+   "dur": 2.091
+  },
+  {
+   "clip": "clips/Q4_1.mp4",
+   "in": 0.0,
+   "dur": 3.247
+  },
+  {
+   "clip": "clips/Q4_2.mp4",
+   "in": 0.0,
+   "dur": 2.537
+  },
+  {
+   "clip": "clips/Q4_3.mp4",
+   "in": 0.0,
+   "dur": 2.172
+  },
+  {
+   "clip": "clips/Q4_4.mp4",
+   "in": 0.0,
+   "dur": 1.246
+  },
+  {
+   "clip": "clips/Q4_5.mp4",
+   "in": 0.0,
+   "dur": 1.269
+  },
+  {
+   "clip": "clips/Q4_6.mp4",
+   "in": 0.0,
+   "dur": 5.192,
+   "vf": "setpts=1.040*PTS"
+  },
+  {
+   "clip": "clips/Q4_7.mp4",
+   "in": 0.0,
+   "dur": 3.085
+  },
+  {
+   "clip": "clips/Q4_8.mp4",
+   "in": 0.0,
+   "dur": 4.0
+  },
+  {
+   "clip": "clips/Q4_9.mp4",
+   "in": 0.0,
+   "dur": 3.106
+  },
+  {
+   "clip": "clips/Q4_10.mp4",
+   "in": 0.0,
+   "dur": 2.569
+  },
+  {
+   "clip": "clips/Q4_11.mp4",
+   "in": 0.0,
+   "dur": 2.225
+  },
+  {
+   "clip": "clips/Q4_12.mp4",
+   "in": 0.0,
+   "dur": 3.323
+  },
+  {
+   "clip": "clips/Q4_13.mp4",
+   "in": 0.0,
+   "dur": 2.02
+  },
+  {
+   "clip": "clips/Q4_14.mp4",
+   "in": 0.0,
+   "dur": 3.558
+  },
+  {
+   "clip": "clips/Q4_15.mp4",
+   "in": 0.0,
+   "dur": 3.46
+  }
+ ],
+ "hits": [
+  {
+   "t": 1.971,
+   "kind": "whoosh",
+   "gain": 0.4
+  }
+ ],
+ "caption_replace": [
+  [
+   "nineteen nineties",
+   "1990s"
+  ]
+ ],
+ "foley_prompt": "hot dry West African village: wind, distant market chatter, water pouring and splashing on sand, clay pots clinking, roosters",
+ "music_seed": 181
+}

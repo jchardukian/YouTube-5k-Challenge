@@ -1,0 +1,76 @@
+{
+ "narration": {
+  "audio": "audio/SP1_mix.wav",
+  "alignment": "audio/SP1_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/O1.mp4",
+   "x0": 0.5,
+   "dur": 5.641,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "clips/K3.mp4",
+   "x0": 0.5,
+   "dur": 2.426
+  },
+  {
+   "clip": "prog/pumice-v1-vertical.mp4",
+   "in": 1.0,
+   "dur": 4.679
+  },
+  {
+   "clip": "clips/N2.mp4",
+   "x0": 0.5,
+   "vf": "setpts=1.30*PTS",
+   "dur": 2.531
+  },
+  {
+   "clip": "clips/N3.mp4",
+   "x0": 0.45,
+   "dur": 3.958
+  },
+  {
+   "clip": "clips/M1.mp4",
+   "x0": 0.5,
+   "dur": 5.515,
+   "vf": "setpts=1.379*PTS"
+  },
+  {
+   "clip": "clips/M3.mp4",
+   "x0": 0.5,
+   "dur": 2.02
+  },
+  {
+   "clip": "clips/N7.mp4",
+   "x0": 0.42,
+   "dur": 3.007
+  },
+  {
+   "clip": "clips/A7.mp4",
+   "x0": 0.45,
+   "dur": 2.173
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_eruption_boom.mp3",
+   "t": 0.0,
+   "gain": 0.8
+  },
+  {
+   "file": "audio/sfx_pumice_rain.mp3",
+   "t": 5.641,
+   "gain": 0.35
+  },
+  {
+   "file": "audio/sfx_surge_roar.mp3",
+   "t": 19.235,
+   "gain": 0.5
+  }
+ ],
+ "foley_prompt": "an ancient Roman town during a volcanic eruption: deep rumble, stones pattering on roofs and paving, wind, distant crowd",
+ "music_seed": 62
+}

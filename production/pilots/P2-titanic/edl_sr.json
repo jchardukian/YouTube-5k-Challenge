@@ -1,0 +1,75 @@
+{
+ "narration": {
+  "audio": "audio/SR_mix.wav",
+  "alignment": "audio/SR_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/B1.mp4",
+   "x0": 0.6,
+   "dur": 3.366
+  },
+  {
+   "clip": "clips/C6.mp4",
+   "x0": 0.5,
+   "static": true,
+   "in": 1.0,
+   "dur": 3.645
+  },
+  {
+   "clip": "clips/D7.mp4",
+   "x0": 0.6,
+   "static": true,
+   "dur": 3.751
+  },
+  {
+   "clip": "clips/R1.mp4",
+   "x0": 0.42,
+   "dur": 5.769,
+   "vf": "setpts=1.144*PTS"
+  },
+  {
+   "clip": "clips/R2.mp4",
+   "x0": 0.5,
+   "dur": 2.067
+  },
+  {
+   "clip": "clips/R2.mp4",
+   "x0": 0.3,
+   "static": true,
+   "in": 2.5,
+   "dur": 4.574,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "clips/D1.mp4",
+   "x0": 0.5,
+   "dur": 2.404
+  },
+  {
+   "clip": "clips/D4.mp4",
+   "x0": 0.45,
+   "dur": 3.088
+  },
+  {
+   "clip": "clips/D3.mp4",
+   "x0": 0.45,
+   "dur": 4.69
+  },
+  {
+   "clip": "clips/D5.mp4",
+   "x0": 0.5,
+   "dur": 3.276
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_telegraph.mp3",
+   "t": 0.0,
+   "gain": 0.5
+  }
+ ],
+ "foley_prompt": "a 1912 steamship at sea at night and dawn: engine thrum, wireless telegraph clicks, wind, calm water lapping, oars",
+ "music_seed": 56
+}

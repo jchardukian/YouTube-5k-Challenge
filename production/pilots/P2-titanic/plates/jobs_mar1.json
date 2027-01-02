@@ -1,0 +1,11 @@
+{"jobs": [
+ {"name": "mar_balloon_a", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/pilots/P2-titanic/plates/mar_balloon_ref.png"],
+  "params": {"prompt": "Re-render this exact layout as a premium stylised 3D animated-film still: a single glossy red rubber balloon, tied at the bottom, with a short white string, keeping the same position, size and shape. Soft rounded sculpted form, painterly texture, a soft cool blue-green underwater light from above with a bright specular highlight, gentle subsurface glow. Background: plain flat even medium grey. Nothing else, no text.", "num_images": 1, "aspect_ratio": "1:1", "output_format": "png"}},
+ {"name": "mar_surface_a", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/pilots/P2-titanic/plates/mar_surface_ref.png"],
+  "params": {"prompt": "A premium stylised 3D animated-film still, vertical 9:16: the open Pacific Ocean seen from just below the surface, looking straight ahead. The bright rippling surface at the very top edge with sun rays, light shafts slanting down through clear blue water, the blue deepening steadily toward the bottom of the frame, a few tiny drifting particles. Vast, calm, beautiful. Completely empty: no animals, no divers, no boats, no text.", "num_images": 1, "aspect_ratio": "9:16", "output_format": "png"}},
+ {"name": "mar_deep_a", "model": "fal-ai/nano-banana-2/edit", "est_cost": 0.08,
+  "images": ["production/pilots/P2-titanic/plates/mar_deep_ref.png"],
+  "params": {"prompt": "A premium stylised 3D animated-film still, vertical 9:16: the bottom of the Mariana Trench, the deepest place on Earth. Near-total darkness; the faint steep rock walls of the trench rising on the left and right edges, a soft pale sediment floor at the very bottom, drifting marine snow particles, a few tiny faint blue bioluminescent specks. Vast, mysterious, isolated, cold. Very dark overall but readable. No animals, no vehicles, no people, no text.", "num_images": 1, "aspect_ratio": "9:16", "output_format": "png"}}
+]}

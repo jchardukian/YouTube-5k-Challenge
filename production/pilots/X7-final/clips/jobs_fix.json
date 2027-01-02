@@ -1,0 +1,37 @@
+{
+ "jobs": [
+  {
+   "name": "Q1_0e",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_0e.png",
+   "params": {
+    "prompt": "The airliner slides along the runway on its nose, a long trail of sparks and smoke streaming behind the nose, camera tracking alongside fast. Clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look and colours; the airliner's nose stays resting on the runway (the nose landing gear has collapsed), no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_15e",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_15e.png",
+   "params": {
+    "prompt": "Passengers walk away from the stopped airliner as the last people come down the yellow emergency slides, camera slowly pushes in. Clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look and colours; the airliner's nose stays resting on the runway (the nose landing gear has collapsed), no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_h5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_h5.png",
+   "params": {
+    "prompt": "Slow aerial pull back and rise over the airliner stopped on the long runway, spectators and race cars in the distance. Clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look and colours; the airliner's nose stays resting on the runway (the nose landing gear has collapsed), no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

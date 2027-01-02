@@ -1,0 +1,118 @@
+{
+ "title": [
+  "TALLEST MOUNTAINS IN THE SOLAR SYSTEM",
+  "To scale"
+ ],
+ "unit_per_value": 0.002,
+ "fps": 30,
+ "aspect": "9:16",
+ "move": 1.8,
+ "intro_sec": 1.0,
+ "sparse": 6,
+ "entities": [
+  {
+   "label": "Burj Khalifa",
+   "value": 828,
+   "value_text": "828 m",
+   "sub": "Tallest building · Dubai",
+   "photo": "photos/burj.jpg",
+   "hold": 5.678
+  },
+  {
+   "label": "Kilimanjaro",
+   "value": 5895,
+   "value_text": "5,895 m",
+   "sub": "Above sea level · Africa",
+   "photo": "photos/kilimanjaro.jpg",
+   "hold": 3.507
+  },
+  {
+   "label": "Mount Everest",
+   "value": 8849,
+   "value_text": "8,849 m",
+   "sub": "Above sea level · Earth",
+   "photo": "photos/everest.jpg",
+   "hold": 4.107
+  },
+  {
+   "label": "Mauna Kea",
+   "value": 10200,
+   "value_text": "10,200 m+",
+   "sub": "From its ocean-floor base",
+   "photo": "photos/maunakea.jpg",
+   "hold": 4.943
+  },
+  {
+   "label": "Maxwell Montes",
+   "value": 11000,
+   "value_text": "~11 km",
+   "sub": "Venus · above mean level",
+   "photo": "photos/maxwell.jpg",
+   "hold": 4.029
+  },
+  {
+   "label": "Boösaule Montes",
+   "value": 17500,
+   "value_text": "~17.5 km",
+   "sub": "Io · from its foot",
+   "photo": "photos/io.jpg",
+   "hold": 4.029
+  },
+  {
+   "label": "Olympus Mons",
+   "value": 21900,
+   "value_text": "~21.9 km",
+   "sub": "Mars · above datum",
+   "photo": "photos/olympus.jpg"
+  }
+ ],
+ "final": {
+  "mode": "present",
+  "tilt": 0.0,
+  "look": 5.727,
+  "wide": 2.8,
+  "outro": 9.941
+ },
+ "narration": [
+  {
+   "file": "audio/S02f.mp3",
+   "start": 0.3
+  },
+  {
+   "file": "audio/S03f.mp3",
+   "start": 6.678
+  },
+  {
+   "file": "audio/S04f.mp3",
+   "start": 11.984
+  },
+  {
+   "file": "audio/S05f.mp3",
+   "start": 17.891
+  },
+  {
+   "file": "audio/S06f.mp3",
+   "start": 24.635
+  },
+  {
+   "file": "audio/S07f.mp3",
+   "start": 30.464
+  },
+  {
+   "file": "audio/S08f.mp3",
+   "start": 36.293
+  },
+  {
+   "file": "audio/S09f.mp3",
+   "start": 43.82
+  }
+ ],
+ "hook": {
+  "file": "audio/S01f.mp3"
+ },
+ "cold_open": [
+  37.4,
+  40.8
+ ],
+ "music_seed": 61
+}

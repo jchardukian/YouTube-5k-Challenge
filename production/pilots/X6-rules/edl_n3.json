@@ -1,0 +1,275 @@
+{
+ "narration": {
+  "audio": "audio/N3_01_fast.wav",
+  "alignment": "audio/N3_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/N3_0.mp4",
+   "in": 0.0,
+   "dur": 4.155
+  },
+  {
+   "clip": "clips/N3_1.mp4",
+   "in": 0.0,
+   "dur": 1.86
+  },
+  {
+   "clip": "clips/N3_2.mp4",
+   "in": 0.0,
+   "dur": 2.408
+  },
+  {
+   "clip": "clips/N3_3.mp4",
+   "in": 0.0,
+   "dur": 1.731
+  },
+  {
+   "clip": "clips/N3_4.mp4",
+   "in": 0.0,
+   "dur": 4.074
+  },
+  {
+   "clip": "clips/N3_5.mp4",
+   "in": 0.0,
+   "dur": 5.59,
+   "vf": "setpts=1.120*PTS"
+  },
+  {
+   "clip": "clips/N3_6.mp4",
+   "in": 0.0,
+   "dur": 2.14
+  },
+  {
+   "clip": "clips/N3_7.mp4",
+   "in": 0.0,
+   "dur": 2.095
+  },
+  {
+   "clip": "clips/N3_8.mp4",
+   "in": 0.0,
+   "dur": 3.506
+  },
+  {
+   "clip": "clips/N3_9.mp4",
+   "in": 0.0,
+   "dur": 1.558
+  },
+  {
+   "clip": "clips/N3_10.mp4",
+   "in": 0.0,
+   "dur": 1.634
+  },
+  {
+   "clip": "clips/N3_11.mp4",
+   "in": 0.0,
+   "dur": 2.43
+  },
+  {
+   "clip": "clips/N3_12.mp4",
+   "in": 0.0,
+   "dur": 3.892
+  },
+  {
+   "clip": "clips/N3_14.mp4",
+   "in": 0.0,
+   "dur": 1.117
+  },
+  {
+   "clip": "clips/N3_13.mp4",
+   "in": 0.0,
+   "dur": 1.914
+  },
+  {
+   "clip": "clips/N3_15.mp4",
+   "in": 0.0,
+   "dur": 1.752
+  },
+  {
+   "clip": "clips/N3_16.mp4",
+   "in": 0.0,
+   "dur": 4.236
+  },
+  {
+   "clip": "clips/N3_17.mp4",
+   "in": 0.0,
+   "dur": 1.806
+  },
+  {
+   "clip": "clips/N3_18.mp4",
+   "in": 0.0,
+   "dur": 2.15
+  },
+  {
+   "clip": "clips/N3_19.mp4",
+   "in": 0.0,
+   "dur": 2.838
+  },
+  {
+   "clip": "clips/N3_20.mp4",
+   "in": 0.0,
+   "dur": 2.182
+  },
+  {
+   "clip": "clips/N3_21.mp4",
+   "in": 0.0,
+   "dur": 4.957
+  },
+  {
+   "clip": "clips/N3_22.mp4",
+   "in": 0.0,
+   "dur": 4.697
+  },
+  {
+   "clip": "clips/N3_23.mp4",
+   "in": 0.0,
+   "dur": 4.078
+  }
+ ],
+ "hits": [
+  {
+   "t": 4.035,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 5.895,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 8.303,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 10.034,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 14.108,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 19.698,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 21.837999999999997,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 23.933,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 27.439,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 28.997,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 30.631,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 33.061,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 36.953,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 38.07,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 39.984,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 41.736000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 45.972,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.778000000000006,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 49.928000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 52.766000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 54.948,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 59.905,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 64.60199999999999,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ],
+ "caption_replace": [
+  [
+   "a penny and a half",
+   "1.5 CENTS"
+  ],
+  [
+   "fifty",
+   "50"
+  ],
+  [
+   "two years",
+   "2 YEARS"
+  ],
+  [
+   "four others",
+   "4 OTHERS"
+  ],
+  [
+   "ten thousand dollars",
+   "$10,000"
+  ],
+  [
+   "six hundred",
+   "$600"
+  ]
+ ],
+ "foley_prompt": "1920s factory workroom: quiet brushes, chairs, ticking clocks, muffled voices, rain on windows, courtroom murmur",
+ "music_seed": 163
+}

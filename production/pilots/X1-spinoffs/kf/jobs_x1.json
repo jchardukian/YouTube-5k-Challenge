@@ -1,0 +1,147 @@
+{
+ "jobs": [
+  {
+   "name": "kf_HA1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up in a 1970 spacecraft cabin: an astronaut with short light-brown hair (as in the crew reference) presses the button on a small headset microphone and speaks, serious, amber warning light behind him. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HA2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up in a dim 1970 spacecraft cabin: two gloved hands tear a strip of grey duct tape off a roll, small torn pieces of tape floating weightlessly nearby. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png",
+    "production/pilots/P3-pompeii/kf/kf_N7_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot at night on an ancient Roman beach: a row of tall arched stone boat sheds built into the sea wall, families with bundles sheltering inside and on the sand, small boats pulled up, the dark sea, a red glow and ash cloud over the mountain behind. Calm, not graphic. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX1b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/kf/kf_A2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot of a 1980 archaeological excavation: archaeologists in 1980s clothing kneel with brushes in front of an ancient stone arch on a former beach, carefully uncovering pale skeletal remains half-buried in grey volcanic deposit, respectful, soft daylight. Not graphic. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX1c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot at night: a small Roman seaside town built on a terrace above the beach, the volcano close behind it hidden inside a huge dark ash column with only a dull red glow at its base, NO lava, NO flames, NO burning buildings; a grey billowing surge cloud of ash beginning to pour down the slope toward the dark, unlit town. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/kf/kf_E2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: an old worn wooden violin lying in an open battered leather case on a dark auction podium under a single spotlight, dust in the light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/kf/kf_E2_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at night on the tilting boat deck of a 1912 ocean liner: eight musicians in dark band uniforms (violins, a cello, a bass) play calmly in a tight group under deck lamps while passengers in coats and life vests pass behind them toward the lifeboats. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX3a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/kf/kf_M6_1.png",
+    "production/pilots/P2-titanic/kf/kf_M1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 deep-sea shot in near-total darkness lit by a submersible's lights: a small pink, soft, almost translucent snailfish glides slowly just above grey seafloor mud, a few particles drifting. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX3b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/kf/kf_M6_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 deep-sea shot lit by a submersible's lights: a swarm of hundreds of small pale shrimp-like amphipods crowd over a fish-bait canister on the grey seafloor at the bottom of a trench. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_HX3c",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/kf/kf_M7_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up of soft grey seafloor mud at the bottom of the deepest ocean trench, faint tiny pale specks glowing softly in it, utter darkness around, a beam of submersible light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No readable text, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

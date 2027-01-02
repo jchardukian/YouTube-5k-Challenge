@@ -1,0 +1,86 @@
+{
+ "tts": [
+  {
+   "name": "L1_01_cold",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "It's 11:40 p.m. on April 14th, 1912. You're asleep aboard the Titanic when a strange grinding sound wakes you. Everything seems normal. But in less than three hours, the largest passenger ship in the world will be beneath the Atlantic. Can you survive?"
+  },
+  {
+   "name": "L1_02_dry",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Don't worry, this isn't the movie. Nobody's drawing anybody. The goal is simpler: keep you out of the water."
+  },
+  {
+   "name": "L1_03_iceberg_a",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Minutes earlier, up in the crow's nest, lookout Frederick Fleet saw a dark shape dead ahead. The sea was flat calm, with no moon. With no waves breaking at its base, the iceberg was almost invisible until it was close. He rang the bell three times and phoned the bridge. The ship was making about twenty-two knots."
+  },
+  {
+   "name": "L1_04_iceberg_b",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The bow began to swing, but a ship nearly nine hundred feet long answers slowly. The ice scraped along the starboard side, below the waterline. So why does a scrape sink the biggest ship in the world?"
+  },
+  {
+   "name": "L1_05_flooding",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Deep below you, in the forward boiler room, seawater is bursting through the hull. The damage isn't one giant gash. It's a line of openings along the bow, and it reaches more compartments than the ship was built to survive. The Titanic could float with four of her forward compartments flooded. Not more. And the walls between them don't reach the top. As the bow sinks, water spills over each wall into the next, one after another. Down in the mail room, sacks of letters are already floating. The ship's designer, Thomas Andrews, inspects the damage and tells the captain: she will sink. You don't know that yet. But you're about to find out."
+  },
+  {
+   "name": "L1_06_boats",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Shortly after midnight, the first distress calls go out. You climb to the boat deck. It's freezing, and the roar of steam venting from the funnels is so loud that people can barely hear the orders. There are twenty lifeboats, with seats for barely half the people aboard. At a quarter to one, the first boat is lowered, less than half full. Many passengers still can't believe a ship this size could sink. Who got a seat depended on where they were, which side of the ship they reached, their class, the officers' orders, and timing. Early on, there was still room. Here's your best chance: get into a boat while you still can."
+  },
+  {
+   "name": "L1_07_final",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "By two o'clock the bow is under water and the deck is tilting beneath everyone's feet. The last lifeboats pull away. The band has been playing for more than an hour. Then the stern rises from the sea, the lights flicker and fail, and the ship tears apart near the surface. At 2:20 in the morning, the Titanic is gone. The water is colder than freezing. Most people in it survive only minutes."
+  },
+  {
+   "name": "L1_08_dawn",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "In your lifeboat, you wait in the dark for nearly two hours. Then, just after four, the lights of the rescue ship Carpathia appear. As the sky brightens, you climb aboard. Behind you there is only empty sea and scattered ice. About fifteen hundred people never made it home. Who lived often came down to where they were, the side of the ship they reached, their class, and time, not just the choices they made. Their loss led to the first international rules for safety at sea, so future passengers would have a better chance of surviving. Would you have made it to a lifeboat? Tell us where you'd have been when the ice hit."
+  },
+  {
+   "name": "SA_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "This ship saw the iceberg. Why couldn't she miss it? It was a flat-calm, moonless night, with no waves breaking at the iceberg's base, so the lookouts spotted it late. She was moving at about twenty-two knots."
+  },
+  {
+   "name": "SA_02",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The wheel went hard over, but a ship nearly nine hundred feet long turns slowly. Try parallel parking something three football fields long. In the dark. Seconds later, the ice scraped along her side, below the waterline. The British inquiry blamed excessive speed. But it was a combination: speed, darkness, a calm sea, and a ship that simply couldn't turn fast enough. Two hours and forty minutes later, the Titanic was gone."
+  },
+  {
+   "name": "SB_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Four flooded compartments, and she'd have floated. The iceberg opened six. Her hull was divided into sixteen compartments by watertight walls, but those walls didn't reach the top. As the bow dipped, water spilled over each wall into the next, one by one, like an ice-cube tray tipped forward. An ice-cube tray that cost seven and a half million dollars. Nothing could stop it. Two hours and forty minutes after the collision, the ship was gone."
+  },
+  {
+   "name": "SM_01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Thirty-six thousand feet down, at the bottom of the Mariana Trench, the water presses on everything with about a thousand times the pressure you feel right now. If you were down there unprotected, you wouldn't be crushed flat like a can. Small comfort. Your body is mostly water, and water barely compresses. But every pocket of air inside you would collapse, starting with your lungs. You'd never make it to the bottom. Inside a sealed, thick-walled steel sphere, though, two men did. In 1960, they reached the bottom and spent twenty minutes there. It's freezing and pitch black down there, and yet it isn't empty: tiny shrimp-like amphipods scavenge the seafloor."
+  }
+ ],
+ "sfx": [
+  {
+   "name": "sfx_groan_rush",
+   "seconds": 3.5,
+   "text": "deep groaning of a steel ship hull under strain, then a sudden violent rush of seawater bursting in"
+  },
+  {
+   "name": "sfx_boatdeck_steam",
+   "seconds": 8.0,
+   "text": "deafening roar of steam venting from huge ship funnels at night, distant urgent voices, cold wind"
+  },
+  {
+   "name": "sfx_ship_break",
+   "seconds": 6.0,
+   "text": "enormous steel ship hull tearing apart, deep metallic groans and crashes, rushing water, at night"
+  },
+  {
+   "name": "sfx_deep_ambience",
+   "seconds": 8.0,
+   "text": "deep underwater ambience in a tiny submersible, muffled creaks of a steel sphere, low hum, faint bubbles"
+  }
+ ]
+}

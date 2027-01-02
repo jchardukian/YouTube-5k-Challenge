@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "name": "kstd_c1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "The man turns two dials and flips a switch on the humming radar machine, the vacuum tubes glow brighter, he leans in and taps a gauge with his finger. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "kstd_c2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/H1-microwave/bench/d3d/d3d_kf2_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "His hands are clean. He glances down at his shirt pocket, reaches into the pocket with his right hand and slowly pulls out the chocolate bar; the bar is soft and melted, and brown chocolate drips from the bar onto his fingers only after he pulls it out. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, chocolate on hands at start, chocolate appearing from nowhere",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "kstd_c3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/H1-microwave/bench/d3d/d3d_kf3_1.png",
+   "fit": [
+    1080,
+    1920
+   ],
+   "params": {
+    "prompt": "His eyes go wide and his eyebrows shoot up in surprise, he stares down at the melted chocolate, then slowly turns his head to look at the glowing machine in amazement. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "name": "Q1_cabin",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_cabin.png",
+   "params": {
+    "prompt": "Passengers braced in their seats as the cabin shakes and lurches forward violently, handheld camera shake, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look and colours, no fire, no sparks, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

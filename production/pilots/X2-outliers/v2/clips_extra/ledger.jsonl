@@ -1,0 +1,2 @@
+{"event": "completed", "name": "D1b", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "hash": "fa79bb77b87b8647", "est_cost": 0.21, "secs": 46, "outputs": ["production/pilots/X2-outliers/v2/clips_extra/D1b.mp4"], "seed": null, "ts": "2026-12-09T16:15:44Z"}
+{"event": "completed", "name": "H2b", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "hash": "0e01fdbe85a9f315", "est_cost": 0.21, "secs": 46, "outputs": ["production/pilots/X2-outliers/v2/clips_extra/H2b.mp4"], "seed": null, "ts": "2026-12-09T16:24:41Z"}

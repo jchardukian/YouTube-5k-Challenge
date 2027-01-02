@@ -1,0 +1,46 @@
+{
+ "jobs": [
+  {
+   "name": "veo_c1",
+   "model": "fal-ai/veo3.1/image-to-video",
+   "est_cost": 0.8,
+   "image": "production/pilots/H1-microwave/bench/kf/kf1.png",
+   "params": {
+    "prompt": "The man turns two dials and flips a switch on the humming radar machine, the vacuum tubes glow brighter, he leans in and taps a gauge with his finger. Hand-drawn 2D cartoon animation, keep the exact art style and character design, smooth expressive character animation, static camera.",
+    "duration": "4s",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark"
+   }
+  },
+  {
+   "name": "veo_c2",
+   "model": "fal-ai/veo3.1/image-to-video",
+   "est_cost": 0.8,
+   "image": "production/pilots/H1-microwave/bench/kf/kf2.png",
+   "params": {
+    "prompt": "He suddenly feels warmth, glances down at his shirt pocket, reaches in with his hand and pulls out the chocolate bar; it has melted and soft brown chocolate drips over his fingers. Hand-drawn 2D cartoon animation, keep the exact art style and character design, smooth expressive character animation, static camera.",
+    "duration": "4s",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark"
+   }
+  },
+  {
+   "name": "veo_c3",
+   "model": "fal-ai/veo3.1/image-to-video",
+   "est_cost": 0.8,
+   "image": "production/pilots/H1-microwave/bench/kf/kf3.png",
+   "params": {
+    "prompt": "His eyes go wide and his eyebrows shoot up in surprise, he stares down at the melted chocolate, then slowly turns his head to look at the glowing machine in amazement. Hand-drawn 2D cartoon animation, keep the exact art style and character design, smooth expressive character animation, static camera.",
+    "duration": "4s",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark"
+   }
+  }
+ ]
+}

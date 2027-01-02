@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "name": "gQ3_fix1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q3_0.png",
+    "production/pilots/X7-final/kf/Q3_3.png",
+    "production/pilots/X7-final/kf/Q3_4.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: 1952-2024, Dallas, Texas: a respectful true story of a polio survivor (a generic American boy, later a man, not a likeness of any real person); 1950s hospital polio wards with large steel iron lungs (cylindrical respirators with a bellows at one end and the patient's head outside on a pillow); 1960s-1980s home, campus and courtroom scenes. Warm, dignified, hopeful tone; no suffering or distress shown. The boy is paralyzed from the neck down: he never stands, walks or uses his arms or hands. Keep every character, object and place exactly as in the first three references. Panel 1 (top-left): Clinical cutaway diagram-style view of a horizontal steel iron lung lying on its side on legs, a boy's head outside on a pillow, the rubber bellows at the far end pumping. Panel 2 (top-right): A kind 1950s woman therapist sitting beside a horizontal iron lung, smiling and talking to the boy whose head rests outside it on a pillow. Panel 3 (bottom-left): A teenage boy sitting very still in a wheelchair, arms resting limp in his lap, reading a book held open on a stand in front of him, a parent turning the page. Panel 4 (bottom-right): Graduation day: a young man in cap and gown sitting very still in a wheelchair, arms resting limp in his lap, smiling, his family cheering around him. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

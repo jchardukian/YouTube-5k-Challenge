@@ -1,0 +1,36 @@
+{
+ "jobs": [
+  {
+   "name": "gB1_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: inside the human body, a clinical medical animation in the style of a high-end science documentary: translucent warm pink and orange tissue, glowing cells, soft volumetric light. Cells and organs only; no people, no nudity. Panel 1 (top-left): Inside a fallopian tube, warm translucent pink tissue: a swarm of sperm cells swims toward a large glowing round egg cell. Panel 2 (top-right): Close-up: one sperm cell pushes through the egg's outer layer, a ripple spreading across its surface as the others fall away. Panel 3 (bottom-left): Inside the single fertilised cell: glowing DNA strands coil and pair inside the nucleus, soft golden light. Panel 4 (bottom-right): The single cell pinches in the middle and divides into two cells. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gB2_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1978, England: a 1970s fertility laboratory and hospital; medical microscope views of cells in a glass dish. No nudity. Panel 1 (top-left): Close-up under a microscope: a round egg cell in a glass dish, surrounded by swimming sperm cells, soft blue lab light. Panel 2 (top-right): A 1970s laboratory: a doctor in a white coat with sideburns leans over a microscope, adjusting the focus. Panel 3 (bottom-left): Under the microscope: the fertilised egg divides into two cells, then four. Panel 4 (bottom-right): Under the microscope: a tiny cluster of eight cells, glowing faintly. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

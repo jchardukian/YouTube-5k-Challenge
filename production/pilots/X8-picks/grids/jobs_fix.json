@@ -1,0 +1,19 @@
+{
+ "jobs": [
+  {
+   "name": "fix_Q6_6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X8-picks/kf/Q6_6.png"
+   ],
+   "params": {
+    "prompt": "Same shot, same framing and lighting setup: deep underground cutaway beneath a glacier, a dark pocket of liquid brine trapped in the ice. Make the brine completely clear and colourless like glass-clear water, faint cold blue reflections only, no orange, no red, no rust colour anywhere. Photorealistic cinematic documentary. No text, no logos.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

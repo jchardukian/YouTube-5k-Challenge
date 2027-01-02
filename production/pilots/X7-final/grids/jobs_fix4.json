@@ -1,0 +1,21 @@
+{
+ "jobs": [
+  {
+   "name": "Q1_cabin",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_1.png",
+    "production/pilots/X7-final/kf/Q1_8.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A single vertical 9:16 cinematic film frame. Inside the cabin of a 1983 widebody airliner during a violent landing: passengers in 1980s clothes braced forward, the cabin tilted nose-down, overhead bins rattling, bright orange sparks flashing past the windows. Same era, people and style as the references. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

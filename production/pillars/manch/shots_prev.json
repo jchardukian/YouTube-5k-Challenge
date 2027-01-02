@@ -1,0 +1,50 @@
+{
+ "fps": 24,
+ "whoosh_at": [
+  "bite",
+  "wood"
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "kind": "hook",
+   "dur": 3.0,
+   "title": "DON'T SHELTER HERE|WHEN IT RAINS"
+  },
+  {
+   "name": "leafdrip",
+   "kind": "leafdrip",
+   "dur": 7.5
+  },
+  {
+   "name": "photo",
+   "kind": "photo",
+   "dur": 4.5
+  },
+  {
+   "name": "bite",
+   "kind": "bite",
+   "dur": 9.5
+  },
+  {
+   "name": "snap",
+   "kind": "snap",
+   "dur": 4.5
+  },
+  {
+   "name": "trunk",
+   "kind": "trunk",
+   "dur": 6.5
+  },
+  {
+   "name": "wood",
+   "kind": "wood",
+   "dur": 6.5
+  },
+  {
+   "name": "ending",
+   "kind": "ending",
+   "dur": 3.0
+  }
+ ]
+}

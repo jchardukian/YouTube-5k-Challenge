@@ -1,0 +1,15 @@
+{
+ "jobs": [
+  {
+   "name": "Q2_10b",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_10.png",
+   "params": {
+    "prompt": "The whole tower, completely intact and solid, very slowly leans a little further as a single rigid piece, the soil under one side compressing slightly. Static camera with a very slow push in. The tower never breaks, cracks or crumbles; nothing falls off; no debris. Photorealistic technical cutaway illustration, keep the exact look and colours, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

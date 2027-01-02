@@ -1,0 +1,150 @@
+{
+ "jobs": [
+  {
+   "name": "D1",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/X2-outliers/kf/kf_D1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The screwdriver tip slips out, the shell drops onto the sphere and a bright blue flash of light fills the frame for a moment. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects"
+   }
+  },
+  {
+   "name": "D2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Very slow push in on the sphere, dust drifting through a beam of light. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow aerial drift over the buildings, dust blowing on the road. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The physicist gestures while talking, colleagues lean in to watch. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The shell lowers slowly, the screwdriver holding the gap steady. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The shell flips off the table and falls, everyone recoils, the blue glow fades. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Curtain moving gently in the breeze, very slow push in. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D8_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "His hand reaches with a brick, the brick slips and falls toward the sphere. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "D9",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_D9_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Slow push in, dust drifting in the light. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

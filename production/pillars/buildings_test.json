@@ -1,0 +1,18 @@
+{
+ "title": ["THE RACE TO THE SKY", "Every world's-tallest building since 1913"],
+ "hook": "Wait for the last one.",
+ "unit_per_value": 0.01,
+ "fps": 30,
+ "seconds_per_pillar": 1.35,
+ "final_hold": 2.4,
+ "entities": [
+  {"label": "Woolworth Building", "value": 241, "value_text": "241 m", "sub": "New York · 1913", "flag": "../barrace/flags/United_States.png", "photo": "../barrace/photos_b/woolworth.jpg"},
+  {"label": "Chrysler Building", "value": 319, "value_text": "319 m", "sub": "New York · 1930", "flag": "../barrace/flags/United_States.png", "photo": "../barrace/photos_b/chrysler.jpg"},
+  {"label": "Empire State Building", "value": 381, "value_text": "381 m", "sub": "New York · 1931", "flag": "../barrace/flags/United_States.png", "photo": "../barrace/photos_b/esb.jpg"},
+  {"label": "World Trade Center", "value": 417, "value_text": "417 m", "sub": "New York · 1972", "flag": "../barrace/flags/United_States.png", "photo": "../barrace/photos_b/wtc.jpg"},
+  {"label": "Sears Tower", "value": 442, "value_text": "442 m", "sub": "Chicago · 1974", "flag": "../barrace/flags/United_States.png", "photo": "../barrace/photos_b/sears.jpg"},
+  {"label": "Petronas Towers", "value": 452, "value_text": "452 m", "sub": "Kuala Lumpur · 1998", "flag": "../barrace/flags/Malaysia.png", "photo": "../barrace/photos_b/petronas.jpg"},
+  {"label": "Taipei 101", "value": 508, "value_text": "508 m", "sub": "Taipei · 2004", "flag": "../barrace/flags/Taiwan.png", "photo": "../barrace/photos_b/taipei101.jpg"},
+  {"label": "Burj Khalifa", "value": 828, "value_text": "828 m", "sub": "Dubai · 2010", "flag": "../barrace/flags/United_Arab_Emirates.png", "photo": "../barrace/photos_b/burj_a.jpg"}
+ ]
+}

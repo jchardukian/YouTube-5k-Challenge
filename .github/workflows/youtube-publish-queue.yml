@@ -1,0 +1,41 @@
+# Publishes the queue in production/publish/queue.json to the Son of a Story YouTube channel whenever
+# the publish-queue branch is pushed (no manual "Run workflow" needed). Each video is uploaded once;
+# IDs and the run log are committed back to the branch (state.json, last-run.log).
+# Secrets: YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN.
+
+name: YouTube publish queue
+
+on:
+  push:
+    branches: [publish-queue]
+    paths: ["production/publish/queue.json", "production/publish/manifests/**"]
+
+concurrency:
+  group: youtube-publish-queue
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # to commit state.json / last-run.log back to the branch
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Upload queued videos
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: node production/publish/run-queue.mjs
+      - name: Record results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add production/publish/state.json production/publish/last-run.log 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m "publish-queue: record results [skip ci]" && git push; }

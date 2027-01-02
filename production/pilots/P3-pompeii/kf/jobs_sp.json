@@ -1,0 +1,47 @@
+{
+ "jobs": [
+  {
+   "name": "kf_H2a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/kf/kf_A4_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up, respectful and quiet: a white plaster cast of a seated adult with a small child on their lap, inside a glass display case, soft daylight slowly sweeping across it, dust motes in the air, dark plain background. Not graphic, no facial detail. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H2b",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/kf/kf_A3_1.png"
+   ],
+   "params": {
+    "prompt": "ONE single continuous 16:9 image (not a collage, not split into panels), close-up: liquid white plaster pouring from a wooden bucket in a thin stream into a dark opening in a wall of hardened grey volcanic ash, 1860s excavation, a hand in a dark coat sleeve holding the bucket. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H3a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/kf/kf_N4_1.png",
+    "production/pilots/P3-pompeii/refs/ref_pliny_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot on the deck of a Roman warship at dusk: grey pumice stones and ash raining onto the deck, the helmsman at the steering oar turns and pleads with the older commander in a red cloak (as in the reference), who stands firm and points ahead toward the glowing coast. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Main subject centred so it survives a vertical 9:16 crop. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

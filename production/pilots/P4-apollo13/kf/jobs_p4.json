@@ -1,0 +1,486 @@
+{
+ "jobs": [
+  {
+   "name": "kf_O1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 dramatic shot in deep space: a white 1970 Apollo command and service module docked nose-to-nose with a spidery gold lunar module; a rectangular panel on the side of the long white CYLINDRICAL SERVICE MODULE at the back (the section with the engine bell) bursts outward and a bright white cloud of gas and debris sprays into the black void; the cone-shaped crew capsule at the front and the lunar module stay completely intact and closed, no people visible; the Moon in the distance. Harsh contrast, black space, amber alarm light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_O2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot inside a cramped 1970 spacecraft cabin: amber master-alarm lights flashing on grey switch panels, three astronauts in white coveralls (as in the crew reference) and the protagonist (as in the character references) grabbing handholds, startled. Harsh contrast, black space, amber alarm light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_O3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close shot over the protagonist's shoulder (as in the character references), the only person in frame, looking out of a small square spacecraft window at a tiny blue-and-white Earth far away in black space. No other people. Harsh contrast, black space, amber alarm light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot on a sunny spring afternoon in 1970 at a Florida launch pad: a tall white Saturn V rocket lifting off on a brilliant pillar of flame and billowing white exhaust, launch tower beside it. Warm, relaxed, ordinary light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: three cheerful 1970 astronauts (as in the crew reference) floating weightless in a spacecraft cabin, one holding a small 1970 TV camera, giving a relaxed tour. Warm, relaxed, ordinary light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_mocr_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot of a cosy 1970 American living room in the evening: a wood-cabinet television showing an ordinary sitcom with a laugh-track audience, a family eating dinner, not paying attention. No readable text. Warm, relaxed, ordinary light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_Q4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_mocr_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of 1970 Mission Control: rows of grey consoles with small screens, flight controllers in white short-sleeved shirts and ties relaxed, one sipping coffee, cigarette smoke haze, a big projection screen at the front. Warm, relaxed, ordinary light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-medium shot: an astronaut (as in the crew reference, the one with short light hair) reaches up and flips a toggle switch on a grey 1970 spacecraft panel, calm and routine. Calm cabin light suddenly disturbed. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_mocr_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a windowless 1970 Mission Control room on Earth: three flight controllers lean in toward their small green console screens, headsets on, faces tense and concentrated, one pointing at a reading; behind them only a wall projection screen showing a world map. No windows, no view of space. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: the docked Apollo spacecraft drifts, a long glittering white cloud of venting oxygen trailing from a torn-open rectangular bay on the side of the rear cylindrical service module; the cone-shaped crew capsule at the front is intact with closed windows, no people visible, and the spidery gold lunar module is still docked to the tip of the capsule; the Moon large ahead. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 extreme close-up of 1970 analogue spacecraft gauges on a grey panel: needles sinking toward the bottom of the scale, an amber warning light glowing. No readable text or numbers. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: the protagonist (as in the character references) floats by a small spacecraft window, the grey Moon large and bright outside, face slowly realising. Tense, cool light, harsh sun in space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_L1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: a spidery gold-foil lunar module docked to the nose of a white cone-shaped command module, sunlit against black space, Earth small in the distance. Dim, cold blue light, condensation, everything powered down. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_L2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: astronauts (as in the crew reference) float one after another through a narrow round tunnel hatch into the cramped lunar module cabin, carrying checklists. Dim, cold blue light, condensation, everything powered down. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_L3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot of a command module instrument panel as rows of small lights blink off one after another and the cabin falls into darkness, an astronaut's gloved hand on the last switch. Dim, cold blue light, condensation, everything powered down. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_L4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-medium shot in a dim, freezing lunar module cabin: droplets of condensation beading on metal walls and windows, the protagonist (as in the character references) shivering in a coverall, breath faintly visible. Dim, cold blue light, condensation, everything powered down. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_L5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up: a tired astronaut (as in the crew reference) takes a small careful sip from a flat plastic water pouch in a dim cold cabin. Dim, cold blue light, condensation, everything powered down. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a dim lunar module cabin: an analogue gauge needle creeping upward into an amber zone (no readable numbers), an astronaut (as in the crew reference) rubbing his temples, drowsy. Dim, stuffy, tired light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot of a 1970 engineering room: engineers in white shirts and ties crowd around a table covered with plastic bags, cardboard, hoses, a square filter canister, a round one, and grey duct tape. Dim, stuffy, tired light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_mocr_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-medium shot in 1970 Mission Control: a flight controller in a white shirt reads carefully from a sheet of handwritten notes into his headset microphone. Dim, stuffy, tired light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a cramped lunar module cabin: two astronauts (as in the crew reference) assemble a boxy contraption of plastic bag, cardboard and hoses around a square filter canister, wrapping it with grey duct tape, floating tape pieces. Dim, stuffy, tired light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_A5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: the taped adapter box fixed to the cabin wall with a hose, the plastic bag gently inflating, an astronaut (as in the crew reference) watching a gauge and exhaling with relief. Dim, stuffy, tired light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot: the docked Apollo spacecraft swings low over the cratered grey far side of the Moon, the curved horizon sliding beneath it, black sky. Stark sunlight on grey moon and black space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: the docked stack seen from below: the gold lunar module's own small engine on its underside, between its landing legs, fires a soft bright plume; the big engine bell on the white service module at the other end is NOT firing; Earth visible far away. Stark sunlight on grey moon and black space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_H3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P4-apollo13/refs/env_lm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close shot through a small triangular spacecraft window with a simple crosshair: the edge of the blue Earth aligned on the crosshair, the protagonist's gloved hands (as in the character references) on a hand controller in the foreground. Stark sunlight on grey moon and black space. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png",
+    "production/pilots/P4-apollo13/refs/env_cm_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot: astronauts (as in the crew reference) float back into a cold, frost-dusted command module and flip switches; panel lights flicker on one by one. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in space: the gold lunar module slowly drifting away from the white command module, the huge blue Earth filling the lower frame. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 dramatic shot: a cone-shaped 1970 space capsule plunging into Earth's atmosphere heat-shield first, wrapped in a glowing orange-pink plasma fireball, streaming trail behind it. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_mocr_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of 1970 Mission Control: every flight controller frozen and silent, staring at the big front screen, someone holding an unlit cigarette, tension. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot from below: three large orange-and-white striped parachutes open in a bright blue sky over the Pacific, a capsule hanging beneath them. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/env_stack_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of a cone-shaped space capsule floating upright in blue Pacific waves with flotation bags, a 1970 navy helicopter approaching, a grey aircraft carrier in the distance. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_R7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_crew_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot on the deck of a 1970 aircraft carrier: three tired, unshaven astronauts in flight suits (as in the crew reference) wave as sailors cheer, sunny day. Tension giving way to bright Pacific daylight. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P4-apollo13/refs/ref_you_astro_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium-wide shot at dusk on the deck of a ship at sea: the protagonist (as in the character references, in a flight coverall) seen from behind and side, looking up at the Moon rising over the ocean. Soft warm dusk light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1970 NASA Apollo era, no modern objects, no readable text, no logos or flags, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

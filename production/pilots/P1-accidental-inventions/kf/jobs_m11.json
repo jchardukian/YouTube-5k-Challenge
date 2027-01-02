@@ -1,0 +1,19 @@
+{
+ "jobs": [
+  {
+   "name": "kf_M11",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P1-accidental-inventions/kf/kf_M3_1.png",
+    "production/pilots/P1-accidental-inventions/kf/kf_M1_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up: Percy (exactly as in the images: curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie) bent over the radar test rig, deeply focused, adjusting a small part with a screwdriver, warm orange glow from the tubes lighting his face. Face and hands inside the central third of the frame. Stylised 3D animated-film look, matte clay-like skin, warm cinematic lighting, shallow depth of field. No text, no logos.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

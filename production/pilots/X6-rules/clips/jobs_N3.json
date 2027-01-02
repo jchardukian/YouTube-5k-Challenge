@@ -1,0 +1,268 @@
+{
+ "jobs": [
+  {
+   "name": "N3_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_0.png",
+   "params": {
+    "prompt": "She touches the glowing brush tip to her lips, shaping the point, the green paint glowing. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_1.png",
+   "params": {
+    "prompt": "factory exterior Orange NJ 1917. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_2.png",
+   "params": {
+    "prompt": "long tables of women painting dials. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_3.png",
+   "params": {
+    "prompt": "Macro of a watch dial, the numerals glowing green in the dark. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_4.png",
+   "params": {
+    "prompt": "brush tip spreading. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_5.png",
+   "params": {
+    "prompt": "Close-up of a young woman shaping a fine brush between her lips, then dipping it in a tiny pot of glowing paint. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_6.png",
+   "params": {
+    "prompt": "A few coins dropped into a worker's open palm at a pay window. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_7.png",
+   "params": {
+    "prompt": "A smiling 1910s supervisor in a suit reassuring the young painters at their tables. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_8.png",
+   "params": {
+    "prompt": "chemist behind lead screen with tongs and mask. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_9.png",
+   "params": {
+    "prompt": "contrast split: bare-lipped painter vs masked chemist. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_10.png",
+   "params": {
+    "prompt": "woman touching her jaw at a mirror. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_11.png",
+   "params": {
+    "prompt": "dentist examining, worried. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_12.png",
+   "params": {
+    "prompt": "Clinical X-ray of a human jaw with patchy damage, on a doctor's light box. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_13.png",
+   "params": {
+    "prompt": "empty chairs at the tables. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_14.png",
+   "params": {
+    "prompt": "The factory exterior at night in heavy rain, lights on in the windows. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_15.png",
+   "params": {
+    "prompt": "executive at desk, papers. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_16",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_16.png",
+   "params": {
+    "prompt": "Official report pages on a desk, lines crossed out with ink, unreadable. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_17",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_17.png",
+   "params": {
+    "prompt": "A young woman in a 1920s coat standing at a law office door being turned away. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_18",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_18.png",
+   "params": {
+    "prompt": "Calendar pages tear off and fly away one after another. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_19",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_19.png",
+   "params": {
+    "prompt": "five women walking into courthouse 1928. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_20",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_20.png",
+   "params": {
+    "prompt": "A 1920s newspaper printing press rolling fast, pages flying, no readable text. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_21",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_21.png",
+   "params": {
+    "prompt": "A settlement document and fountain pen on a courtroom table, five women's hands nearby. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_22",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_22.png",
+   "params": {
+    "prompt": "modern worker with safety gear. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_23",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_23.png",
+   "params": {
+    "prompt": "glowing watch dial fading to dark. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

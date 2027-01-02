@@ -1,0 +1,39 @@
+{
+ "tts": [
+  {
+   "name": "S01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "The Sun isn't yellow. Climb above the air, and it's white."
+  },
+  {
+   "name": "S02",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Sunlight is every color at once, and all of them together look white."
+  },
+  {
+   "name": "S03",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "But air scatters blue light far more than red. That scattered blue is your sky, and the Sun left behind looks yellow."
+  },
+  {
+   "name": "S04",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "At sunset, its light crosses so much air that it turns orange, then red."
+  },
+  {
+   "name": "S05",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Stranger still, the Sun's brightest color is blue-green."
+  },
+  {
+   "name": "S06",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "But it shines almost as much red and blue, so your eyes mix it all to white. That's why no star looks green."
+  },
+  {
+   "name": "S07",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Your sky has been filtering the Sun your whole life."
+  }
+ ]
+}

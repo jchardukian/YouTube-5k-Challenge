@@ -1,0 +1,87 @@
+{
+ "narration": {
+  "audio": "audio/SP3_mix.wav",
+  "alignment": "audio/SP3_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/O3.mp4",
+   "x0": 0.45,
+   "dur": 3.911
+  },
+  {
+   "clip": "clips/N4.mp4",
+   "x0": 0.55,
+   "dur": 2.24
+  },
+  {
+   "clip": "clips/N8.mp4",
+   "x0": 0.45,
+   "dur": 2.241
+  },
+  {
+   "clip": "clips/O3.mp4",
+   "x0": 0.55,
+   "in": 2.0,
+   "dur": 2.949
+  },
+  {
+   "clip": "clips/O1.mp4",
+   "x0": 0.5,
+   "in": 1.0,
+   "dur": 3.576,
+   "vf": "setpts=1.192*PTS"
+  },
+  {
+   "clip": "clips/K4.mp4",
+   "x0": 0.4,
+   "dur": 3.065
+  },
+  {
+   "clip": "clips/N4.mp4",
+   "x0": 0.4,
+   "in": 1.5,
+   "dur": 2.833,
+   "vf": "setpts=1.133*PTS"
+  },
+  {
+   "clip": "clips/H3a.mp4",
+   "x0": 0.5,
+   "dur": 5.003
+  },
+  {
+   "clip": "clips/H3a.mp4",
+   "x0": 0.62,
+   "static": true,
+   "in": 2.0,
+   "dur": 3.437,
+   "vf": "setpts=1.130*PTS"
+  },
+  {
+   "clip": "clips/N7.mp4",
+   "x0": 0.55,
+   "dur": 3.634
+  },
+  {
+   "clip": "clips/N5.mp4",
+   "x0": 0.55,
+   "dur": 4.691
+  },
+  {
+   "clip": "clips/N8.mp4",
+   "x0": 0.6,
+   "in": 0.5,
+   "dur": 2.31
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_eruption_boom.mp3",
+   "t": 0.0,
+   "gain": 0.6
+  }
+ ],
+ "foley_prompt": "Roman warships at sea during an eruption: oars splashing, creaking wood, wind, stones splashing into water, distant rumble",
+ "music_seed": 64
+}

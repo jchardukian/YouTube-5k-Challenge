@@ -1,0 +1,63 @@
+{
+ "jobs": [
+  {
+   "name": "ref_you_roman",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_pompeii_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet: the SAME young adult protagonist from the references (messy dark-brown hair with a cowlick, notch scar through the LEFT eyebrow, freckles, big brown eyes, warm medium skin) shown three times side by side (front, three-quarter, side), full body, plain light-grey studio background, wearing the plain undyed wool tunic with a simple leather belt and sandals from the first reference, as an ordinary citizen of a Roman town in 79 AD. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_street",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_pompeii_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 environment establishing shot, no people: a paved street in the Roman town of Pompeii in 79 AD on a sunny afternoon, red and ochre plastered house fronts with shop counters, large stepping stones across the road, a stone fountain, terracotta roofs, and at the end of the street a green vineyard-covered mountain under a clear sky, calm, no smoke. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_vesuvius_bay",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_pompeii_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 environment establishing shot: the Bay of Naples in Roman times on a clear day, calm blue water with a few small Roman ships, the walled town of Pompeii with red roofs near the shore, and behind it a broad green mountain covered in vineyards and forests, peaceful, no smoke. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_pliny",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_andrews_1.png",
+    "production/next-story/thumbs/slot_pompeii_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet for an original stylised 3D animated film: an older Roman admiral and scholar in his mid-fifties, heavyset, short grey hair, clean-shaven, thoughtful but commanding face, wearing a white tunic with a red military cloak and a simple leather belt, shown three times side by side (front, three-quarter, side), full body, plain light-grey studio background. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

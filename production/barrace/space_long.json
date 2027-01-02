@@ -1,0 +1,104 @@
+{
+ "csv": "data_space_objects.csv",
+ "value_col": "annual_launches",
+ "rename": {
+  "Russia": "USSR / Russia",
+  "European Space Agency": "ESA"
+ },
+ "drop": [
+  "World",
+  "European Union",
+  "APSCO",
+  "Arabsat",
+  "EUMETSAT",
+  "Eutelsat",
+  "Inmarsat",
+  "Intelsat",
+  "Intersputnik",
+  "NATO"
+ ],
+ "start": 1957,
+ "end": 2025,
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "sec_per_year": 2.8,
+ "top": 12,
+ "title": "Most objects sent to space",
+ "subtitle": "Total satellites, probes and spacecraft launched by each country, 1957-2025",
+ "source": "Source: UNOOSA via Our World in Data (CC BY 4.0)",
+ "hook": "Who has sent the most things into space? Watch the lead change.",
+ "outro": "One country pulled away. Did you expect this?",
+ "colors": {
+  "USSR / Russia": "#ef4444",
+  "United States": "#3b82f6",
+  "China": "#f59e0b"
+ },
+ "events": [
+  {
+   "year": 1957,
+   "text": "Sputnik, the first satellite",
+   "hold": 1.0
+  },
+  {
+   "year": 1961,
+   "text": "First human in space",
+   "hold": 0.8
+  },
+  {
+   "year": 1969,
+   "text": "Apollo 11 lands on the Moon",
+   "hold": 0.8
+  },
+  {
+   "year": 1970,
+   "text": "China launches its first satellite",
+   "hold": 0.8
+  },
+  {
+   "year": 1991,
+   "text": "The Soviet Union dissolves",
+   "hold": 0.8
+  },
+  {
+   "year": 2019,
+   "text": "SpaceX begins launching Starlink",
+   "hold": 1.0
+  },
+  {
+   "year": 1965,
+   "text": "France becomes the third country to launch its own satellite",
+   "hold": 1.5
+  },
+  {
+   "year": 1971,
+   "text": "The UK launches its only satellite on its own rocket",
+   "hold": 1.5
+  },
+  {
+   "year": 1975,
+   "text": "European Space Agency founded",
+   "hold": 1.2
+  },
+  {
+   "year": 1980,
+   "text": "India launches its first satellite on its own rocket",
+   "hold": 1.2
+  },
+  {
+   "year": 1998,
+   "text": "First module of the International Space Station",
+   "hold": 1.5
+  },
+  {
+   "year": 2003,
+   "text": "China becomes the third nation to launch a human into space",
+   "hold": 1.5
+  }
+ ],
+ "music_seed": 32,
+ "hook_text_years": 3,
+ "outro_sec": 6.0
+}

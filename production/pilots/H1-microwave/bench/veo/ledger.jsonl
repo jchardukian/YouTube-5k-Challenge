@@ -1,0 +1,3 @@
+{"event": "completed", "name": "veo_c1", "model": "fal-ai/veo3.1/image-to-video", "hash": "b824ef4dddd939d3", "est_cost": 0.8, "secs": 52, "outputs": ["production/pilots/H1-microwave/bench/veo/veo_c1.mp4"], "seed": null, "ts": "2026-12-01T04:19:54Z"}
+{"event": "completed", "name": "veo_c2", "model": "fal-ai/veo3.1/image-to-video", "hash": "0df44fe0dc7ab427", "est_cost": 0.8, "secs": 50, "outputs": ["production/pilots/H1-microwave/bench/veo/veo_c2.mp4"], "seed": null, "ts": "2026-12-01T04:20:44Z"}
+{"event": "completed", "name": "veo_c3", "model": "fal-ai/veo3.1/image-to-video", "hash": "cc58488f0d11d442", "est_cost": 0.8, "secs": 47, "outputs": ["production/pilots/H1-microwave/bench/veo/veo_c3.mp4"], "seed": null, "ts": "2026-12-01T04:21:31Z"}

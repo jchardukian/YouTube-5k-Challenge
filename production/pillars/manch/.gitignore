@@ -1,0 +1,8 @@
+frames/
+out/
+prev*/
+*.png
+*.mp4
+__pycache__/
+photos/
+bench/

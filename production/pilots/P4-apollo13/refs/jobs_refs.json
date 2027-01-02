@@ -1,0 +1,91 @@
+{
+ "jobs": [
+  {
+   "name": "ref_you_astro",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/next-story/thumbs/slot_apollo13_nologo_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet: the SAME grown-up protagonist as in the first two references (late twenties, tall and slightly lanky, messy dark-brown hair with a cowlick, notch scar through the LEFT eyebrow, freckles, big brown eyes), shown three times side by side (front, three-quarter, side), full body, plain light-grey studio background, now wearing a plain white 1970 astronaut in-flight cloth coverall with a zip, pockets and soft boots, no patches. Same body proportions and height as in the first reference. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no flags, no mission patches with letters, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "ref_crew",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_apollo13_nologo_1.png",
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png"
+   ],
+   "params": {
+    "prompt": "Character reference sheet for an original stylised 3D animated film: three different 1970 American astronauts standing side by side, full body, plain light-grey studio background, all in plain white in-flight cloth coveralls without patches: one in his early forties with short dark hair and a calm commander's face; one in his late thirties with short light-brown hair and a friendly grin; one in his mid-thirties with short sandy hair and a lean face. Original characters, not likenesses of real people. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no flags, no mission patches with letters, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_cm",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_apollo13_nologo_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 environment establishing shot, no people: the cramped interior of a 1970 Apollo command module, three couches, dense grey instrument panels with toggle switches, round analogue gauges and small indicator lights, five small windows, soft cabin light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no flags, no mission patches with letters, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_lm",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_apollo13_nologo_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 environment establishing shot, no people: the cramped interior of a 1970 Apollo lunar module, two small triangular windows, grey panels with switches and gauges, exposed wiring bundles, a round hatch overhead, no seats (standing cabin), dim light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no flags, no mission patches with letters, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_mocr",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_bridge_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 environment establishing shot: 1970 NASA Mission Control room, rows of grey consoles with small round-cornered screens and buttons, ashtrays and coffee cups, a large projection screen at the front showing a world map with a trajectory line, warm fluorescent light, no people. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no flags, no mission patches with letters, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "env_stack",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/next-story/thumbs/slot_apollo13_nologo_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 environment establishing shot in space: a white cone-shaped 1970 Apollo command module with a cylindrical white service module, docked nose-to-nose with a spidery gold-foil lunar module, sunlit against black space, the Earth small and blue in the distance. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination). No text, no labels, no logos, no flags, no mission patches with letters, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

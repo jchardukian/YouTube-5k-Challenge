@@ -1,0 +1,164 @@
+{
+ "jobs": [
+  {
+   "name": "gM1_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1945, a farm in Fruita, Colorado; Mike is a brown Wyandotte rooster with NO HEAD: his neck ends in a smooth rounded tuft of feathers, like a feather duster, with no head, no beak, no comb and no wound anywhere; he is always shown from the side or behind; farmer Lloyd Olsen in 1940s work clothes. Never draw a head or beak on Mike. Panel 1 (top-left): Farmyard at dusk: a headless rooster (neck shown only as a feathered silhouette, no wound) stands up and strides across the dirt, feathers ruffling. Panel 2 (top-right): Next morning, dew on the coop: the same rooster pecks at the ground beside other hens; camera slowly circles. Panel 3 (bottom-left): The farmer kneels in the yard, staring in disbelief at the headless rooster walking past him, hat pushed back. Panel 4 (bottom-right): Kitchen table, 1940s Colorado farmhouse: a farmer's hand squeezes an eyedropper; water drips; the rooster shifts on a towel. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM2_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1961, Cape Canaveral; Ham is a young chimpanzee in a small padded flight couch and harness; NASA technicians in white shirts; a Mercury-Redstone rocket. Panel 1 (top-left): Inside a tiny Mercury capsule: a young chimpanzee in a padded couch, harness straps vibrating, a blue light flashing as his hand reaches a lever. Panel 2 (top-right): Exterior: a Redstone rocket climbs on a white plume over the Atlantic, tilting slightly too steep (trajectory overshoot). Panel 3 (bottom-left): Training room, Holloman base, 1960: the chimp at a console, a blue bulb blinks, he pulls the lever, a banana pellet drops into a tray. Panel 4 (bottom-right): Mission control 1961: men in short sleeves lean toward a plotting board as a trace line runs past its planned arc. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM3_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: late 1970s, a Canadian university psychology lab; small brown-and-white lab rats; Rat Park is a large plywood enclosure painted with forest scenes, with tins and toys. Panel 1 (top-left): Close-up: a rat alone in a small wire cage sips from one of two bottles; the liquid level drops; a label on that bottle reads \"morphine\". Panel 2 (top-right): Wide pull-back: rows of identical small cages on a lab shelf, each with one rat pacing. Panel 3 (bottom-left): Simon Fraser University lab, 1970s: a researcher in a tweed jacket sketches a large enclosure on graph paper, pencil moving. Panel 4 (bottom-right): Rat Park reveal: a large plywood enclosure with painted forest walls, tins and boxes; dozens of rats run, climb and groom each other. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM4_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1908 and 1927, the Siberian taiga near the Tunguska River; dense pine forest, log-cabin trading post, people in early 20th-century Russian clothing. Panel 1 (top-left): Siberian taiga at dawn: a blinding fireball streaks across the sky and explodes high above the forest, a shockwave rippling outward. Panel 2 (top-right): The shockwave flattens a pine forest, trees toppling outward in a wave, dust and needles flying. Panel 3 (bottom-left): A small 1908 trading post of log cabins: a bearded man on the porch is knocked off his bench, shielding his face from a flash. Panel 4 (bottom-right): The hot wind tears at his shirt; windows of the log cabin shatter; horses rear in a corral. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM5_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: a University of Queensland physics building; a glass funnel of black pitch under a glass bell jar on a wooden stand, a beaker beneath; 1927 to the 2000s. Panel 1 (top-left): Macro shot: a glossy black drop hangs from a glass funnel under a bell jar; the camera slowly orbits as dust motes drift (the drop itself barely moves). Panel 2 (top-right): Time-lapse feel: calendar pages flip and seasons change through a window behind the jar, while the drop stays put. Panel 3 (bottom-left): 1927 lab: a professor pours steaming black pitch into a funnel, steam curling. Panel 4 (bottom-right): A hammer strikes a block of pitch on a bench; it shatters into glassy shards that bounce. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM6_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1814 London; the Horse Shoe Brewery with giant wooden vats bound with iron hoops; the poor St Giles neighbourhood of brick tenements. Panel 1 (top-left): Street level, 1814: a brick wall bulges and bursts; a brown wave of porter rolls toward the camera, foam spraying, cobbles disappearing. Panel 2 (top-right): A window of a cramped house next door: a curtain flutters as the rumble shakes the glass. Panel 3 (bottom-left): Inside the brewery: an enormous wooden vat with iron hoops; one hoop slips and clangs to the floor; a clerk looks up. Panel 4 (bottom-right): Close-up: wooden staves creak and seep dark liquid between them. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM7_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1943, a remote U.S. Army airfield in New Mexico desert; Mexican free-tailed bats; wooden barracks, a water tower and a fuel tank. Panel 1 (top-left): Night, desert airfield: a swarm of bats streams under a raised fuel tank; a small orange glow blooms beneath it, smoke rising. Panel 2 (top-right): Officers in 1943 uniforms run across the tarmac as flames climb a wooden building. Panel 3 (bottom-left): Carlsbad Caverns at dusk: millions of bats spiral out of the cave mouth; a man in a 1940s hat watches from his car. Panel 4 (bottom-right): Lab bench: a gloved hand lifts a sleepy bat from a chilled tray; frost curls off the tray. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM8_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: July 1518, Strasbourg; a medieval town square with timber-framed houses; townspeople in early 16th-century clothes. Panel 1 (top-left): Cobbled medieval street, summer: a woman in a linen dress spins alone, skirt swirling, while passers-by stop and stare. Panel 2 (top-right): Days later, same street: a dozen people now dance beside her, feet stamping, dust rising. Panel 3 (bottom-left): Strasbourg skyline, 1518: the cathedral spire, banners flapping, crowds moving in the market below. Panel 4 (bottom-right): Council chamber: men in robes argue around a table, one sweeping his arm toward the window. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM9_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 27 September 1986, downtown Cleveland and Lake Erie; 1980s cars and clothing; colourful helium balloons. Panel 1 (top-left): Wide aerial over a 1986 American downtown square: a vast cloud of colourful balloons bursts upward from under a huge net, filling the sky. Panel 2 (top-right): Ground level: a crowd in 1980s clothes cheers and points up as balloons stream past tall buildings. Panel 3 (bottom-left): Dark storm clouds roll in over the city skyline, rain starting, the balloon cloud sinking. Panel 4 (bottom-right): A city street: balloons drift down onto cars and sidewalks, people batting them away, rain falling. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gM10_1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X2-outliers/v2/kf/D3.png",
+    "production/pilots/X3-outliers/kf/W3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot (diagrams become real 3D scenes, no labels). Setting: 1970s-1980s, the Kola Peninsula in Arctic Russia; a tall Soviet drilling rig building in snowy tundra; engineers in Soviet work clothes. Deep underground the rock is dark grey granite, hot but solid, never lava or molten rock. Panel 1 (top-left): Deep underground: a spinning drill bit grinds into dark grey granite deep in a narrow borehole, steam and heat shimmer rising, the bit glowing faintly hot and slowing as the rock squeezes in. Panel 2 (top-right): Surface, today: a small rusted metal cap bolted to a concrete slab; snow blows across it; a boot steps beside it for scale. Panel 3 (bottom-left): Kola Peninsula, 1970: a tall drilling tower rises over the tundra; workers in fur hats guide a pipe section as it swings. Panel 4 (bottom-right): Time passes: the derrick's lights through Arctic winters and summers, the sun circling low on the horizon. Main subject of each frame centred. Realistic 3D CGI animation, like a high-end video game cinematic (Unreal Engine 5 look): realistic proportions with slight CG stylisation, detailed textures, dramatic cinematic lighting, shallow depth of field. Match the rendering style of the style references only, not their characters or places. No text, no captions, no readable signs, no labels, no logos, no watermarks. Nothing gory or graphic; no wounds or blood.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

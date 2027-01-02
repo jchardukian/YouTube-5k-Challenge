@@ -1,0 +1,1 @@
+{"event": "completed", "name": "foley_kstd_c2", "model": "fal-ai/mmaudio-v2", "hash": "efea480ed40de216", "est_cost": 0.01, "secs": 74, "outputs": ["production/pilots/H1-microwave/bench/foley/foley_kstd_c2.mp4"], "seed": null, "ts": "2026-12-01T14:03:57Z"}

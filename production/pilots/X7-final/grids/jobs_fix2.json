@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "name": "gQ1_fix1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_0.png",
+    "production/pilots/X7-final/kf/Q1_15.png",
+    "production/pilots/X7-final/kf/Q1_12.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: July 1983, Canada: a white twin-engine widebody airliner (Boeing 767-like) with a plain white and grey livery, no logos, no airline name, no lettering; 1980s flight crew in white shirts with epaulettes; green Ontario and Manitoba forest and lakes; a disused air force base in flat farmland where a car race is being held. IMPORTANT: the airliner's nose landing gear has collapsed, so the nose of the plane rests on the runway. Keep the airliner, livery and place exactly as in the references. Panel 1 (top-left): Low tracking shot: the white airliner sliding along the runway with its NOSE ON THE CONCRETE, no nose wheel, the front of the fuselage scraping the ground, a long trail of bright sparks and smoke, main wheels still down. Panel 2 (top-right): The white airliner stopped on the runway, nose down and resting on the concrete because the nose gear collapsed, tail high, yellow emergency slides at the doors, passengers walking away, fire crew arriving. Panel 3 (bottom-left): Close-up of the front of the airliner scraping along the concrete runway, nose on the ground, sparks streaming. Panel 4 (bottom-right): Wide aerial: the airliner stopped nose-down on a long runway, spectators and race cars in the distance. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

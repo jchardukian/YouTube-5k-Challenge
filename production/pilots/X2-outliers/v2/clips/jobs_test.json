@@ -1,0 +1,58 @@
+{
+ "jobs": [
+  {
+   "name": "ltx_D1",
+   "model": "fal-ai/ltxv-13b-098-distilled/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X2-outliers/v2/kf/D1.png",
+   "image_field": "image_url",
+   "params": {
+    "prompt": "the screwdriver tip slips out of the gap, the upper metal shell drops shut onto the sphere and a bright blue flash fills the frame. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "num_frames": 121,
+    "frame_rate": 24,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects"
+   }
+  },
+  {
+   "name": "kl_D1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/D1.png",
+   "params": {
+    "prompt": "the screwdriver tip slips out of the gap, the upper metal shell drops shut onto the sphere and a bright blue flash fills the frame. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "ltx_H1",
+   "model": "fal-ai/ltxv-13b-098-distilled/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X2-outliers/v2/kf/H1.png",
+   "image_field": "image_url",
+   "params": {
+    "prompt": "commuters walk past, the Akita turns his head searching each face, steam drifting from the train. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "num_frames": 121,
+    "frame_rate": 24,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects"
+   }
+  },
+  {
+   "name": "kl_H1",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/v2/kf/H1.png",
+   "params": {
+    "prompt": "commuters walk past, the Akita turns his head searching each face, steam drifting from the train. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact character designs and lighting.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "jobs": [
+  {
+   "name": "kf_C1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_ocean_iceberg_1.png",
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 low wide shot at sea level on a moonless night: the brightly lit four-funnel Titanic glides across flat black glassy water toward camera-left, and a huge pale iceberg looms in the right foreground, very close. Stars, faint mist. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_fleet_1.png",
+    "production/pilots/P2-titanic/refs/env_crowsnest_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up in the crow's nest at night: the lookout (as in the character reference) shouts urgently into an old candlestick telephone, one hand still on the brass bell rope, eyes wide, breath fogging in the cold. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_ocean_iceberg_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close shot along the side of a huge black riveted ship hull at night, just above the waterline: a wall of pale jagged ice grinds along the hull plates, chunks of ice breaking off and splashing, portholes glowing above. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_corridor_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up in a dim second-class cabin at night: the protagonist (as in the character references) lies in a narrow bunk, eyes just snapped open, alert; a water glass on the washstand beside them trembling. Warm dim lamp, cold shadows. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 over-the-shoulder shot: the protagonist (as in the character references, mustard scarf) looks out of a round brass porthole at a calm black sea under stars. Everything outside looks peaceful. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png",
+    "production/pilots/P2-titanic/refs/env_ocean_iceberg_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 high aerial view at night: the entire brightly lit four-funnel ocean liner, small in frame, on a vast flat black ocean under dense stars, a faint pale iceberg far behind its wake. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_C7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_corridor_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a narrow second-class corridor at night: the protagonist (as in the character references) pulls on the brown tweed coat and wraps the mustard scarf, looking down the corridor with a determined expression. Other cabin doors opening, a few sleepy passengers in robes in soft focus. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_I1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_fleet_1.png",
+    "production/pilots/P2-titanic/refs/env_crowsnest_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot from behind two lookouts in the crow's nest high on the mast at night, both peering ahead into the black, the dark sea and stars beyond, freezing breath mist. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_I2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_ocean_iceberg_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 point-of-view from high on a ship's mast at night looking straight ahead over the bow: a dark iceberg looms out of flat glassy black water dead ahead, no waves breaking at its base, barely visible against the stars. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_I3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_fleet_1.png",
+    "production/pilots/P2-titanic/refs/env_crowsnest_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close shot in the crow's nest at night: the lookout (as in the character reference) yanks the rope of the brass ship's bell hard, face tense, breath fogging. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_I4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide low shot from the water at night: the huge lit ocean liner at full speed, a white bow wave curling from its sharp bow, a pale iceberg ahead to the right of frame. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_I5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_murdoch_1.png",
+    "production/pilots/P2-titanic/refs/env_bridge_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot on the ship's bridge at night: the first officer (as in the character reference) shouts an order, pointing ahead, while a quartermaster in the background grips the large wooden wheel. Brass telegraphs, dark windows, warm dim lamps. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boiler_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot in a ship's boiler room: seawater suddenly bursts in jets through split riveted hull plates at the side, spraying across the floor, furnace doors glowing orange, stokers turning in shock. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boiler_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in the boiler room: two coal-smudged stokers in vests scramble toward a steel ladder while a heavy watertight door in the bulkhead begins sliding down behind them, ankle-deep water swirling. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in a 1912 ship's mail room below decks: canvas mail sacks and loose letters floating in rising water between wooden sorting racks, two postal clerks hauling sacks up a stairway. Dim electric light. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_andrews_1.png",
+    "production/pilots/P2-titanic/refs/env_bridge_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in the ship's chart room at night: the shipbuilder (as in the character reference) spreads ship plans on a table and looks up gravely at a grey-bearded captain in uniform seen from behind, out of focus. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_F5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_corridor_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot in the second-class corridor: the protagonist (as in the character references) steadies themself against the handrail, frowning down at the floor, which has a slight forward tilt; a rolling bottle on the carpet. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close medium shot in a cramped 1912 ship's wireless room at night: a young wireless operator in shirtsleeves and headphones taps urgently on a brass Morse key, sparks glowing in the equipment. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium wide shot: the protagonist (as in the character references, coat and mustard scarf) steps out onto the freezing boat deck at night, recoiling from the deafening steam venting from the funnels above, passengers in coats milling about. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot of the boat deck at night: crewmen pull canvas covers off white wooden lifeboats hanging from davits, passengers in coats and life vests standing back hesitantly. Warm deck lamps, cold night. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 shot looking down the side of the huge lit ship at night: a white lifeboat, less than half full with a few passengers, being lowered on ropes down the towering black hull toward the dark water. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot on the boat deck: a group of well-dressed passengers in evening clothes and life vests stand back from the rail, some smiling in disbelief, one woman refusing an officer's outstretched hand. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_B6",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at the rail of the boat deck at night: the protagonist (as in the character references) climbs over the gunwale into a hanging lifeboat, helped by a crewman, determined expression, mustard scarf blowing. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_E1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot along the boat deck at night, the whole deck tilted steeply downward toward the bow, which is already under black water, people clinging to the rail, deck lamps still glowing. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_E2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_boatdeck_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot on the tilting deck at night: a small band of musicians in dark uniforms playing violins and a cello, mostly in silhouette against warm deck lamps, calm faces. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_E3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_ocean_iceberg_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot from the water at night: the huge ship's stern rising high out of the black sea at a steep angle, propellers exposed, its lights flickering, a few lifeboats in the foreground. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_E4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_lifeboat_dawn_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 close-up at night: the protagonist (as in the character references) sits wrapped in the coat in a crowded lifeboat, staring back across the dark water in shock, faint glow on their face. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold blue night grade, warm lamp light only where stated, freezing breath mist. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_lifeboat_dawn_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot before dawn: a few small wooden lifeboats alone on flat black water among scattered ice floes, faint stars, utter stillness. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold grey-pink dawn grade, soft low sun, breath mist, quiet and mournful. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_lifeboat_dawn_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot at first light: the lights of a steamship appear on the horizon over a calm grey sea dotted with ice, lifeboats in the foreground, survivors raising arms. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold grey-pink dawn grade, soft low sun, breath mist, quiet and mournful. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D3",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_lifeboat_dawn_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium shot at dawn: the protagonist (as in the character references) climbs a rope ladder up the black side of a rescue steamship from a lifeboat, crew reaching down, pink and grey sky. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold grey-pink dawn grade, soft low sun, breath mist, quiet and mournful. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D4",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/env_lifeboat_dawn_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot at sunrise: a vast empty calm sea with scattered ice floes and a few pieces of wooden debris, pink light, no ship anywhere. Mournful. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold grey-pink dawn grade, soft low sun, breath mist, quiet and mournful. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_D5",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/refs/env_lifeboat_dawn_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 medium close-up at sunrise: the protagonist (as in the character references), wrapped in a grey blanket, stands at the rail of the rescue ship looking back at the empty sea, eyes wet, soft warm light on their face. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate 1912. Cold grey-pink dawn grade, soft low sun, breath mist, quiet and mournful. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

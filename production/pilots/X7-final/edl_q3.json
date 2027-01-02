@@ -1,0 +1,202 @@
+{
+ "narration": {
+  "audio": "audio/Q3_01_fast.wav",
+  "alignment": "audio/Q3_01_fast_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/Q3_0.mp4",
+   "in": 0.0,
+   "dur": 5.693,
+   "vf": "setpts=1.141*PTS"
+  },
+  {
+   "clip": "clips/Q3_1.mp4",
+   "in": 0.0,
+   "dur": 1.892
+  },
+  {
+   "clip": "clips/Q3_2.mp4",
+   "in": 0.0,
+   "dur": 2.677
+  },
+  {
+   "clip": "clips/Q3_3.mp4",
+   "in": 0.0,
+   "dur": 5.31,
+   "vf": "setpts=1.064*PTS"
+  },
+  {
+   "clip": "clips/Q3_4.mp4",
+   "in": 0.0,
+   "dur": 2.139
+  },
+  {
+   "clip": "clips/Q3_5.mp4",
+   "in": 0.0,
+   "dur": 4.934
+  },
+  {
+   "clip": "clips/Q3_6.mp4",
+   "in": 0.0,
+   "dur": 5.02,
+   "vf": "setpts=1.006*PTS"
+  },
+  {
+   "clip": "clips/Q3_7.mp4",
+   "in": 0.0,
+   "dur": 3.183
+  },
+  {
+   "clip": "clips/Q3_8.mp4",
+   "in": 0.0,
+   "dur": 1.644
+  },
+  {
+   "clip": "clips/Q3_9.mp4",
+   "in": 0.0,
+   "dur": 3.645
+  },
+  {
+   "clip": "clips/Q3_10.mp4",
+   "in": 0.0,
+   "dur": 1.408
+  },
+  {
+   "clip": "clips/Q3_11.mp4",
+   "in": 0.0,
+   "dur": 1.064
+  },
+  {
+   "clip": "clips/Q3_12.mp4",
+   "in": 0.0,
+   "dur": 1.774
+  },
+  {
+   "clip": "clips/Q3_13.mp4",
+   "in": 0.0,
+   "dur": 3.418
+  },
+  {
+   "clip": "clips/Q3_14.mp4",
+   "in": 0.0,
+   "dur": 3.849
+  },
+  {
+   "clip": "clips/Q3_15.mp4",
+   "in": 0.0,
+   "dur": 6.14,
+   "vf": "setpts=1.230*PTS"
+  }
+ ],
+ "hits": [
+  {
+   "t": 5.5729999999999995,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 7.465,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 10.142000000000001,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 15.452,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 17.590999999999998,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 22.525,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 27.544999999999998,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 30.727999999999998,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 32.372,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 36.017,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 37.425000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 38.489000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 40.263000000000005,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 43.681000000000004,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.53,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ],
+ "caption_replace": [
+  [
+   "seventy years",
+   "70 YEARS"
+  ],
+  [
+   "nineteen fifty-two",
+   "1952"
+  ],
+  [
+   "six-year-old",
+   "6-YEAR-OLD"
+  ],
+  [
+   "three minutes",
+   "3 MINUTES"
+  ],
+  [
+   "twenty twenty-three",
+   "2023"
+  ],
+  [
+   "twenty twenty-four",
+   "2024"
+  ],
+  [
+   "seventy-eight",
+   "78"
+  ]
+ ],
+ "foley_prompt": "1950s hospital ward: the slow rhythmic whoosh of iron lung bellows, soft footsteps, a ticking clock, a puppy yipping, gentle room tone",
+ "music_seed": 173
+}

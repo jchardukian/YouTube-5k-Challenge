@@ -1,0 +1,532 @@
+{
+ "jobs": [
+  {
+   "name": "Q4_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_0.png",
+   "params": {
+    "prompt": "Water pours from the jug into the sand between the two clay pots, a cool mist drifting up off the clay in the blazing sun. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_1.png",
+   "params": {
+    "prompt": "a hot dusty village market at noon, vegetables wilting on a stall. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_2.png",
+   "params": {
+    "prompt": "two terracotta pots on the ground, a small glazed one and a large unglazed one. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_3.png",
+   "params": {
+    "prompt": "hands lowering the small pot inside the large one, top-down. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_4.png",
+   "params": {
+    "prompt": "Sand pours steadily from the hands into the gap between the pots. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_5.png",
+   "params": {
+    "prompt": "Water is poured onto the sand, which darkens as it soaks in. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_6.png",
+   "params": {
+    "prompt": "Faint vapour rises slowly off the beaded clay wall in the sunlight. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_7.png",
+   "params": {
+    "prompt": "The boy steps out of the pool and shivers in the breeze, hugging himself. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_8.png",
+   "params": {
+    "prompt": "1990s northern Nigeria, a teacher in a classroom looking out at fields. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_9.png",
+   "params": {
+    "prompt": "a farmer sorting a crate of rotting tomatoes in the heat. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_10.png",
+   "params": {
+    "prompt": "The potter's wheel spins as hands shape the clay pot. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_11.png",
+   "params": {
+    "prompt": "village women carrying clay pots home on their heads. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_12.png",
+   "params": {
+    "prompt": "The damp cloth is lifted away, revealing the fresh tomatoes and peppers. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_13.png",
+   "params": {
+    "prompt": "a mother selling fresh tomatoes at a market stall, calm and smiling. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_14.png",
+   "params": {
+    "prompt": "schoolgirls in uniforms walking to school along a dirt road. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q4_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q4_15.png",
+   "params": {
+    "prompt": "Mist curls slowly off the two clay pots as the sun sets. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_0.png",
+   "params": {
+    "prompt": "Dark red resin trickles slowly down the grey trunk as the camera rises up toward the dense umbrella canopy. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_1.png",
+   "params": {
+    "prompt": "aerial, a rugged island of limestone plateaus in a turquoise sea. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_2.png",
+   "params": {
+    "prompt": "The island slowly drifts away from the coastline as the sea between them widens. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_3.png",
+   "params": {
+    "prompt": "strange bottle trees with swollen trunks on a rocky slope. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_4.png",
+   "params": {
+    "prompt": "a twisted desert rose plant with pink flowers on bare rock. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_5.png",
+   "params": {
+    "prompt": "a forest of dragon's blood trees on a high plateau, all the same umbrella shape. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_6.png",
+   "params": {
+    "prompt": "looking straight up into the dense flat canopy, branches forking again and again. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_7.png",
+   "params": {
+    "prompt": "Low clouds drift over the plateau and mist beads on the leaves. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_8.png",
+   "params": {
+    "prompt": "deep shade under the canopy, cool ground around the trunk. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_9.png",
+   "params": {
+    "prompt": "The knife scores the bark and red resin beads out and runs down. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_10.png",
+   "params": {
+    "prompt": "Red resin drops slowly swell and harden. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_11.png",
+   "params": {
+    "prompt": "an old trading ship's hold with sacks and jars of red resin. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_12.png",
+   "params": {
+    "prompt": "a medieval craftsman mixing red pigment into varnish. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_13.png",
+   "params": {
+    "prompt": "an apothecary's shelf with jars of red resin. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_14.png",
+   "params": {
+    "prompt": "an old dragon's blood tree on a windy ridge, a lone tiny seedling at its foot. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q5_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q5_15.png",
+   "params": {
+    "prompt": "wide shot at dusk, a silhouetted forest of umbrella trees under the first stars. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_0.png",
+   "params": {
+    "prompt": "The deep red stream pours down the white glacier face onto the frozen ground, camera pushing in. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_1.png",
+   "params": {
+    "prompt": "aerial, a long white glacier tongue ending in a bare brown dry valley. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_2.png",
+   "params": {
+    "prompt": "1911 explorers in fur parkas with a sledge, stopping to stare at the red-stained ice. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_3.png",
+   "params": {
+    "prompt": "a scientist with an old microscope, a slide with red smears. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_4.png",
+   "params": {
+    "prompt": "the red stain on the ice at dusk, ominous. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_5.png",
+   "params": {
+    "prompt": "underground cutaway, a dark pocket of brine trapped deep beneath the glacier. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_6.png",
+   "params": {
+    "prompt": "Deep underground cutaway beneath a glacier, a dark pocket of crystal-clear colourless brine trapped in the ice. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_7.png",
+   "params": {
+    "prompt": "Clear liquid trickles out of the crack at the glacier base into daylight. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_8.png",
+   "params": {
+    "prompt": "The trickle spreads over the ice, turning from clear to orange to deep red. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_9.png",
+   "params": {
+    "prompt": "Rust slowly spreads across the iron nail. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_10.png",
+   "params": {
+    "prompt": "a scientist in a red parka kneeling at the falls with a sampling bottle. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_11.png",
+   "params": {
+    "prompt": "The tiny rod-shaped microbes drift and glow faintly. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_12.png",
+   "params": {
+    "prompt": "dark ice cave, no light, the brine pocket from inside. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_13.png",
+   "params": {
+    "prompt": "field camp tents in the dry valley under the midnight sun. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_14.png",
+   "params": {
+    "prompt": "the cracked icy surface of a moon, Jupiter huge on the horizon. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q6_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X8-picks/kf/Q6_15.png",
+   "params": {
+    "prompt": "Camera slowly pulls away from the glacier face and the red falls at golden hour. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

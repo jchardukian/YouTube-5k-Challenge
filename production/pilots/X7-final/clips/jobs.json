@@ -1,0 +1,532 @@
+{
+ "jobs": [
+  {
+   "name": "Q1_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_0.png",
+   "params": {
+    "prompt": "The airliner skids along the runway on its nose, sparks spraying, smoke trailing, camera tracking alongside. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_1.png",
+   "params": {
+    "prompt": "1983 airport at dusk, a white twin-engine widebody jet at the gate, passengers boarding by stairs. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_2.png",
+   "params": {
+    "prompt": "ground crew refuelling the jet from a fuel truck, a man with a clipboard doing sums. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_3.png",
+   "params": {
+    "prompt": "A hand with a pencil over a blurred paper fuel slip and a desk calculator. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_4.png",
+   "params": {
+    "prompt": "1980s cockpit, the fuel gauge displays blank and dark. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_5.png",
+   "params": {
+    "prompt": "the jet climbing above green forest and countless lakes. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_6.png",
+   "params": {
+    "prompt": "cockpit, an amber warning light flashing, two pilots turning to look. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_7.png",
+   "params": {
+    "prompt": "The big engine fan slows down and stops turning. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_8.png",
+   "params": {
+    "prompt": "The instrument screens flicker and go dark, the pilots react. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_9.png",
+   "params": {
+    "prompt": "A small two-bladed propeller swings down out of the belly and starts spinning in the airstream. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_10.png",
+   "params": {
+    "prompt": "high aerial, the jet a small white shape gliding silently over lake country. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_11.png",
+   "params": {
+    "prompt": "first officer pointing at an open paper map, captain nodding. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_12.png",
+   "params": {
+    "prompt": "aerial of a disused air force base, a car race on one runway, spectators and campers. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_13.png",
+   "params": {
+    "prompt": "The airliner comes in sideways in a steep slip, one wing low, then straightens. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_14.png",
+   "params": {
+    "prompt": "Spectators turn and run clear across the runway. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q1_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q1_15.png",
+   "params": {
+    "prompt": "passengers sliding down emergency slides beside the stopped jet, crews running in, everyone walking away. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_0.png",
+   "params": {
+    "prompt": "The leaning tower seems to tip further toward the camera as storm clouds race past, camera slowly tilting. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_1.png",
+   "params": {
+    "prompt": "1173, medieval masons laying the first ring of white marble on a muddy building site. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_2.png",
+   "params": {
+    "prompt": "masons raising columns on the third level, timber scaffolding, the structure slightly tilted. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_3.png",
+   "params": {
+    "prompt": "The grey clay slowly compresses and sinks under one side of the foundation. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_4.png",
+   "params": {
+    "prompt": "medieval soldiers with banners marching past the abandoned half-built tower. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_5.png",
+   "params": {
+    "prompt": "Water droplets slowly seep upward out of the clay layers. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_6.png",
+   "params": {
+    "prompt": "masons finishing the round bell chamber at the top, a bronze bell being hoisted. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_7.png",
+   "params": {
+    "prompt": "centuries passing, the leaning tower with 1800s visitors in top hats in the square. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_8.png",
+   "params": {
+    "prompt": "1990, police closing iron gates at the base, tourists turned away. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_9.png",
+   "params": {
+    "prompt": "engineer in a hard hat watching a plumb line hanging inside the tower. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_10.png",
+   "params": {
+    "prompt": "The tower and its foundation slowly rotate into the soft ground. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_11.png",
+   "params": {
+    "prompt": "The crane slowly lowers the stack of lead ingots onto the concrete ring. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_12.png",
+   "params": {
+    "prompt": "The drill rotates slowly, soil coming out of the borehole. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_13.png",
+   "params": {
+    "prompt": "Soil is drawn out from under the north side and the tower slowly eases back upright a little. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_14.png",
+   "params": {
+    "prompt": "engineers in hard hats looking up at the tower, satisfied. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q2_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q2_15.png",
+   "params": {
+    "prompt": "sunny piazza, tourists climbing the reopened tower, camera rising. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_0.png",
+   "params": {
+    "prompt": "The bellows of the iron lungs pump slowly in rhythm, the boy blinks, camera slowly pushes in. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_1.png",
+   "params": {
+    "prompt": "Dallas 1952, a summer street, worried parents carrying a sick little boy toward a hospital entrance. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_2.png",
+   "params": {
+    "prompt": "crowded 1952 hospital corridor, nurses in white caps hurrying past many child patients. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_3.png",
+   "params": {
+    "prompt": "doctors gently lifting a six-year-old boy into an open iron lung. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_4.png",
+   "params": {
+    "prompt": "the iron lung closed, the boy's head outside on a pillow, a small tilted mirror above his face. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_5.png",
+   "params": {
+    "prompt": "The bellows at the end of the iron lung pump in and out slowly. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_6.png",
+   "params": {
+    "prompt": "A kind woman therapist sitting beside the iron lung, smiling and talking to the boy. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_7.png",
+   "params": {
+    "prompt": "the boy sitting outside the machine in a wheelchair, concentrating, gulping air, a wall clock behind him. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_8.png",
+   "params": {
+    "prompt": "the boy laughing as a small puppy is placed on his lap. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_9.png",
+   "params": {
+    "prompt": "A teenage boy sitting still in a wheelchair reading a book on a stand, a parent turning the page. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_10.png",
+   "params": {
+    "prompt": "1970s university campus, a young man in an upright wheelchair being wheeled past students. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_11.png",
+   "params": {
+    "prompt": "A young graduate in cap and gown sitting still in a wheelchair, smiling, family clapping around him. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_12.png",
+   "params": {
+    "prompt": "a lawyer in a suit in an upright wheelchair in a courtroom, papers in front of him. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_13.png",
+   "params": {
+    "prompt": "The man types slowly by tapping the keyboard with the stick held in his mouth. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_14.png",
+   "params": {
+    "prompt": "a printed memoir book lying on a table beside the iron lung, warm lamplight. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "Q3_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X7-final/kf/Q3_15.png",
+   "params": {
+    "prompt": "an old green iron lung in a quiet sunlit room, an empty pillow, warm light. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no logos.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

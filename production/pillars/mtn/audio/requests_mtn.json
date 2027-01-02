@@ -1,0 +1,50 @@
+{
+ "tts": [
+  {
+   "name": "S01",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "This volcano on Mars is about two and a half times taller than Everest."
+  },
+  {
+   "name": "S02",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Let's climb up to it, starting with the tallest building on Earth: the Burj Khalifa, eight hundred twenty-eight meters."
+  },
+  {
+   "name": "S03",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Kilimanjaro, the roof of Africa: about five thousand nine hundred meters above sea level."
+  },
+  {
+   "name": "S04",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "Mount Everest: eight thousand eight hundred forty-nine meters. The highest point above sea level on Earth."
+  },
+  {
+   "name": "S05",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "But measured from its base on the ocean floor, Hawaii's Mauna Kea is taller: more than ten thousand two hundred meters."
+  },
+  {
+   "name": "S06",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "On Venus, Maxwell Montes rises about eleven kilometers above the planet's average surface."
+  },
+  {
+   "name": "S07",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "On Jupiter's moon Io, Boösaule Montes climbs about seventeen and a half kilometers from its foot."
+  },
+  {
+   "name": "S08",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "And on Mars, Olympus Mons: about twenty-two kilometers above the Martian average, and roughly twenty-six above the plains around it."
+  },
+  {
+   "name": "S09",
+   "voice": "nPczCjzI2devNBz1zQrb",
+   "text": "It's about six hundred kilometers wide. Stand on its slopes, and the summit would be over the horizon. Follow for more of the universe, to scale."
+  }
+ ],
+ "sfx": []
+}

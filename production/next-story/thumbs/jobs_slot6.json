@@ -1,0 +1,20 @@
+{
+ "jobs": [
+  {
+   "name": "slot_everest",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/out/L1-thumbnail-A.jpg"
+   ],
+   "params": {
+    "prompt": "YouTube thumbnail frame from an original stylised 3D animated film, in EXACTLY the same art style, character design and materials as the references (sculpted 3D characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting). The SAME young adult character from the reference sheets (messy dark-brown hair under a hood, notch scar through the left eyebrow, freckles, big brown eyes) as a high-altitude climber in a bulky red down suit with frost on the hood and eyebrows, an oxygen mask pulled down below the chin, standing in the LEFT third of the frame on a narrow snowy ridge near the summit of a giant Himalayan mountain, wind blowing snow, eyes wide with exhaustion and fear. Behind and to the right: a vast drop, jagged white peaks below the clouds, a deep blue-black sky at extreme altitude. The RIGHT half of the frame is open sky and clouds with no important detail, leaving clean space for title text. High contrast, readable at small size. No real people, no flags, no logos. Absolutely no text, letters or watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

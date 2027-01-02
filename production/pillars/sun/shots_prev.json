@@ -1,0 +1,41 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "name": "hook",
+   "kind": "hook",
+   "dur": 4.4,
+   "title": "THE SUN ISN'T|YELLOW."
+  },
+  {
+   "name": "split",
+   "kind": "split",
+   "dur": 4.0
+  },
+  {
+   "name": "scatter",
+   "kind": "scatter",
+   "dur": 7.2
+  },
+  {
+   "name": "sunset",
+   "kind": "sunset",
+   "dur": 4.2
+  },
+  {
+   "name": "curve",
+   "kind": "curve",
+   "dur": 4.0
+  },
+  {
+   "name": "stars",
+   "kind": "stars",
+   "dur": 7.0
+  },
+  {
+   "name": "ending",
+   "kind": "ending",
+   "dur": 3.4
+  }
+ ]
+}

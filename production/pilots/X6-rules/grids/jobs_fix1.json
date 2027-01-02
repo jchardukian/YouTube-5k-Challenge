@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "name": "gN1_fix1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X6-rules/kf/N1_0.png",
+    "production/pilots/X6-rules/kf/N1_1.png",
+    "production/pilots/X6-rules/kf/N1_2.png",
+    "production/pilots/X2-outliers/v2/kf/D3.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: October 1961, Soviet Arctic: a Tu-95 strategic bomber (silver-white anti-flash paint) carrying a huge bomb; Soviet airmen in 1960s flight gear; the snowy island of Novaya Zemlya over a grey Arctic sea. Soviet aircraft markings are plain red stars only. Keep every character, aircraft, object and place exactly as in the first three references. Panel 1 (top-left): Looking up from below at a gigantic pale parachute canopy against a white Arctic sky, a huge bomb hanging beneath it, nothing else in frame. Panel 2 (top-right): Very high aerial view of a vast white Arctic island; the silver bomber is a tiny speck far below, small against the land, leaving a faint contrail. Panel 3 (bottom-left): The silver bomber in the sky violently shaken by a shock wave, tilting and dropping, a wall of compressed air and haze hitting it from behind; no bomb visible. Panel 4 (bottom-right): Seen from 100 km away across the Arctic sea: a white-grey mushroom cloud cap rising high above the cloud layer into the dark-blue stratosphere, vast and calm. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

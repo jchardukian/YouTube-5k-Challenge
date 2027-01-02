@@ -1,0 +1,11 @@
+G1: ok 55 s -> ['production/pilots/P1-accidental-inventions/clips2/G1.mp4']
+G5: ok 110 s -> ['production/pilots/P1-accidental-inventions/clips2/G5.mp4']
+G9: ok 59 s -> ['production/pilots/P1-accidental-inventions/clips2/G9.mp4']
+X3: ok 62 s -> ['production/pilots/P1-accidental-inventions/clips2/X3.mp4']
+X7: ok 95 s -> ['production/pilots/P1-accidental-inventions/clips2/X7.mp4']
+X11: ok 48 s -> ['production/pilots/P1-accidental-inventions/clips2/X11.mp4']
+P5: HTTP 502 after 300 s upstream request failed
+F1: ok 64 s -> ['production/pilots/P1-accidental-inventions/clips2/F1.mp4']
+F5: ok 67 s -> ['production/pilots/P1-accidental-inventions/clips2/F5.mp4']
+F9: ok 69 s -> ['production/pilots/P1-accidental-inventions/clips2/F9.mp4']
+G0: ok 52 s -> ['production/pilots/P1-accidental-inventions/clips2/G0.mp4']

@@ -1,0 +1,1027 @@
+{
+ "jobs": [
+  {
+   "name": "N1_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_0.png",
+   "params": {
+    "prompt": "The fireball erupts and billows upward violently, shock wave rippling across the sea, camera shakes. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_1.png",
+   "params": {
+    "prompt": "bomber on snowy runway, huge bomb under belly. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_2.png",
+   "params": {
+    "prompt": "crew climbing in, breath visible. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_3.png",
+   "params": {
+    "prompt": "Close-up of the enormous bomb under the bomber, ground crew standing next to it look tiny for scale. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_4.png",
+   "params": {
+    "prompt": "open bomb bay with no doors. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_5.png",
+   "params": {
+    "prompt": "pilot's face, gauges. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_6.png",
+   "params": {
+    "prompt": "Soviet scientists in a 1950s office gathered over a large technical drawing of a bomb, one pointing at it. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_7.png",
+   "params": {
+    "prompt": "Workers in a factory lowering heavy grey lead blocks into the open casing of a huge bomb. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_8.png",
+   "params": {
+    "prompt": "aerial: white Arctic island. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_9.png",
+   "params": {
+    "prompt": "bomb falling under giant parachute. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_10.png",
+   "params": {
+    "prompt": "Looking up at a gigantic parachute canopy against the white sky, a huge bomb hanging beneath it, swaying as it descends. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_11.png",
+   "params": {
+    "prompt": "bomber banking away fast. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_12.png",
+   "params": {
+    "prompt": "Very high aerial of a white Arctic island, the tiny silver bomber racing away leaving a contrail. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_13.png",
+   "params": {
+    "prompt": "Blinding white flash floods the cockpit and slowly fades. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_14.png",
+   "params": {
+    "prompt": "Silhouettes of distant observers on a snowy ridge shielding their eyes from a brilliant flash on the horizon. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_15.png",
+   "params": {
+    "prompt": "fireball growing, 8 km scale. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_16",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_16.png",
+   "params": {
+    "prompt": "The shock wave ring races outward across the ice very fast. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_17",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_17.png",
+   "params": {
+    "prompt": "The bomber violently shaken by a shock wave hitting it from behind, tilting and dropping sharply. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_18",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_18.png",
+   "params": {
+    "prompt": "cockpit shaking, crew holding. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_19",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_19.png",
+   "params": {
+    "prompt": "A white-grey mushroom cloud rising and spreading high above the clouds into the stratosphere. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_20",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_20.png",
+   "params": {
+    "prompt": "window shattering in a far village. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_21",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_21.png",
+   "params": {
+    "prompt": "The glowing pressure ring expands around the planet. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_22",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_22.png",
+   "params": {
+    "prompt": "A colossal mushroom cloud beside a much smaller distant mushroom cloud for scale, grey sky. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N1_23",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N1_23.png",
+   "params": {
+    "prompt": "cloud at dusk, slow push. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_0.png",
+   "params": {
+    "prompt": "Pale mist slowly creeps across the calm lake surface toward the camera. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_1.png",
+   "params": {
+    "prompt": "High aerial of green Cameroon highlands with a deep round crater lake among the hills. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_2.png",
+   "params": {
+    "prompt": "villagers evening, cooking fires. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_3.png",
+   "params": {
+    "prompt": "Underwater cross-section of a deep dark lake: countless tiny gas bubbles trapped in the deep cold water. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_4.png",
+   "params": {
+    "prompt": "shaken soda bottle, cap on. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_5.png",
+   "params": {
+    "prompt": "rockslide into lake at night. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_6.png",
+   "params": {
+    "prompt": "lake surface boiling. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_7.png",
+   "params": {
+    "prompt": "A huge column of water and foam erupts upward from the lake. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_8.png",
+   "params": {
+    "prompt": "wave surging over shore trees. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_9.png",
+   "params": {
+    "prompt": "A faint white haze rising from the lake surface at night, almost invisible. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_10.png",
+   "params": {
+    "prompt": "A heavy pale mist sinking and spreading low across the ground like poured liquid, close to the grass. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_11.png",
+   "params": {
+    "prompt": "The heavy white mist flows down the valley like a slow river. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_12.png",
+   "params": {
+    "prompt": "haze entering village street at night. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_13.png",
+   "params": {
+    "prompt": "The lantern flame flickers, shrinks and goes out. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_14.png",
+   "params": {
+    "prompt": "hut doorway, haze at knee height rising. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_15.png",
+   "params": {
+    "prompt": "Dawn: silhouettes of cattle lying still far away in a misty field, distant and respectful. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_16",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_16.png",
+   "params": {
+    "prompt": "survivor waking on floor, gasping. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_17",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_17.png",
+   "params": {
+    "prompt": "morning: lake rust-red from above. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_18",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_18.png",
+   "params": {
+    "prompt": "Morning: aid workers in 1980s clothes walking into a silent, empty village. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_19",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_19.png",
+   "params": {
+    "prompt": "scientists on raft installing pipe. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_20",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_20.png",
+   "params": {
+    "prompt": "degassing fountain from pipe. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N2_21",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N2_21.png",
+   "params": {
+    "prompt": "lake at sunset, fountain. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_0.png",
+   "params": {
+    "prompt": "She touches the glowing brush tip to her lips, shaping the point, the green paint glowing. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_1.png",
+   "params": {
+    "prompt": "factory exterior Orange NJ 1917. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_2.png",
+   "params": {
+    "prompt": "long tables of women painting dials. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_3.png",
+   "params": {
+    "prompt": "Macro of a watch dial, the numerals glowing green in the dark. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_4.png",
+   "params": {
+    "prompt": "brush tip spreading. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_5.png",
+   "params": {
+    "prompt": "Close-up of a young woman shaping a fine brush between her lips, then dipping it in a tiny pot of glowing paint. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_6.png",
+   "params": {
+    "prompt": "A few coins dropped into a worker's open palm at a pay window. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_7.png",
+   "params": {
+    "prompt": "A smiling 1910s supervisor in a suit reassuring the young painters at their tables. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_8.png",
+   "params": {
+    "prompt": "chemist behind lead screen with tongs and mask. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_9.png",
+   "params": {
+    "prompt": "contrast split: bare-lipped painter vs masked chemist. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_10.png",
+   "params": {
+    "prompt": "woman touching her jaw at a mirror. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_11",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_11.png",
+   "params": {
+    "prompt": "dentist examining, worried. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_12.png",
+   "params": {
+    "prompt": "Clinical X-ray of a human jaw with patchy damage, on a doctor's light box. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_13.png",
+   "params": {
+    "prompt": "empty chairs at the tables. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_14.png",
+   "params": {
+    "prompt": "The factory exterior at night in heavy rain, lights on in the windows. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_15.png",
+   "params": {
+    "prompt": "executive at desk, papers. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_16",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_16.png",
+   "params": {
+    "prompt": "Official report pages on a desk, lines crossed out with ink, unreadable. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_17",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_17.png",
+   "params": {
+    "prompt": "A young woman in a 1920s coat standing at a law office door being turned away. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_18",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_18.png",
+   "params": {
+    "prompt": "Calendar pages tear off and fly away one after another. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_19",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_19.png",
+   "params": {
+    "prompt": "five women walking into courthouse 1928. Camera: slow drift left, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_20",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_20.png",
+   "params": {
+    "prompt": "A 1920s newspaper printing press rolling fast, pages flying, no readable text. Camera: slow rise up, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_21",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_21.png",
+   "params": {
+    "prompt": "A settlement document and fountain pen on a courtroom table, five women's hands nearby. Camera: slow push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_22",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_22.png",
+   "params": {
+    "prompt": "modern worker with safety gear. Camera: slow drift right, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N3_23",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N3_23.png",
+   "params": {
+    "prompt": "glowing watch dial fading to dark. Camera: handheld documentary push in, clear continuous motion from the first frame. Photorealistic cinematic documentary reconstruction, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_0.png",
+   "params": {
+    "prompt": "Camera slowly descends over the encircled army as the ring of soldiers tightens inward, dust rising. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_1.png",
+   "params": {
+    "prompt": "Dawn over a vast dusty plain, two enormous armies far apart on either side. Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_2.png",
+   "params": {
+    "prompt": "Roman legions marching out, endless columns. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_3.png",
+   "params": {
+    "prompt": "Wide: two vast armies facing each other across the plain, the Roman one much larger. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_4.png",
+   "params": {
+    "prompt": "Roman officers pointing at Hannibal's line. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_5.png",
+   "params": {
+    "prompt": "legions stacked deep from above. Camera: handheld documentary push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_6.png",
+   "params": {
+    "prompt": "Hannibal on horseback studying the field. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_7.png",
+   "params": {
+    "prompt": "his crescent line bulging forward (aerial). Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_8.png",
+   "params": {
+    "prompt": "African veterans waiting on the flank, spears up. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_9.png",
+   "params": {
+    "prompt": "Cavalry thunders forward at full gallop, dust exploding behind them. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_10.png",
+   "params": {
+    "prompt": "Roman horsemen scattering. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_12.png",
+   "params": {
+    "prompt": "Carthaginian centre stepping back, shields locked. Camera: handheld documentary push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_13.png",
+   "params": {
+    "prompt": "Roman ranks pouring forward, cheering. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_14.png",
+   "params": {
+    "prompt": "The bent line slowly closes inward around the Roman army, aerial drift. Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_15.png",
+   "params": {
+    "prompt": "The veterans wheel and march inward from both sides. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_16",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_16.png",
+   "params": {
+    "prompt": "cavalry thundering back toward the Roman rear. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_18",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_18.png",
+   "params": {
+    "prompt": "inside the ring: packed Roman soldiers, helmets, dust, no blood. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_19",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_19.png",
+   "params": {
+    "prompt": "Sunset over the silent dusty field, dropped plain red shields and spears lying in the dust, no people. Camera: handheld documentary push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_20",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_20.png",
+   "params": {
+    "prompt": "Aerial at dusk over the empty battlefield, long shadows, dust settling. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_21",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_21.png",
+   "params": {
+    "prompt": "Roman senators in white togas standing defiantly in a stone senate hall. Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_22",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_22.png",
+   "params": {
+    "prompt": "Hannibal looking toward distant Rome, turning away. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_23",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_23.png",
+   "params": {
+    "prompt": "Zama, 202 BC: war elephants charging toward Roman lines on a dry plain. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_24",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_24.png",
+   "params": {
+    "prompt": "Hannibal alone on horseback at dusk, silhouetted, looking down. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

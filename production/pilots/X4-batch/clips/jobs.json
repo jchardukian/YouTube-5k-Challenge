@@ -1,0 +1,884 @@
+{
+ "jobs": [
+  {
+   "name": "M1_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_1.png",
+   "params": {
+    "prompt": "Farmyard at dusk: a headless rooster  stands up and strides across the dirt, feathers ruffling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_2.png",
+   "params": {
+    "prompt": "Next morning, dew on the coop: the same rooster pecks at the ground beside other hens; camera slowly circles. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_3.png",
+   "params": {
+    "prompt": "The farmer kneels in the yard, staring in disbelief at the headless rooster walking past him, hat pushed back. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_4.png",
+   "params": {
+    "prompt": "Kitchen table, 1940s Colorado farmhouse: a farmer's hand squeezes an eyedropper; water drips; the rooster shifts on a towel. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_5.png",
+   "params": {
+    "prompt": "Rooster puffs its chest and flaps its wings on a fence post at sunrise , dust drifting in the light. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_6.png",
+   "params": {
+    "prompt": "Travelling-show booth: a painted \"Miracle Mike\" banner flaps in the wind; a line of 1940s visitors shuffles forward. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_7.png",
+   "params": {
+    "prompt": "Night, motel room in Phoenix: a lamp flickers on; a man in a dressing gown searches a suitcase frantically . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M1_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M1_8.png",
+   "params": {
+    "prompt": "Return to the farmyard of shot 1 at dusk, an empty fence post, a single feather spinning down . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_1.png",
+   "params": {
+    "prompt": "Inside a tiny Mercury capsule: a young chimpanzee in a padded couch, harness straps vibrating, a blue light flashing as his hand reaches a lever. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_2.png",
+   "params": {
+    "prompt": "Exterior: a Redstone rocket climbs on a white plume over the Atlantic, tilting slightly too steep . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_3.png",
+   "params": {
+    "prompt": "Training room, Holloman base, 1960: the chimp at a console, a blue bulb blinks, he pulls the lever, a banana pellet drops into a tray. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_4.png",
+   "params": {
+    "prompt": "Mission control 1961: men in short sleeves lean toward a plotting board as a trace line runs past its planned arc. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_5.png",
+   "params": {
+    "prompt": "Weightlessness: a loose strap and a pencil float upward inside the capsule; the chimp keeps working the lever. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_6.png",
+   "params": {
+    "prompt": "Capsule under parachutes swinging down into choppy ocean, spray on impact. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_7.png",
+   "params": {
+    "prompt": "Capsule tilted in the swell, water sloshing inside past the hatch window; a helicopter approaches overhead, rotor wash whipping the sea. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M2_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M2_8.png",
+   "params": {
+    "prompt": "On a ship's deck, the hatch opens and the chimp reaches out to take an apple from a sailor's hand . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_1.png",
+   "params": {
+    "prompt": "Close-up: a rat alone in a small wire cage sips from one of two bottles; the liquid level drops; a label on that bottle reads \"morphine\". Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_2.png",
+   "params": {
+    "prompt": "Wide pull-back: rows of identical small cages on a lab shelf, each with one rat pacing. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_3.png",
+   "params": {
+    "prompt": "Simon Fraser University lab, 1970s: a researcher in a tweed jacket sketches a large enclosure on graph paper, pencil moving. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_4.png",
+   "params": {
+    "prompt": "Rat Park reveal: a large plywood enclosure with painted forest walls, tins and boxes; dozens of rats run, climb and groom each other. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_5.png",
+   "params": {
+    "prompt": "Two drinking bottles in Rat Park: a rat sniffs the morphine bottle, takes a sip, then moves to the water bottle. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_6.png",
+   "params": {
+    "prompt": "Explainer plate: two bars of liquid animate rising, one for caged rats , one for park rats . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_7.png",
+   "params": {
+    "prompt": "Later lab, 1990s: a different researcher compares two charts that don't match; she frowns and flips pages. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M3_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M3_8.png",
+   "params": {
+    "prompt": "Back to the lone cage of shot 1: the rat looks up as the camera slowly pushes in . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_1.png",
+   "params": {
+    "prompt": "Siberian taiga at dawn: a blinding fireball streaks across the sky and explodes high above the forest, a shockwave rippling outward. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_2.png",
+   "params": {
+    "prompt": "The shockwave flattens a pine forest, trees toppling outward in a wave, dust and needles flying. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_3.png",
+   "params": {
+    "prompt": "A small 1908 trading post of log cabins: a bearded man on the porch is knocked off his bench, shielding his face from a flash. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_4.png",
+   "params": {
+    "prompt": "The hot wind tears at his shirt; windows of the log cabin shatter; horses rear in a corral. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_5.png",
+   "params": {
+    "prompt": "1927: a scientist in a fur hat and long coat leads a small expedition with pack horses through swampy forest. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_6.png",
+   "params": {
+    "prompt": "Aerial: an enormous area of fallen grey tree trunks lying in a radial pattern, all pointing away from a central point. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_7.png",
+   "params": {
+    "prompt": "The scientist stands among the fallen trunks, looking around, puzzled, no crater anywhere. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M4_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M4_8.png",
+   "params": {
+    "prompt": "Night sky over Earth: a small rocky asteroid enters the atmosphere, glowing, and bursts apart high in the air. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_1.png",
+   "params": {
+    "prompt": "Macro shot: a glossy black drop hangs from a glass funnel under a bell jar; the camera slowly orbits as dust motes drift . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_2.png",
+   "params": {
+    "prompt": "Time-lapse feel: calendar pages flip and seasons change through a window behind the jar, while the drop stays put. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_3.png",
+   "params": {
+    "prompt": "1927 lab: a professor pours steaming black pitch into a funnel, steam curling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_4.png",
+   "params": {
+    "prompt": "A hammer strikes a block of pitch on a bench; it shatters into glassy shards that bounce. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_5.png",
+   "params": {
+    "prompt": "1930: scissors-like cutter snips the funnel's sealed stem; the professor sets a bell jar over it and steps back. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_6.png",
+   "params": {
+    "prompt": "Hallway display case over decades: students in changing fashions walk past the jar, hardly glancing at it. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_7.png",
+   "params": {
+    "prompt": "2000: a small webcam on a tripod with a red recording light; the light blinks out as a power-cut darkens the room. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M5_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M5_8.png",
+   "params": {
+    "prompt": "Back to the macro drop of shot 1, slowly stretching a hair longer as the camera completes its orbit . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_1.png",
+   "params": {
+    "prompt": "Street level, 1814: a brick wall bulges and bursts; a brown wave of porter rolls toward the camera, foam spraying, cobbles disappearing. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_2.png",
+   "params": {
+    "prompt": "A window of a cramped house next door: a curtain flutters as the rumble shakes the glass. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_3.png",
+   "params": {
+    "prompt": "Inside the brewery: an enormous wooden vat with iron hoops; one hoop slips and clangs to the floor; a clerk looks up. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_4.png",
+   "params": {
+    "prompt": "Close-up: wooden staves creak and seep dark liquid between them. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_5.png",
+   "params": {
+    "prompt": "The vat splits; the surge knocks into a neighbouring vat, which cracks in turn. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_6.png",
+   "params": {
+    "prompt": "Aerial view over St Giles rooftops: brown liquid flows down narrow alleys between leaning houses. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_7.png",
+   "params": {
+    "prompt": "Coroner's inquest in a parish workhouse room: jurors in tailcoats murmur; a quill writes \"by misfortune\". Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M6_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M6_8.png",
+   "params": {
+    "prompt": "Return to the broken wall of shot 1, now quiet, beer dripping from the bricks . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_1.png",
+   "params": {
+    "prompt": "Night, desert airfield: a swarm of bats streams under a raised fuel tank; a small orange glow blooms beneath it, smoke rising. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_2.png",
+   "params": {
+    "prompt": "Officers in 1943 uniforms run across the tarmac as flames climb a wooden building. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_3.png",
+   "params": {
+    "prompt": "Carlsbad Caverns at dusk: millions of bats spiral out of the cave mouth; a man in a 1940s hat watches from his car. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_4.png",
+   "params": {
+    "prompt": "Lab bench: a gloved hand lifts a sleepy bat from a chilled tray; frost curls off the tray. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_5.png",
+   "params": {
+    "prompt": "Explainer plate: a cutaway bomb casing with stacked trays slowly unfolds in mid-air under a parachute. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_6.png",
+   "params": {
+    "prompt": "Model Japanese-style village at a test range: bats flutter into roof eaves. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_7.png",
+   "params": {
+    "prompt": "Washington office: a hand stamps \"CANCELLED\" on a folder; papers slide across the desk. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M7_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M7_8.png",
+   "params": {
+    "prompt": "Back to the desert airfield of shot 1, at dawn, smoke drifting over a scorched tank . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_1.png",
+   "params": {
+    "prompt": "Cobbled medieval street, summer: a woman in a linen dress spins alone, skirt swirling, while passers-by stop and stare. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_2.png",
+   "params": {
+    "prompt": "Days later, same street: a dozen people now dance beside her, feet stamping, dust rising. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_3.png",
+   "params": {
+    "prompt": "Strasbourg skyline, 1518: the cathedral spire, banners flapping, crowds moving in the market below. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_4.png",
+   "params": {
+    "prompt": "Council chamber: men in robes argue around a table, one sweeping his arm toward the window. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_5.png",
+   "params": {
+    "prompt": "A wooden stage going up in the horse market; musicians with pipes and drums start to play; dancers pour onto it. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_6.png",
+   "params": {
+    "prompt": "Night, torches: exhausted dancers sway, some sitting down against walls . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_7.png",
+   "params": {
+    "prompt": "Dancers led along a country road in a slow procession toward a small hilltop chapel. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M8_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M8_8.png",
+   "params": {
+    "prompt": "Back on the street of shot 1: the woman's shoes on the cobbles, one more slow step . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_1.png",
+   "params": {
+    "prompt": "Wide aerial over a 1986 American downtown square: a vast cloud of colourful balloons bursts upward from under a huge net, filling the sky. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_2.png",
+   "params": {
+    "prompt": "Ground level: a crowd in 1980s clothes cheers and points up as balloons stream past tall buildings. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_3.png",
+   "params": {
+    "prompt": "Dark storm clouds roll in over the city skyline, rain starting, the balloon cloud sinking. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_4.png",
+   "params": {
+    "prompt": "A city street: balloons drift down onto cars and sidewalks, people batting them away, rain falling. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_5.png",
+   "params": {
+    "prompt": "Lake Erie: the water surface carpeted with thousands of floating balloons, small waves. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_6.png",
+   "params": {
+    "prompt": "A small lakefront airport: a light plane taxis to a stop as balloons blow across the runway. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_7.png",
+   "params": {
+    "prompt": "A Coast Guard helicopter flies low over the balloon-covered lake, searchlight sweeping. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M9_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M9_8.png",
+   "params": {
+    "prompt": "Evening: a quiet lakeshore, deflated balloons washing up at the waterline, waves. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_1.png",
+   "params": {
+    "prompt": "Deep underground: a spinning drill bit grinds into dark grey granite deep in a narrow borehole, steam and heat shimmer rising, the bit glowing faintly hot and slowing as the rock squeezes in. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_2.png",
+   "params": {
+    "prompt": "Surface, today: a small rusted metal cap bolted to a concrete slab; snow blows across it; a boot steps beside it for scale. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_3.png",
+   "params": {
+    "prompt": "Kola Peninsula, 1970: a tall drilling tower rises over the tundra; workers in fur hats guide a pipe section as it swings. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_4.png",
+   "params": {
+    "prompt": "Time passes: the derrick's lights through Arctic winters and summers, the sun circling low on the horizon. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_5.png",
+   "params": {
+    "prompt": "Explainer plate: a vertical depth gauge ticking down past 3 km, 6 km, 9 km, 12 km beside a cross-section of Earth's crust. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_6.png",
+   "params": {
+    "prompt": "Lab: a geologist cracks open a core sample; under a microscope, tiny fossil shapes come into focus. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_7.png",
+   "params": {
+    "prompt": "Drilling mud pours from a pipe into a trough, frothing with fine bubbles. Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "M10_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X4-batch/kf/M10_8.png",
+   "params": {
+    "prompt": "Back to the drill bit of shot 1, slowing to a stop as the rock closes in . Realistic 3D CGI animation, cinematic, smooth natural motion, keep the exact characters, animals and objects, no text.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

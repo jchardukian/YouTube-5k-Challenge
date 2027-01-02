@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "name": "gQ4_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_5.png",
+    "production/pilots/X7-final/kf/Q2_0.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Northern Nigeria, 1990s and today: sun-baked villages of mud-brick houses, dusty markets, farmers and families in everyday West African clothing; plain unglazed terracotta clay pots; bright harsh sunlight. Respectful, warm, documentary tone. Panel 1 (top-left): hands pouring water from a jug into the sand between two terracotta pots in bright desert sun, a cool mist drifting off the clay. Panel 2 (top-right): a hot dusty village market at noon, vegetables wilting on a stall. Panel 3 (bottom-left): two plain unglazed terracotta pots on the ground, one small and one large. Panel 4 (bottom-right): hands lowering the small pot inside the large one, top-down. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ5_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_5.png",
+    "production/pilots/X7-final/kf/Q2_0.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Socotra island (Yemen) in the Arabian Sea: rugged limestone plateaus and turquoise coast; umbrella-shaped dragon's blood trees (Dracaena cinnabari) with dense flat canopies and grey trunks, swollen bottle trees, desert roses; historical trade and workshop scenes for the red resin. Panel 1 (top-left): low angle on a giant umbrella-shaped dragon's blood tree, dark red resin trickling down its grey trunk, camera rising up the trunk toward the dense canopy against a bright sky. Panel 2 (top-right): aerial, a rugged island of limestone plateaus in a turquoise sea. Panel 3 (bottom-left): satellite-style map view, the island drifting away from a coastline as the sea widens. Panel 4 (bottom-right): strange bottle trees with swollen trunks on a rocky slope. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "gQ6_1a",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.12,
+   "images": [
+    "production/pilots/X7-final/kf/Q1_5.png",
+    "production/pilots/X7-final/kf/Q2_0.png"
+   ],
+   "params": {
+    "prompt": "A 2x2 storyboard grid of four separate vertical 9:16 film frames from the same film, separated by thin pure-black gutters, each frame a complete full-bleed cinematic shot. Setting: Antarctica, McMurdo Dry Valleys: the white face of Taylor Glacier ending in a bare brown valley, the famous rust-red 'Blood Falls' stain pouring down the ice; 1911 polar explorers in fur parkas; modern scientists in red parkas; scientific cutaways under the glacier; Jupiter's icy moon Europa. Panel 1 (top-left): a deep red stream pouring down the white face of a glacier onto frozen ground, the camera pushing in toward it. Panel 2 (top-right): aerial, a long white glacier tongue ending in a bare brown dry valley. Panel 3 (bottom-left): 1911 explorers in fur parkas with a sledge, stopping to stare at the red-stained ice. Panel 4 (bottom-right): a scientist with an old microscope, a slide with red smears. Main subject of each frame centred. Photorealistic cinematic CGI, like a high-end historical documentary reconstruction (Unreal Engine 5 look): realistic people and proportions, gritty detailed textures, film grain, dramatic natural lighting, shallow depth of field. Serious tone, not cartoonish. Match the rendering style of the style references only, not their characters or places. No text, no captions, no numbers, no readable signs, no labels, no logos, no watermarks, no emblems or symbols on flags, banners or shields. Nothing gory or graphic; no wounds, no blood, no dead bodies.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ ]
+}

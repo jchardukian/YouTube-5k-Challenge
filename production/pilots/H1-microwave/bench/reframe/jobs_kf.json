@@ -1,0 +1,19 @@
+{
+ "jobs": [
+  {
+   "name": "wide_kf2",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf2_1.png",
+    "production/pilots/H1-microwave/bench/d3d/d3d_kf1_1.png"
+   ],
+   "params": {
+    "prompt": "Wide horizontal 16:9 cinematic frame of the same scene as the FIRST image: the same 3D animated man (same face, curly grey-brown hair, round glasses, mustard sweater vest, rust plaid tie, chocolate bar in his shirt pocket) standing at waist-up in a medium shot, slightly left of centre, with the glowing magnetron machine and 1940s radar laboratory filling the right side of the frame. Same stylised 3D animated-film look, materials and warm lighting as the images. No text, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

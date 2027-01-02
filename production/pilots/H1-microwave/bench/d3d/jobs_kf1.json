@@ -1,0 +1,18 @@
+{
+ "jobs": [
+  {
+   "name": "d3d_kf1",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/H1-microwave/bench/kf/kf1.png"
+   ],
+   "params": {
+    "prompt": "Re-render this exact frame as a still from an original stylised 3D animated short film: sculpted 3D characters with soft rounded forms and slightly exaggerated proportions, matte clay-like skin with subtle subsurface scattering, painterly textures, warm cinematic practical lighting with soft global illumination, gentle depth of field. Keep the same man (curly grey-brown hair, round wire glasses, thick dark eyebrows, white shirt with rolled sleeves, mustard sweater vest, rust plaid tie), the same pose, expression, camera framing, props and 1940s radar laboratory. No text, no borders. Vertical 9:16 full-frame.",
+    "num_images": 1,
+    "aspect_ratio": "9:16",
+    "output_format": "png"
+   }
+  }
+ ]
+}

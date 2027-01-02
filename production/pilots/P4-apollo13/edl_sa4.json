@@ -1,0 +1,49 @@
+{
+ "narration": {
+  "audio": "audio/SA4_mix.wav",
+  "alignment": "audio/SA4_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/B4.mp4",
+   "x0": 0.4,
+   "dur": 5.524,
+   "vf": "setpts=1.096*PTS"
+  },
+  {
+   "clip": "clips/O3.mp4",
+   "x0": 0.55,
+   "dur": 2.682
+  },
+  {
+   "clip": "clips/B5.mp4",
+   "x0": 0.5,
+   "dur": 5.759,
+   "vf": "setpts=1.142*PTS"
+  },
+  {
+   "clip": "clips/H1.mp4",
+   "x0": 0.5,
+   "dur": 1.706
+  },
+  {
+   "clip": "prog/freereturn-v1-vertical.mp4",
+   "in": 1.5,
+   "dur": 6.421
+  },
+  {
+   "clip": "clips/R5.mp4",
+   "x0": 0.5,
+   "dur": 2.809
+  },
+  {
+   "clip": "clips/C1.mp4",
+   "x0": 0.5,
+   "dur": 3.519
+  }
+ ],
+ "audio": [],
+ "foley_prompt": "inside a cramped 1970 spacecraft and out in space: fans humming, switches clicking, radio static, creaking, breathing, Mission Control murmur",
+ "music_seed": 75
+}

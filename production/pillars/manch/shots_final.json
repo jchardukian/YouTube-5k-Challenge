@@ -1,0 +1,98 @@
+{
+ "fps": 24,
+ "whoosh_at": [
+  "bite",
+  "wood"
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "kind": "hook",
+   "dur": 3.0,
+   "title": "DON'T SHELTER HERE|WHEN IT RAINS",
+   "narr": [
+    [
+     "S01",
+     0.15
+    ]
+   ]
+  },
+  {
+   "name": "leafdrip",
+   "kind": "leafdrip",
+   "dur": 7.9,
+   "narr": [
+    [
+     "S02",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "photo",
+   "kind": "photo",
+   "dur": 4.3,
+   "narr": [
+    [
+     "S03",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "bite",
+   "kind": "bite",
+   "dur": 10.2,
+   "narr": [
+    [
+     "S04",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "snap",
+   "kind": "snap",
+   "dur": 4.6,
+   "narr": [
+    [
+     "S05",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "trunk",
+   "kind": "trunk",
+   "dur": 5.9,
+   "narr": [
+    [
+     "S06",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "wood",
+   "kind": "wood",
+   "dur": 6.2,
+   "narr": [
+    [
+     "S07",
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "ending",
+   "kind": "ending",
+   "dur": 3.2,
+   "narr": [
+    [
+     "S08",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

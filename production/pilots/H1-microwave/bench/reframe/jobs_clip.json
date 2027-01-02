@@ -1,0 +1,20 @@
+{
+ "jobs": [
+  {
+   "name": "wide_c2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/H1-microwave/bench/reframe/wide_kf2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "His hands are clean. He glances down at his shirt pocket, reaches into the pocket with his right hand and slowly pulls out the chocolate bar; the bar is soft and melted, and brown chocolate drips from the bar onto his fingers only after he pulls it out. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth expressive character animation, static camera.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, chocolate on hands at start, chocolate appearing from nowhere",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

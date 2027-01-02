@@ -1,0 +1,65 @@
+{
+ "_doc": "The 4 'You pick the next story' slots shown on every end card. Each slot's thumbnail is reused as that episode's real thumbnail. When a slot is produced, move it to 'done' in backlog.md and refill the slot (one $0.08 painting). Never claim viewers voted for something unless the comments show it.",
+ "slots": [
+  {
+   "n": 1,
+   "key": "shackleton",
+   "title": "Trapped in Antarctica: Shackleton's Escape",
+   "image": "thumbs/slot_shackleton_1.png",
+   "line1": "TRAPPED IN",
+   "line2": "THE ICE",
+   "text_side": "right"
+  },
+  {
+   "n": 2,
+   "key": "hindenburg",
+   "title": "You're on the Hindenburg. Can You Survive?",
+   "image": "thumbs/slot_hindenburg_1.png",
+   "line1": "SECONDS TO",
+   "line2": "ESCAPE",
+   "text_side": "bottom-left"
+  },
+  {
+   "key": "chernobyl",
+   "title": "You're at Chernobyl. Can You Survive?",
+   "image": "thumbs/slot_chernobyl_1.png",
+   "line1": "SURVIVE",
+   "line2": "CHERNOBYL?",
+   "text_side": "top-right",
+   "n": 3
+  },
+  {
+   "key": "everest",
+   "title": "You're in Everest's Death Zone. Can You Survive?",
+   "image": "thumbs/slot_everest_1.png",
+   "line1": "THE DEATH",
+   "line2": "ZONE",
+   "text_side": "top-right",
+   "n": 4
+  }
+ ],
+ "done": [
+  {
+   "n": 1,
+   "key": "pompeii",
+   "title": "You're in Pompeii. Can You Survive?",
+   "image": "thumbs/slot_pompeii_1.png",
+   "line1": "ESCAPE",
+   "line2": "POMPEII?",
+   "text_side": "right",
+   "episode": "P3 Pompeii's Last Day",
+   "left_grid": "2026-12-08"
+  },
+  {
+   "n": 1,
+   "key": "apollo13",
+   "title": "You're on Apollo 13. Can You Survive?",
+   "image": "thumbs/slot_apollo13_nologo_1.png",
+   "line1": "NO WAY",
+   "line2": "HOME?",
+   "text_side": "right",
+   "episode": "P4 Apollo 13",
+   "left_grid": "2026-12-08"
+  }
+ ]
+}

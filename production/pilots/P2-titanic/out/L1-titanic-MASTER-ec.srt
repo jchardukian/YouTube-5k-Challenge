@@ -1,0 +1,431 @@
+1
+00:00:01,000 --> 00:00:01,862
+Iceberg!
+
+2
+00:00:01,778 --> 00:00:02,918
+Right ahead!
+
+3
+00:00:03,300 --> 00:00:04,928
+It's 11:40 p.m.
+
+4
+00:00:04,798 --> 00:00:07,180
+on April 14th, 1912.
+
+5
+00:00:07,491 --> 00:00:09,479
+You're asleep aboard the Titanic when a
+
+6
+00:00:09,337 --> 00:00:11,522
+strange grinding sound wakes you.
+
+7
+00:00:11,926 --> 00:00:13,589
+Everything seems normal.
+
+8
+00:00:13,714 --> 00:00:16,027
+But in less than three hours, the largest
+
+9
+00:00:15,874 --> 00:00:17,583
+passenger ship in the world will be
+
+10
+00:00:17,429 --> 00:00:18,651
+beneath the Atlantic.
+
+11
+00:00:18,776 --> 00:00:19,986
+Can you survive?
+
+12
+00:00:20,168 --> 00:00:22,005
+Don't worry, this isn't the movie.
+
+13
+00:00:22,188 --> 00:00:23,816
+Nobody's drawing anybody.
+
+14
+00:00:23,941 --> 00:00:26,452
+The goal is simpler: keep you out of the
+
+15
+00:00:26,298 --> 00:00:27,102
+water.
+
+16
+00:00:27,277 --> 00:00:29,741
+Minutes earlier, up in the crow's nest,
+
+17
+00:00:29,924 --> 00:00:32,423
+lookout Frederick Fleet saw a dark shape
+
+18
+00:00:32,269 --> 00:00:33,119
+dead ahead.
+
+19
+00:00:33,303 --> 00:00:35,825
+The sea was flat calm, with no moon.
+
+20
+00:00:36,008 --> 00:00:38,669
+With no waves breaking at its base, the
+
+21
+00:00:38,550 --> 00:00:41,026
+iceberg was almost invisible until it was
+
+22
+00:00:40,884 --> 00:00:41,676
+close.
+
+23
+00:00:42,079 --> 00:00:44,160
+He rang the bell three times and phoned
+
+24
+00:00:43,984 --> 00:00:44,764
+the bridge.
+
+25
+00:00:44,889 --> 00:00:46,819
+The ship was making about twenty-two
+
+26
+00:00:46,665 --> 00:00:47,539
+knots.
+
+27
+00:00:47,790 --> 00:00:49,244
+Hard a-starboard!
+
+28
+00:00:49,712 --> 00:00:52,547
+The bow began to swing, but a ship nearly
+
+29
+00:00:52,440 --> 00:00:55,206
+nine hundred feet long answers slowly.
+
+30
+00:00:55,389 --> 00:00:57,726
+The ice scraped along the starboard side,
+
+31
+00:00:57,734 --> 00:00:59,095
+below the waterline.
+
+32
+00:00:59,279 --> 00:01:01,359
+So why does a scrape sink the biggest ship
+
+33
+00:01:01,194 --> 00:01:02,172
+in the world?
+
+34
+00:01:02,362 --> 00:01:04,675
+Deep below you, in the forward boiler
+
+35
+00:01:04,521 --> 00:01:06,869
+room, seawater is bursting through the
+
+36
+00:01:06,716 --> 00:01:07,380
+hull.
+
+37
+00:01:07,691 --> 00:01:10,016
+The damage isn't one giant gash.
+
+38
+00:01:10,141 --> 00:01:12,837
+It's a line of openings along the bow, and
+
+39
+00:01:12,695 --> 00:01:14,996
+it reaches more compartments than the ship
+
+40
+00:01:14,854 --> 00:01:16,296
+was built to survive.
+
+41
+00:01:16,479 --> 00:01:18,815
+The Titanic could float with four of her
+
+42
+00:01:18,697 --> 00:01:20,511
+forward compartments flooded.
+
+43
+00:01:20,636 --> 00:01:21,579
+Not more.
+
+44
+00:01:21,704 --> 00:01:23,924
+And the walls between them don't reach the
+
+45
+00:01:23,770 --> 00:01:24,411
+top.
+
+46
+00:01:24,908 --> 00:01:27,546
+As the bow sinks, water spills over each
+
+47
+00:01:27,416 --> 00:01:29,950
+wall into the next, one after another.
+
+48
+00:01:30,191 --> 00:01:32,469
+Down in the mail room, sacks of letters
+
+49
+00:01:32,304 --> 00:01:33,502
+are already floating.
+
+50
+00:01:33,627 --> 00:01:35,673
+The ship's designer, Thomas Andrews,
+
+51
+00:01:35,520 --> 00:01:37,670
+inspects the damage and tells the captain:
+
+52
+00:01:37,853 --> 00:01:38,854
+she will sink.
+
+53
+00:01:38,979 --> 00:01:40,294
+You don't know that yet.
+
+54
+00:01:40,535 --> 00:01:42,175
+But you're about to find out.
+
+55
+00:01:42,369 --> 00:01:44,450
+Shortly after midnight, the first distress
+
+56
+00:01:44,296 --> 00:01:45,297
+calls go out.
+
+57
+00:01:45,701 --> 00:01:47,132
+You climb to the boat deck.
+
+58
+00:01:47,257 --> 00:01:49,071
+It's freezing, and the roar of steam
+
+59
+00:01:48,963 --> 00:01:51,323
+venting from the funnels is so loud that
+
+60
+00:01:51,169 --> 00:01:52,995
+people can barely hear the orders.
+
+61
+00:01:53,178 --> 00:01:55,584
+There are twenty lifeboats, with seats for
+
+62
+00:01:55,431 --> 00:01:57,117
+barely half the people aboard.
+
+63
+00:01:57,242 --> 00:01:59,485
+At a quarter to one, the first boat is
+
+64
+00:01:59,355 --> 00:02:01,424
+lowered, less than half full.
+
+65
+00:02:01,607 --> 00:02:03,851
+Many passengers still can't believe a ship
+
+66
+00:02:03,685 --> 00:02:04,953
+this size could sink.
+
+67
+00:02:05,264 --> 00:02:07,043
+Who got a seat depended on where they
+
+68
+00:02:06,901 --> 00:02:09,376
+were, which side of the ship they reached,
+
+69
+00:02:09,293 --> 00:02:11,524
+their class, the officers' orders, and
+
+70
+00:02:11,382 --> 00:02:12,105
+timing.
+
+71
+00:02:12,416 --> 00:02:14,229
+Early on, there was still room.
+
+72
+00:02:14,471 --> 00:02:17,027
+Here's your best chance: get into a boat
+
+73
+00:02:16,862 --> 00:02:18,235
+while you still can.
+
+74
+00:02:18,414 --> 00:02:20,843
+By two o'clock the bow is under water and
+
+75
+00:02:20,690 --> 00:02:22,666
+the deck is tilting beneath everyone's
+
+76
+00:02:22,501 --> 00:02:23,119
+feet.
+
+77
+00:02:23,302 --> 00:02:25,475
+The last lifeboats pull away.
+
+78
+00:02:25,717 --> 00:02:27,565
+The band has been playing for more than an
+
+79
+00:02:27,412 --> 00:02:28,065
+hour.
+
+80
+00:02:28,248 --> 00:02:30,770
+Then the stern rises from the sea, the
+
+81
+00:02:30,651 --> 00:02:32,999
+lights flicker and fail, and the ship
+
+82
+00:02:32,857 --> 00:02:34,671
+tears apart near the surface.
+
+83
+00:02:34,912 --> 00:02:37,399
+At 2:20 in the morning, the Titanic is
+
+84
+00:02:37,257 --> 00:02:37,898
+gone.
+
+85
+00:02:38,139 --> 00:02:40,104
+The water is colder than freezing.
+
+86
+00:02:40,345 --> 00:02:42,670
+Most people in it survive only minutes.
+
+87
+00:02:42,863 --> 00:02:45,153
+In your lifeboat, you wait in the dark for
+
+88
+00:02:44,999 --> 00:02:46,302
+nearly two hours.
+
+89
+00:02:46,613 --> 00:02:49,356
+Then, just after four, the lights of the
+
+90
+00:02:49,225 --> 00:02:51,399
+rescue ship Carpathia appear.
+
+91
+00:02:51,524 --> 00:02:54,174
+As the sky brightens, you climb aboard.
+
+92
+00:02:54,415 --> 00:02:56,751
+Behind you there is only empty sea and
+
+93
+00:02:56,609 --> 00:02:57,680
+scattered ice.
+
+94
+00:02:57,805 --> 00:03:00,083
+About fifteen hundred people never made it
+
+95
+00:02:59,930 --> 00:03:00,513
+home.
+
+96
+00:03:00,824 --> 00:03:02,742
+Who lived often came down to where they
+
+97
+00:03:02,588 --> 00:03:05,076
+were, the side of the ship they reached,
+
+98
+00:03:04,910 --> 00:03:07,456
+their class, and time, not just the
+
+99
+00:03:07,302 --> 00:03:08,512
+choices they made.
+
+100
+00:03:08,753 --> 00:03:10,997
+Their loss led to the first international
+
+101
+00:03:10,855 --> 00:03:13,504
+rules for safety at sea, so future
+
+102
+00:03:13,351 --> 00:03:15,304
+passengers would have a better chance of
+
+103
+00:03:15,139 --> 00:03:15,966
+surviving.
+
+104
+00:03:16,369 --> 00:03:18,137
+Would you have made it to a lifeboat?
+
+105
+00:03:18,540 --> 00:03:20,308
+Tell us where you'd have been when the ice
+
+106
+00:03:20,131 --> 00:03:20,819
+hit.
+
+107
+00:03:21,670 --> 00:03:23,000
+You pick the next story.
+
+108
+00:03:23,000 --> 00:03:27,861
+Comment 1, 2, 3 or 4 below, and subscribe so you don't miss it.

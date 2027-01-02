@@ -1,0 +1,13 @@
+{
+ "voice": "am_michael",
+ "pitch": 0.93,
+ "speed": 0.95,
+ "beats": [
+  {"line": "Let me save you three minutes.", "act": "lower_mug", "pre": 0.3, "post": 0.35},
+  {"line": "You're not unlucky.", "act": "point", "pre": 0.1, "post": 0.25},
+  {"line": "You're lazy.", "act": "lean", "caption": "YOU'RE LAZY.", "pre": 0.15, "post": 0.8},
+  {"line": "And everyone around you is too polite to say it.", "act": "shrug", "pre": 0.1, "post": 0.35},
+  {"line": "I'm not polite.", "act": "smirk", "caption": "I'M NOT POLITE.", "pre": 0.2, "post": 0.4},
+  {"line": "", "act": "sip", "pre": 0.0, "post": 1.4}
+ ]
+}

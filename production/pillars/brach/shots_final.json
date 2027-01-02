@@ -1,0 +1,11 @@
+{"fps": 30, "whoosh_at": ["race", "taut"], "shots": [
+ {"name": "hook",    "kind": "race",  "dur": 3.5, "sim_from": 3.06, "sim_to": 3.50, "cam": ["finish", "finish_t"], "timers": "race", "title": "THE STRAIGHT|LINE LOSES", "narr": [["S01", 0.15]]},
+ {"name": "reset",   "kind": "race",  "dur": 4.8, "sim_from": 0.0,  "sim_to": 0.0,  "cam": ["wide", "wide_in"], "timers": "race", "narr": [["S02", 0.2]]},
+ {"name": "race",    "kind": "race",  "dur": 11.2, "sim_from": 0.0, "sim_to": 4.0,  "cam": ["wide_in", "wide"], "timers": "race", "narr": [["S03", 0.1]]},
+ {"name": "replay",  "kind": "race",  "dur": 4.9, "sim_from": 2.90, "sim_to": 3.85, "cam": ["finish", "finish_t"], "timers": "race", "narr": [["S04", 0.2]]},
+ {"name": "hist1",   "kind": "race",  "dur": 6.4, "sim_from": 0.0,  "sim_to": 4.0,  "cam": ["orbit_a", "orbit_b"], "card": ["1696", "Johann Bernoulli dares Europe's|best mathematicians"], "narr": [["S05", 0.2]]},
+ {"name": "hist2",   "kind": "race",  "dur": 6.8, "sim_from": 0.0,  "sim_to": 4.0,  "cam": ["orbit_b", "orbit_a"], "card": ["1697", "Isaac Newton solves it|overnight"], "narr": [["S06", 0.1]]},
+ {"name": "wheel",   "kind": "wheel", "dur": 4.8, "cam": ["wheel", "wheel"], "label": "CYCLOID", "narr": [["S07", 0.2]]},
+ {"name": "taut",    "kind": "taut",  "dur": 7.9, "sim_from": 0.0,  "sim_to": 3.58, "cam": ["taut", "taut_in"], "timers": "taut", "narr": [["S08", 0.2], ["S09", 4.3]]},
+ {"name": "loop",    "kind": "race",  "dur": 2.3, "sim_from": 2.95, "sim_to": 3.06, "cam": ["finish", "finish"], "timers": "race", "narr": [["S10", 0.1]]}
+]}

@@ -1,0 +1,150 @@
+{
+ "jobs": [
+  {
+   "name": "H1",
+   "model": "fal-ai/veo3.1/fast/image-to-video",
+   "est_cost": 0.4,
+   "image": "production/pilots/X2-outliers/kf/kf_H1_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Commuters walk past, the dog turns his head searching each face, steam drifting. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "4s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects"
+   }
+  },
+  {
+   "name": "H2",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H2_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The dog runs to him, he kneels and pats the dog, both happy. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H3",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H3_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Rain running down the window, very slow push in on the hat. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H4",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H4_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Passengers step off and walk away, the dog keeps watching, ears lowering slightly. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H5",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H5_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Snow falling, the dog's breath steaming, a train passing behind. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H6",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H6_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The worker waves the broom, the dog backs away a few steps and sits again. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H7",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H7_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "People smiling and petting the dog, the dog's tail slowly wagging. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H8",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H8_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The crowd applauding softly, cherry petals drifting, the dog looking around. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "H9",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/X2-outliers/kf/kf_H9_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Light snow falling, the train slowly pulling away, the dog resting. Stylised 3D animated film, keep the exact character designs, materials and lighting, smooth natural animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker, extra limbs, modern objects",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

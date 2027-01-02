@@ -1,0 +1,10 @@
+{"fps": 24, "shots": [
+ {"name": "hook", "kind": "hook", "dur": 2.8},
+ {"name": "swim", "kind": "swim", "dur": 6.0},
+ {"name": "collapse", "kind": "collapse", "dur": 7.0},
+ {"name": "polyp", "kind": "polyp", "dur": 7.0},
+ {"name": "cells", "kind": "cells", "dur": 5.0},
+ {"name": "colony", "kind": "colony", "dur": 6.0},
+ {"name": "genome", "kind": "genome", "dur": 6.0},
+ {"name": "ending", "kind": "ending", "dur": 6.0}
+]}

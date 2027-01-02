@@ -1,0 +1,70 @@
+{
+ "narration": {
+  "audio": "audio/SX3_mix.wav",
+  "alignment": "audio/SX3_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "../P2-titanic/clips/M7.mp4",
+   "dur": 5.153,
+   "vf": "setpts=1.022*PTS"
+  },
+  {
+   "clip": "../P2-titanic/clips/M1.mp4",
+   "in": 1.0,
+   "dur": 2.008
+  },
+  {
+   "clip": "clips/HX3a.mp4",
+   "x0": 0.5,
+   "dur": 5.678,
+   "vf": "setpts=1.126*PTS"
+  },
+  {
+   "clip": "clips/HX3a.mp4",
+   "x0": 0.6,
+   "in": 2.0,
+   "dur": 4.922,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "../P2-titanic/clips/M7.mp4",
+   "in": 2.0,
+   "dur": 2.531
+  },
+  {
+   "clip": "clips/HX3b.mp4",
+   "x0": 0.5,
+   "dur": 6.339,
+   "vf": "setpts=1.257*PTS"
+  },
+  {
+   "clip": "../P2-titanic/clips/M7.mp4",
+   "in": 1.0,
+   "dur": 6.246,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "clips/HX3b.mp4",
+   "x0": 0.35,
+   "in": 2.5,
+   "dur": 2.415
+  },
+  {
+   "clip": "clips/HX3a.mp4",
+   "x0": 0.45,
+   "in": 1.0,
+   "dur": 2.468
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_deep_sea.mp3",
+   "t": 0.0,
+   "gain": 0.5
+  }
+ ],
+ "foley_prompt": "deep ocean trench: low muffled rumble, faint clicks, bubbles, near silence",
+ "music_seed": 83
+}

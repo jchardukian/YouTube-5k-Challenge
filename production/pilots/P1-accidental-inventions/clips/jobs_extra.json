@@ -1,0 +1,36 @@
+{
+ "jobs": [
+  {
+   "name": "M11",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf/kf_M11_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "The man carefully turns the screwdriver, then glances up at a gauge, focused and precise; the tubes flicker brighter. Slow camera push-in. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker",
+    "cfg_scale": 0.5
+   }
+  },
+  {
+   "name": "M2c",
+   "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "est_cost": 0.21,
+   "image": "production/pilots/P1-accidental-inventions/kf/kf_M2b_1.png",
+   "fit": [
+    1920,
+    1080
+   ],
+   "params": {
+    "prompt": "Close-up: the glowing radar tube hums and pulses brighter and dimmer, meter needles twitch upward, wisps of heat shimmer rise. Very slow camera push-in. Stylised 3D animated film, keep the exact character design, materials and lighting, smooth natural character animation.",
+    "duration": "5",
+    "negative_prompt": "blur, distortion, extra fingers, morphing face, text, watermark, flicker",
+    "cfg_scale": 0.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "jobs": [
+  {
+   "name": "N4_0",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_0.png",
+   "params": {
+    "prompt": "Camera slowly descends over the encircled army as the ring of soldiers tightens inward, dust rising. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_1",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_1.png",
+   "params": {
+    "prompt": "Dawn over a vast dusty plain, two enormous armies far apart on either side. Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_2",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_2.png",
+   "params": {
+    "prompt": "Roman legions marching out, endless columns. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_3",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_3.png",
+   "params": {
+    "prompt": "Wide: two vast armies facing each other across the plain, the Roman one much larger. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_4",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_4.png",
+   "params": {
+    "prompt": "Roman officers pointing at Hannibal's line. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_5",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_5.png",
+   "params": {
+    "prompt": "legions stacked deep from above. Camera: handheld documentary push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_6",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_6.png",
+   "params": {
+    "prompt": "Hannibal on horseback studying the field. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_7",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_7.png",
+   "params": {
+    "prompt": "his crescent line bulging forward (aerial). Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_8",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_8.png",
+   "params": {
+    "prompt": "African veterans waiting on the flank, spears up. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_9",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_9.png",
+   "params": {
+    "prompt": "Cavalry thunders forward at full gallop, dust exploding behind them. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_10",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_10.png",
+   "params": {
+    "prompt": "Roman horsemen scattering. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_12",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_12.png",
+   "params": {
+    "prompt": "Carthaginian centre stepping back, shields locked. Camera: handheld documentary push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_13",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_13.png",
+   "params": {
+    "prompt": "Roman ranks pouring forward, cheering. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_14",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_14.png",
+   "params": {
+    "prompt": "The bent line slowly closes inward around the Roman army, aerial drift. Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_15",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_15.png",
+   "params": {
+    "prompt": "The veterans wheel and march inward from both sides. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_16",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_16.png",
+   "params": {
+    "prompt": "cavalry thundering back toward the Roman rear. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_18",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_18.png",
+   "params": {
+    "prompt": "inside the ring: packed Roman soldiers, helmets, dust, no blood. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_19",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_19.png",
+   "params": {
+    "prompt": "Sunset over the silent dusty field, dropped plain red shields and spears lying in the dust, no people. Camera: handheld documentary push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_20",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_20.png",
+   "params": {
+    "prompt": "Aerial at dusk over the empty battlefield, long shadows, dust settling. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_21",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_21.png",
+   "params": {
+    "prompt": "Roman senators in white togas standing defiantly in a stone senate hall. Camera: slow drift left, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_22",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_22.png",
+   "params": {
+    "prompt": "Hannibal looking toward distant Rome, turning away. Camera: slow rise up, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_23",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_23.png",
+   "params": {
+    "prompt": "Zama, 202 BC: war elephants charging toward Roman lines on a dry plain. Camera: slow push in, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  },
+  {
+   "name": "N4_24",
+   "model": "fal-ai/bytedance/seedance/v1/pro/fast/image-to-video",
+   "est_cost": 0.1,
+   "image": "production/pilots/X6-rules/kf/N4_24.png",
+   "params": {
+    "prompt": "Hannibal alone on horseback at dusk, silhouetted, looking down. Camera: slow drift right, clear continuous motion from the first frame. Epic photorealistic 3D battle render, keep the exact look, characters and colours, no text, no symbols on shields or banners, no blood.",
+    "resolution": "720p",
+    "duration": "5"
+   }
+  }
+ ]
+}

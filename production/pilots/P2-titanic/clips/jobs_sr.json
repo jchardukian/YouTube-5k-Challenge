@@ -1,0 +1,6 @@
+{"jobs": [
+ {"name": "R1", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "est_cost": 0.21, "image": "production/pilots/P2-titanic/kf/kf_R1_1.png", "fit": [1920, 1080],
+  "params": {"prompt": "The steamship surges forward at full speed, bow wave crashing, thick black smoke streaming back from the funnel, slow camera tracking alongside. Stylised 3D animated film, keep the exact materials and lighting, smooth natural motion.", "duration": "5", "negative_prompt": "blur, distortion, text, watermark, flicker, extra funnels", "cfg_scale": 0.5}},
+ {"name": "R2", "model": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video", "est_cost": 0.21, "image": "production/pilots/P2-titanic/kf/kf_R2_1.png", "fit": [1920, 1080],
+  "params": {"prompt": "The ship moves forward through the ice floes; one sailor points ahead urgently, the other lowers his binoculars and looks, breath fogging in the cold, smoke drifting, slow push-in. Stylised 3D animated film, keep the exact materials and lighting, smooth natural motion.", "duration": "5", "negative_prompt": "blur, distortion, text, watermark, flicker, morphing faces", "cfg_scale": 0.5}}
+]}

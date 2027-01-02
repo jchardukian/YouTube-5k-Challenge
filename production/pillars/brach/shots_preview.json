@@ -1,0 +1,104 @@
+{
+ "fps": 30,
+ "shots": [
+  {
+   "name": "hook",
+   "kind": "race",
+   "dur": 3.0,
+   "sim_from": 3.06,
+   "sim_to": 3.5,
+   "cam": [
+    "finish",
+    "finish_t"
+   ],
+   "timers": "race",
+   "title": "THE STRAIGHT|LINE LOSES"
+  },
+  {
+   "name": "reset",
+   "kind": "race",
+   "dur": 2.5,
+   "sim_from": 0.0,
+   "sim_to": 0.0,
+   "cam": [
+    "wide",
+    "wide_in"
+   ],
+   "timers": "race"
+  },
+  {
+   "name": "race",
+   "kind": "race",
+   "dur": 8.0,
+   "sim_from": 0.0,
+   "sim_to": 4.0,
+   "cam": [
+    "wide_in",
+    "wide"
+   ],
+   "timers": "race"
+  },
+  {
+   "name": "replay",
+   "kind": "race",
+   "dur": 6.0,
+   "sim_from": 2.85,
+   "sim_to": 3.85,
+   "cam": [
+    "finish",
+    "finish_t"
+   ],
+   "timers": "race"
+  },
+  {
+   "name": "history",
+   "kind": "race",
+   "dur": 9.0,
+   "sim_from": 0.0,
+   "sim_to": 4.0,
+   "cam": [
+    "orbit_a",
+    "orbit_b"
+   ],
+   "card": [
+    "1696",
+    "Johann Bernoulli dares Europe's|best mathematicians"
+   ]
+  },
+  {
+   "name": "wheel",
+   "kind": "wheel",
+   "dur": 5.0,
+   "cam": [
+    "wheel",
+    "wheel"
+   ],
+   "label": "CYCLOID"
+  },
+  {
+   "name": "taut",
+   "kind": "taut",
+   "dur": 8.0,
+   "sim_from": 0.0,
+   "sim_to": 3.45,
+   "cam": [
+    "taut",
+    "taut_in"
+   ],
+   "timers": "taut"
+  },
+  {
+   "name": "loop",
+   "kind": "race",
+   "dur": 2.0,
+   "sim_from": 3.06,
+   "sim_to": 3.12,
+   "cam": [
+    "finish",
+    "finish"
+   ],
+   "timers": "race",
+   "title": "THE STRAIGHT|LINE LOSES"
+  }
+ ]
+}

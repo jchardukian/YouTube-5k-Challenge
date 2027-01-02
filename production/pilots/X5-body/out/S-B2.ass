@@ -1,0 +1,119 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,92,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H64000000&,0,0,0,0,100,100,0,0,1,7,3,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:00.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IN{\c&H00FFFFFF&\fscx100\fscy100} 1978,
+Dialogue: 0,0:00:00.47,0:00:01.41,Cap,,0,0,0,,IN {\c&H0040D6FF&\fscx108\fscy108}1978,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.41,0:00:01.51,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} BABY WAS
+Dialogue: 0,0:00:01.51,0:00:01.79,Cap,,0,0,0,,A {\c&H0040D6FF&\fscx108\fscy108}BABY{\c&H00FFFFFF&\fscx100\fscy100} WAS
+Dialogue: 0,0:00:01.79,0:00:01.96,Cap,,0,0,0,,A BABY {\c&H0040D6FF&\fscx108\fscy108}WAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.96,0:00:02.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BORN{\c&H00FFFFFF&\fscx100\fscy100} WHO BEGAN
+Dialogue: 0,0:00:02.27,0:00:02.46,Cap,,0,0,0,,BORN {\c&H0040D6FF&\fscx108\fscy108}WHO{\c&H00FFFFFF&\fscx100\fscy100} BEGAN
+Dialogue: 0,0:00:02.46,0:00:02.82,Cap,,0,0,0,,BORN WHO {\c&H0040D6FF&\fscx108\fscy108}BEGAN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.82,0:00:03.07,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LIFE{\c&H00FFFFFF&\fscx100\fscy100} IN A
+Dialogue: 0,0:00:03.07,0:00:03.19,Cap,,0,0,0,,LIFE {\c&H0040D6FF&\fscx108\fscy108}IN{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:03.19,0:00:03.27,Cap,,0,0,0,,LIFE IN {\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.27,0:00:03.58,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}GLASS{\c&H00FFFFFF&\fscx100\fscy100} DISH.
+Dialogue: 0,0:00:03.58,0:00:04.14,Cap,,0,0,0,,GLASS {\c&H0040D6FF&\fscx108\fscy108}DISH.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.58,0:00:05.03,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}DOCTORS{\c&H00FFFFFF&\fscx100\fscy100} TOOK A
+Dialogue: 0,0:00:05.03,0:00:05.22,Cap,,0,0,0,,DOCTORS {\c&H0040D6FF&\fscx108\fscy108}TOOK{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:05.22,0:00:05.31,Cap,,0,0,0,,DOCTORS TOOK {\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.31,0:00:05.66,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}SINGLE{\c&H00FFFFFF&\fscx100\fscy100} EGG FROM
+Dialogue: 0,0:00:05.66,0:00:05.85,Cap,,0,0,0,,SINGLE {\c&H0040D6FF&\fscx108\fscy108}EGG{\c&H00FFFFFF&\fscx100\fscy100} FROM
+Dialogue: 0,0:00:05.85,0:00:06.01,Cap,,0,0,0,,SINGLE EGG {\c&H0040D6FF&\fscx108\fscy108}FROM{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.01,0:00:06.12,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HER{\c&H00FFFFFF&\fscx100\fscy100} MOTHER,
+Dialogue: 0,0:00:06.12,0:00:06.40,Cap,,0,0,0,,HER {\c&H0040D6FF&\fscx108\fscy108}MOTHER,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.40,0:00:07.06,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LESLEY,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.17,0:00:07.37,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100} MIXED IT
+Dialogue: 0,0:00:07.37,0:00:07.63,Cap,,0,0,0,,AND {\c&H0040D6FF&\fscx108\fscy108}MIXED{\c&H00FFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:07.63,0:00:07.72,Cap,,0,0,0,,AND MIXED {\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.72,0:00:07.86,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WITH{\c&H00FFFFFF&\fscx100\fscy100} SPERM IN
+Dialogue: 0,0:00:07.86,0:00:08.22,Cap,,0,0,0,,WITH {\c&H0040D6FF&\fscx108\fscy108}SPERM{\c&H00FFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:08.22,0:00:08.32,Cap,,0,0,0,,WITH SPERM {\c&H0040D6FF&\fscx108\fscy108}IN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.32,0:00:08.41,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} LAB.
+Dialogue: 0,0:00:08.41,0:00:08.98,Cap,,0,0,0,,A {\c&H0040D6FF&\fscx108\fscy108}LAB.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.16,0:00:09.39,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}UNDER{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:09.39,0:00:09.51,Cap,,0,0,0,,UNDER {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.51,0:00:10.15,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}MICROSCOPE,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.15,0:00:10.31,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} FERTILISED.
+Dialogue: 0,0:00:10.31,0:00:11.15,Cap,,0,0,0,,IT {\c&H0040D6FF&\fscx108\fscy108}FERTILISED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.44,0:00:11.63,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WHEN{\c&H00FFFFFF&\fscx100\fscy100} THE TINY
+Dialogue: 0,0:00:11.63,0:00:11.74,Cap,,0,0,0,,WHEN {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} TINY
+Dialogue: 0,0:00:11.74,0:00:12.12,Cap,,0,0,0,,WHEN THE {\c&H0040D6FF&\fscx108\fscy108}TINY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.12,0:00:12.59,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}EMBRYO{\c&H00FFFFFF&\fscx100\fscy100} REACHED
+Dialogue: 0,0:00:12.59,0:00:12.90,Cap,,0,0,0,,EMBRYO {\c&H0040D6FF&\fscx108\fscy108}REACHED{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.90,0:00:13.14,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}EIGHT{\c&H00FFFFFF&\fscx100\fscy100} CELLS,
+Dialogue: 0,0:00:13.14,0:00:13.77,Cap,,0,0,0,,EIGHT {\c&H0040D6FF&\fscx108\fscy108}CELLS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.77,0:00:13.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} WAS PLACED
+Dialogue: 0,0:00:13.91,0:00:14.06,Cap,,0,0,0,,IT {\c&H0040D6FF&\fscx108\fscy108}WAS{\c&H00FFFFFF&\fscx100\fscy100} PLACED
+Dialogue: 0,0:00:14.06,0:00:14.38,Cap,,0,0,0,,IT WAS {\c&H0040D6FF&\fscx108\fscy108}PLACED{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.38,0:00:14.68,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BACK{\c&H00FFFFFF&\fscx100\fscy100} IN HER
+Dialogue: 0,0:00:14.68,0:00:14.83,Cap,,0,0,0,,BACK {\c&H0040D6FF&\fscx108\fscy108}IN{\c&H00FFFFFF&\fscx100\fscy100} HER
+Dialogue: 0,0:00:14.83,0:00:14.96,Cap,,0,0,0,,BACK IN {\c&H0040D6FF&\fscx108\fscy108}HER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.96,0:00:15.45,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WOMB.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.89,0:00:16.46,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OLDHAM,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.46,0:00:17.03,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}ENGLAND,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.03,0:00:17.37,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}JULY{\c&H00FFFFFF&\fscx100\fscy100} 25TH,
+Dialogue: 0,0:00:17.37,0:00:17.93,Cap,,0,0,0,,JULY {\c&H0040D6FF&\fscx108\fscy108}25TH,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.93,0:00:19.11,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}1978.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.88,0:00:20.25,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}LOUISE{\c&H00FFFFFF&\fscx100\fscy100} BROWN IS
+Dialogue: 0,0:00:20.25,0:00:20.67,Cap,,0,0,0,,LOUISE {\c&H0040D6FF&\fscx108\fscy108}BROWN{\c&H00FFFFFF&\fscx100\fscy100} IS
+Dialogue: 0,0:00:20.67,0:00:20.80,Cap,,0,0,0,,LOUISE BROWN {\c&H0040D6FF&\fscx108\fscy108}IS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.80,0:00:21.06,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}BORN{\c&H00FFFFFF&\fscx100\fscy100} HEALTHY,
+Dialogue: 0,0:00:21.06,0:00:21.68,Cap,,0,0,0,,BORN {\c&H0040D6FF&\fscx108\fscy108}HEALTHY,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.82,0:00:21.97,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} WORLD'S
+Dialogue: 0,0:00:21.97,0:00:22.33,Cap,,0,0,0,,THE {\c&H0040D6FF&\fscx108\fscy108}WORLD'S{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.33,0:00:22.63,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}FIRST{\c&H00FFFFFF&\fscx100\fscy100} BABY
+Dialogue: 0,0:00:22.63,0:00:22.99,Cap,,0,0,0,,FIRST {\c&H0040D6FF&\fscx108\fscy108}BABY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.99,0:00:23.44,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}CONCEIVED{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.44,0:00:23.69,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THROUGH{\c&H00FFFFFF&\fscx100\fscy100} IVF.
+Dialogue: 0,0:00:23.69,0:00:24.39,Cap,,0,0,0,,THROUGH {\c&H0040D6FF&\fscx108\fscy108}IVF.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.68,0:00:25.09,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}CRITICS{\c&H00FFFFFF&\fscx100\fscy100} CALLED
+Dialogue: 0,0:00:25.09,0:00:25.35,Cap,,0,0,0,,CRITICS {\c&H0040D6FF&\fscx108\fscy108}CALLED{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.35,0:00:25.44,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} PLAYING GOD.
+Dialogue: 0,0:00:25.44,0:00:25.78,Cap,,0,0,0,,IT {\c&H0040D6FF&\fscx108\fscy108}PLAYING{\c&H00FFFFFF&\fscx100\fscy100} GOD.
+Dialogue: 0,0:00:25.78,0:00:26.33,Cap,,0,0,0,,IT PLAYING {\c&H0040D6FF&\fscx108\fscy108}GOD.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.62,0:00:26.80,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HER{\c&H00FFFFFF&\fscx100\fscy100} DOCTORS,
+Dialogue: 0,0:00:26.80,0:00:27.33,Cap,,0,0,0,,HER {\c&H0040D6FF&\fscx108\fscy108}DOCTORS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.33,0:00:27.69,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}PATRICK{\c&H00FFFFFF&\fscx100\fscy100} STEPTOE
+Dialogue: 0,0:00:27.69,0:00:28.18,Cap,,0,0,0,,PATRICK {\c&H0040D6FF&\fscx108\fscy108}STEPTOE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.18,0:00:28.28,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100} ROBERT
+Dialogue: 0,0:00:28.28,0:00:28.55,Cap,,0,0,0,,AND {\c&H0040D6FF&\fscx108\fscy108}ROBERT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.55,0:00:29.08,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}EDWARDS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.12,0:00:29.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HAD{\c&H00FFFFFF&\fscx100\fscy100} TRIED FOR
+Dialogue: 0,0:00:29.27,0:00:29.54,Cap,,0,0,0,,HAD {\c&H0040D6FF&\fscx108\fscy108}TRIED{\c&H00FFFFFF&\fscx100\fscy100} FOR
+Dialogue: 0,0:00:29.54,0:00:29.69,Cap,,0,0,0,,HAD TRIED {\c&H0040D6FF&\fscx108\fscy108}FOR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.69,0:00:30.28,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}YEARS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.57,0:00:30.97,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}EDWARDS{\c&H00FFFFFF&\fscx100\fscy100} LATER
+Dialogue: 0,0:00:30.97,0:00:31.23,Cap,,0,0,0,,EDWARDS {\c&H0040D6FF&\fscx108\fscy108}LATER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.23,0:00:31.38,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WON{\c&H00FFFFFF&\fscx100\fscy100} THE NOBEL
+Dialogue: 0,0:00:31.38,0:00:31.47,Cap,,0,0,0,,WON {\c&H0040D6FF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} NOBEL
+Dialogue: 0,0:00:31.47,0:00:31.77,Cap,,0,0,0,,WON THE {\c&H0040D6FF&\fscx108\fscy108}NOBEL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.77,0:00:32.42,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}PRIZE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.60,0:00:32.99,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}TODAY,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.99,0:00:33.14,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}MORE{\c&H00FFFFFF&\fscx100\fscy100} THAN TWELVE
+Dialogue: 0,0:00:33.14,0:00:33.30,Cap,,0,0,0,,MORE {\c&H0040D6FF&\fscx108\fscy108}THAN{\c&H00FFFFFF&\fscx100\fscy100} TWELVE
+Dialogue: 0,0:00:33.30,0:00:33.69,Cap,,0,0,0,,MORE THAN {\c&H0040D6FF&\fscx108\fscy108}TWELVE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.69,0:00:34.02,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}MILLION{\c&H00FFFFFF&\fscx100\fscy100} BABIES
+Dialogue: 0,0:00:34.02,0:00:34.39,Cap,,0,0,0,,MILLION {\c&H0040D6FF&\fscx108\fscy108}BABIES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.39,0:00:34.52,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}HAVE{\c&H00FFFFFF&\fscx100\fscy100} BEEN BORN
+Dialogue: 0,0:00:34.52,0:00:34.67,Cap,,0,0,0,,HAVE {\c&H0040D6FF&\fscx108\fscy108}BEEN{\c&H00FFFFFF&\fscx100\fscy100} BORN
+Dialogue: 0,0:00:34.67,0:00:34.88,Cap,,0,0,0,,HAVE BEEN {\c&H0040D6FF&\fscx108\fscy108}BORN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.88,0:00:35.11,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}THROUGH{\c&H00FFFFFF&\fscx100\fscy100} IVF.
+Dialogue: 0,0:00:35.11,0:00:35.84,Cap,,0,0,0,,THROUGH {\c&H0040D6FF&\fscx108\fscy108}IVF.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.02,0:00:36.22,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}WAS{\c&H00FFFFFF&\fscx100\fscy100} IT PLAYING
+Dialogue: 0,0:00:36.22,0:00:36.30,Cap,,0,0,0,,WAS {\c&H0040D6FF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} PLAYING
+Dialogue: 0,0:00:36.30,0:00:36.65,Cap,,0,0,0,,WAS IT {\c&H0040D6FF&\fscx108\fscy108}PLAYING{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.65,0:00:37.12,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}GOD,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.12,0:00:37.29,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}OR{\c&H00FFFFFF&\fscx100\fscy100} SAVING
+Dialogue: 0,0:00:37.29,0:00:37.62,Cap,,0,0,0,,OR {\c&H0040D6FF&\fscx108\fscy108}SAVING{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.62,0:00:38.35,Cap,,0,0,0,,{\fad(40,0)}{\c&H0040D6FF&\fscx108\fscy108}FAMILIES?{\c&H00FFFFFF&\fscx100\fscy100}

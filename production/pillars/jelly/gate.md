@@ -1,0 +1,33 @@
+# JELLY1 gates and publish record: "Immortal Jellyfish Ages Backwards"
+
+- **Pre-spend gate:** passes (research/2026-12-27-trend-watch.md, proposal D).
+  - 4 Shorts at 1M+: VybRIm48QG0 10.8M, -EpkwxzQxoY 3.2M, lhgZEyIQfaU 2.1M, Bs6gnWYZlsw 1.2M.
+  - Traction freshness: the biggest copy in 14 days had about 43K, and none reached 100K.
+- **Facts:** factcheck.md. Primary sources are Piraino et al. 1996 and Pascual-Torner et al. 2022 (PNAS), plus NHM and AMNH.
+  - The script says "extra copies", not "double", and "probably eaten".
+- **Owner condition (2026-12-27):** "high quality and credible, not cheap-looking CGI".
+  - Render: full 1080x1920, Cycles at 16 samples with denoise, no upscale.
+  - Look: a rim-lit translucent bell, out-of-focus marine snow, shallow depth of field, bloom, vignette and grain.
+- **Benchmark at preview (before narration):** passes.
+  - The sheet compared ours with the three 1M+ references and a real photo (Bachware, CC BY-SA). The references are a 2D cartoon, a presenter on green screen, and flat illustrations; none shows the reversal in motion.
+  - Ours shows it: a medusa collapses into a cyst, the cyst becomes a polyp, and the colony buds clone medusae.
+  - The anatomy was tuned against the real photo: clear bell, compact red manubrium, white tentacles radiating out.
+  - Remaining risk: it is plainly 3D animation, not footage. The cyst and cell shots are the weakest; the cell shot is labeled "illustration".
+- **Hook gate:** passes.
+  - Frame 0 is the bell mid-collapse (crumpling, in motion) with "IT JUST AGED / BACKWARDS" on screen from 0 s.
+  - The narration starts at 0.15 s ("This jellyfish just aged backwards."), and the first caption is up by 0.3 s.
+- **Honesty labels on screen:**
+  - "timeline sped up" during the polyp stage;
+  - "illustration" on the cell and genome scenes;
+  - the genome card cites Pascual-Torner et al., PNAS (2022) and has no invented numbers.
+- **Final QC (out/S-JELLY1.mp4, web encode of the master):**
+  - 48.79 s, 1080x1920 at 24 fps, -15.4 LUFS integrated;
+  - freezedetect (n=0.002, d=1.5): none;
+  - 2 quiet whooshes (collapse, genome);
+  - no photos used.
+  - The loop: it ends on empty water after the predator silhouette and cuts back to the frame-0 collapse.
+- **Cost:** $0. Blender in the sandbox; 718 narration characters on the existing ElevenLabs plan through a helper session (archived).
+- **Published:**
+  - YouTube https://youtu.be/zNz7PLVH_6I, scheduled 2026-12-31T20:00Z (last-run.log confirms).
+  - TikTok via Buffer, post 6b318bb265381f754b648f6d, same time, isAiGenerated true.
+  - Media branch media-p17.

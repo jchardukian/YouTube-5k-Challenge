@@ -1,0 +1,33 @@
+{
+ "jobs": [
+  {
+   "name": "kf_N7",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 very wide shot at night: the small walled Roman town by the bay, dark under a towering ash column that glows dull red at its base, branching flashes of lightning flickering inside the ash cloud, grey pumice falling over everything. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  },
+  {
+   "name": "kf_N8",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P3-pompeii/refs/ref_pliny_1.png",
+    "production/pilots/P3-pompeii/refs/env_vesuvius_bay_1.png"
+   ],
+   "params": {
+    "prompt": "16:9 wide shot at dusk from the water: a line of Roman oared warships with red sails rowing toward a dark coast under a glowing ash cloud, grey pumice stones splashing into the sea all around them. Dark night, torchlight and a distant red glow, falling grey pumice. Stylised 3D animated-film still in exactly the art style of the references (sculpted characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting with soft global illumination, gentle depth of field). Keep each character's face, hair and clothing exactly as in the character references. Period-accurate Roman 79 AD, no modern objects. Main action and faces inside the central third of the frame. No text, no labels, no logos, no borders.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}

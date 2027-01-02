@@ -1,0 +1,75 @@
+{
+ "narration": {
+  "audio": "audio/SL_mix.wav",
+  "alignment": "audio/SL_mix_alignment.json",
+  "start": 0.0
+ },
+ "shots": [
+  {
+   "clip": "clips/B4.mp4",
+   "x0": 0.42,
+   "dur": 3.749
+  },
+  {
+   "clip": "clips/B6.mp4",
+   "x0": 0.25,
+   "static": true,
+   "dur": 2.078
+  },
+  {
+   "clip": "clips/C6.mp4",
+   "x0": 0.5,
+   "static": true,
+   "dur": 4.064
+  },
+  {
+   "clip": "clips/B2.mp4",
+   "x0": 0.5,
+   "dur": 5.585,
+   "vf": "setpts=1.108*PTS"
+  },
+  {
+   "clip": "clips/B5.mp4",
+   "x0": 0.45,
+   "dur": 1.973
+  },
+  {
+   "clip": "clips/B3.mp4",
+   "x0": 0.4,
+   "dur": 4.935
+  },
+  {
+   "clip": "clips/B4.mp4",
+   "x0": 0.6,
+   "in": 2.0,
+   "dur": 2.798
+  },
+  {
+   "clip": "clips/B6.mp4",
+   "x0": 0.3,
+   "static": true,
+   "in": 2.5,
+   "dur": 3.587,
+   "vf": "setpts=1.400*PTS"
+  },
+  {
+   "clip": "clips/D1.mp4",
+   "x0": 0.5,
+   "dur": 3.309
+  },
+  {
+   "clip": "clips/E4.mp4",
+   "x0": 0.45,
+   "dur": 3.342
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/sfx_boatdeck_steam.mp3",
+   "t": 0.0,
+   "gain": 0.3
+  }
+ ],
+ "foley_prompt": "night on the deck of a 1912 ocean liner: roaring steam vents, cold wind, creaking davit ropes, murmuring crowd, a wooden lifeboat lowered",
+ "music_seed": 55
+}

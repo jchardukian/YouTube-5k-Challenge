@@ -1,0 +1,20 @@
+{
+ "jobs": [
+  {
+   "name": "slot_chernobyl",
+   "model": "fal-ai/nano-banana-2/edit",
+   "est_cost": 0.08,
+   "images": [
+    "production/pilots/P2-titanic/refs/ref_you_1.png",
+    "production/pilots/P2-titanic/refs/ref_you_faces_1.png",
+    "production/pilots/P2-titanic/out/L1-thumbnail-A.jpg"
+   ],
+   "params": {
+    "prompt": "YouTube thumbnail frame from an original stylised 3D animated film, in EXACTLY the same art style, character design and materials as the references (sculpted 3D characters, soft rounded forms, matte clay-like skin, painterly textures, cinematic lighting). The SAME young adult character from the reference sheets (messy dark-brown hair with a cowlick, notch scar through the left eyebrow, freckles, big brown eyes) now as a 1986 Soviet nuclear power plant night-shift worker in a white cotton work coat and white cap, standing in the LEFT third of the frame in a dim control room full of grey panels, dials and switches, lit by flashing red warning lamps, eyes wide with alarm. Through a window on the right, a night sky with an eerie blue glow rising from a damaged building in the distance. The RIGHT half of the frame is darker and uncluttered, leaving clean space for title text. High contrast, readable at small size. No real people, no flags, no insignia. Absolutely no text, letters, logos or watermarks.",
+    "num_images": 1,
+    "aspect_ratio": "16:9",
+    "output_format": "png"
+   }
+  }
+ ]
+}
