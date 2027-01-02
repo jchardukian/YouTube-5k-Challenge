@@ -76,14 +76,16 @@ def base_scene(samples):
     sc.cycles.denoiser = "OPENIMAGEDENOISE"
     sc.cycles.use_adaptive_sampling = True
     sc.cycles.adaptive_threshold = 0.03
-    sc.cycles.max_bounces = 8
+    sc.cycles.max_bounces = int(opt.get("mb", 8))
     sc.cycles.diffuse_bounces = 1
     sc.cycles.glossy_bounces = 3
-    sc.cycles.transmission_bounces = 6
+    sc.cycles.transmission_bounces = int(opt.get("tb", 6))
     sc.cycles.transparent_max_bounces = 12
     sc.cycles.caustics_reflective = False
     sc.cycles.caustics_refractive = False
     sc.cycles.blur_glossy = 1.0
+    sc.cycles.volume_step_rate = float(opt.get("vstep", 1.0))
+    sc.cycles.volume_max_steps = 256
     sc.render.resolution_x = int(1080 * SCALE)
     sc.render.resolution_y = int(1920 * SCALE)
     sc.render.resolution_percentage = 100
@@ -101,7 +103,7 @@ def add_camera(sc, lens):
     cam.sensor_height = 36
     cam.clip_start = 0.01
     cam.clip_end = 500
-    cam.dof.use_dof = True
+    cam.dof.use_dof = opt.get("dof", "1") == "1"
     cam.dof.aperture_fstop = 2.8
     co = bpy.data.objects.new("cam", cam)
     sc.collection.objects.link(co)
@@ -214,7 +216,7 @@ def make_candle():
     b = nt.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (0.82, 0.74, 0.60, 1)
     b.inputs["Roughness"].default_value = 0.45
-    b.inputs["Subsurface Weight"].default_value = 0.5
+    b.inputs["Subsurface Weight"].default_value = float(opt.get("sss", 0.5))
     b.inputs["Subsurface Radius"].default_value = (0.6, 0.35, 0.2)
     b.inputs["Subsurface Scale"].default_value = 0.25
     c.data.materials.append(m)
